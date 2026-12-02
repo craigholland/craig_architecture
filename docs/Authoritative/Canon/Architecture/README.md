@@ -22,6 +22,7 @@ related:
 - components-and-contracts.md
 - ../../../../examples/component-contract-map.md
 - ../DomainModeling/README.md
+- ../Persistence/README.md
 supersedes: []
 ---
 
@@ -46,6 +47,7 @@ Language-agnostic architecture guidance explaining the approved [core obligation
 | Add an external capability or change wiring | [Boundaries and composition](boundaries-and-composition.md) | Preserve inward source dependencies and translate external shapes. |
 | Split responsibilities or map a system | [Components and contracts](components-and-contracts.md) | Identify public ownership, consumers, and actual integration assumptions. |
 | Choose concept, participation, history, or work models | [Domain-modeling routes](../DomainModeling/README.md) | Apply relevant semantics without importing a uniform model hierarchy. |
+| Choose storage, consistency, publication, or recovery semantics | [Persistence routes](../Persistence/README.md) | Bind guarantees to actual state/effect boundaries and evidence. |
 | Make a state change reproducible | [Behavior and state](behavior-and-state.md) | Expose inputs, valid transitions, failures, and external effects. |
 | Evolve a prototype or decompose a change | [Evolution and reviewability](evolution-and-reviewability.md) | Keep provisional work movable and assess the assembled outcome. |
 | Reconcile nearby guidance | [Local contracts](LocalContracts/local-contracts.md) | Keep scoped rules, facts, and checks current. |
@@ -75,3 +77,4 @@ This index does not prescribe a package tree, a deployment architecture, or a un
 - [Components and contracts](components-and-contracts.md)
 - [Worked example](../../../../examples/component-contract-map.md)
 - [Domain-modeling routes](../DomainModeling/README.md)
+- [Persistence routes](../Persistence/README.md)

@@ -545,6 +545,142 @@
       "path": "docs/Authoritative/Canon/Ontology/README.md"
     },
     {
+      "id": "craig-architecture-persistence-navigation",
+      "title": "State, Persistence, and Consistency Guidance",
+      "summary": "Routes state ownership, storage, transactions, history, publication, schema change, and recovery decisions.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "persistence",
+        "navigation",
+        "consistency"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Persistence/README.md"
+    },
+    {
+      "id": "craig-architecture-persistence-publication-and-retries",
+      "title": "State Changes, Publication, and Retries",
+      "summary": "Distinguishes durable intent, commit, provider acceptance, delivery, duplicate handling, and reconciliation.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "persistence",
+        "state",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Persistence/publication-and-retries.md"
+    },
+    {
+      "id": "craig-architecture-persistence-recovery-and-verification",
+      "title": "Recovery Claims and Verification",
+      "summary": "Bounds recovery promises and distinguishes reasoned examples, real integration checks, and operational evidence.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "persistence",
+        "state",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Persistence/recovery-and-verification.md"
+    },
+    {
+      "id": "craig-architecture-persistence-schema-evolution",
+      "title": "Schema Evolution and Migration Governance",
+      "summary": "Explains deliberate stored-data evolution, active-version compatibility, migration review, and recovery.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "persistence",
+        "state",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Persistence/schema-evolution.md"
+    },
+    {
+      "id": "craig-architecture-persistence-state-ownership-and-projections",
+      "title": "State Ownership and Derived Representations",
+      "summary": "Distinguishes authoritative facts, durable storage, projections, provenance, freshness, and recoverability.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "persistence",
+        "state",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Persistence/state-ownership-and-projections.md"
+    },
+    {
+      "id": "craig-architecture-persistence-storage-contracts",
+      "title": "Storage Contracts and Persistence Boundaries",
+      "summary": "Expresses load, save, mapping, commit, and failure semantics through inward-owned consumer capabilities.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "persistence",
+        "state",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Persistence/storage-contracts.md"
+    },
+    {
+      "id": "craig-architecture-persistence-temporal-storage-and-correction",
+      "title": "Temporal Storage, Correction, and Preservation",
+      "summary": "Connects domain time and correction policies to stored versions, constraints, evidence, and recovery limits.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "persistence",
+        "state",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Persistence/temporal-storage-and-correction.md"
+    },
+    {
+      "id": "craig-architecture-persistence-transactions-and-concurrency",
+      "title": "Transactions, Concurrency, and Uncertain Outcomes",
+      "summary": "Connects invariants to commit boundaries, competing-write protection, conflicts, and recoverable uncertainty.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "persistence",
+        "state",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md"
+    },
+    {
       "id": "craig-architecture-principles",
       "title": "Architectural Principles",
       "summary": "Explains approved core obligations through stable meaning, explicit ownership, reproducible behavior, and proportionate structure.",
@@ -615,6 +751,75 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "__ai__.md"
+    },
+    {
+      "id": "craig-architecture-schema-change-plan-aid",
+      "title": "Schema Change Plan Aid",
+      "summary": "Provides a proportionate checklist of stored meaning, compatibility, execution, and recovery decisions.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "persistence",
+        "schema-evolution",
+        "authoring-aid"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/schema-change-plan.md"
+    },
+    {
+      "id": "craig-architecture-state-boundary-decision-aid",
+      "title": "State Boundary Decision Aid",
+      "summary": "Provides a concise record of state ownership, promised guarantees, failure semantics, and boundary evidence.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "persistence",
+        "authoring-aid"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/state-boundary-decision.md"
+    },
+    {
+      "id": "craig-architecture-state-publication-example",
+      "title": "Reservation Commit and Recoverable Publication",
+      "summary": "Demonstrates atomic state and intent, uncertain commits, repeated dispatch, snapshot ordering, and proof limits.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "example",
+        "persistence",
+        "publication",
+        "consistency"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/state-change-and-publication.md"
+    },
+    {
+      "id": "craig-architecture-state-recovery-example",
+      "title": "Projection Recovery and Compatible Schema Change",
+      "summary": "Shows a bounded current-view rebuild and a staged unit change with explicit concurrency and rollback limits.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "example",
+        "persistence",
+        "recovery",
+        "schema-evolution"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/state-recovery-and-schema-change.md"
     },
     {
       "id": "craig-architecture-tools-contract",

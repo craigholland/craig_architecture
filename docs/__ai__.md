@@ -22,6 +22,8 @@ related:
 - ../tools/README.md
 - Reviews/domain-modeling-source-reconciliation.md
 - Authoritative/Canon/DomainModeling/README.md
+- Reviews/persistence-source-reconciliation.md
+- Authoritative/Canon/Persistence/README.md
 supersedes: []
 ---
 
@@ -47,16 +49,17 @@ Authoritative explanations use local requirements, rationale, and supporting exa
 
 ### Public API / Key Exports
 
-`docs/README.md` supplies task routes. The architecture index routes detailed design decisions. The local ontology defines document semantics and templates. Architecture and domain-modeling guides explain approved obligations and applicable optional patterns; the Identity core decision still owns minimum requirements. Stronger state/authority guarantees remain planning proposals.
+`docs/README.md` supplies task routes. The architecture index routes detailed design decisions. The local ontology defines document semantics and templates. Architecture, domain-modeling, and persistence guides explain approved obligations and applicable optional patterns; the Identity core decision still owns minimum requirements. Stronger state/authority guarantees remain planning proposals.
 
 ### File Index
 
 - `Authoritative/Canon/Ontology/`: class semantics and native templates.
 - `Authoritative/Canon/Architecture/`: principles, design, boundaries, components, behavior/state, evolution, and local contracts.
 - `Authoritative/Canon/DomainModeling/`: vocabulary/context mapping, identity/values, participation/relationships, time/correction, consistency, construction, and work/events. The parent documentation contract covers this coherent subtree.
+- `Authoritative/Canon/Persistence/`: state/projections, storage, transactions/concurrency, temporal storage, publication, schema evolution, and recovery. This parent contract covers the coherent subtree.
 - `Authoritative/Identity/`: governing decisions and repository-specific authoring.
 - `Planning/buildout-status.md`: current work, gates, and next tasks.
-- `Reviews/domain-modeling-source-reconciliation.md`: current domain coverage, source scope, author evidence, and pending work; earlier assessments retain historical scope.
+- `Reviews/persistence-source-reconciliation.md`: current state/persistence coverage, scoped source and author evidence, and pending decisions. Earlier assessments retain historical scope.
 
 ### Known Gaps / Future-State Notes
 
@@ -79,7 +82,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-Use the [domain-modeling assessment](Reviews/domain-modeling-source-reconciliation.md) for this increment's checked state and limitations. Older assessments keep their own scope. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
+Use the [persistence assessment](Reviews/persistence-source-reconciliation.md) for this increment's checked state and limitations. Older assessments keep their own scope. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
 
 ## Constraints
 

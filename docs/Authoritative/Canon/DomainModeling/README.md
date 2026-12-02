@@ -23,6 +23,7 @@ related:
 - ../../../../examples/domain-context-map.md
 - ../../../../examples/domain-identity-and-history.md
 - ../../../../examples/domain-work-lifecycle.md
+- ../Persistence/README.md
 supersedes: []
 ---
 
@@ -79,5 +80,6 @@ No common object ancestry, Party/Role/Activity schema, UUID policy, required DDD
 
 - [Core obligations](../../Identity/core-profile-obligations.md)
 - [Architecture guidance](../Architecture/README.md)
+- [Storage and consistency guidance](../Persistence/README.md)
 - [Model decision aid](../../../../templates/domain-model-decision.md)
 - [All task routes](../../../README.md)

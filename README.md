@@ -32,6 +32,7 @@ related:
 - __ai__.md
 - docs/Authoritative/Canon/Architecture/README.md
 - docs/Authoritative/Canon/DomainModeling/README.md
+- docs/Authoritative/Canon/Persistence/README.md
 supersedes: []
 ---
 
@@ -47,7 +48,7 @@ An explicit aim is for AI agents to understand Craig Architecture easily and com
 
 The intended documentation separates language-agnostic architectural canon, language-specific supplements, project-specific bindings, and local subsystem contracts. Neighboring engineering disciplines retain their own responsibilities.
 
-The repository is building its first release. Local ontology, approved decisions, focused architecture and domain-modeling guidance, component/change/modeling examples, task routes, local contracts, and documentation tooling are present. Broader subject authoring and release-readiness work continue under the approved plan. This is not yet the comprehensive initial release.
+The repository is building its first release. Local ontology, approved decisions, focused architecture, domain-modeling, and state/persistence guidance, worked architectural examples, task routes, local contracts, and documentation tooling are present. Broader subject authoring and release-readiness work continue under the approved plan. This is not yet the comprehensive initial release.
 
 Craig has approved the [comprehensive initial release scope](docs/Authoritative/Identity/initial-release-scope.md), [minimum core-profile obligations](docs/Authoritative/Identity/core-profile-obligations.md), [approval/deviation policy](docs/Authoritative/Identity/approval-and-deviation-policy.md), and [buildout plan](docs/Planning/initial-release-buildout.md), and authorized execution. Start with [task reading routes](docs/README.md); contributors also use [AGENTS.md](AGENTS.md) and the [root contract](__ai__.md). Approval of execution does not authorize publication or adopt unseen normative prescriptions.
 
@@ -80,6 +81,7 @@ This buildout creates an independent documentation guide. It does not require a 
 - [Task reading routes](docs/README.md)
 - [Architecture guidance](docs/Authoritative/Canon/Architecture/README.md)
 - [Domain-modeling guidance](docs/Authoritative/Canon/DomainModeling/README.md)
+- [State, persistence, and consistency](docs/Authoritative/Canon/Persistence/README.md)
 - [Contributor entry](AGENTS.md)
 - [Root local contract](__ai__.md)
 - [Approved initial release buildout plan](docs/Planning/initial-release-buildout.md)

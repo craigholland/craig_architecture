@@ -26,6 +26,9 @@ related:
 - ../Authoritative/Canon/DomainModeling/README.md
 - ../Reviews/domain-modeling-source-reconciliation.md
 - ../../examples/domain-identity-and-history.md
+- state-guarantee-candidates.md
+- ../Reviews/persistence-source-reconciliation.md
+- ../Authoritative/Canon/Persistence/README.md
 supersedes: []
 ---
 
@@ -76,6 +79,12 @@ For WP04/WP05, prepare two explicit alternatives before choosing stronger shared
 
 Recommendation remains applicability-first semantics, followed by opt-in or precisely triggered stronger guarantees where justified. A blanket immutable/bitemporal model, always-revalidate rule, or universal role-assignment hierarchy is not adopted. WP04/WP05 must supply precise wording, compatibility costs, and actual verification expectations before a decision. Optional model explanations are not a completed approval of an expanded normative WP03 bundle.
 
+### P4 — Schema-change mechanism and authority
+
+WP04 explains portable stored-meaning, compatibility, migration review, and recovery choices. A universal generator-only revision rule, common ORM base, or one registry shape is not adopted. WP11 owns stack-specific mechanisms and any proposed supplement prescriptions.
+
+The [candidate decision set](state-guarantee-candidates.md) now supplies precise applicability, proposed wording, alternatives, compatibility costs, and evidence for G1 projection recovery, G2 recoverable publication, G3 selective historical evidence, and G4 schema evolution. P3 authority freshness/revocation/revalidation policy remains WP05 work. All candidates remain draft and unapproved; explanatory guides and example policies do not resolve these standards decisions.
+
 ## Sequencing
 
 WP02 explanatory guidance can proceed under the approved core. WP03–WP05 develop these options and actual acceptance/evidence examples. Architectural review and Craig's scoped decision precede adoption of any stronger shared requirement. No current task must wait merely because it does not need the proposed guarantee.
@@ -93,3 +102,5 @@ Each proposed requirement has clear applicability, rationale, alternatives, comp
 - [Approved core](../Authoritative/Identity/core-profile-obligations.md)
 - [Source reconciliation](../Reviews/architecture-source-reconciliation.md)
 - [Work status](buildout-status.md)
+- [Candidate decision set](state-guarantee-candidates.md)
+- [Persistence assessment](../Reviews/persistence-source-reconciliation.md)

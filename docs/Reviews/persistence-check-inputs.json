@@ -1,0 +1,419 @@
+{
+  "artifact_schema": "craig-architecture-checked-inputs-v1",
+  "governing_document": "persistence-source-reconciliation.md",
+  "base_revision": "4d1a84a66c5036e8c8114ea5b647717629194472",
+  "excluded_records": [
+    "docs/Reviews/persistence-source-reconciliation.md",
+    "docs/Reviews/persistence-check-inputs.json"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 30,
+      "sha256": "061830dec9ff45907398d094d179f71c9fbc1838a30f0f869b43dccb98a87d7d"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 2328,
+      "sha256": "8dee9904541779dd81ed24dec3cb82110f70b302e4b9b9348e1dc1a349219312"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6674,
+      "sha256": "aa7b6b35c3cad44802ad8bc61937ca1bf0b72755ec23450c6eb2a0f2b3eed5a8"
+    },
+    {
+      "path": "__ai__.md",
+      "bytes": 4181,
+      "sha256": "1948d0dde2963d95db0536706ef5c26c9157e5b5b3fab1c190948e69695c6b45"
+    },
+    {
+      "path": "catalog.json",
+      "bytes": 30758,
+      "sha256": "7674724e2c19cefc7cd96994fa62e39ac81a1fe243cdab5cc3c46df6af3c006e"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md",
+      "bytes": 4548,
+      "sha256": "34dbc8a9e9e1cba6a34fe04b9587e338647864fa6a2115de8c16d7351031606c"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/README.md",
+      "bytes": 4577,
+      "sha256": "b917e55983c7066e5ebcc4bd620f42482e309bc54d4d7f92ebe61d14f299fd63"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/behavior-and-state.md",
+      "bytes": 5297,
+      "sha256": "a1d6e287ba2bad612cc118a729ae04d72d4ba849605d62da7ba824ab04fb02b3"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/boundaries-and-composition.md",
+      "bytes": 5922,
+      "sha256": "b4eade62da8557ae3eb7c273b3b9b3eb259cb8afb1ca0258e60211b29a0d7b9f"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/components-and-contracts.md",
+      "bytes": 7088,
+      "sha256": "f8e2b2763a15d3a347c979d63c432c73c8e0595ba4d096a016debf03bd1bceea"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/design-principles.md",
+      "bytes": 6042,
+      "sha256": "ba440f48ca9e44fe5eb0a0e29e7512b0a699416dccd98874f8009d9c112a8528"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md",
+      "bytes": 3884,
+      "sha256": "27eec4009539c88c44b6a22870c567cec55f1bbe44f0a8347899c8ea82278d02"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/principles.md",
+      "bytes": 5878,
+      "sha256": "5995fc856ac07d3076d668d4ae31f55ad9506a24b7b9207807e8e3d03f40b61f"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/README.md",
+      "bytes": 5341,
+      "sha256": "d493ac8bfc27fb2b55797fb232c5cf3a0277c751cf635642b380f96ef18885e2"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/behavior-and-construction.md",
+      "bytes": 5131,
+      "sha256": "23e0cf0e9e6520e8e3d8489d6d86a419a16a535ea8bdcbaafcf686a3e1c000d1"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/identity-and-values.md",
+      "bytes": 4769,
+      "sha256": "786d01be03b38bffa4ec68780bc6d22f94e5accf7441a4b36ba63364f19be9cf"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/invariants-and-aggregates.md",
+      "bytes": 4513,
+      "sha256": "dda33fb19ca2ba05cc46d6acac65214c8c584bb9a8c5dcc02b5eb1e72f88f7f7"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/language-and-contexts.md",
+      "bytes": 4518,
+      "sha256": "a8dd5a7c078a7cbc2980667abe3cbff3756f1169d10d64c8700fe63ea4d025c3"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/participants-and-relationships.md",
+      "bytes": 4960,
+      "sha256": "11730af97e51e714fd9036b7380171e70f014b923a57002c0aaa04e5053e94b0"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/temporal-meaning.md",
+      "bytes": 4745,
+      "sha256": "a0901eaed6209a01b52d794a4c38540a1e9a475926fae44c266ca02f1f1a9e06"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/work-and-events.md",
+      "bytes": 5125,
+      "sha256": "c1461275b2ac2e6fd51979d6e8a1940df8ddaf4af6edffc935b9438f559a3953"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/Documentation-Ontology.md",
+      "bytes": 9748,
+      "sha256": "41656fd9e88b043bac6387fb6a9e349d4270d7cbf4805cfcac08f9a71547290f"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/README.md",
+      "bytes": 3997,
+      "sha256": "6f43712dad03409c08d9ba9efc92d3c8da1f30f110b52ca0808481b73e359765"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/authoritative_content.md",
+      "bytes": 1642,
+      "sha256": "419eb30de80889541b4f55968b70f53e5d03cb92d1891e89d58be7dd286a842e"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/base_metadata.md",
+      "bytes": 3248,
+      "sha256": "990cfafc5f870b07d719fadf582f9865872e7fb65b0ac537dc7ed0a00691a868"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/general_content.md",
+      "bytes": 1516,
+      "sha256": "ba9eb0013b3a28754124ca436fa046b15f65d70fa3d5c03a38972e0cf3b478de"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/planning_content.md",
+      "bytes": 1678,
+      "sha256": "cfe63f0128ddfce0ddd447621664bcab4c6e12d9f251a3bd0bacdd67e34eec01"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/README.md",
+      "bytes": 4946,
+      "sha256": "2c9d648eb90ae2f4fe6eca5a1306ff9fcbdd421a5cbf654fdead802ef87ce5d6"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/publication-and-retries.md",
+      "bytes": 5571,
+      "sha256": "f48e9803178e893938fd3c08c9974d93d0c5f99a572520aabdc7133f4b4ecc74"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/recovery-and-verification.md",
+      "bytes": 4830,
+      "sha256": "94ea86815d82ba54730f226a6c7d60a17bb1d336b88911631689e9fd7c0b4da2"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/schema-evolution.md",
+      "bytes": 5435,
+      "sha256": "2c5beff1ccf13491dc5a327211c03737457c76774de7a07ae7112738ec782e7d"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/state-ownership-and-projections.md",
+      "bytes": 4573,
+      "sha256": "4673cd01887f52a7453ab47e5a6b99ce70580936b901f57a848c8af7dcdb334c"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/storage-contracts.md",
+      "bytes": 4444,
+      "sha256": "b51d27e7fdb526c6c30b40ccd2b0ff0722085e0c1cbae7f7f588e54dabbc071b"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/temporal-storage-and-correction.md",
+      "bytes": 4700,
+      "sha256": "77c9ea15778a8ae0c65b6e52cbf42c71b66f60c14c507fa32cc14f3668279412"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md",
+      "bytes": 5237,
+      "sha256": "0aefc38f97bea75748fcd168afe4e5c4398d06ed952e87aa19ada1ac9c8d1d59"
+    },
+    {
+      "path": "docs/Authoritative/Identity/approval-and-deviation-policy.md",
+      "bytes": 7574,
+      "sha256": "37b131bccb5a7df7047463e4d47689a1589a2c6607f347991eba9c7712c200da"
+    },
+    {
+      "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+      "bytes": 6999,
+      "sha256": "c41dd92f7e2716826e7b5a6001a3aa81bd467f0c7f7538582669ea3be76d8e08"
+    },
+    {
+      "path": "docs/Authoritative/Identity/initial-release-scope.md",
+      "bytes": 7433,
+      "sha256": "3e33cdc6738b06ec2513f0c5a5abb8f6450a071baab4a3ab9a0e05355ff5581f"
+    },
+    {
+      "path": "docs/Authoritative/Identity/repository-authoring.md",
+      "bytes": 6740,
+      "sha256": "0c0087204248a76c0cedbf9f089c8afb727d87a816fddab4134ef5ece8fb647d"
+    },
+    {
+      "path": "docs/Planning/architecture-decision-proposals.md",
+      "bytes": 8203,
+      "sha256": "5ff83dca6c1e960ccdbee32e4b4264002138152e6daef5a84a3ba0c7fc0aa3dd"
+    },
+    {
+      "path": "docs/Planning/buildout-status.md",
+      "bytes": 6718,
+      "sha256": "d253bfedc7b55da39cba30b3f3a46f43bbc139fd233bc701e59b210fe547bd35"
+    },
+    {
+      "path": "docs/Planning/initial-release-buildout.md",
+      "bytes": 38402,
+      "sha256": "249b4489559c3f85e10497100608cbdc9615651c6809a279bb501a117e6a3e1d"
+    },
+    {
+      "path": "docs/Planning/initial-release-source-disposition.json",
+      "bytes": 336689,
+      "sha256": "a591f7ea37dc5aa0d003d9a584eb317961417d848d77fcbc70f91f24d5e8e1f1"
+    },
+    {
+      "path": "docs/Planning/state-guarantee-candidates.md",
+      "bytes": 11028,
+      "sha256": "6e4d31fd7fac17802e6dbbd8e15e350ee3927ce33c89aa0d8a300f512465632c"
+    },
+    {
+      "path": "docs/README.md",
+      "bytes": 6557,
+      "sha256": "b2dc8f81c30a16481440fb4420c9bd7fbda38708169c2536365ab453ec0348c2"
+    },
+    {
+      "path": "docs/Reviews/architecture-check-inputs.json",
+      "bytes": 9642,
+      "sha256": "44e206411e6cd3401fde45342d5d63fdb9480655ce265a4e824035e8c2a68861"
+    },
+    {
+      "path": "docs/Reviews/architecture-source-inputs.json",
+      "bytes": 11153,
+      "sha256": "2f3f6749ab3f2d4b30905d078b89d7a1b3c7ae5a5ce4640a1152d3e81410e78d"
+    },
+    {
+      "path": "docs/Reviews/architecture-source-reconciliation.md",
+      "bytes": 11229,
+      "sha256": "a8228e545fbff0a9da0d1ce3dc8d8ef007511b879c192ddde658717f0d252b73"
+    },
+    {
+      "path": "docs/Reviews/domain-modeling-check-inputs.json",
+      "bytes": 12139,
+      "sha256": "3067337521e84b8d363ffbddada7fdce58e76b22f955b7ea0fe2edcb1d588173"
+    },
+    {
+      "path": "docs/Reviews/domain-modeling-source-inputs.json",
+      "bytes": 27636,
+      "sha256": "3a706925f4061a7a06220950386a99cc07aaa30101796d69ddd5bcce3c5f58e1"
+    },
+    {
+      "path": "docs/Reviews/domain-modeling-source-reconciliation.md",
+      "bytes": 15546,
+      "sha256": "14aac51dc51e15b077e1c1c22b49a52e45eae4a93b0be8f7bec4634b86d4abcf"
+    },
+    {
+      "path": "docs/Reviews/foundation-assessment.md",
+      "bytes": 4836,
+      "sha256": "1dc1544eb57b6dc27918f99eae27ab1887a6e45b936d66f4250294aec811d191"
+    },
+    {
+      "path": "docs/Reviews/foundation-check-inputs.json",
+      "bytes": 8644,
+      "sha256": "cd3a53d40142bf793eed86c6f5afb14778325f60bbd308312263ff0a750cdc79"
+    },
+    {
+      "path": "docs/Reviews/persistence-source-inputs.json",
+      "bytes": 19680,
+      "sha256": "28aee4b2f884553c59643ae4f75f606ea813181bbe1119a05c2929eb293eae9e"
+    },
+    {
+      "path": "docs/__ai__.md",
+      "bytes": 4633,
+      "sha256": "a8bd19ea99a724e54e5a0f0e947557dd0b4f493c1791360d6b4a50cc78f09248"
+    },
+    {
+      "path": "docs/studies/craig-architecture-historical-evolution.md",
+      "bytes": 26036,
+      "sha256": "d281a54c07b93f61f0e9cb16f0fc68482c73ad0d48edb99ab61626a3d1850295"
+    },
+    {
+      "path": "docs/studies/craig-architecture-research-findings.md",
+      "bytes": 31979,
+      "sha256": "c38b832b34095dc4c1e739ae69d43697c014845f44e4eebdd6ad3070f98042b2"
+    },
+    {
+      "path": "docs/studies/simba-architecture-study.md",
+      "bytes": 32547,
+      "sha256": "244bfad0e22631847143a04c0261b0da67823b374e32ce2717cc28755daca5fd"
+    },
+    {
+      "path": "docs/studies/simba-source-inventory.md",
+      "bytes": 19357,
+      "sha256": "1d71cf09c74f8df4fdebe795798567bf600d4950f2e66abc8104849bbad41662"
+    },
+    {
+      "path": "docs/studies/simba-source-manifest.json",
+      "bytes": 177508,
+      "sha256": "2d1ca780eeb9c4db76cea6025bd21c9bbae4ee7bdb307922c253b9669de78b32"
+    },
+    {
+      "path": "docs/studies/source-inventory.md",
+      "bytes": 101873,
+      "sha256": "399ba9bf8acb32bbeece03f6edd17a1264194e8ccc3c506f43b7747243d64c3c"
+    },
+    {
+      "path": "examples/component-contract-map.md",
+      "bytes": 8380,
+      "sha256": "7bf6eb1b302f29ed5c4e0bfe01ae485a965f33bbbc22d410a28df1dac1e12a25"
+    },
+    {
+      "path": "examples/domain-context-map.md",
+      "bytes": 4654,
+      "sha256": "e090f9ce1741d2dd6acde4a671a28ed19133a7fb887d30fdca34f4e1e4787144"
+    },
+    {
+      "path": "examples/domain-identity-and-history.md",
+      "bytes": 5483,
+      "sha256": "87c80a187180cae3c9ea5afe73d1b521ebc7f0ad94f2f03e4a164d5114fb173e"
+    },
+    {
+      "path": "examples/domain-work-lifecycle.md",
+      "bytes": 6756,
+      "sha256": "e01b14afcf362b02c5b49aa02c26a013f1e99c166723ec0e3c3484dcaf18dae5"
+    },
+    {
+      "path": "examples/multi-boundary-change.md",
+      "bytes": 6006,
+      "sha256": "efc024b0502bbd78a82adaf9161c6c90b5bc52642727d031bd329bf47562a01a"
+    },
+    {
+      "path": "examples/state-change-and-publication.md",
+      "bytes": 6859,
+      "sha256": "c3479cffb20f9950710df5a0c55262f45f909e726f25da6b3205c1048713027c"
+    },
+    {
+      "path": "examples/state-recovery-and-schema-change.md",
+      "bytes": 6769,
+      "sha256": "b4e7b99354a7958f843389b1f6bea7e00bf81997e95864ae215199db6e5714ae"
+    },
+    {
+      "path": "templates/component-contract-map.md",
+      "bytes": 3009,
+      "sha256": "09f208b263af5eed70eea0dbf5db752d5dc2ee1a11cf8b36a5771309d74c1407"
+    },
+    {
+      "path": "templates/domain-model-decision.md",
+      "bytes": 3388,
+      "sha256": "8473e041725143b0da79a075b223eaf8be49f6adad6b67f0d5a75359dc6b05a5"
+    },
+    {
+      "path": "templates/local-contract.md",
+      "bytes": 3899,
+      "sha256": "060a90aad6389afc7ef541457bc01eb6e3c97ce12f4a9e55682a1bc82b654388"
+    },
+    {
+      "path": "templates/schema-change-plan.md",
+      "bytes": 2925,
+      "sha256": "c11c2f22cacfcce2b431d7069a291ed537bf443eff8b9be5dce84e9d0ade2415"
+    },
+    {
+      "path": "templates/state-boundary-decision.md",
+      "bytes": 3142,
+      "sha256": "4ad2b4471128f6c79049ebff129c23a9be48cf7d4511d92fc7d272cdddfdc8ae"
+    },
+    {
+      "path": "tools/README.md",
+      "bytes": 4088,
+      "sha256": "b46eb1edb6195890788ba2a0969de45d5493af6bc11a0d0b87f53d0aacdf5c01"
+    },
+    {
+      "path": "tools/__ai__.md",
+      "bytes": 4200,
+      "sha256": "b36fe659c03bc10aa5271b9ec37ba086fa79c971cb344c49900faa10035f429d"
+    },
+    {
+      "path": "tools/doclib.py",
+      "bytes": 15516,
+      "sha256": "fe07fdf9bd92674d67c761bc525e95bad4cb7a1db65ddc37f0601e5efd52c794"
+    },
+    {
+      "path": "tools/docs.py",
+      "bytes": 1593,
+      "sha256": "e8149760e035adaad91fdd5023bac3538117ae2b045734ff5e6e46c7ab6ccbcd"
+    },
+    {
+      "path": "tools/requirements.txt",
+      "bytes": 14,
+      "sha256": "8cf04410ca32a20bd528ab5e2a57113dcfd839b433ddd88ecc949cdd483c66bf"
+    },
+    {
+      "path": "tools/source_ledger.py",
+      "bytes": 5387,
+      "sha256": "4e44a751868eb10e743997fec4ce945c91ccfe5b28e6a2f998e431aa72965807"
+    },
+    {
+      "path": "tools/test_docs.py",
+      "bytes": 9530,
+      "sha256": "655ba141e5606faf6da48b55f8a8370406b6099119ae9941c795a56376dad59b"
+    },
+    {
+      "path": "tools/test_source_ledger.py",
+      "bytes": 3760,
+      "sha256": "4c63539a862ec9ae04d4c046fa98e2aeafbe5f715df424dbbd109846978bd133"
+    }
+  ],
+  "verification_kind": "author-checks",
+  "independent_review": false,
+  "note": "Primary raw-byte fingerprints. The final structural check includes excluded review links. Original source checkouts are unnecessary for repository checks. Line-ending conversion can change byte hashes without changing meaning."
+}
