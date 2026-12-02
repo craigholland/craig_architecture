@@ -1,0 +1,492 @@
+{
+  "artifact_schema": "craig-architecture-source-inputs-v1",
+  "governing_document": "domain-modeling-source-reconciliation.md",
+  "inspection": "Author reading and structural inventory with per-input scope; hashing proves identity only. No original source imports, tests, execution, fetch, or source mutation.",
+  "collection_verification": {
+    "files": 1128,
+    "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+    "all_raw_hashes_and_membership_verified": true
+  },
+  "inputs": [
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Component-Contract-Map.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Component-Contract-Map.md",
+      "git_blob": "32722aa3d2eb24372010ce172a8a8fdee8af4c63",
+      "bytes": 18495,
+      "sha256": "cf47af211ba3c35c93dd9ca5d4a67792f09c012221ab49fee6967bd793cde8a3",
+      "inspection_scope": "Prior full-text architecture reading reused at verified identical pinned bytes; domain/work/output/participant sections reconciled for this increment. Product-specific authority/state guarantees retain their existing pending packages."
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Domain-Taxonomy.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Domain-Taxonomy.md",
+      "git_blob": "cc57646fc85311b4593a017a77829880c3e0205d",
+      "bytes": 8486,
+      "sha256": "ca8472095fe09cbe690a12a50acdc4c96a3d1ddb5138150b429fda0d959c3040",
+      "inspection_scope": "Prior full-text architecture reading reused at verified identical pinned bytes; domain/work/output/participant sections reconciled for this increment. Product-specific authority/state guarantees retain their existing pending packages."
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Modular-Component-Model.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Modular-Component-Model.md",
+      "git_blob": "448416d3c242b8437007a83a229b3678218009b7",
+      "bytes": 15454,
+      "sha256": "94a89cef17d6caa94ab377e9e64927c24e28392ce660b41fcf1e837aac7c4862",
+      "inspection_scope": "Prior full-text architecture reading reused at verified identical pinned bytes; domain/work/output/participant sections reconciled for this increment. Product-specific authority/state guarantees retain their existing pending packages."
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Review/README.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Review/README.md",
+      "git_blob": "af7e901e37f036091336dd9895b20693946c4b98",
+      "bytes": 2157,
+      "sha256": "3bb3e4b43a679a8f5edc18ed41c4e17ccab7a139e7ce5ff3142ee611376e6a4f",
+      "inspection_scope": "Prior full-text architecture reading reused at verified identical pinned bytes; domain/work/output/participant sections reconciled for this increment. Product-specific authority/state guarantees retain their existing pending packages."
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Review/Review-Artifact-Format.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Review/Review-Artifact-Format.md",
+      "git_blob": "061bffea4d8a96acfe7c116cc38204c61327d0ee",
+      "bytes": 4020,
+      "sha256": "37bdb6ff685be78f02978dd6be3f58526a0b3591444f201d62d66e4c2b8cc0d1",
+      "inspection_scope": "Prior full-text architecture reading reused at verified identical pinned bytes; domain/work/output/participant sections reconciled for this increment. Product-specific authority/state guarantees retain their existing pending packages."
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Review/Review-Case-Model.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Review/Review-Case-Model.md",
+      "git_blob": "53155460f17d9ae0ff5eed537591eacc3ab206dd",
+      "bytes": 18586,
+      "sha256": "e9af8ed6ab83c0a5c12a60253e695589aaa2b5fa482f089093bd4df514f1a2dc",
+      "inspection_scope": "Prior full-text architecture reading reused at verified identical pinned bytes; domain/work/output/participant sections reconciled for this increment. Product-specific authority/state guarantees retain their existing pending packages."
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/SkeletonFlows/Case-Review-Flow.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/SkeletonFlows/Case-Review-Flow.md",
+      "git_blob": "762dc4476895e7cd7cbb88c713ec7e7a4f5a43fa",
+      "bytes": 12503,
+      "sha256": "2722ab1b2a77fa105579758416256f6bc4f86af639cf932c94ac8423d55eef9e",
+      "inspection_scope": "Prior full-text architecture reading reused at verified identical pinned bytes; domain/work/output/participant sections reconciled for this increment. Product-specific authority/state guarantees retain their existing pending packages."
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/System-Model.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/System-Model.md",
+      "git_blob": "51ddadd42952162b7af5436f7ce5a6364b84c736",
+      "bytes": 10859,
+      "sha256": "c0499ecfa9e73b3aeca761bac9ba5e6bf8a12211184c5e7ada379d06609eaa6c",
+      "inspection_scope": "Prior full-text architecture reading reused at verified identical pinned bytes; domain/work/output/participant sections reconciled for this increment. Product-specific authority/state guarantees retain their existing pending packages."
+    },
+    {
+      "source_id": "simba:README.md",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S01",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "README.md",
+      "bytes": 25205,
+      "sha256": "1f833f715677f629c87cbaa8e02dd2848d63d0cc2b5a1899a69e8575465782d8",
+      "inspection_scope": "Full README; curated scope, deployment testimony, and incomplete historical extract limits."
+    },
+    {
+      "source_id": "simba:relation_to_craig_architecture.txt",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S02",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "relation_to_craig_architecture.txt",
+      "bytes": 42982,
+      "sha256": "de890963cd3322141d6667d9fc262e9964371b6ad4503146747d46283f5be30e",
+      "inspection_scope": "Full discussion draft in two parts; claims compared with concrete code. Recommendations are not approval."
+    },
+    {
+      "source_id": "simba:uhg/uhg/models/service_object.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S03",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "uhg/uhg/models/service_object.py",
+      "bytes": 846,
+      "sha256": "63f0438783461e00a9fb03613890f5f645608b1b4b201f3c27ae4a18eda5ca23",
+      "inspection_scope": "Full source: identity, timestamps, provenance fields, and named type."
+    },
+    {
+      "source_id": "simba:models/models/service_object.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S04",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "models/models/service_object.py",
+      "bytes": 1175,
+      "sha256": "d8d35c0036b5ec9959ee1d951c617b25bdfbe92657a072227906aa7640c99afa",
+      "inspection_scope": "Full source: separate application mixin, identity/metadata, ORM session access."
+    },
+    {
+      "source_id": "simba:uhg/uhg/models/history.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S05",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "uhg/uhg/models/history.py",
+      "bytes": 360,
+      "sha256": "2ddb1657645e2fc17fc47e287e367f6c26cad215a87ec9f48b2862f23bc303e7",
+      "inspection_scope": "Full source: two persistent history bases and effective-bound declarations."
+    },
+    {
+      "source_id": "simba:models/models/party.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S06",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "models/models/party.py",
+      "bytes": 43114,
+      "sha256": "d88ff82babe712d39b24ec7b9a19f62110e43bbd9ce33779b41daa38029a345b",
+      "inspection_scope": "Complete class/field inventory; selected Person name replacement, role lookup, and name selection behavior. Not every method body."
+    },
+    {
+      "source_id": "simba:models/models/roles.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S07",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "models/models/roles.py",
+      "bytes": 8009,
+      "sha256": "997d410f3b22eb4355518f7b4d7a91aef147a5df2a199bfe4b78f8d912a82cce",
+      "inspection_scope": "Full source: role identity, participants, termination, subtypes, and meaningful associations."
+    },
+    {
+      "source_id": "simba:models/models/person_roles.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S08",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "models/models/person_roles.py",
+      "bytes": 57956,
+      "sha256": "f28cc9de35186496e28ba92dd801725f3686d064d830f92a7ec938207c538e65",
+      "inspection_scope": "Complete class inventory; association fields, all eligibility validators and can_act_as_user methods. Not every policy method body."
+    },
+    {
+      "source_id": "simba:models/models/history.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S09",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "models/models/history.py",
+      "bytes": 22547,
+      "sha256": "c9500fd928a744b79afa95ecd943b60af8d40b76088e638de45c40092a992a78",
+      "inspection_scope": "Complete class/field declarations and effective-date/event metadata inventory; not every convenience method body."
+    },
+    {
+      "source_id": "simba:activities/activities/creators/activity_creator.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S10",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "activities/activities/creators/activity_creator.py",
+      "bytes": 11640,
+      "sha256": "fb0628bc7efd955b16fc44bea0b91b47867e2189855e74932ca5718a9e4b433c",
+      "inspection_scope": "Full creator source: registration, construction, validation, persistence coordination, and deferred effects."
+    },
+    {
+      "source_id": "simba:activities/activities/creators/consent_creator.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S11",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "activities/activities/creators/consent_creator.py",
+      "bytes": 2551,
+      "sha256": "28791fdb57c508881f26ca8d13d477d401e8c3a17388ba5871ce6739d549cfa3",
+      "inspection_scope": "Full specialized creator: state/data, local time, content fallback, and follow-up messages."
+    },
+    {
+      "source_id": "simba:models/models/activities/activity.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S12",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "models/models/activities/activity.py",
+      "bytes": 8472,
+      "sha256": "1e57938b9fc827e068bd7f9b320ca2dae74381fb6689b399ff8bff26794e7ec4",
+      "inspection_scope": "Full persistent Activity model: requester/beneficiary, assignment/history, work data, and dependencies."
+    },
+    {
+      "source_id": "simba:models/models/activities/activity_data.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S13",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "models/models/activities/activity_data.py",
+      "bytes": 5466,
+      "sha256": "d0f6ffc65fe20e939a07f3eeae75fbbb0659702c513e0c183b6de5b5c10da2b2",
+      "inspection_scope": "Full ActivityData: current-status lookup, close/append guards, event construction, action dispatch."
+    },
+    {
+      "source_id": "simba:models/models/activities/consent.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S14",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "models/models/activities/consent.py",
+      "bytes": 3756,
+      "sha256": "2144bdadaba200a85b5e91d8321271ebf96c74ceb49fb56957c8ffacc3d8494f",
+      "inspection_scope": "Full consent model: specialized data, outcome/status distinction, partial unique open-status index."
+    },
+    {
+      "source_id": "simba:uhg/uhg/permissions/controller.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S15",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "uhg/uhg/permissions/controller.py",
+      "bytes": 11747,
+      "sha256": "a16f1dbbe9f68bc0d2510e1e3040a8b2e0ce5aae2bc82c1b8b18e7b42fade408",
+      "inspection_scope": "Full permission controller: user/acting role, deferred/disabled checks, resource context, and system path."
+    },
+    {
+      "source_id": "simba:permissions/permissions/checker.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S16",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "permissions/permissions/checker.py",
+      "bytes": 1711,
+      "sha256": "1163ecba8a5dc47e1064cbfc13d507d8c846024c5e3fff970338dfb217573d7c",
+      "inspection_scope": "Full service permission facade: cache, recursive/system bypass, and checker registry."
+    },
+    {
+      "source_id": "simba:permissions/permissions/models/checker.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S17",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "permissions/permissions/models/checker.py",
+      "bytes": 6061,
+      "sha256": "ed030a32758f82de09c227ca5ee2cb3961e40e71d3a497e4ae8b20929d7ca017",
+      "inspection_scope": "Full resource checker: ownership/resource lookups, ambient context, and ORM dependencies."
+    },
+    {
+      "source_id": "simba:permissions/permissions/models/healthcare_provider.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S18",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "permissions/permissions/models/healthcare_provider.py",
+      "bytes": 6331,
+      "sha256": "839249982a668e3cabe9ea9a7848132f2fbb06781779da29561899f387f5666d",
+      "inspection_scope": "Full provider checker: resource and relationship policy paths, including missing-resource handling."
+    },
+    {
+      "source_id": "simba:permissions/permissions/models/patient.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S19",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "permissions/permissions/models/patient.py",
+      "bytes": 2809,
+      "sha256": "a06b209707e3ddf46e9a501546ef31790b7fa141ded1a25a30fa0e5bd230992d",
+      "inspection_scope": "Full patient checker: patient/guarantor policy and resource relationships."
+    },
+    {
+      "source_id": "simba:permissions/permissions/registry.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S20",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "permissions/permissions/registry.py",
+      "bytes": 1400,
+      "sha256": "2570c84b45590530bcae2636fd7c07e0658d10fa2f6334d5c17c9dfbc4b8c60b",
+      "inspection_scope": "Full registry: acting-role dispatch and participant-role lookup."
+    },
+    {
+      "source_id": "simba:services/services/utils/current_user.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S21",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "services/services/utils/current_user.py",
+      "bytes": 2174,
+      "sha256": "1d68c4f215ea9f69e745ab2ed7638a81e586a985d314087c8b410db8e620e74e",
+      "inspection_scope": "Full current-user helper: selected role, ambient controller, and database lookup."
+    },
+    {
+      "source_id": "simba:uhg/uhg/permissions/models.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S22",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "uhg/uhg/permissions/models.py",
+      "bytes": 3964,
+      "sha256": "24f7f90ac10ae65de8bbe179eb7558b9fddf6765e51d1ff973b8fe614fa28c8d",
+      "inspection_scope": "Full checker model/registry: generic/role lookup and aggregation of grants."
+    },
+    {
+      "source_id": "simba:models/models/database/__init__.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S23",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "models/models/database/__init__.py",
+      "bytes": 2730,
+      "sha256": "3c27540dfda046e904981daa35a11f81d5a953b7cadba924ae0a0412d210edd0",
+      "inspection_scope": "Full database setup: import-time composition, shared session, conditional commit flags."
+    },
+    {
+      "source_id": "simba:uhg/uhg/activities/activity.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S24",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "uhg/uhg/activities/activity.py",
+      "bytes": 9926,
+      "sha256": "e7c7c297c8d4e04f0b054d13b6e6fccacb83b32d785fcddc35d895bdd2d71571",
+      "inspection_scope": "Full generic Activity: states, assignments/history, callback convention, logging, and store access."
+    },
+    {
+      "source_id": "simba:uhg/uhg/activities/activity_store_sqla.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S25",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "uhg/uhg/activities/activity_store_sqla.py",
+      "bytes": 5546,
+      "sha256": "1f411b9e8d17688c6de2e7c3b048f31909c40c8561778b861b491e6a88b9d056",
+      "inspection_scope": "Full SQLAlchemy store: session use, save/load, JSON histories, flush and rehydration."
+    },
+    {
+      "source_id": "simba:uhg/uhg/activities/README.md",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S26",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "uhg/uhg/activities/README.md",
+      "bytes": 1841,
+      "sha256": "eead18d31b9db9f276cf5ec0924cdd3889f875bde609985109ed6edee519519e",
+      "inspection_scope": "Full activity README: naming conventions and specialized lifecycle example."
+    },
+    {
+      "source_id": "simba:services/services/impl/activity_service.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S27",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "services/services/impl/activity_service.py",
+      "bytes": 170920,
+      "sha256": "8ef6d463f6d8c46b81a639d037f5c649698163e2bc4974275d2e8c2aea26faf6",
+      "inspection_scope": "Complete service method inventory; CreateActivity, create validation, UpdateConsent, and update_activity_status bodies. Other product workflows not line-by-line assessed."
+    },
+    {
+      "source_id": "simba:commands/commands/activity.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S28",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "commands/commands/activity.py",
+      "bytes": 26764,
+      "sha256": "5f1aff31079fa2d0919a1eacaa5b8ef3c601a6b55fce7e30d56ed222a07c6747",
+      "inspection_scope": "Complete class/method inventory; CreateActivityCommandHandler.handle_command body. Assignment/appointment workflows not line-by-line assessed."
+    },
+    {
+      "source_id": "simba:uhg/uhg/commands/handler.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S29",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "uhg/uhg/commands/handler.py",
+      "bytes": 9580,
+      "sha256": "1a054bdb169537dceb91a9602af14f460fa7b9fba31b515edc3d27d9710a1b7f",
+      "inspection_scope": "Complete class/method inventory; execute_handler, execution protocol, start/complete/error event bodies. Server/decorator mechanics not fully assessed."
+    },
+    {
+      "source_id": "simba:uhg/uhg/events/uhg_event_logger.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S30",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "uhg/uhg/events/uhg_event_logger.py",
+      "bytes": 2048,
+      "sha256": "a463f6d6a7fc7afef027c16516c8423e0107b09cab9de92986568abdea4e6fbf",
+      "inspection_scope": "Full event logger: thread-keyed in-memory cache and flush."
+    },
+    {
+      "source_id": "simba:uhg/uhg/commands/uhg_command_dispatcher.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S31",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "uhg/uhg/commands/uhg_command_dispatcher.py",
+      "bytes": 2015,
+      "sha256": "8bcf563d0bbb65835f6737c0ad861dd4cec823b9743b015b67a0abbfc93b4945",
+      "inspection_scope": "Full command dispatcher: in-memory cache and dispatch."
+    },
+    {
+      "source_id": "simba:uhg/uhg/message/delayed_commands_and_events.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S32",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "uhg/uhg/message/delayed_commands_and_events.py",
+      "bytes": 883,
+      "sha256": "16e0ea345145b17bd101508518dcb43cb89949dc7f512676e8c76b64ff94f06f",
+      "inspection_scope": "Full delay context manager: entry/exit and unconditional flush behavior."
+    },
+    {
+      "source_id": "simba:uhg/uhg/message/kafka.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S33",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "uhg/uhg/message/kafka.py",
+      "bytes": 3198,
+      "sha256": "2de433d57141907c4fd020128ae4fe6d0aa2e9b212d849f6b9c4a96c0df551ca",
+      "inspection_scope": "Full Kafka wrapper: produce/flush and provider report handling."
+    },
+    {
+      "source_id": "simba:events/events/medical_history.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S34",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "events/events/medical_history.py",
+      "bytes": 22355,
+      "sha256": "d8e89ab88cee1ca6c495471249bf18c082d3c0a9792173e731d55882479c24af",
+      "inspection_scope": "Complete method inventory; handle_event, get_patient, and import_authorizations bodies. Other import-specific bodies not fully assessed."
+    },
+    {
+      "source_id": "simba:models/models/history_views.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S35",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "models/models/history_views.py",
+      "bytes": 6143,
+      "sha256": "36a914230e762ee443e280f3ea1bcbc89521318ec14a001699a4a83c62ce849d",
+      "inspection_scope": "View/projection declarations and effective-end selection clauses; not a runtime refresh or recovery trial."
+    },
+    {
+      "source_id": "simba:services/services/protobuf_mappers/to_models/party/person.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S36",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "services/services/protobuf_mappers/to_models/party/person.py",
+      "bytes": 2676,
+      "sha256": "7a7afff1b93f178076a2fff5b75beef2e4d27e158d7264669c2c4f81e8c3d31e",
+      "inspection_scope": "Full external Person mapper: identifier/value translation, role creation, and direct model population."
+    },
+    {
+      "source_id": "simba:uhg/uhg/experimental/WARNING_README.md",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S37",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "uhg/uhg/experimental/WARNING_README.md",
+      "bytes": 1094,
+      "sha256": "f50cbb61d55059b29c5dd870eba44fcd3d4a3baa3ea520c7d767adf672238cef",
+      "inspection_scope": "Full explicit experimental warning. No experimental implementation imported or executed."
+    },
+    {
+      "source_id": "simba:models/models/medical_information.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S38",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "models/models/medical_information.py",
+      "bytes": 32957,
+      "sha256": "fe7057cc1e3be108c240f2d11e407864a11f0250837380f75e9efcdbc2098acd",
+      "inspection_scope": "Complete class inventory; selected measurement/unit/constraint declarations and conversion/association validators. Not every clinical subtype body or calculation."
+    },
+    {
+      "source_id": "simba:services/services/impl/party_service.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S39",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "services/services/impl/party_service.py",
+      "bytes": 103133,
+      "sha256": "9af8388d99a4ea3fbcec9c63a6ce8ba925db02bfcae8c3038a21baf506a8e7fb",
+      "inspection_scope": "Complete service method inventory; relationship creation, requested/provider role setup, profile update coordination, and new-person setup bodies. Other account/product workflows not fully assessed."
+    },
+    {
+      "source_id": "simba:uhg/uhg/permissions/permissions_checker.py",
+      "repository": "simba-curated-collection",
+      "study_source_id": "S40",
+      "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+      "path": "uhg/uhg/permissions/permissions_checker.py",
+      "bytes": 2622,
+      "sha256": "fe5d46393f3d1feb4de690a7a4995be1a7c04e2394d7e182e1747bb4e4c98718",
+      "inspection_scope": "Full permission capability and gRPC implementation module: system checker, cache, transport/environment coupling."
+    }
+  ]
+}

@@ -219,6 +219,204 @@
       "path": "tools/README.md"
     },
     {
+      "id": "craig-architecture-domain-behavior-and-construction",
+      "title": "Domain Behavior, Construction, and Storage Contracts",
+      "summary": "Places rules, coordination, factories, repositories, and translation according to their consumers and invariants.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "domain-modeling",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/DomainModeling/behavior-and-construction.md"
+    },
+    {
+      "id": "craig-architecture-domain-context-map-example",
+      "title": "Equipment Context Map",
+      "summary": "Demonstrates shared references, separate models, published meaning, translation, and stale observations.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "example",
+        "domain-modeling",
+        "contexts"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/domain-context-map.md"
+    },
+    {
+      "id": "craig-architecture-domain-history-example",
+      "title": "Membership Identity and Correction",
+      "summary": "Demonstrates continuity, contextual capacity, a meaningful relationship, and selective two-time queries.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "example",
+        "domain-modeling",
+        "identity",
+        "history"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/domain-identity-and-history.md"
+    },
+    {
+      "id": "craig-architecture-domain-identity-and-values",
+      "title": "Identity, Values, and Provenance",
+      "summary": "Distinguishes continuity, descriptive values, identifiers, representations, and the provenance of claims.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "domain-modeling",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/DomainModeling/identity-and-values.md"
+    },
+    {
+      "id": "craig-architecture-domain-invariants-and-aggregates",
+      "title": "Invariants and Consistency Boundaries",
+      "summary": "Explains aggregates, roots, coordination, concurrency, and the limits of structural models.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "domain-modeling",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/DomainModeling/invariants-and-aggregates.md"
+    },
+    {
+      "id": "craig-architecture-domain-language-and-contexts",
+      "title": "Domain Language and Contexts",
+      "summary": "Explains shared vocabulary, bounded contexts, model ownership, and deliberate translation between meanings.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "domain-modeling",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/DomainModeling/language-and-contexts.md"
+    },
+    {
+      "id": "craig-architecture-domain-model-decision-aid",
+      "title": "Domain Model Decision Aid",
+      "summary": "Provides a concise way to record applicable modeling choices, invariants, alternatives, and evidence.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "domain-modeling",
+        "authoring-aid"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/domain-model-decision.md"
+    },
+    {
+      "id": "craig-architecture-domain-modeling-navigation",
+      "title": "Domain Modeling Guidance",
+      "summary": "Routes modeling decisions to applicable patterns, representation alternatives, and self-contained examples.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "domain-modeling",
+        "navigation",
+        "pattern-selection"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/DomainModeling/README.md"
+    },
+    {
+      "id": "craig-architecture-domain-participants-and-relationships",
+      "title": "Participants, Capacities, and Relationships",
+      "summary": "Explains contextual participation, eligibility, meaningful associations, and representation choices.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "domain-modeling",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/DomainModeling/participants-and-relationships.md"
+    },
+    {
+      "id": "craig-architecture-domain-temporal-meaning",
+      "title": "Temporal Meaning and Correction",
+      "summary": "Distinguishes effective time, recorded time, revisions, correction, and preservation when history affects decisions.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "domain-modeling",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/DomainModeling/temporal-meaning.md"
+    },
+    {
+      "id": "craig-architecture-domain-work-and-events",
+      "title": "Work, Specialization, Transitions, and Events",
+      "summary": "Explains accepted work, variant data, assignment, outputs, transitions, commands, events, and communication.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "domain-modeling",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/DomainModeling/work-and-events.md"
+    },
+    {
+      "id": "craig-architecture-domain-work-example",
+      "title": "Inspection Work and Output Lifecycle",
+      "summary": "Demonstrates accepted work, specialized data, assignments, revisions, guards, and distinct communication outcomes.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "example",
+        "domain-modeling",
+        "work",
+        "transitions"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/domain-work-lifecycle.md"
+    },
+    {
       "id": "craig-architecture-equipment-map-example",
       "title": "Equipment Booking Component Map",
       "summary": "Illustrates ownership, inward contracts, atomic booking decisions, derived availability, and explicit effect limits.",

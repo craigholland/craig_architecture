@@ -1,7 +1,8 @@
 ---
 id: craig-architecture-documentation-contract
 title: Documentation Local Contract
-summary: Keep documentation classified, locally understandable, navigable, and explicit about authority.
+summary: Keep documentation classified, locally understandable, navigable, and explicit
+  about authority.
 doc_class: authoritative
 template_refs:
   metadata: base_metadata@1.0.0
@@ -19,6 +20,8 @@ related:
 - README.md
 - Authoritative/Identity/repository-authoring.md
 - ../tools/README.md
+- Reviews/domain-modeling-source-reconciliation.md
+- Authoritative/Canon/DomainModeling/README.md
 supersedes: []
 ---
 
@@ -44,15 +47,16 @@ Authoritative explanations use local requirements, rationale, and supporting exa
 
 ### Public API / Key Exports
 
-`docs/README.md` supplies task routes. The architecture index routes detailed design decisions. The local ontology defines document semantics and templates. Architecture guides explain approved obligations; the Identity core decision still owns minimum requirements. Stronger state guarantees remain planning proposals.
+`docs/README.md` supplies task routes. The architecture index routes detailed design decisions. The local ontology defines document semantics and templates. Architecture and domain-modeling guides explain approved obligations and applicable optional patterns; the Identity core decision still owns minimum requirements. Stronger state/authority guarantees remain planning proposals.
 
 ### File Index
 
 - `Authoritative/Canon/Ontology/`: class semantics and native templates.
 - `Authoritative/Canon/Architecture/`: principles, design, boundaries, components, behavior/state, evolution, and local contracts.
+- `Authoritative/Canon/DomainModeling/`: vocabulary/context mapping, identity/values, participation/relationships, time/correction, consistency, construction, and work/events. The parent documentation contract covers this coherent subtree.
 - `Authoritative/Identity/`: governing decisions and repository-specific authoring.
 - `Planning/buildout-status.md`: current work, gates, and next tasks.
-- `Reviews/architecture-source-reconciliation.md`: current architecture coverage, author evidence, and scoped pending work.
+- `Reviews/domain-modeling-source-reconciliation.md`: current domain coverage, source scope, author evidence, and pending work; earlier assessments retain historical scope.
 
 ### Known Gaps / Future-State Notes
 
@@ -75,7 +79,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-Use the [architecture assessment](Reviews/architecture-source-reconciliation.md) for this increment's checked state and limitations. Older assessments keep their own scope. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
+Use the [domain-modeling assessment](Reviews/domain-modeling-source-reconciliation.md) for this increment's checked state and limitations. Older assessments keep their own scope. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
 
 ## Constraints
 

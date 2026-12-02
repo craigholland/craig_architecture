@@ -1,7 +1,8 @@
 ---
 id: craig-architecture-documentation-navigation
 title: Documentation Navigation
-summary: Provides short task routes through the independent guide and separates adoption from repository maintenance.
+summary: Provides short task routes through the independent guide and separates adoption
+  from repository maintenance.
 doc_class: authoritative
 template_refs:
   metadata: base_metadata@1.0.0
@@ -24,6 +25,8 @@ related:
 - Planning/buildout-status.md
 - Authoritative/Canon/Architecture/README.md
 - ../examples/component-contract-map.md
+- Authoritative/Canon/DomainModeling/README.md
+- ../templates/domain-model-decision.md
 supersedes: []
 ---
 
@@ -35,7 +38,7 @@ Help readers find applicable requirements and a next action without reading the 
 
 ## Scope
 
-The current buildout. Approved decisions, ontology, and core explanations are available. Broader domain, persistence, agentic-development, CI, supplement, and profile work continues under the plan. This is not yet the complete initial release.
+The current buildout. Approved decisions, ontology, and core explanations are available. Domain-modeling explanations and worked cases are available. Broader persistence, authority, agentic-development, CI, supplement, and profile work continues under the plan. This is not yet the complete initial release.
 
 ## Binding Decisions
 
@@ -46,6 +49,7 @@ The current buildout. Approved decisions, ontology, and core explanations are av
 | Understand architecture | [Principles](Authoritative/Canon/Architecture/principles.md), [boundaries](Authoritative/Canon/Architecture/boundaries-and-composition.md), [evolution](Authoritative/Canon/Architecture/evolution-and-reviewability.md). | Understand ownership, dependencies, behavior, and proportionate structure. |
 | Choose detailed architecture guidance | [Architecture decision routes](Authoritative/Canon/Architecture/README.md). | Read only the topics needed for the change. |
 | Map components or a shared capability | [Components and contracts](Authoritative/Canon/Architecture/components-and-contracts.md), [map aid](../templates/component-contract-map.md), [worked map](../examples/component-contract-map.md). | Trace meaning, public contracts, source dependencies, and actual implementation. |
+| Choose or change a domain model | [Domain decision routes](Authoritative/Canon/DomainModeling/README.md), affected project contract, [decision aid](../templates/domain-model-decision.md) if useful. | Select only applicable patterns and explain meaning, alternatives, and evidence. |
 | Examine state or external effects | [Behavior and state](Authoritative/Canon/Architecture/behavior-and-state.md), applicable project contracts. | Explain inputs, accepted/rejected transitions, and the guarantees actually promised. |
 | Establish adoption scope | [Core obligations](Authoritative/Identity/core-profile-obligations.md), [approval policy](Authoritative/Identity/approval-and-deviation-policy.md), applicable architecture guidance. | Identify obligations, choices, and honest gaps. A published profile is pending. |
 | Change a component/capability | Its local contract, [boundaries](Authoritative/Canon/Architecture/boundaries-and-composition.md), [evolution](Authoritative/Canon/Architecture/evolution-and-reviewability.md). | Find ownership, preserve dependencies, and choose meaningful checks. |
@@ -89,4 +93,5 @@ This navigation does not prescribe a project layout, activate proposals, or make
 - [Checks](../tools/README.md)
 - [Work status](Planning/buildout-status.md)
 - [Architecture navigation](Authoritative/Canon/Architecture/README.md)
+- [Domain-modeling navigation](Authoritative/Canon/DomainModeling/README.md)
 - [Worked component map](../examples/component-contract-map.md)

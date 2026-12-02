@@ -1,7 +1,8 @@
 ---
 id: craig-architecture-state-guarantee-proposals
 title: State Guarantee Decision Proposals
-summary: Prepares explicit options for stronger recovery and publication guidance without adopting unseen requirements.
+summary: Prepares explicit options for stronger recovery and publication guidance
+  without adopting unseen requirements.
 doc_class: planning
 template_refs:
   metadata: base_metadata@1.0.0
@@ -22,6 +23,9 @@ related:
 - ../Authoritative/Canon/Architecture/behavior-and-state.md
 - ../Reviews/architecture-source-reconciliation.md
 - buildout-status.md
+- ../Authoritative/Canon/DomainModeling/README.md
+- ../Reviews/domain-modeling-source-reconciliation.md
+- ../../examples/domain-identity-and-history.md
 supersedes: []
 ---
 
@@ -36,7 +40,7 @@ Prepare the concrete decision surface for stronger state guarantees discovered d
 - [Core obligations](../Authoritative/Identity/core-profile-obligations.md): concerns require explicit semantics when present.
 - [Approval policy](../Authoritative/Identity/approval-and-deviation-policy.md): new normative meaning needs review and the authorized decision.
 - [Behavior and state](../Authoritative/Canon/Architecture/behavior-and-state.md): current explanation.
-- [Source reconciliation](../Reviews/architecture-source-reconciliation.md): maintainer evidence, outside adopter reading routes.
+- [Source reconciliation](../Reviews/architecture-source-reconciliation.md) and [domain assessment](../Reviews/domain-modeling-source-reconciliation.md): maintainer evidence, outside adopter reading routes.
 
 ## Proposed Work
 
@@ -60,7 +64,17 @@ Alternative: mandate one publication mechanism universally. That creates obligat
 
 WP03/WP05 own portable model and authority semantics; WP04 owns persistence/consistency implications. Preserve distinctions between actor, capacity, evidence, decision, effective time, recorded time, correction, and produced output where they matter. Prepare domain-specific applicability and examples before requiring any particular representation or global revalidation policy.
 
-The current architecture example deliberately makes no universal role hierarchy, freshness guarantee, temporal model, or cross-component atomicity prescription. Further normative obligations remain for the relevant package review.
+The [domain guidance](../Authoritative/Canon/DomainModeling/README.md) now explains these distinctions under the approved conditional core. The [membership example](../../examples/domain-identity-and-history.md) supplies concrete effective-as-of/known-as-of cases; its two-time representation is an example choice.
+
+For WP04/WP05, prepare two explicit alternatives before choosing stronger shared requirements:
+
+| Question | Proportionate semantic choice | Stronger guarantee option and cost |
+| --- | --- | --- |
+| What must a consequential decision remain explainable from? | Preserve the evidence/reference/version the project says matters, with stated limits. | Require reproducible historical decision inputs wherever authority is consequential; needs retained inputs, rule versions, and real reconstruction checks. |
+| What does a correction do to earlier decisions? | Declare whether to reconsider, leave intact, or route for review. | Require automatic revalidation for a defined class of decisions; needs revocation/side-effect policy and handling of unavailable evidence. |
+| How fresh must authority be at action time? | Declare the operation's evidence, freshness, failure, and reuse policy. | Require current revalidation for a defined consequential operation class; needs a trusted observation boundary and explicit race/unavailability semantics. |
+
+Recommendation remains applicability-first semantics, followed by opt-in or precisely triggered stronger guarantees where justified. A blanket immutable/bitemporal model, always-revalidate rule, or universal role-assignment hierarchy is not adopted. WP04/WP05 must supply precise wording, compatibility costs, and actual verification expectations before a decision. Optional model explanations are not a completed approval of an expanded normative WP03 bundle.
 
 ## Sequencing
 
