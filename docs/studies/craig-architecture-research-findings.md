@@ -177,9 +177,9 @@ These questions remain open. They do not block completing this authorized resear
 7. **DDD modeling depth:** What minimum explanation should a project give for its language, contexts, entity/value identity, invariants, aggregate boundaries, and transaction ownership? When is a simple model sufficient?
 8. **Events:** What distinction should future guidance make among state transitions, domain events, integration events, and audit records? Which reliability/consistency decisions should always be left to the project?
 9. **Versioned adoption:** How should projects pin a specification version, record bindings/deviations, and receive updates without automatically accepting every later document?
-10. **Next study:** When the deferred Simba phase is authorized, which bounded behaviors or domain areas should it examine first, and what findings may inform future canon without becoming authority automatically?
+10. **Simba lessons:** Which of the [follow-on study's](simba-architecture-study.md) findings should become owner-reviewed modeling guidance: identity/capacity, first-class relationships, temporal semantics, contextual authority, or work lifecycles? Which belong in portable philosophy, supplements, or project bindings?
 
-The corrected Simba source location is `K:\keven\codex_repo\studies`, with material observed under `studies\simba`. No Simba model, permissions, service, activity, command, event, or UHG implementation assessment was performed in this phase. The assignment expressly defers that work.
+The corrected Simba source location is `K:\keven\codex_repo\studies`, with material under `studies\simba`. The original four-repository phase deferred implementation assessment. Craig subsequently authorized the [Simba follow-on study](simba-architecture-study.md), which now examines those source families and the supplied ChatGPT discussion draft. Its findings remain research, not adoption of the opinion or a new architectural standard.
 
 [m]: https://github.com/craigholland/multiagent_environment/blob/bb866853b2a05636eaa9a1e35ba72474ff1759ab/docs/Authoritative/Common/Specs/craig_architecture.md
 [m-port]: https://github.com/craigholland/multiagent_environment/blob/bb866853b2a05636eaa9a1e35ba72474ff1759ab/docs/Authoritative/Common/Specs/craig_architecture.md#L225-L241
