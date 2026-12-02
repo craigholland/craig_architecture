@@ -1,7 +1,8 @@
 ---
 id: craig-architecture-tools-contract
 title: Documentation Tools Local Contract
-summary: Validate document contracts and materialize navigation without executing document content.
+summary: Validate document contracts and materialize navigation without executing
+  document content.
 doc_class: authoritative
 template_refs:
   metadata: base_metadata@1.0.0
@@ -18,6 +19,7 @@ related:
 - ../__ai__.md
 - README.md
 - ../docs/Authoritative/Identity/repository-authoring.md
+- ../docs/Reviews/local-contract-source-reconciliation.md
 supersedes: []
 ---
 
@@ -77,7 +79,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-The [architecture assessment](../docs/Reviews/architecture-source-reconciliation.md) identifies the current increment's actual checks and fingerprints. Earlier assessments retain their own checked state. Unit fixtures exercise checker behavior; they are not consumer adherence trials.
+The [local-contract assessment](../docs/Reviews/local-contract-source-reconciliation.md) identifies the current increment's actual checks, controlled-copy structure/non-execution observations, and input fingerprints. Earlier assessments retain their own checked state. Checker fixtures and scope review are not semantic proof or consumer adherence trials.
 
 ## Constraints
 

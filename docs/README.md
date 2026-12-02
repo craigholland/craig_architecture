@@ -29,6 +29,7 @@ related:
 - ../templates/domain-model-decision.md
 - Authoritative/Canon/Persistence/README.md
 - Authoritative/Canon/IdentityAndAuthority/README.md
+- Authoritative/Canon/Architecture/LocalContracts/README.md
 supersedes: []
 ---
 
@@ -40,7 +41,7 @@ Help readers find applicable requirements and a next action without reading the 
 
 ## Scope
 
-The current buildout. Approved decisions, ontology, and core explanations are available. Domain-modeling, state/persistence, and identity/authority explanations with worked cases are available. Scoped contributor/repository authority owners are supplied. Broader agentic-development, repository/provider, CI, supplement, and profile work continues under the plan. This is not yet the complete initial release.
+The current buildout. Approved decisions, ontology, and core explanations are available. Domain-modeling, state/persistence, and identity/authority explanations with worked cases are available. Scoped contributor/repository authority owners and focused local-contract guidance are supplied. Broader agentic-development, repository/provider, CI, supplement, and profile work continues under the plan. This is not yet the complete initial release.
 
 ## Binding Decisions
 
@@ -56,7 +57,7 @@ The current buildout. Approved decisions, ontology, and core explanations are av
 | Decide who may act or explain an action | [Identity/authority routes](Authoritative/Canon/IdentityAndAuthority/README.md), applicable policy owner and project contract. | Distinguish identity, acting context, evidence, target scope, freshness, and accountability. |
 | Establish adoption scope | [Core obligations](Authoritative/Identity/core-profile-obligations.md), [approval policy](Authoritative/Identity/approval-and-deviation-policy.md), applicable architecture guidance. | Identify obligations, choices, and honest gaps. A published profile is pending. |
 | Change a component/capability | Its local contract, [boundaries](Authoritative/Canon/Architecture/boundaries-and-composition.md), [evolution](Authoritative/Canon/Architecture/evolution-and-reviewability.md). | Find ownership, preserve dependencies, and choose meaningful checks. |
-| Create/reconcile a contract | [Local contracts](Authoritative/Canon/Architecture/LocalContracts/local-contracts.md), [authoring aid](../templates/local-contract.md), nearest binding. | Cover a coherent scope with actionable guidance. |
+| Create/reconcile a contract | [Contract task routes](Authoritative/Canon/Architecture/LocalContracts/README.md), applicable guide/aid, nearest binding. | Discover coherent scope; reconcile current truth; preserve rules; verify actual inputs and limits. |
 | Make a cross-boundary change | [Change walkthrough](../examples/multi-boundary-change.md), affected project owners and contracts. | Reconcile the assembled behavior and evidence without importing an example's model wholesale. |
 | Interpret/author a document | [Ontology](Authoritative/Canon/Ontology/Documentation-Ontology.md), [composition](Authoritative/Canon/Ontology/README.md), topic owner. | Choose class, template, and safe-use boundary. |
 | Work in this repository | [Contributor entry](../AGENTS.md), [root contract](../__ai__.md), [repository authoring](Authoritative/Identity/repository-authoring.md), child contract. | Make and verify a scoped change. |

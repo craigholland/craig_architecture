@@ -1,7 +1,8 @@
 ---
 id: craig-architecture-documentation-tools
 title: Documentation Tools
-summary: Provides reproducible setup, check commands, and proof limits for documentation tooling.
+summary: Provides reproducible setup, check commands, and proof limits for documentation
+  tooling.
 doc_class: authoritative
 template_refs:
   metadata: base_metadata@1.0.0
@@ -20,6 +21,8 @@ related:
 - __ai__.md
 - ../docs/Authoritative/Identity/repository-authoring.md
 - ../__ai__.md
+- ../docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md
+- ../examples/local-contract-reconciliation.md
 supersedes: []
 ---
 
@@ -89,6 +92,8 @@ Discovery prunes `.git`, `.venv`, `__pycache__`, `node_modules`, and `.pytest_ca
 ## Constraints
 
 These checks do not contact sources, fetch Git history, execute Markdown commands, evaluate contract scope globs, validate every Markdown extension, prove domain semantics, or provide independent review. Non-authoritative external URLs and paths are optional provenance; their availability is not checked. Internal research links are checked. See [repository authoring](../docs/Authoritative/Identity/repository-authoring.md) for the supported surface.
+
+A structurally valid verification block is not automatically runnable or executed. The [contract trust guide](../docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md) and [reconciliation cases](../examples/local-contract-reconciliation.md) explain the distinction. This CLI has no automatic affected-check executor or verification timestamp writer; its only declared write remains catalog generation.
 
 ## Non-Goals
 

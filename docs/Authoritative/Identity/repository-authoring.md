@@ -1,8 +1,8 @@
 ---
 id: craig-architecture-repository-authoring
 title: Repository Authoring and Validation
-summary: Binds this repository to its authoring workflow, documentation tools, catalog format, and source ledger
-  checks.
+summary: Binds this repository to its authoring workflow, documentation tools, catalog
+  format, and source ledger checks.
 doc_class: authoritative
 template_refs:
   metadata: base_metadata@1.0.0
@@ -24,6 +24,7 @@ related:
 - approval-and-deviation-policy.md
 - ../../Planning/initial-release-buildout.md
 - ../../../tools/README.md
+- ../../Reviews/local-contract-source-reconciliation.md
 supersedes: []
 ---
 
@@ -72,6 +73,8 @@ Run document checks, source-ledger checks, and checker regression tests. Documen
 The source-disposition ledger uses its declared format and allowed dispositions. `destinations` and `review_evidence` are repository-root-relative paths. Completed dispositions require rationale and supporting assessment. Incorporation, revision, split, supersession, and example dispositions identify actual destinations. These coverage records are separate from consumer navigation. Ledger checks inspect structure and local references; upstream identity verification is recorded separately.
 
 An optional `package_assessments` mapping records partial work using work-package IDs from the governing plan. Each assessment has `state`, `notes`, and optional local `destinations` and `review_evidence` lists. `covered` requires actual destinations and evidence for that source portion; `routed` requires evidence explaining why another discipline owns it; `pending` records unfinished work. These are native coverage states, not new document ontology axes. A pending package prevents a completed whole-source disposition. Keep the source `unassessed` until its final treatment is complete; covering one portion does not complete a whole package or grant approval.
+
+Review artifacts may govern native checked-input manifests and controlled-copy observations. The local-contract assessment owns its observation record: candidate paths/contract chains from an author scope review, actual probe inputs/results, and declared limits. These are evidence artifacts, not ontology axes, automated glob evaluation, or additional adopter requirements.
 
 ## Constraints
 

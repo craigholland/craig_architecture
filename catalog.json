@@ -298,6 +298,22 @@
       "path": "examples/contextual-resource-access.md"
     },
     {
+      "id": "craig-architecture-contract-reconciliation-aid",
+      "title": "Local Contract Reconciliation Aid",
+      "summary": "Offers a short decision record for current facts, inherited rules, affected consumers, checks, and unresolved authority.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "local-contracts",
+        "authoring-aid"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/contract-reconciliation.md"
+    },
+    {
       "id": "craig-architecture-contributor-authority",
       "title": "Contributor Assignment and Delegation Authority",
       "summary": "Owns the boundary between accountable agent assignments, delegated execution, workflow handoff, and capabilities.",
@@ -710,6 +726,23 @@
       "path": "docs/Authoritative/Identity/initial-release-scope.md"
     },
     {
+      "id": "craig-architecture-local-contract-adoption-and-automation",
+      "title": "Adopting and Automating Local Contracts",
+      "summary": "Explains incremental coverage, ontology-compatible aids, trustworthy check selection, and bounded automation.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "local-contracts",
+        "governance",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md"
+    },
+    {
       "id": "craig-architecture-local-contract-authoring-aid",
       "title": "Local Contract Authoring Aid",
       "summary": "Provides an ontology-compliant starting shape for a scoped local contract without imposing a universal project layout.",
@@ -725,6 +758,110 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "templates/local-contract.md"
+    },
+    {
+      "id": "craig-architecture-local-contract-navigation",
+      "title": "Local AI Contract Guidance",
+      "summary": "Routes discovery, reconciliation, verification, and automation choices without imposing boilerplate per folder.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "local-contracts",
+        "governance",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/README.md"
+    },
+    {
+      "id": "craig-architecture-local-contract-reconciliation-and-authority",
+      "title": "Contract Reconciliation and Governing Decisions",
+      "summary": "Distinguishes implementation facts, inherited rules, unchanged meaning, drift repair, and decision authority.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "local-contracts",
+        "governance",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/reconciliation-and-authority.md"
+    },
+    {
+      "id": "craig-architecture-local-contract-reconciliation-example",
+      "title": "Contract Drift and Reconciliation Cases",
+      "summary": "Demonstrates unchanged guidance, fact updates, invariant-preserving drift repair, and structural verification limits.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "example",
+        "local-contracts",
+        "reconciliation",
+        "verification"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/local-contract-reconciliation.md"
+    },
+    {
+      "id": "craig-architecture-local-contract-scope-and-discovery",
+      "title": "Contract Scope, Inheritance, and Discovery",
+      "summary": "Explains coherent parent coverage, child refinement, exclusions, moves, conflicts, and small reading routes.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "local-contracts",
+        "governance",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md"
+    },
+    {
+      "id": "craig-architecture-local-contract-subtree-example",
+      "title": "A Small Governed Subtree",
+      "summary": "Uses the actual repository contract tree to show parent coverage, child refinement, reading routes, and runnable checks.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "example",
+        "local-contracts",
+        "scope",
+        "verification"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/local-contract-subtree.md"
+    },
+    {
+      "id": "craig-architecture-local-contract-verification-and-trust",
+      "title": "Contract Verification, Freshness, and Trust Limits",
+      "summary": "Separates structure, command execution, checked inputs, semantic review, and the meaning of freshness evidence.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "local-contracts",
+        "governance",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md"
     },
     {
       "id": "craig-architecture-local-contracts",

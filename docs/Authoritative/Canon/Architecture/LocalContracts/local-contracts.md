@@ -1,7 +1,8 @@
 ---
 id: craig-architecture-local-contracts
 title: Local AI Contracts
-summary: Explains scoped local contracts, reconciliation, dependencies, and runnable verification.
+summary: Explains scoped local contracts, reconciliation, dependencies, and runnable
+  verification.
 doc_class: authoritative
 template_refs:
   metadata: base_metadata@1.0.0
@@ -22,6 +23,7 @@ related:
 - ../../../../../templates/local-contract.md
 - ../../../Identity/repository-authoring.md
 - ../../../../../examples/multi-boundary-change.md
+- README.md
 supersedes: []
 ---
 
@@ -33,7 +35,7 @@ Make the guidance needed for a change discoverable near the owned code or artifa
 
 ## Scope
 
-Application guidance for maintained local contracts in the approved [core obligations](../../../Identity/core-profile-obligations.md) and [approval policy](../../../Identity/approval-and-deviation-policy.md). Those decisions own the requirements. The authoring aid and repository binding illustrate working shapes.
+Application guidance for maintained local contracts in the approved [core obligations](../../../Identity/core-profile-obligations.md) and [approval policy](../../../Identity/approval-and-deviation-policy.md). Those decisions own the requirements. The authoring aid and repository binding illustrate working shapes. Use the [focused decision routes](README.md) for scope, reconciliation, evidence, and automation detail.
 
 ## Binding Decisions
 
@@ -52,6 +54,8 @@ Renaming a public command requires reconciling usage and consumers. Permitting a
 ### Reconcile sections
 
 Read an affected section as a whole and make it correct as a current contract. Rewrite, merge, relocate, or remove stale bullets. Separate responsibilities from unresolved gaps and completed-task history.
+
+If reviewed guidance remains accurate, it can stay unchanged; record the relevant review in the normal handoff/evidence surface. A source edit alone does not require a manufactured prose change.
 
 After a public-surface change, inspect cross-folder assumptions. Update the contract with implementation and relevant verification. Neither a timestamp nor a history bullet substitutes for reconciliation.
 
@@ -77,6 +81,7 @@ No contract in every directory, mandatory CI provider, identical section names a
 
 ## Related Artifacts
 
+- [Focused contract routes](README.md)
 - [Core obligations](../../../Identity/core-profile-obligations.md)
 - [Approval policy](../../../Identity/approval-and-deviation-policy.md)
 - [Authoring aid](../../../../../templates/local-contract.md)

@@ -28,6 +28,8 @@ related:
 - Authoritative/Canon/IdentityAndAuthority/README.md
 - Authoritative/Canon/AgenticDevelopment/contributor-authority.md
 - Authoritative/Canon/RepoManagement/operation-authority.md
+- Reviews/local-contract-source-reconciliation.md
+- Authoritative/Canon/Architecture/LocalContracts/README.md
 supersedes: []
 ---
 
@@ -58,14 +60,14 @@ Authoritative explanations use local requirements, rationale, and supporting exa
 ### File Index
 
 - `Authoritative/Canon/Ontology/`: class semantics and native templates.
-- `Authoritative/Canon/Architecture/`: principles, design, boundaries, components, behavior/state, evolution, and local contracts.
+- `Authoritative/Canon/Architecture/`: principles, design, boundaries, components, behavior/state, evolution, and focused local-contract discovery/reconciliation/verification/adoption guidance. This parent contract covers the coherent documentation subtree.
 - `Authoritative/Canon/DomainModeling/`: vocabulary/context mapping, identity/values, participation/relationships, time/correction, consistency, construction, and work/events. The parent documentation contract covers this coherent subtree.
 - `Authoritative/Canon/Persistence/`: state/projections, storage, transactions/concurrency, temporal storage, publication, schema evolution, and recovery. This parent contract covers the coherent subtree.
 - `Authoritative/Canon/IdentityAndAuthority/`: identity/authentication, acting context/policy, resource scope, evidence freshness, delegation/privilege, attribution, and authority boundaries. This parent contract covers the coherent subtree.
 - `Authoritative/Canon/AgenticDevelopment/contributor-authority.md` and `Authoritative/Canon/RepoManagement/operation-authority.md`: initial scoped discipline owners, covered here; wider catalogs/bindings remain unfinished.
 - `Authoritative/Identity/`: governing decisions and repository-specific authoring.
 - `Planning/buildout-status.md`: current work, gates, and next tasks.
-- `Reviews/identity-authority-source-reconciliation.md`: current authority coverage, source scope and author evidence, and pending decisions. Earlier assessments retain historical scope.
+- `Reviews/local-contract-source-reconciliation.md`: current contract coverage, source qualifications, scope review, checker observations, and author evidence. Earlier assessments retain historical scope.
 
 ### Known Gaps / Future-State Notes
 
@@ -88,7 +90,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-Use the [identity/authority assessment](Reviews/identity-authority-source-reconciliation.md) for this increment's checked state and limitations. Older assessments keep their own scope. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
+Use the [local-contract assessment](Reviews/local-contract-source-reconciliation.md) for this increment's checked state and limitations. Older assessments keep their own scope. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
 
 ## Constraints
 

@@ -24,6 +24,7 @@ related:
 - ../DomainModeling/README.md
 - ../Persistence/README.md
 - ../IdentityAndAuthority/README.md
+- LocalContracts/README.md
 supersedes: []
 ---
 
@@ -52,7 +53,7 @@ Language-agnostic architecture guidance explaining the approved [core obligation
 | Make a state change reproducible | [Behavior and state](behavior-and-state.md) | Expose inputs, valid transitions, failures, and external effects. |
 | Evolve a prototype or decompose a change | [Evolution and reviewability](evolution-and-reviewability.md) | Keep provisional work movable and assess the assembled outcome. |
 | Decide identity, contextual permission, or accountability | [Authority routes](../IdentityAndAuthority/README.md) | Find actor, operation/target, evidence, governing owner, and proof limits. |
-| Reconcile nearby guidance | [Local contracts](LocalContracts/local-contracts.md) | Keep scoped rules, facts, and checks current. |
+| Reconcile nearby guidance | [Local-contract routes](LocalContracts/README.md) | Find scope, reconcile rules/facts, and interpret actual verification without boilerplate. |
 
 For a concrete starting point, use the [component-map aid](../../../../templates/component-contract-map.md), [worked component map](../../../../examples/component-contract-map.md), and [change walkthrough](../../../../examples/multi-boundary-change.md).
 

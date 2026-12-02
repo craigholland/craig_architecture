@@ -1,8 +1,8 @@
 ---
 id: craig-architecture-multi-boundary-change-example
 title: Cross-Boundary Change Walkthrough
-summary: Shows a bounded booking change through ownership discovery, local contract reconciliation, failure cases,
-  and honest handoff.
+summary: Shows a bounded booking change through ownership discovery, local contract
+  reconciliation, failure cases, and honest handoff.
 doc_class: authoritative
 template_refs:
   metadata: base_metadata@1.0.0
@@ -21,6 +21,9 @@ related:
 - component-contract-map.md
 - ../docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md
 - ../docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md
+- ../docs/Authoritative/Canon/Architecture/LocalContracts/README.md
+- local-contract-subtree.md
+- local-contract-reconciliation.md
 supersedes: []
 ---
 
@@ -80,6 +83,12 @@ The adapter contract adds the actual read behavior and its freshness/error expec
 
 Do not append "task completed" to known gaps. Remove resolved limitations from that section and place current responsibilities in their appropriate sections. A parent contract may cover all three surfaces if it remains coherent.
 
+### Review without rewriting a rule
+
+If an existing parent already describes the informational snapshot, revision semantics, and allowed dependencies accurately, record that review without a forced prose edit. If the proposed implementation imports private database rows directly into presentation, preserve the boundary and use the public snapshot mapping instead. Editing Allowed Dependencies to excuse the private import would change the rule rather than repair the violation.
+
+The [reconciliation cases](local-contract-reconciliation.md) distinguish this from ordinary updates to current exports, paths, or commands. The small [actual subtree](local-contract-subtree.md) demonstrates coherent parent coverage in this repository.
+
 ### Verify the assembled result
 
 Run the project's actual commands. A useful evidence set covers query outcomes, stale-view behavior, preserved booking invariants, adapter translation, and the delivery mapping. Record the checked revision or input fingerprints, commands, results, omissions, and actor. A mocked adapter does not prove the real database's behavior.
@@ -102,4 +111,5 @@ No named role roster, new agent session, hosted CI workflow, universal task ladd
 
 - [Equipment booking map](component-contract-map.md)
 - [Local contracts](../docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md)
+- [Focused contract routes](../docs/Authoritative/Canon/Architecture/LocalContracts/README.md)
 - [Evolution and reviewability](../docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md)
