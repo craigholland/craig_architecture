@@ -18,6 +18,9 @@ related:
   - "docs/Planning/initial-release-buildout.md"
   - "docs/Authoritative/Canon/Ontology/Documentation-Ontology.md"
   - "docs/Authoritative/Canon/Ontology/README.md"
+  - "docs/README.md"
+  - "AGENTS.md"
+  - "__ai__.md"
 supersedes: []
 ---
 
@@ -33,9 +36,9 @@ An explicit aim is for AI agents to understand Craig Architecture easily and com
 
 The intended documentation separates language-agnostic architectural canon, language-specific supplements, project-specific bindings, and local subsystem contracts. Neighboring engineering disciplines retain their own responsibilities.
 
-The repository is currently in first-release planning. The local ontology and approved decisions are present; the comprehensive architectural guidance is being planned. This preparation state is distinct from a completed documentation release.
+The repository is building its first release. Local ontology, approved decisions, core architecture explanations, task reading routes, local contracts, and documentation tooling are present. Broader subject authoring and release-readiness work continue under the approved plan. This is not yet the comprehensive initial release.
 
-Craig has approved the [comprehensive initial release scope](docs/Authoritative/Identity/initial-release-scope.md), [minimum core-profile obligations](docs/Authoritative/Identity/core-profile-obligations.md), and [approval/deviation policy](docs/Authoritative/Identity/approval-and-deviation-policy.md). The [buildout plan](docs/Planning/initial-release-buildout.md) is prepared for review. The decisions do not authorize publication or adopt every prescription within the broader coverage.
+Craig has approved the [comprehensive initial release scope](docs/Authoritative/Identity/initial-release-scope.md), [minimum core-profile obligations](docs/Authoritative/Identity/core-profile-obligations.md), [approval/deviation policy](docs/Authoritative/Identity/approval-and-deviation-policy.md), and [buildout plan](docs/Planning/initial-release-buildout.md), and authorized execution. Start with [task reading routes](docs/README.md); contributors also use [AGENTS.md](AGENTS.md) and the [root contract](__ai__.md). Approval of execution does not authorize publication or adopt unseen normative prescriptions.
 
 ## Binding Decisions
 
@@ -56,14 +59,18 @@ Keep authoring research and source lineage separate from the authoritative guide
 
 ## Non-Goals
 
-This preparation does not create an executable framework, shared library, release, external publication, or the comprehensive canon itself. Detailed topology, work-package execution, and new normative content follow the plan's review and authority boundaries.
+This buildout creates an independent documentation guide. It does not require a shared runtime framework or uniform application model. New normative meaning, independent review, and publication follow the approved authority boundaries; current checks do not establish a completed release.
 
 ## Related Artifacts
 
 - [Approved initial release scope](docs/Authoritative/Identity/initial-release-scope.md)
 - [Approved core-profile obligations](docs/Authoritative/Identity/core-profile-obligations.md)
 - [Approved approval and deviation policy](docs/Authoritative/Identity/approval-and-deviation-policy.md)
-- [Initial release buildout plan for review](docs/Planning/initial-release-buildout.md)
+- [Task reading routes](docs/README.md)
+- [Contributor entry](AGENTS.md)
+- [Root local contract](__ai__.md)
+- [Approved initial release buildout plan](docs/Planning/initial-release-buildout.md)
+- [Current work status](docs/Planning/buildout-status.md)
 - [Documentation ontology](docs/Authoritative/Canon/Ontology/Documentation-Ontology.md)
 - [Ontology templates and composition](docs/Authoritative/Canon/Ontology/README.md)
 - [Base metadata template](docs/Authoritative/Canon/Ontology/base_metadata.md)

@@ -1,0 +1,231 @@
+{
+  "artifact_schema": "craig-architecture-checked-inputs-v1",
+  "governing_document": "foundation-assessment.md",
+  "base_revision": "b11a22384bfcd076daf9175e1cb739e436d22f66",
+  "excluded_records": [
+    "docs/Reviews/foundation-assessment.md",
+    "docs/Reviews/foundation-check-inputs.json"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 30,
+      "sha256": "061830dec9ff45907398d094d179f71c9fbc1838a30f0f869b43dccb98a87d7d"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 2328,
+      "sha256": "8dee9904541779dd81ed24dec3cb82110f70b302e4b9b9348e1dc1a349219312"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6329,
+      "sha256": "f390f3b8a3539da9312f20431f818a985951421cc20601d5a362f0f72e0b24e7"
+    },
+    {
+      "path": "__ai__.md",
+      "bytes": 3782,
+      "sha256": "fb2897270cfd3e687f801e51760ec18a257e3a27c3235a1eb1ba5dcfb3c2863f"
+    },
+    {
+      "path": "catalog.json",
+      "bytes": 12254,
+      "sha256": "9d84668625785a10d11fceb17287530f2b1626fc0a48c3a3ec98e4617e55976d"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md",
+      "bytes": 4192,
+      "sha256": "c2fd88ea36465df2cff09be731a2a6d833b9a58ddbb82f474e132c38ac6f44bb"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/boundaries-and-composition.md",
+      "bytes": 5413,
+      "sha256": "ddbe48e459a463fd1576cb68e7d23d6d3189b3c13723a717adb415bc6d6a0f68"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md",
+      "bytes": 3884,
+      "sha256": "27eec4009539c88c44b6a22870c567cec55f1bbe44f0a8347899c8ea82278d02"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/principles.md",
+      "bytes": 5331,
+      "sha256": "ea4ae992a6737bd53f259b76c2f3931cb7fe303896aff7786d1a997f7b15c333"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/Documentation-Ontology.md",
+      "bytes": 9748,
+      "sha256": "41656fd9e88b043bac6387fb6a9e349d4270d7cbf4805cfcac08f9a71547290f"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/README.md",
+      "bytes": 3997,
+      "sha256": "6f43712dad03409c08d9ba9efc92d3c8da1f30f110b52ca0808481b73e359765"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/authoritative_content.md",
+      "bytes": 1642,
+      "sha256": "419eb30de80889541b4f55968b70f53e5d03cb92d1891e89d58be7dd286a842e"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/base_metadata.md",
+      "bytes": 3248,
+      "sha256": "990cfafc5f870b07d719fadf582f9865872e7fb65b0ac537dc7ed0a00691a868"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/general_content.md",
+      "bytes": 1516,
+      "sha256": "ba9eb0013b3a28754124ca436fa046b15f65d70fa3d5c03a38972e0cf3b478de"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/planning_content.md",
+      "bytes": 1678,
+      "sha256": "cfe63f0128ddfce0ddd447621664bcab4c6e12d9f251a3bd0bacdd67e34eec01"
+    },
+    {
+      "path": "docs/Authoritative/Identity/approval-and-deviation-policy.md",
+      "bytes": 7574,
+      "sha256": "37b131bccb5a7df7047463e4d47689a1589a2c6607f347991eba9c7712c200da"
+    },
+    {
+      "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+      "bytes": 6999,
+      "sha256": "c41dd92f7e2716826e7b5a6001a3aa81bd467f0c7f7538582669ea3be76d8e08"
+    },
+    {
+      "path": "docs/Authoritative/Identity/initial-release-scope.md",
+      "bytes": 7418,
+      "sha256": "7df4f70f78703ad233a0a78300d092cbee8d9df6522303c08fe52d9326c83de7"
+    },
+    {
+      "path": "docs/Authoritative/Identity/repository-authoring.md",
+      "bytes": 6070,
+      "sha256": "5a0ed704039ba5d5d5ea99c02ac84406d7852d2de305d90e45c5f91a3a259004"
+    },
+    {
+      "path": "docs/Planning/buildout-status.md",
+      "bytes": 4452,
+      "sha256": "49d71d9c1d6b9597420d2af4868dac77ccbaaa4a15d5c9de39983d3abc430fab"
+    },
+    {
+      "path": "docs/Planning/initial-release-buildout.md",
+      "bytes": 37940,
+      "sha256": "a96d46698240bc33e0e73e5f4a5142dc9233adcdad23e9c82295acdef0815d90"
+    },
+    {
+      "path": "docs/Planning/initial-release-source-disposition.json",
+      "bytes": 260959,
+      "sha256": "875621d8b0f6bf50f7e0c3bc06ef05bcd9d6b86389776064b8fd812f194a9d59"
+    },
+    {
+      "path": "docs/README.md",
+      "bytes": 4791,
+      "sha256": "7c31fe0faa4f3a1cd662b1e44fd2464b4bb218eae3344da319c1a2025ce4809c"
+    },
+    {
+      "path": "docs/__ai__.md",
+      "bytes": 3684,
+      "sha256": "ec008b6f006b55c1e71690688270093d072550b6e9ee4f0016416a0368c7977a"
+    },
+    {
+      "path": "docs/studies/craig-architecture-historical-evolution.md",
+      "bytes": 26036,
+      "sha256": "d281a54c07b93f61f0e9cb16f0fc68482c73ad0d48edb99ab61626a3d1850295"
+    },
+    {
+      "path": "docs/studies/craig-architecture-research-findings.md",
+      "bytes": 31979,
+      "sha256": "c38b832b34095dc4c1e739ae69d43697c014845f44e4eebdd6ad3070f98042b2"
+    },
+    {
+      "path": "docs/studies/simba-architecture-study.md",
+      "bytes": 32547,
+      "sha256": "244bfad0e22631847143a04c0261b0da67823b374e32ce2717cc28755daca5fd"
+    },
+    {
+      "path": "docs/studies/simba-source-inventory.md",
+      "bytes": 19357,
+      "sha256": "1d71cf09c74f8df4fdebe795798567bf600d4950f2e66abc8104849bbad41662"
+    },
+    {
+      "path": "docs/studies/simba-source-manifest.json",
+      "bytes": 177508,
+      "sha256": "2d1ca780eeb9c4db76cea6025bd21c9bbae4ee7bdb307922c253b9669de78b32"
+    },
+    {
+      "path": "docs/studies/source-inventory.md",
+      "bytes": 101873,
+      "sha256": "399ba9bf8acb32bbeece03f6edd17a1264194e8ccc3c506f43b7747243d64c3c"
+    },
+    {
+      "path": "templates/local-contract.md",
+      "bytes": 3899,
+      "sha256": "060a90aad6389afc7ef541457bc01eb6e3c97ce12f4a9e55682a1bc82b654388"
+    },
+    {
+      "path": "tools/README.md",
+      "bytes": 4015,
+      "sha256": "207712d0ac9bc1f76033420f9e11611530a40c9739e2b804466b964594302fec"
+    },
+    {
+      "path": "tools/__ai__.md",
+      "bytes": 3778,
+      "sha256": "af876c191b4c924d4f958eeb181244628879a033b0ea057d8109c9377ff915b3"
+    },
+    {
+      "path": "tools/doclib.py",
+      "bytes": 18141,
+      "sha256": "afd54403dd3628bacc54737984183a7ffe83219ef48ae44a9a52d2265f4862a2"
+    },
+    {
+      "path": "tools/docs.py",
+      "bytes": 1568,
+      "sha256": "b6c02d2c6ffff399cd49e8004eda55cda22d5494b6c5afcbb20db697d61a64af"
+    },
+    {
+      "path": "tools/requirements.txt",
+      "bytes": 14,
+      "sha256": "8cf04410ca32a20bd528ab5e2a57113dcfd839b433ddd88ecc949cdd483c66bf"
+    },
+    {
+      "path": "tools/test_docs.py",
+      "bytes": 9505,
+      "sha256": "bae3519a9f5969a03056d81fee87643e6f2025997bcb678904ef379d60e9ddf9"
+    }
+  ],
+  "verification_kind": "author-checks",
+  "independent_review": false,
+  "source_blobs_verified": [
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/Ontology/Documentation-Ontology.md",
+      "git_blob": "9b669c70cf4b0999a2d06f6c3e88961a334ce2e1",
+      "destination": "docs/Authoritative/Canon/Ontology/Documentation-Ontology.md"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/Ontology/README.md",
+      "git_blob": "e825c50c693c85ce5b649d90ce4c9d9c7734bae2",
+      "destination": "docs/Authoritative/Canon/Ontology/README.md"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/Ontology/authoritative_content.md",
+      "git_blob": "92cf5164a579bfe2c66bc5ed0db45270347a8531",
+      "destination": "docs/Authoritative/Canon/Ontology/authoritative_content.md"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/Ontology/base_metadata.md",
+      "git_blob": "18433fd49d3fea34f6c22545e068e6c52127f486",
+      "destination": "docs/Authoritative/Canon/Ontology/base_metadata.md"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/Ontology/general_content.md",
+      "git_blob": "8b2d7a7aea833a8a5f0e3e83a885f08f0e7085df",
+      "destination": "docs/Authoritative/Canon/Ontology/general_content.md"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/Ontology/planning_content.md",
+      "git_blob": "4aee62535cd392bc24f6a916aff459618abb5e71",
+      "destination": "docs/Authoritative/Canon/Ontology/planning_content.md"
+    }
+  ],
+  "note": "Primary input bytes for this foundation increment. Optional source checkouts are not required by routine checks. The assessment and this manifest are excluded to avoid self-reference."
+}

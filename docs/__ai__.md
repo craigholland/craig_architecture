@@ -1,0 +1,93 @@
+---
+id: craig-architecture-documentation-contract
+title: Documentation Local Contract
+summary: Keep documentation classified, locally understandable, navigable, and explicit about authority.
+doc_class: authoritative
+template_refs:
+  metadata: base_metadata@1.0.0
+  content: authoritative_content@1.0.0
+status: active
+created: '2026-12-02'
+last_reviewed: '2026-12-02'
+owners:
+- craig-holland
+tags:
+- local-contract
+- project-binding
+related:
+- ../__ai__.md
+- README.md
+- Authoritative/Identity/repository-authoring.md
+- ../tools/README.md
+supersedes: []
+---
+
+# Documentation Local Contract
+
+## Purpose
+
+Keep documentation classified, locally understandable, navigable, and explicit about authority.
+
+## Scope
+
+`docs/**`, including this contract. The parent governs common repository rules. Historical studies are maintainer evidence outside adopter routes; existing research locations remain stable.
+
+## Binding Decisions
+
+### Architectural Rules
+
+Use the local ontology and its class body templates. Preserve one requirements owner. Explain the approved core directly. Place proposed additional prescriptions in planning artifacts; assessments remain reviews. Reconcile relevant metadata and links with content.
+
+### Allowed Dependencies
+
+Authoritative explanations use local requirements, rationale, and supporting examples. Maintainer planning may refer to research evidence. A research source cannot redefine the guide or supply missing consumer instructions.
+
+### Public API / Key Exports
+
+`docs/README.md` supplies task routes. The local ontology defines document semantics and templates. Current architecture guides explain approved obligations; the Identity core decision still owns the minimum requirements.
+
+### File Index
+
+- `Authoritative/Canon/Ontology/`: class semantics and native templates.
+- `Authoritative/Canon/Architecture/`: core explanations and local-contract guidance.
+- `Authoritative/Identity/`: governing decisions and repository-specific authoring.
+- `Planning/buildout-status.md`: current work, gates, and next tasks.
+- `Reviews/foundation-assessment.md`: author evidence and limits.
+
+### Known Gaps / Future-State Notes
+
+Several approved subject areas are not yet authored. Source reconciliation is incomplete. There is no completed release-readiness assessment or independent review.
+
+### Cross-Folder Contracts
+
+Metadata changes affecting indexed documents require catalog regeneration. Links in a consumer route must resolve to supplied material. The tool checks structure and references; authors assess consistency and adequacy.
+
+### Verification Contract
+
+Run from the repository root after the environment setup in the tool instructions:
+
+```text
+python tools/docs.py check
+python tools/docs.py sources
+```
+
+Fix or report failures against their owner. Reconcile this section when the actual checks change.
+
+### Verification Evidence
+
+Use the [foundation assessment](Reviews/foundation-assessment.md) for actual checked state and limitations. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
+
+## Constraints
+
+Preserve inherited authority and reconcile affected sections as current contracts. Dates and check passes do not grant approval or prove semantic correctness.
+
+## Non-Goals
+
+This local binding does not prescribe a consumer's toolchain, authorize publication, or turn known gaps into completed-task history.
+
+## Related Artifacts
+
+- [Parent contract](../__ai__.md)
+- [Navigation](README.md)
+- [Repository authoring](Authoritative/Identity/repository-authoring.md)
+- [Tool instructions](../tools/README.md)

@@ -6,7 +6,7 @@ doc_class: planning
 template_refs:
   metadata: base_metadata@1.0.0
   content: planning_content@1.0.0
-status: draft
+status: active
 created: 2026-12-02
 last_reviewed: 2026-12-02
 owners: [craig-holland]
@@ -23,6 +23,8 @@ related:
   - ../studies/simba-architecture-study.md
   - ../studies/simba-source-inventory.md
   - ./initial-release-source-disposition.json
+  - ./buildout-status.md
+  - ../Reviews/foundation-assessment.md
 supersedes: []
 ---
 
@@ -36,7 +38,7 @@ The result is a top-level authoritative guide defined completely within this rep
 
 Success requires usable guidance as well as topic coverage: an agent can find applicable requirements, distinguish obligations from choices, execute bounded work through supported procedures, verify relevant outcomes, and recognize decisions outside its authority without repeatedly requiring Craig to relay routine work.
 
-Craig has approved release coverage, core obligations, approval rules, the comprehension/adherence aim, and the independent-guide requirement. This plan is prepared for review; its detailed topology, work packages, new normative text, tooling choices, and publication arrangements have not been adopted merely by requesting the plan. No work package below is claimed complete. Execution requires approval of this plan or an explicit bounded assignment. Publication remains separately authorized.
+Craig approved this approach and authorized execution on 2026-12-02, including the proposed organization and work-package buildout. The plan is active execution intent. Approved scope, core obligations, approval rules, agent usability, and guide independence govern the work. New normative meaning and publication still follow their distinct approval boundaries. The [work status](buildout-status.md) records actual package progress; approval of the plan does not claim completion.
 
 ## Inputs
 
@@ -60,11 +62,11 @@ The [four-project inventory](../studies/source-inventory.md), [historical study]
 | Koios Cold | `e186358f0bd3c151e21a25ac0b434a9fa0f1b0e7` | Later lightweight adoption and refinements, with maturity qualification preserved. |
 | Simba | Collection SHA-256 `97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b` | Historical modeling cases and assessment of the supplied discussion draft; source stays read-only. |
 
-The [source-disposition ledger](initial-release-source-disposition.json) seeds per-file work for Old Coots Canon/Identity, the other specified reference sets, and forty focused Simba sources. All entries begin `unassessed`; suggested work-package routing is an authoring aid. The ledger does not claim that every file has been close-read, mapped, or incorporated. The complete Simba file manifest remains with its existing inventory.
+The [source-disposition ledger](initial-release-source-disposition.json) tracks per-file work for Old Coots Canon/Identity, the other specified reference sets, and forty focused Simba sources. Entries began `unassessed`; current assessed dispositions name actual destinations and evidence. Suggested routing is an authoring aid. The ledger does not claim that all files have been close-read or incorporated. The complete Simba file manifest remains with its existing inventory.
 
 ### Current repository and execution assumptions
 
-Approved decisions, the local ontology/template set, and research documents exist. Localizing the established ontology records the independent-guide clarification; it does not complete WP01 or the comprehensive canon. Profiles, catalog, repository agent entry point, local `__ai__.md` coverage, durable checker, and release package do not yet exist. There is no Git remote or release artifact established by this plan. Existing research paths remain stable during initial buildout and outside adopter reading routes.
+Approved decisions, local ontology/templates, contributor and reader routes, local contracts, a durable checker with regressions, an initial catalog, and core explanatory guides exist. Current outputs and remaining work are recorded in [work status](buildout-status.md). Published profiles and the comprehensive release package do not yet exist. No Git remote or release artifact is established by this plan. Existing research paths remain stable and outside adopter routes.
 
 Craig retains reserved approval. Codex can author and verify assigned documentation; independent review, maintainers, parallel capacity, and publication operators must be assigned explicitly. Roles below are responsibilities, not newly granted permissions or new agent appointments. Do not launch parallel agents or lanes without an authorized arrangement and known capacity.
 
@@ -78,9 +80,9 @@ Authoring records can preserve source hashes, comparisons, and dispositions. The
 
 Consumer navigation and profile resolution lead to local authoritative requirements and their local supporting artifacts. Separate maintainer research routes from that path. A complete snapshot must retain its meaning and usability with studies, the source ledger, external repositories, and external publications unavailable. Versioning and supersession remain supported lifecycle mechanisms; current guidance explains itself fully without requiring an earlier edition.
 
-### Proposed destination topology and ownership
+### Destination topology and ownership
 
-Use document class as the outer organizational boundary and topic ownership within reusable canon. This is a proposed destination; create substantive artifacts as tasks need them, rather than empty directory scaffolding.
+Use document class as the outer organizational boundary and topic ownership within reusable canon. This is the approved destination model; create substantive artifacts as tasks need them, rather than empty directory scaffolding.
 
 ```text
 README.md                          repository purpose and authority
@@ -258,7 +260,7 @@ The trials evaluate useful action as well as comprehension. An agent must have s
 | Stage | Dependencies and delivery boundary |
 | --- | --- |
 | Preparation | This request records approved decisions, prepares this plan, and seeds the ledger. It does not complete the work packages. |
-| Foundation | Approve the plan or a bounded task; begin WP00 and WP01. Establish ontology, local governance, and actual validation before wide authoring. |
+| Foundation | Plan execution is approved. Establish ontology, local governance, and actual validation through WP00/WP01 before wide authoring. Current implementation and checks are recorded in the work status. |
 | Architecture | WP02 follows initial source triage and foundation. Its dependency/ownership semantics provide the integration anchor. |
 | Modeling and operations | WP03, WP04, WP05, WP06, and WP07 draft against the foundation and architecture. Their dependencies and shared owners must be reconciled before any authorized parallel fan-out. |
 | Delivery and assurance | WP08 uses architecture/local-contract/agentic semantics. WP09 integrates planning, contracts, and independent evidence expectations. WP10 applies the distinct operation-authority boundary. |
@@ -272,7 +274,7 @@ Normative bundles follow the approved policy; coherent reviewed sets may receive
 
 | Item | Disposition and gate |
 | --- | --- |
-| Proposed topology and rule ownership | Reviewed with this plan; WP01/WP02 establish concrete homes and local contracts. No existing study is moved merely to match the diagram. |
+| Topology and rule ownership | The approach is approved; WP01/WP02 establish concrete homes and local contracts. Preserve existing research paths. |
 | Historical diagram/deviation ambiguity | Approved inward-dependency/core decisions already govern. WP02 rewrites inconsistent diagrams and transitional wording accordingly, retaining provenance rather than reopening the invariant. |
 | DDD and Simba prescriptions | Coverage is approved; representation-specific or stronger normative prescriptions still require WP03–WP05 review. Formal model adoption is not inferred from the discussion draft. |
 | Projection recovery, temporal corrections, concurrency, and delivery guarantees | WP04 prepares explicit choices/conditional obligations and resolves their governing wording with Craig before affected canon is adopted. Avoid importing a single application's guarantees as universal rules. |
@@ -285,7 +287,7 @@ Normative bundles follow the approved policy; coherent reviewed sets may receive
 
 ## Exit Criteria
 
-This plan's immediate deliverable is a reviewable buildout proposal with approved inputs, full coverage, package-level outputs/acceptance, dependencies, ownership/approval boundaries, and explicit open decisions. Its lifecycle remains `draft` until Craig adopts it or issues bounded execution assignments.
+This plan is approved and active. Execute its package outputs, acceptance criteria, dependencies, and authority boundaries, tracking actual progress in the work status. Unresolved normative questions retain their dependent gates; independent authorized work continues.
 
 The documentation buildout reaches a release-ready candidate only when:
 
@@ -298,7 +300,7 @@ The documentation buildout reaches a release-ready candidate only when:
 7. Compatibility/version implications, material contradictions, review findings, and required decisions have explicit dispositions. Review and approval refer to the candidate state; later deltas are assessed.
 8. Craig receives the source coverage, actual verification and review evidence, residual limitations, and exact candidate inventory for content/release decisions. Content approval does not imply publication authorization.
 
-Current verification scope is preparation only: metadata/template structure and relationships, link targets, source-ledger identity/completeness, decision consistency, and Git whitespace. The planned durable checker, examples, independent reviews, and agent trials have not been executed by preparing this document. Do not populate future verification blocks with invented results.
+Verification is recorded per actual increment in review artifacts. The foundation assessment distinguishes implemented checks and explanatory examples from independent reviews and agent trials that have not occurred. Do not populate future verification blocks with invented results.
 
 ## Related Artifacts
 
@@ -307,6 +309,8 @@ Current verification scope is preparation only: metadata/template structure and 
 - [Approved core obligations](../Authoritative/Identity/core-profile-obligations.md)
 - [Approved approval/deviation policy](../Authoritative/Identity/approval-and-deviation-policy.md)
 - [Source-disposition ledger](initial-release-source-disposition.json)
+- [Buildout work status](buildout-status.md)
+- [Foundation author assessment](../Reviews/foundation-assessment.md)
 - [Historical evolution](../studies/craig-architecture-historical-evolution.md)
 - [Four-project source inventory](../studies/source-inventory.md)
 - [Research findings and open questions](../studies/craig-architecture-research-findings.md)

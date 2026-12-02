@@ -81,7 +81,7 @@ Use the adopted document ontology. Classify proposals and execution plans approp
 
 Approval, review, merge execution, and publication remain distinct permissions. Preserve authority boundaries through applicable project/provider controls where available. Validation is supporting evidence, not architectural adoption or permission to act beyond an assignment.
 
-Current assignments: Craig is the standards Owner and reserved approver. Codex is the author/research custodian for the authorized documentation task. No general maintainer delegation, independent-reviewer appointment, or release/publishing authority is created by this record. Later assignments must be explicit. These limits do not revoke the existing authorization to record decisions, prepare the requested plan, verify that work, and commit it locally.
+Current assignments: Craig is the standards Owner and reserved approver. Codex is the author/research custodian implementing the approved documentation buildout. This covers authoring, source reconciliation, scoped repository tooling/bindings, verification, and local commits. No general maintainer delegation, independent-reviewer appointment, or release/publishing authority is created by that assignment. Existing scoped authorization remains usable; later assignments must be explicit.
 
 ## Non-Goals
 

@@ -1,0 +1,84 @@
+---
+id: craig-architecture-documentation-navigation
+title: Documentation Navigation
+summary: Provides short task routes through the independent guide and separates adoption from repository maintenance.
+doc_class: authoritative
+template_refs:
+  metadata: base_metadata@1.0.0
+  content: authoritative_content@1.0.0
+status: active
+created: '2026-12-02'
+last_reviewed: '2026-12-02'
+owners:
+- craig-holland
+tags:
+- navigation
+- task-routes
+- adoption
+- buildout
+related:
+- ../README.md
+- Authoritative/Identity/core-profile-obligations.md
+- Authoritative/Canon/Ontology/Documentation-Ontology.md
+- ../tools/README.md
+- Planning/buildout-status.md
+supersedes: []
+---
+
+# Documentation Navigation
+
+## Purpose
+
+Help readers find applicable requirements and a next action without reading the entire collection for each task.
+
+## Scope
+
+The current buildout. Approved decisions, ontology, and core explanations are available. Broader domain, persistence, agentic-development, CI, supplement, and profile work continues under the plan. This is not yet the complete initial release.
+
+## Binding Decisions
+
+### Choose a task route
+
+| Task | Read in order | Result |
+| --- | --- | --- |
+| Understand architecture | [Principles](Authoritative/Canon/Architecture/principles.md), [boundaries](Authoritative/Canon/Architecture/boundaries-and-composition.md), [evolution](Authoritative/Canon/Architecture/evolution-and-reviewability.md). | Understand ownership, dependencies, behavior, and proportionate structure. |
+| Establish adoption scope | [Core obligations](Authoritative/Identity/core-profile-obligations.md), [approval policy](Authoritative/Identity/approval-and-deviation-policy.md), applicable architecture guidance. | Identify obligations, choices, and honest gaps. A published profile is pending. |
+| Change a component/capability | Its local contract, [boundaries](Authoritative/Canon/Architecture/boundaries-and-composition.md), [evolution](Authoritative/Canon/Architecture/evolution-and-reviewability.md). | Find ownership, preserve dependencies, and choose meaningful checks. |
+| Create/reconcile a contract | [Local contracts](Authoritative/Canon/Architecture/LocalContracts/local-contracts.md), [authoring aid](../templates/local-contract.md), nearest binding. | Cover a coherent scope with actionable guidance. |
+| Interpret/author a document | [Ontology](Authoritative/Canon/Ontology/Documentation-Ontology.md), [composition](Authoritative/Canon/Ontology/README.md), topic owner. | Choose class, template, and safe-use boundary. |
+| Work in this repository | [Contributor entry](../AGENTS.md), [root contract](../__ai__.md), [repository authoring](Authoritative/Identity/repository-authoring.md), child contract. | Make and verify a scoped change. |
+| Continue buildout | [Approved plan](Planning/initial-release-buildout.md), [work status](Planning/buildout-status.md). | Select available work and its approval boundary. Maintainer route only. |
+
+### Interpret class before acting
+
+| Class | Safe use |
+| --- | --- |
+| `authoritative` | Binding truth within scope and actual approval. |
+| `planning` | Intended work consistent with authority. |
+| `reviews` | Findings and evidence. |
+| `exploratory` | Investigation and hypotheses. |
+| `releases` | Shipment and operational history. |
+
+Lifecycle is separate from class. An active study remains non-binding. Same-class conflicts use supersession and scope; a newer review date is not automatic precedence. The [ontology](Authoritative/Canon/Ontology/Documentation-Ontology.md) supplies complete semantics.
+
+### Lookup and supporting artifacts
+
+Use [catalog.json](../catalog.json) to look up active authoritative documents and templates by ID, title, summary, tags, and path. This is generated navigation, not a profile or additional authority. Repository instructions retain their narrow scopes.
+
+Maintainer source comparisons and research are outside adopter routes. Required architectural explanations and examples are defined locally. Research reconciliation uses the plan's input routes; those inputs supply no inherited authority.
+
+## Constraints
+
+Do not treat planned coverage as present. Follow stated applicability and the approved core; additional prescriptions need their governing decision. Keep task routes short and accurate.
+
+## Non-Goals
+
+This navigation does not prescribe a project layout, activate proposals, or make every catalog entry an adopter obligation.
+
+## Related Artifacts
+
+- [Repository purpose](../README.md)
+- [Core obligations](Authoritative/Identity/core-profile-obligations.md)
+- [Ontology](Authoritative/Canon/Ontology/Documentation-Ontology.md)
+- [Checks](../tools/README.md)
+- [Work status](Planning/buildout-status.md)

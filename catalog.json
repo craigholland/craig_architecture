@@ -1,0 +1,358 @@
+{
+  "artifact_schema": "craig-architecture-catalog-v1",
+  "governing_document": "docs/Authoritative/Identity/repository-authoring.md",
+  "purpose": "Navigation to active authoritative documents and local templates; scope and approval still govern. This catalog is not an adoption profile.",
+  "documents": [
+    {
+      "id": "craig-architecture-approval-and-deviation-policy",
+      "title": "Craig Architecture Approval and Deviation Policy",
+      "summary": "Records the Owner-approved rules for standards changes, delegated maintenance, downstream deviations, and release authority.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "authority",
+        "approvals",
+        "deviations",
+        "governance",
+        "adoption",
+        "releases"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Identity/approval-and-deviation-policy.md"
+    },
+    {
+      "id": "craig-architecture-boundaries-and-composition",
+      "title": "Boundaries and Composition",
+      "summary": "Explains inward dependencies, consumer-owned capabilities, boundary translation, and outer composition.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "architecture",
+        "boundaries",
+        "composition",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Architecture/boundaries-and-composition.md"
+    },
+    {
+      "id": "craig-architecture-contributor-entry",
+      "title": "Contributor Entry",
+      "summary": "Routes agents to scoped authority, working contracts, and actual repository checks.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "contributors",
+        "navigation",
+        "project-binding"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "AGENTS.md"
+    },
+    {
+      "id": "craig-architecture-core-profile-obligations",
+      "title": "Craig Architecture Core Profile Obligations",
+      "summary": "Records the Owner-approved minimum obligations for the initial core profile and their conditional applicability.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "core-profile",
+        "adoption",
+        "architecture",
+        "local-contracts",
+        "verification"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Identity/core-profile-obligations.md"
+    },
+    {
+      "id": "craig-architecture-documentation-contract",
+      "title": "Documentation Local Contract",
+      "summary": "Keep documentation classified, locally understandable, navigable, and explicit about authority.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "local-contract",
+        "project-binding"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/__ai__.md"
+    },
+    {
+      "id": "craig-architecture-documentation-navigation",
+      "title": "Documentation Navigation",
+      "summary": "Provides short task routes through the independent guide and separates adoption from repository maintenance.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "navigation",
+        "task-routes",
+        "adoption",
+        "buildout"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/README.md"
+    },
+    {
+      "id": "craig-architecture-documentation-tools",
+      "title": "Documentation Tools",
+      "summary": "Provides reproducible setup, check commands, and proof limits for documentation tooling.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "tooling",
+        "checks",
+        "setup",
+        "project-binding"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "tools/README.md"
+    },
+    {
+      "id": "craig-architecture-evolution-and-reviewability",
+      "title": "Evolution and Reviewability",
+      "summary": "Explains migration-friendly exploration, cohesive work, and evidence of preserved behavior.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "architecture",
+        "evolution",
+        "reviewability",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md"
+    },
+    {
+      "id": "craig-architecture-initial-release-scope",
+      "title": "Craig Architecture Initial Release Scope",
+      "summary": "Defines the Owner-approved breadth of the initial documentation release separately from core-profile obligations and approval policy.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "release-scope",
+        "documentation",
+        "architecture",
+        "governance",
+        "adoption",
+        "independence"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Identity/initial-release-scope.md"
+    },
+    {
+      "id": "craig-architecture-local-contract-authoring-aid",
+      "title": "Local Contract Authoring Aid",
+      "summary": "Provides an ontology-compliant starting shape for a scoped local contract without imposing a universal project layout.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "local-contracts",
+        "authoring-aid",
+        "example"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/local-contract.md"
+    },
+    {
+      "id": "craig-architecture-local-contracts",
+      "title": "Local AI Contracts",
+      "summary": "Explains scoped local contracts, reconciliation, dependencies, and runnable verification.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "local-contracts",
+        "governance",
+        "verification",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md"
+    },
+    {
+      "id": "craig-architecture-ontology-templates",
+      "title": "Ontology Templates",
+      "summary": "Defines local document composition, independently versioned templates, and metadata maintenance for Craig Architecture.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "ontology",
+        "documentation",
+        "templates",
+        "metadata",
+        "versioning"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Ontology/README.md"
+    },
+    {
+      "id": "craig-architecture-principles",
+      "title": "Architectural Principles",
+      "summary": "Explains approved core obligations through stable meaning, explicit ownership, reproducible behavior, and proportionate structure.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "architecture",
+        "principles",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Architecture/principles.md"
+    },
+    {
+      "id": "craig-architecture-repository",
+      "title": "Craig Architecture",
+      "summary": "Establishes Craig Architecture as an independent authoritative guide with local ontology, approved release decisions, and practical agent usability aims.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "architecture",
+        "repository-scope",
+        "authority",
+        "independence",
+        "documentation-ontology",
+        "agent-usability",
+        "planning"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "README.md"
+    },
+    {
+      "id": "craig-architecture-repository-authoring",
+      "title": "Repository Authoring and Validation",
+      "summary": "Binds this repository to its authoring workflow, documentation tools, catalog format, and source ledger checks.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "authoring",
+        "verification",
+        "catalog",
+        "project-binding"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Identity/repository-authoring.md"
+    },
+    {
+      "id": "craig-architecture-root-contract",
+      "title": "Repository Local Contract",
+      "summary": "Govern a self-contained architecture guide and its documentation buildout.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "local-contract",
+        "project-binding"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "__ai__.md"
+    },
+    {
+      "id": "craig-architecture-tools-contract",
+      "title": "Documentation Tools Local Contract",
+      "summary": "Validate document contracts and materialize navigation without executing document content.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "local-contract",
+        "project-binding"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "tools/__ai__.md"
+    },
+    {
+      "id": "documentation-ontology",
+      "title": "Documentation Ontology",
+      "summary": "Defines the canonical document classes for Craig Architecture, including their meanings, trust semantics, safe-use rules, and precedence relationships.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "ontology",
+        "documentation",
+        "authority",
+        "trust",
+        "provenance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Ontology/Documentation-Ontology.md"
+    }
+  ],
+  "templates": [
+    {
+      "id": "authoritative_content",
+      "version": "1.0.0",
+      "kind": "content",
+      "path": "docs/Authoritative/Canon/Ontology/authoritative_content.md"
+    },
+    {
+      "id": "base_metadata",
+      "version": "1.0.0",
+      "kind": "metadata",
+      "path": "docs/Authoritative/Canon/Ontology/base_metadata.md"
+    },
+    {
+      "id": "general_content",
+      "version": "1.0.0",
+      "kind": "content",
+      "path": "docs/Authoritative/Canon/Ontology/general_content.md"
+    },
+    {
+      "id": "planning_content",
+      "version": "1.0.0",
+      "kind": "content",
+      "path": "docs/Authoritative/Canon/Ontology/planning_content.md"
+    }
+  ]
+}

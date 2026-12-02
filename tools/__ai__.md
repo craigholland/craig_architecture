@@ -1,0 +1,92 @@
+---
+id: craig-architecture-tools-contract
+title: Documentation Tools Local Contract
+summary: Validate document contracts and materialize navigation without executing document content.
+doc_class: authoritative
+template_refs:
+  metadata: base_metadata@1.0.0
+  content: authoritative_content@1.0.0
+status: active
+created: '2026-12-02'
+last_reviewed: '2026-12-02'
+owners:
+- craig-holland
+tags:
+- local-contract
+- project-binding
+related:
+- ../__ai__.md
+- README.md
+- ../docs/Authoritative/Identity/repository-authoring.md
+supersedes: []
+---
+
+# Documentation Tools Local Contract
+
+## Purpose
+
+Validate document contracts and materialize navigation without executing document content.
+
+## Scope
+
+`tools/**`, excluding generated Python caches. All commands run against an explicitly selected root or the script-derived repository root.
+
+## Binding Decisions
+
+### Architectural Rules
+
+Use safe parsing. Report malformed data and broken references with nonzero status. Keep checking read-only; only the catalog generation command writes its declared output. Do not fetch source repositories or execute embedded commands. Keep author checks distinct from approval.
+
+### Allowed Dependencies
+
+Python standard library and the pinned PyYAML development dependency. Inputs are local documents and declared native artifacts. No application framework, credential service, hosted provider, or original source checkout is required.
+
+### Public API / Key Exports
+
+`python tools/docs.py check` checks Markdown and catalog. `catalog` regenerates navigation; `catalog --check` checks freshness. `sources` checks the local disposition ledger. `--root PATH` selects a snapshot. Library functions are internal CLI/test support, not a published consumer API.
+
+### File Index
+
+- `docs.py`: command routing and output/exit status.
+- `doclib.py`: safe metadata, Markdown structure/references, catalog, and ledger validation.
+- `test_docs.py`: behavioral regressions using temporary fixtures.
+- `requirements.txt`: pinned YAML parser.
+- `README.md`: prerequisites, commands, and proof limits.
+
+### Known Gaps / Future-State Notes
+
+The checker supports documented Markdown forms rather than a complete renderer. It does not infer normative completeness, evaluate contract globs, verify all upstream content, or prove architectural behavior. If validation responsibilities grow, split the library by those concerns while preserving CLI behavior.
+
+### Cross-Folder Contracts
+
+The ontology owns class/template meaning. The repository authoring binding owns supported implementation formats. The catalog derives from metadata; the checker cannot silently add authority fields or promote draft proposals.
+
+### Verification Contract
+
+Run from the repository root after the environment setup in the tool instructions:
+
+```text
+python tools/docs.py check
+python tools/docs.py sources
+python -m unittest discover -s tools -p "test_*.py"
+```
+
+Fix or report failures against their owner. Reconcile this section when the actual checks change.
+
+### Verification Evidence
+
+The [foundation assessment](../docs/Reviews/foundation-assessment.md) identifies actual runs. Unit fixtures exercise checker behavior; they are not consumer adherence trials.
+
+## Constraints
+
+Preserve inherited authority and reconcile affected sections as current contracts. Dates and check passes do not grant approval or prove semantic correctness.
+
+## Non-Goals
+
+This local binding does not prescribe a consumer's toolchain, authorize publication, or turn known gaps into completed-task history.
+
+## Related Artifacts
+
+- [Parent contract](../__ai__.md)
+- [Usage](README.md)
+- [Repository authoring](../docs/Authoritative/Identity/repository-authoring.md)
