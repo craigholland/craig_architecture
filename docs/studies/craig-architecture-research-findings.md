@@ -210,6 +210,8 @@ The corrected Simba source location is `K:\keven\codex_repo\studies`, with mater
 
 The proposed directions and open questions remain exploratory. Architectural adoption requires an explicit decision by Craig within its stated scope.
 
+Subsequent release-scope, core-profile, and approval-policy decisions are recorded in the authoritative documents linked from the repository README. Read the historical questions alongside those decisions; a question already resolved there is not reopened by its presence in this research record.
+
 ## Related Artifacts
 
 - [craig architecture historical evolution](./craig-architecture-historical-evolution.md)

@@ -14,6 +14,7 @@ tags: [core-profile, adoption, architecture, local-contracts, verification]
 related:
   - ../../../README.md
   - ./initial-release-scope.md
+  - ./approval-and-deviation-policy.md
   - ../../studies/craig-architecture-research-findings.md
   - ../../studies/simba-architecture-study.md
 supersedes: []
@@ -76,7 +77,7 @@ The following remain with additional profiles or project bindings:
 
 Core obligations must be explicit, inspectable, and partly enforceable while preserving evolutionary development. Existing projects may adopt incrementally through explicit scope and a migration record. Unmet core obligations remain visible as gaps; recording a deviation does not itself establish conformance.
 
-The approval rules for changing standards and accepting downstream deviations remain under discussion. This decision does not resolve those rules or implicitly approve separate domain, consistency, authorization, or integration prescriptions beyond the obligations stated here.
+The separately approved [approval/deviation policy](approval-and-deviation-policy.md) governs standards changes and downstream decisions. This core decision does not implicitly approve separate domain, consistency, authorization, or integration prescriptions beyond the obligations stated here. Its documentation and procedures support the repository's explicit aim of comprehensive agent understanding and reasonably easy adherence.
 
 ## Non-Goals
 
@@ -86,5 +87,6 @@ This decision does not require one language, package tree, model hierarchy, tool
 
 - [Repository scope and ontology](../../../README.md)
 - [Approved initial release scope](initial-release-scope.md)
+- [Approved approval and deviation policy](approval-and-deviation-policy.md)
 - [Historical findings and open questions](../../studies/craig-architecture-research-findings.md)
 - [Simba modeling study](../../studies/simba-architecture-study.md)

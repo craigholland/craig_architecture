@@ -14,6 +14,8 @@ tags: [release-scope, documentation, architecture, governance, adoption]
 related:
   - ../../../README.md
   - ./core-profile-obligations.md
+  - ./approval-and-deviation-policy.md
+  - ../../Planning/initial-release-buildout.md
   - ../../studies/craig-architecture-historical-evolution.md
   - ../../studies/craig-architecture-research-findings.md
   - ../../studies/simba-architecture-study.md
@@ -57,18 +59,22 @@ Maintain a source-to-destination coverage record. Source material is explicitly 
 
 All documentation follows the adopted ontology and versioned metadata/content templates. Neighboring disciplines retain distinct responsibilities within the collection.
 
+Craig's additional aim is that agents can understand the collection easily and comprehensively and reasonably easily adhere to it. The buildout plan operationalizes this aim through navigation, procedures, examples, actual checks, and observed adherence scenarios. This authoring aim does not weaken the core or make unexplored prescriptions authoritative.
+
 Release readiness requires substantive, coherent guidance for included authoritative areas, appropriate application guidance, and consistent relationships between standards. Ontology, metadata, links, catalogs, and examples must be checked. Significant contradictions must be resolved before affected guidance becomes authoritative. Research and review evidence retain their own classes and safe-use boundaries.
 
-Published coverage and consumer obligations are separate decisions. The [minimum core obligations](core-profile-obligations.md) have been approved separately. The approval rules for standards and downstream deviations remain unresolved. Individual modeling, consistency, authorization, and delivery prescriptions still require the relevant review and adoption decisions.
+Published coverage and consumer obligations are separate decisions. The [minimum core obligations](core-profile-obligations.md) and [approval/deviation policy](approval-and-deviation-policy.md) have been approved separately. Individual modeling, consistency, authorization, and delivery prescriptions still require the relevant review and adoption decisions.
 
 ## Non-Goals
 
-This scope decision does not authorize publication, tagging, an external repository, a shared runtime framework, a uniform application model, a retrofit of reference projects, or automatic adoption of discussion material. It does not finalize repository topology or settle approval policy. The core obligations are owned by their separately approved decision.
+This scope decision does not authorize publication, tagging, an external repository, a shared runtime framework, a uniform application model, a retrofit of reference projects, or automatic adoption of discussion material. It does not finalize the detailed buildout topology. Core obligations and approval policy are owned by their separately approved decisions.
 
 ## Related Artifacts
 
 - [Repository scope and documentation ontology](../../../README.md)
 - [Approved core-profile obligations](core-profile-obligations.md)
+- [Approved approval and deviation policy](approval-and-deviation-policy.md)
+- [Buildout plan for review](../../Planning/initial-release-buildout.md)
 - [Historical architecture study](../../studies/craig-architecture-historical-evolution.md)
 - [Research findings and open questions](../../studies/craig-architecture-research-findings.md)
 - [Simba modeling study](../../studies/simba-architecture-study.md)
