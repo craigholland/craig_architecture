@@ -1,0 +1,72 @@
+---
+id: craig-architecture-initial-release-scope
+title: Craig Architecture Initial Release Scope
+summary: Defines the Owner-approved breadth of the initial documentation release while leaving profile obligations and approval policy unresolved.
+doc_class: authoritative
+template_refs:
+  metadata: base_metadata@1.0.0
+  content: authoritative_content@1.0.0
+status: active
+created: 2026-12-02
+last_reviewed: 2026-12-02
+owners: [craig-holland]
+tags: [release-scope, documentation, architecture, governance, adoption]
+related:
+  - ../../../README.md
+  - ../../studies/craig-architecture-historical-evolution.md
+  - ../../studies/craig-architecture-research-findings.md
+  - ../../studies/simba-architecture-study.md
+supersedes: []
+---
+
+# Craig Architecture Initial Release Scope
+
+## Purpose
+
+Record Craig Holland's explicit agreement to the recommended comprehensive first-release scope on 2026-12-02. This decision establishes coverage for authoring and review; it does not adopt every architectural prescription discussed within that coverage.
+
+## Scope
+
+The initial release encompasses architectural philosophy, domain modeling, AI-assisted development, and supporting engineering governance. It draws from Old Coots's reusable canon, relevant lessons from its project bindings, later Koios refinements, the Simba study, and the recent modeling, local-contract, navigation, and versioned-adoption discussions.
+
+## Binding Decisions
+
+The first release is intended to cover all of the following areas:
+
+| Area | Approved coverage |
+| --- | --- |
+| Architectural philosophy | Stable domain meaning, responsibility ownership, inward dependencies, canonical/derived state, determinism, Explore/Exploit, maintainability, and reviewable increments. |
+| Clean Architecture, SOLID, and Hexagonal Architecture | Complementary responsibilities, consumer-owned ports/contracts, adapters, boundary translation, source dependencies versus runtime invocation, explicit composition, and dependency injection. |
+| Language-agnostic domain modeling | Strategic/tactical DDD guidance, vocabulary, contexts and their relationships, entities, values, aggregates, invariants, services, repositories, factories, and events, with applicability criteria. |
+| Simba-derived modeling patterns | Identity/provenance, participants/capacities, associations, historical characteristics, temporal semantics, specialization, work identity/data, and invariant-preserving transitions. |
+| Component and integration architecture | Logical ownership, public/private boundaries, cross-component interactions, shared capabilities, integration boundaries, and distinction from deployment choices. |
+| Persistence and consequential state changes | Domain/persistence separation, transactions, concurrency/integrity, metadata, migrations, read representations, recovery, and committed-state/outgoing-message relationships. |
+| Identity, authority, and accountability | Authentication/domain identity, acting capacity, permissions, relationships, privilege, consequential-boundary checks, audit, and distinct implementation/review/merge/release authority. |
+| Local `__ai__.md` governance | Discovery, scope, parent/child guidance, rules, public surfaces, cross-folder assumptions, reconciliation, known gaps, runnable verification, freshness, and review of contract changes. |
+| Agentic development | Roles, accountable parents, bounded specialists, skills, modes, protocols, workflows, delegation, escalation, handoff, capacity, materialization, and drift. |
+| Planning and delivery | Discovery, architecture assessment, task contracts, acceptance, dependency-aware sequencing, integration ownership, whole-task review, and review/handoff boundaries. |
+| Verification and evidence | Architectural/behavioral verification, test scopes, independent QA, applicable visual/product checks, CI/QA evidence, exact-head freshness, skipped/blocked checks, and proof limits. |
+| Repository and release management | Principals, operation/target authorization, provider supplements, branch/review mechanisms, audit identity, specification releases, compatibility, and upgrades. |
+| Language and technology supplements | Existing Python and ORM/migration guidance, plus established frontend, TypeScript, and tool-specific guidance in appropriate supplements or skills, each with explicit coverage. |
+| Documentation, navigation, and external adoption | Old Coots ontology/templates, ownership/supersession, stable identifiers, reading routes, catalogs, pinned references, bindings, deviations, and upgrades. |
+
+Maintain a source-to-destination coverage record. Source material is explicitly incorporated, split, revised, superseded, retained as a project example, or excluded with a stated rationale. Reusable knowledge outside the source Architecture directory must be considered. Application-specific models and policy choices remain examples or bindings unless a portable principle is separately adopted.
+
+## Constraints
+
+All documentation follows the adopted ontology and versioned metadata/content templates. Neighboring disciplines retain distinct responsibilities within the collection.
+
+Release readiness requires substantive, coherent guidance for included authoritative areas, appropriate application guidance, and consistent relationships between standards. Ontology, metadata, links, catalogs, and examples must be checked. Significant contradictions must be resolved before affected guidance becomes authoritative. Research and review evidence retain their own classes and safe-use boundaries.
+
+Published coverage and consumer obligations are separate decisions. The minimum obligations of the core profile and the approval rules for standards and downstream deviations remain unresolved. Individual modeling, consistency, authorization, and delivery prescriptions still require the relevant review and adoption decisions.
+
+## Non-Goals
+
+This scope decision does not authorize publication, tagging, an external repository, a shared runtime framework, a uniform application model, a retrofit of reference projects, or automatic adoption of discussion material. It does not finalize repository topology or settle the remaining profile and approval-policy choices.
+
+## Related Artifacts
+
+- [Repository scope and documentation ontology](../../../README.md)
+- [Historical architecture study](../../studies/craig-architecture-historical-evolution.md)
+- [Research findings and open questions](../../studies/craig-architecture-research-findings.md)
+- [Simba modeling study](../../studies/simba-architecture-study.md)

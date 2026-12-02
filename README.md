@@ -12,6 +12,7 @@ last_reviewed: 2026-12-02
 owners: [craig-holland]
 tags: [architecture, repository-scope, documentation-ontology, research]
 related:
+  - "docs/Authoritative/Identity/initial-release-scope.md"
   - "docs/studies/craig-architecture-historical-evolution.md"
   - "docs/studies/craig-architecture-research-findings.md"
   - "docs/studies/source-inventory.md"
@@ -33,6 +34,8 @@ The intended documentation separates language-agnostic architectural canon, lang
 
 The repository is currently in its initial research phase. The historical study examines Multi-Agent Environment, Context Atlas, Old Coots, and Koios Cold; the Simba study examines domain-modeling heritage and its relevance to the philosophy.
 
+Craig has approved the [comprehensive initial release scope](docs/Authoritative/Identity/initial-release-scope.md). The core profile obligations and standards/deviations approval policy remain under discussion. Scope approval does not authorize publication or adopt every prescription within that coverage.
+
 ## Binding Decisions
 
 - Craig Holland retains final architectural authority. Research findings, discussion drafts, and proposed topology are inputs to that authority; they do not adopt architectural standards.
@@ -52,6 +55,7 @@ This research phase does not create an executable framework, shared library, rel
 
 ## Related Artifacts
 
+- [Approved initial release scope](docs/Authoritative/Identity/initial-release-scope.md)
 - [Historical evolution](docs/studies/craig-architecture-historical-evolution.md)
 - [Research findings and open questions](docs/studies/craig-architecture-research-findings.md)
 - [Source inventory and inspection method](docs/studies/source-inventory.md)
