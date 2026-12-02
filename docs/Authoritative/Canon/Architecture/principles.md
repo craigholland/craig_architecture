@@ -21,6 +21,9 @@ related:
 - boundaries-and-composition.md
 - evolution-and-reviewability.md
 - LocalContracts/local-contracts.md
+- design-principles.md
+- components-and-contracts.md
+- behavior-and-state.md
 supersedes: []
 ---
 
@@ -44,6 +47,8 @@ Application behavior coordinates a use case: obtain inputs, invoke domain behavi
 
 Before adding a rule, locate its owner. Reuse it or deliberately change ownership rather than creating competing meanings. A dependency or component map should make the owners understandable.
 
+Use [components and contracts](components-and-contracts.md) to map a system, and [design principles](design-principles.md) to evaluate cohesion and useful seams.
+
 ### Inward dependencies
 
 A source dependency exists when a unit needs another unit's definitions or implementation to be understood, compiled, or loaded. Inner reasoning depends on its own vocabulary and required contracts. Outer mechanisms depend on that vocabulary and implement the contracts. Runtime calls can travel outward through a supplied implementation while source dependencies remain inward.
@@ -61,6 +66,8 @@ An equipment register may own equipment status while a dashboard shows a summary
 An allowed transition describes valid starting conditions, resulting state, and failure outcome. Important transitions and rejected cases should be understandable independently of a screen or database schema.
 
 When time, randomness, or an external observation affects the outcome, supply it through a defined boundary. A scheduling rule can accept an evaluation time rather than silently reading the machine clock. Repeating a decision with the same relevant inputs makes its reasoning reproducible. The boundary still describes real effects and failures.
+
+[Behavior and state](behavior-and-state.md) develops transition, freshness, and effect reasoning without prescribing stronger universal guarantees.
 
 ### Proportionate structure
 
@@ -89,3 +96,6 @@ No universal domain model, inheritance hierarchy, package tree, runtime framewor
 - [Boundaries and composition](boundaries-and-composition.md)
 - [Evolution and reviewability](evolution-and-reviewability.md)
 - [Local contracts](LocalContracts/local-contracts.md)
+- [Design principles](design-principles.md)
+- [Components and contracts](components-and-contracts.md)
+- [Behavior and state](behavior-and-state.md)

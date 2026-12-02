@@ -71,6 +71,8 @@ Run document checks, source-ledger checks, and checker regression tests. Documen
 
 The source-disposition ledger uses its declared format and allowed dispositions. `destinations` and `review_evidence` are repository-root-relative paths. Completed dispositions require rationale and supporting assessment. Incorporation, revision, split, supersession, and example dispositions identify actual destinations. These coverage records are separate from consumer navigation. Ledger checks inspect structure and local references; upstream identity verification is recorded separately.
 
+An optional `package_assessments` mapping records partial work using work-package IDs from the governing plan. Each assessment has `state`, `notes`, and optional local `destinations` and `review_evidence` lists. `covered` requires actual destinations and evidence for that source portion; `routed` requires evidence explaining why another discipline owns it; `pending` records unfinished work. These are native coverage states, not new document ontology axes. A pending package prevents a completed whole-source disposition. Keep the source `unassessed` until its final treatment is complete; covering one portion does not complete a whole package or grant approval.
+
 ## Constraints
 
 The checker uses PyYAML's safe YAML 1.1 loader with duplicate mapping keys rejected, including duplicates introduced by merge expansion. Unknown metadata axes are reported for explicit disposition. Unsafe custom constructors and embedded verification commands are never executed.

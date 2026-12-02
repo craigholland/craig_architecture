@@ -25,6 +25,8 @@ related:
   - ./initial-release-source-disposition.json
   - ./buildout-status.md
   - ../Reviews/foundation-assessment.md
+  - ../Reviews/architecture-source-reconciliation.md
+  - ./architecture-decision-proposals.md
 supersedes: []
 ---
 
@@ -66,7 +68,7 @@ The [source-disposition ledger](initial-release-source-disposition.json) tracks 
 
 ### Current repository and execution assumptions
 
-Approved decisions, local ontology/templates, contributor and reader routes, local contracts, a durable checker with regressions, an initial catalog, and core explanatory guides exist. Current outputs and remaining work are recorded in [work status](buildout-status.md). Published profiles and the comprehensive release package do not yet exist. No Git remote or release artifact is established by this plan. Existing research paths remain stable and outside adopter routes.
+Approved decisions, local ontology/templates, contributor and reader routes, local contracts, a durable checker with regressions, a catalog, focused architecture guidance, and neutral component/change examples exist. Current outputs and remaining work are recorded in [work status](buildout-status.md). Published profiles and the comprehensive release package do not yet exist. The Owner separately authorized source hosting and the initial push to the GitHub repository; `origin` is configured. A formal versioned release is not established. Existing research paths remain stable and outside adopter routes.
 
 Craig retains reserved approval. Codex can author and verify assigned documentation; independent review, maintainers, parallel capacity, and publication operators must be assigned explicitly. Roles below are responsibilities, not newly granted permissions or new agent appointments. Do not launch parallel agents or lanes without an authorized arrangement and known capacity.
 
@@ -283,7 +285,7 @@ Normative bundles follow the approved policy; coherent reviewed sets may receive
 | Supplement completeness | WP11 records coverage inherited from actual sources. Existing frontend skill notes do not prove comprehensive standards for every language or framework. |
 | Independent authority and self-contained adoption | The guide supplies its required definitions, rationale, requirements, procedures, templates, profiles, and examples locally. Source names, provenance, and historical comparisons stay in maintainer authoring records. WP01/WP12/WP13 verify the guide's complete local closure and its usability with all authoring research and external repositories/publications unavailable. |
 | Source availability and packaging | Original source repositories and Simba stay read-only. Do not republish raw source/asset collections. Candidate artifact selection and research availability are explicit before publication. |
-| Release version, destination, operators, and authority | Unselected. Resolve before packaging/publishing as required, without blocking independent drafting. No tag, remote, publication, or permission expansion follows from this plan. |
+| Release version, distribution, operators, and authority | Source hosting and the initial push were separately authorized and completed. Formal release version/distribution and later publishing actions remain separately scoped. Resolve before the relevant action without blocking independent drafting. |
 
 ## Exit Criteria
 
@@ -300,7 +302,7 @@ The documentation buildout reaches a release-ready candidate only when:
 7. Compatibility/version implications, material contradictions, review findings, and required decisions have explicit dispositions. Review and approval refer to the candidate state; later deltas are assessed.
 8. Craig receives the source coverage, actual verification and review evidence, residual limitations, and exact candidate inventory for content/release decisions. Content approval does not imply publication authorization.
 
-Verification is recorded per actual increment in review artifacts. The foundation assessment distinguishes implemented checks and explanatory examples from independent reviews and agent trials that have not occurred. Do not populate future verification blocks with invented results.
+Verification is recorded per actual increment in review artifacts. Foundation and architecture assessments distinguish implemented checks and explanatory examples from independent reviews and agent trials that have not occurred. Do not populate future verification blocks with invented results.
 
 ## Related Artifacts
 
@@ -311,6 +313,8 @@ Verification is recorded per actual increment in review artifacts. The foundatio
 - [Source-disposition ledger](initial-release-source-disposition.json)
 - [Buildout work status](buildout-status.md)
 - [Foundation author assessment](../Reviews/foundation-assessment.md)
+- [Architecture source reconciliation](../Reviews/architecture-source-reconciliation.md)
+- [State guarantee proposals](architecture-decision-proposals.md)
 - [Historical evolution](../studies/craig-architecture-historical-evolution.md)
 - [Four-project source inventory](../studies/source-inventory.md)
 - [Research findings and open questions](../studies/craig-architecture-research-findings.md)

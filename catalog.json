@@ -24,6 +24,42 @@
       "path": "docs/Authoritative/Identity/approval-and-deviation-policy.md"
     },
     {
+      "id": "craig-architecture-architecture-navigation",
+      "title": "Architecture Guidance",
+      "summary": "Routes architectural decisions to focused guidance, local contracts, and self-contained worked examples.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "architecture",
+        "navigation",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Architecture/README.md"
+    },
+    {
+      "id": "craig-architecture-behavior-and-state",
+      "title": "Behavior and State",
+      "summary": "Explains explicit transitions, meaningful failures, reproducible inputs, and canonical versus derived observations.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "architecture",
+        "behavior",
+        "state",
+        "determinism",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Architecture/behavior-and-state.md"
+    },
+    {
       "id": "craig-architecture-boundaries-and-composition",
       "title": "Boundaries and Composition",
       "summary": "Explains inward dependencies, consumer-owned capabilities, boundary translation, and outer composition.",
@@ -40,6 +76,41 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "docs/Authoritative/Canon/Architecture/boundaries-and-composition.md"
+    },
+    {
+      "id": "craig-architecture-component-map-aid",
+      "title": "Component Contract Map Aid",
+      "summary": "Provides a proportionate starting point for mapping component ownership, public contracts, and implementation evidence.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "components",
+        "contracts",
+        "authoring-aid"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/component-contract-map.md"
+    },
+    {
+      "id": "craig-architecture-components-and-contracts",
+      "title": "Components and Contracts",
+      "summary": "Explains logical component ownership, public contracts, shared capabilities, and their mapping to implementation.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "architecture",
+        "components",
+        "contracts",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Architecture/components-and-contracts.md"
     },
     {
       "id": "craig-architecture-contributor-entry",
@@ -76,6 +147,24 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "docs/Authoritative/Identity/core-profile-obligations.md"
+    },
+    {
+      "id": "craig-architecture-design-principles",
+      "title": "Design Principles in Practice",
+      "summary": "Defines practical responsibility, substitution, interface, and dependency reasoning within the approved core.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "architecture",
+        "design",
+        "solid",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Architecture/design-principles.md"
     },
     {
       "id": "craig-architecture-documentation-contract",
@@ -128,6 +217,24 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "tools/README.md"
+    },
+    {
+      "id": "craig-architecture-equipment-map-example",
+      "title": "Equipment Booking Component Map",
+      "summary": "Illustrates ownership, inward contracts, atomic booking decisions, derived availability, and explicit effect limits.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "example",
+        "components",
+        "contracts",
+        "state"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/component-contract-map.md"
     },
     {
       "id": "craig-architecture-evolution-and-reviewability",
@@ -201,6 +308,24 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md"
+    },
+    {
+      "id": "craig-architecture-multi-boundary-change-example",
+      "title": "Cross-Boundary Change Walkthrough",
+      "summary": "Shows a bounded booking change through ownership discovery, local contract reconciliation, failure cases, and honest handoff.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "example",
+        "local-contracts",
+        "handoff",
+        "architecture"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/multi-boundary-change.md"
     },
     {
       "id": "craig-architecture-ontology-templates",

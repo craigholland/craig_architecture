@@ -20,6 +20,8 @@ related:
 - ../../Identity/core-profile-obligations.md
 - principles.md
 - evolution-and-reviewability.md
+- components-and-contracts.md
+- ../../../../examples/component-contract-map.md
 supersedes: []
 ---
 
@@ -78,6 +80,8 @@ The store contract uses equipment IDs, intervals, and reservations. The database
 
 This is illustrative pseudocode, not a concurrency design. A real reservation system chooses how competing requests and coordinated changes are handled under the conditional core obligation. An availability query followed by a save does not itself guarantee exclusive booking.
 
+The [worked component map](../../../../examples/component-contract-map.md) gives a separate example with an explicit revision-conflict contract, unknown-outcome handling, and stated notice limits. Use [component guidance](components-and-contracts.md) to locate the owners of those decisions.
+
 ### Translation
 
 Translate external representations at their owned boundary: request payloads, database rows, provider errors, or transport statuses. An inner outcome can identify a meaningful rejection without importing a transport error class.
@@ -103,3 +107,5 @@ No `ports` directory, interface for every class, container, service deployment p
 - [Core obligations](../../Identity/core-profile-obligations.md)
 - [Principles](principles.md)
 - [Evolution and reviewability](evolution-and-reviewability.md)
+- [Components and contracts](components-and-contracts.md)
+- [Worked component map](../../../../examples/component-contract-map.md)

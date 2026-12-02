@@ -6,7 +6,8 @@ import argparse
 from pathlib import Path
 import sys
 
-from doclib import catalog_text, validate, validate_sources
+from doclib import catalog_text, validate
+from source_ledger import validate_sources
 
 
 def main(argv=None):

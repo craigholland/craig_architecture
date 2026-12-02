@@ -22,6 +22,8 @@ related:
 - Authoritative/Canon/Ontology/Documentation-Ontology.md
 - ../tools/README.md
 - Planning/buildout-status.md
+- Authoritative/Canon/Architecture/README.md
+- ../examples/component-contract-map.md
 supersedes: []
 ---
 
@@ -42,9 +44,13 @@ The current buildout. Approved decisions, ontology, and core explanations are av
 | Task | Read in order | Result |
 | --- | --- | --- |
 | Understand architecture | [Principles](Authoritative/Canon/Architecture/principles.md), [boundaries](Authoritative/Canon/Architecture/boundaries-and-composition.md), [evolution](Authoritative/Canon/Architecture/evolution-and-reviewability.md). | Understand ownership, dependencies, behavior, and proportionate structure. |
+| Choose detailed architecture guidance | [Architecture decision routes](Authoritative/Canon/Architecture/README.md). | Read only the topics needed for the change. |
+| Map components or a shared capability | [Components and contracts](Authoritative/Canon/Architecture/components-and-contracts.md), [map aid](../templates/component-contract-map.md), [worked map](../examples/component-contract-map.md). | Trace meaning, public contracts, source dependencies, and actual implementation. |
+| Examine state or external effects | [Behavior and state](Authoritative/Canon/Architecture/behavior-and-state.md), applicable project contracts. | Explain inputs, accepted/rejected transitions, and the guarantees actually promised. |
 | Establish adoption scope | [Core obligations](Authoritative/Identity/core-profile-obligations.md), [approval policy](Authoritative/Identity/approval-and-deviation-policy.md), applicable architecture guidance. | Identify obligations, choices, and honest gaps. A published profile is pending. |
 | Change a component/capability | Its local contract, [boundaries](Authoritative/Canon/Architecture/boundaries-and-composition.md), [evolution](Authoritative/Canon/Architecture/evolution-and-reviewability.md). | Find ownership, preserve dependencies, and choose meaningful checks. |
 | Create/reconcile a contract | [Local contracts](Authoritative/Canon/Architecture/LocalContracts/local-contracts.md), [authoring aid](../templates/local-contract.md), nearest binding. | Cover a coherent scope with actionable guidance. |
+| Make a cross-boundary change | [Change walkthrough](../examples/multi-boundary-change.md), affected project owners and contracts. | Reconcile the assembled behavior and evidence without importing an example's model wholesale. |
 | Interpret/author a document | [Ontology](Authoritative/Canon/Ontology/Documentation-Ontology.md), [composition](Authoritative/Canon/Ontology/README.md), topic owner. | Choose class, template, and safe-use boundary. |
 | Work in this repository | [Contributor entry](../AGENTS.md), [root contract](../__ai__.md), [repository authoring](Authoritative/Identity/repository-authoring.md), child contract. | Make and verify a scoped change. |
 | Continue buildout | [Approved plan](Planning/initial-release-buildout.md), [work status](Planning/buildout-status.md). | Select available work and its approval boundary. Maintainer route only. |
@@ -82,3 +88,5 @@ This navigation does not prescribe a project layout, activate proposals, or make
 - [Ontology](Authoritative/Canon/Ontology/Documentation-Ontology.md)
 - [Checks](../tools/README.md)
 - [Work status](Planning/buildout-status.md)
+- [Architecture navigation](Authoritative/Canon/Architecture/README.md)
+- [Worked component map](../examples/component-contract-map.md)

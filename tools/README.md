@@ -81,7 +81,7 @@ Generation validates documents first and writes only `catalog.json`. `--check` w
 | Local references | Supported Markdown and metadata references resolve, including fragments and supersession references. |
 | Guide independence | Authoritative documents/templates have no checked external links, research dependencies, or known source-project names in prose. |
 | Catalog | Generated navigation matches current authoritative metadata. |
-| Source ledger | Dispositions, unique identities, source-set counts, and completed local destination/evidence records are consistent. |
+| Source ledger | Dispositions, identities, source-set counts/pins, local destination/evidence records, and optional package assessments are consistent. Pending package work prevents whole-source completion. |
 | Regression suite | Known invalid and misleading cases fail while supported legitimate cases pass. |
 
 Discovery prunes `.git`, `.venv`, `__pycache__`, `node_modules`, and `.pytest_cache`. It checks other `.md` files, including maintained studies. Native ontology headers are checked separately. Fenced illustrative templates are not mistaken for live metadata or links.

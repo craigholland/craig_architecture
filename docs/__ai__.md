@@ -44,15 +44,15 @@ Authoritative explanations use local requirements, rationale, and supporting exa
 
 ### Public API / Key Exports
 
-`docs/README.md` supplies task routes. The local ontology defines document semantics and templates. Current architecture guides explain approved obligations; the Identity core decision still owns the minimum requirements.
+`docs/README.md` supplies task routes. The architecture index routes detailed design decisions. The local ontology defines document semantics and templates. Architecture guides explain approved obligations; the Identity core decision still owns minimum requirements. Stronger state guarantees remain planning proposals.
 
 ### File Index
 
 - `Authoritative/Canon/Ontology/`: class semantics and native templates.
-- `Authoritative/Canon/Architecture/`: core explanations and local-contract guidance.
+- `Authoritative/Canon/Architecture/`: principles, design, boundaries, components, behavior/state, evolution, and local contracts.
 - `Authoritative/Identity/`: governing decisions and repository-specific authoring.
 - `Planning/buildout-status.md`: current work, gates, and next tasks.
-- `Reviews/foundation-assessment.md`: author evidence and limits.
+- `Reviews/architecture-source-reconciliation.md`: current architecture coverage, author evidence, and scoped pending work.
 
 ### Known Gaps / Future-State Notes
 
@@ -75,7 +75,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-Use the [foundation assessment](Reviews/foundation-assessment.md) for actual checked state and limitations. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
+Use the [architecture assessment](Reviews/architecture-source-reconciliation.md) for this increment's checked state and limitations. Older assessments keep their own scope. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
 
 ## Constraints
 

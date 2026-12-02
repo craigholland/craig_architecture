@@ -20,6 +20,8 @@ related:
 - ../Reviews/foundation-assessment.md
 - ../README.md
 - initial-release-source-disposition.json
+- ../Reviews/architecture-source-reconciliation.md
+- architecture-decision-proposals.md
 supersedes: []
 ---
 
@@ -39,21 +41,21 @@ Craig approved the approach and authorized execution on 2026-12-02. The [buildou
 
 | Package | Current result | Remaining work |
 | --- | --- | --- |
-| WP00 | Six ontology sources assessed and mapped; all original provenance rows retained. | Reconcile 384 other entries and produce complete cross-topic coverage. |
+| WP00 | Fourteen whole-source dispositions complete: 13 revised and one excluded. Architecture treatment recorded for 24 selected sources (16 covered, eight routed), with original provenance retained. | Complete final dispositions for 376 entries; partial package coverage does not close mixed sources. |
 | WP01 | Local ontology/templates, contributor entry, root/docs/tools contracts, task routes, checker, regressions, and derived catalog implemented. | Independent observations and later integration checks remain part of WP13. |
-| WP02 | Three focused guides explain approved core principles, dependencies/composition, and evolution/reviewability. | Broader component mapping and source reconciliation, detailed principle coverage, and review of any additional prescriptions. |
-| WP06 | Approved local-contract semantics explained, authoring aid supplied, mechanism used in this repository. | Broader source reconciliation and multi-boundary worked example. |
+| WP02 | Focused architecture guidance, design vocabulary, component/contract mapping, behavior/state guidance, and neutral examples implemented. Selected architecture portions are covered or explicitly routed to their proper disciplines. | Integrated independent observations and agent trials remain with WP13; stronger cross-discipline prescriptions retain their own gates. |
+| WP06 | Local-contract semantics and aid implemented; mechanism used here; multi-boundary reconciliation walkthrough supplied. | Reconcile remaining guidance/template/CI sources and integrate applicable validation examples. |
 | WP12 | Initial metadata-derived catalog and reading routes implemented. | Published profile semantics, binding/deviation templates, compatibility/upgrades, and standalone consumer example. |
 | WP03–WP05, WP07–WP11 | Planned coverage and source routing retained. | Substantive authoring and applicable review/decision gates. |
-| WP13 | Checker regressions and author assessment support this increment. | Independent review, all six agent scenarios, integrated readiness assessment, and candidate inventory. |
+| WP13 | Checker regressions, author assessments, and standalone snapshot checks support implemented increments. | Independent review, all six agent scenarios, integrated readiness assessment, and candidate inventory. |
 
 The source ledger records authoring coverage, not approval. Core explanations identify the approved obligations as requirements owner; no stronger temporal, consistency, or delivery prescription is activated here.
 
 ### Next bounded work
 
-1. Continue architecture and component-map source reconciliation against the implemented core explanations.
-2. Draft strategic/tactical domain guidance and self-contained identity, participation, history, and work examples.
-3. Prepare explicit options for temporal correction, consistency, projection recovery, and publication semantics before adopting stronger prescriptions.
+1. Draft strategic/tactical domain guidance and self-contained identity, participation, history, and work examples using the architecture foundation and partially assessed source inputs.
+2. Continue final source dispositions across the pending packages, preserving per-package coverage for mixed material.
+3. Develop the [state guarantee proposals](architecture-decision-proposals.md) into precise applicability, examples, and evidence before adopting stronger prescriptions.
 4. Continue portable agentic development, planning, verification/CI, repository operations, supplements, and adoption work through their dependencies in the approved plan.
 
 ## Sequencing
@@ -62,11 +64,11 @@ The foundation enables subsequent topic authoring. Continue independent approved
 
 ## Risks And Unknowns
 
-The initial release is incomplete. Independent reviewer capacity, execution of agent trials, release version/destination, and publication authority remain unresolved or unassigned. A structural pass is not a release-readiness result.
+The initial release is incomplete. Independent reviewer capacity, agent trials, formal release version/distribution, and authority for later publication actions remain unresolved or separately scoped. Source hosting is established and the initial push is complete; that does not establish a versioned release. A structural pass is not a release-readiness result.
 
 ## Exit Criteria
 
-For this increment, actual commands, meaningful regressions, local reference closure, current contracts, and the [author assessment](../Reviews/foundation-assessment.md) must be consistent. The comprehensive release exits only under the approved plan's full criteria.
+For this increment, actual commands, meaningful regressions, local reference closure, current contracts, and the [architecture assessment](../Reviews/architecture-source-reconciliation.md) must be consistent. The comprehensive release exits only under the approved plan's full criteria.
 
 ## Related Artifacts
 
@@ -74,3 +76,5 @@ For this increment, actual commands, meaningful regressions, local reference clo
 - [Author assessment](../Reviews/foundation-assessment.md)
 - [Task routes](../README.md)
 - [Source ledger](initial-release-source-disposition.json)
+- [Architecture assessment](../Reviews/architecture-source-reconciliation.md)
+- [State guarantee proposals](architecture-decision-proposals.md)

@@ -6,7 +6,8 @@ import io
 import tempfile
 import unittest
 
-from doclib import DocumentError, anchors, catalog_text, read_document, validate, validate_sources, visible_markdown
+from doclib import DocumentError, anchors, catalog_text, read_document, validate, visible_markdown
+from source_ledger import validate_sources
 from docs import main
 
 

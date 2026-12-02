@@ -31,7 +31,7 @@ Govern a self-contained architecture guide and its documentation buildout.
 
 ## Scope
 
-All tracked repository files, excluding generated `.venv/**`, `.git/**`, and Python caches. The documentation and tools contracts refine their subtrees. The root also covers `templates/**` and the generated catalog.
+All tracked repository files, excluding generated `.venv/**`, `.git/**`, and Python caches. The documentation and tools contracts refine their subtrees. The root also covers `templates/**`, `examples/**`, and the generated catalog.
 
 ## Binding Decisions
 
@@ -51,14 +51,15 @@ Reader guidance may depend on local canon, approved decisions, and self-containe
 
 - `README.md`: purpose, authority, current scope.
 - `docs/Authoritative/Identity/`: approved decisions and repository bindings.
-- `docs/Authoritative/Canon/`: local ontology and approved-core explanations.
+- `docs/Authoritative/Canon/`: local ontology and focused architecture guidance within the approved core.
 - `docs/Planning/`: execution intent and source coverage.
 - `tools/`: checker implementation and regressions.
 - `templates/`: contextual authoring aids.
+- `examples/`: self-contained component maps and change walkthroughs, with scope and proof limits.
 
 ### Known Gaps / Future-State Notes
 
-The comprehensive first edition, published profiles, technology supplements, independent reviews, and agent adherence trials remain unfinished. No hosted CI or publication is established.
+The comprehensive first edition, published profiles, technology supplements, independent reviews, and agent adherence trials remain unfinished. Source hosting is established through the initial authorized push; hosted CI and a formal versioned release are not established.
 
 ### Cross-Folder Contracts
 
@@ -78,7 +79,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-The [foundation assessment](docs/Reviews/foundation-assessment.md) records actual author checks and their input manifest. It is not CI execution or independent review.
+The [architecture assessment](docs/Reviews/architecture-source-reconciliation.md) records this increment's actual author checks and input fingerprints. Previous assessments retain their scoped evidence. These records are not CI execution or independent review.
 
 ## Constraints
 

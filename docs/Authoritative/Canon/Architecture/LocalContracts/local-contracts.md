@@ -21,6 +21,7 @@ related:
 - ../../../Identity/approval-and-deviation-policy.md
 - ../../../../../templates/local-contract.md
 - ../../../Identity/repository-authoring.md
+- ../../../../../examples/multi-boundary-change.md
 supersedes: []
 ---
 
@@ -64,6 +65,8 @@ Evidence identifies checked state, commands/results, actor, and limits. Distingu
 
 A small subtree can use a short parent contract and a few meaningful commands. Link to detailed procedures at their owner. Keep local guidance focused on what is needed to change that area safely. State the next action when a check fails or a rule needs a governing decision.
 
+The [cross-boundary change walkthrough](../../../../../examples/multi-boundary-change.md) shows how public-surface, adapter, and delivery assumptions can be reconciled together without turning known gaps into a completion log.
+
 ## Constraints
 
 Local guidance refines applicable authority within scope. Different models or technology do not alone require a deviation. Departures follow the approval policy; unmet core obligations remain visible gaps.
@@ -78,3 +81,4 @@ No contract in every directory, mandatory CI provider, identical section names a
 - [Approval policy](../../../Identity/approval-and-deviation-policy.md)
 - [Authoring aid](../../../../../templates/local-contract.md)
 - [Repository layout binding](../../../Identity/repository-authoring.md)
+- [Change walkthrough](../../../../../examples/multi-boundary-change.md)

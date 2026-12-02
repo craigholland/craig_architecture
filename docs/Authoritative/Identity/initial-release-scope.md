@@ -67,12 +67,12 @@ Published coverage and consumer obligations are separate decisions. The [minimum
 
 ## Non-Goals
 
-This scope decision does not authorize publication, tagging, an external repository, a shared runtime framework, a uniform application model, a retrofit of reference projects, or automatic adoption of discussion material. It does not finalize the detailed buildout topology. Core obligations and approval policy are owned by their separately approved decisions.
+This scope decision defines coverage rather than a shared runtime framework, uniform application model, or automatic adoption of discussion material. The detailed topology and execution are governed by the separately approved buildout plan. Core obligations and approval policy retain their own decision owners. Publication actions require their separately scoped authorization.
 
 ## Related Artifacts
 
 - [Repository scope and documentation ontology](../../../README.md)
 - [Approved core-profile obligations](core-profile-obligations.md)
 - [Approved approval and deviation policy](approval-and-deviation-policy.md)
-- [Buildout plan for review](../../Planning/initial-release-buildout.md)
+- [Approved buildout plan](../../Planning/initial-release-buildout.md)
 - [Documentation ontology](../Canon/Ontology/Documentation-Ontology.md)

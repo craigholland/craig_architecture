@@ -43,13 +43,15 @@ Python standard library and the pinned PyYAML development dependency. Inputs are
 
 ### Public API / Key Exports
 
-`python tools/docs.py check` checks Markdown and catalog. `catalog` regenerates navigation; `catalog --check` checks freshness. `sources` checks the local disposition ledger. `--root PATH` selects a snapshot. Library functions are internal CLI/test support, not a published consumer API.
+`python tools/docs.py check` checks Markdown and catalog. `catalog` regenerates navigation; `catalog --check` checks freshness. `sources` checks whole-source dispositions, source-set pin agreement, and optional package coverage without contacting source repositories. `--root PATH` selects a snapshot. Library functions are internal CLI/test support, not a published consumer API.
 
 ### File Index
 
 - `docs.py`: command routing and output/exit status.
-- `doclib.py`: safe metadata, Markdown structure/references, catalog, and ledger validation.
+- `doclib.py`: safe metadata, Markdown structure/references, and catalog validation.
+- `source_ledger.py`: local source identity/count/pin agreement, package coverage, and completed-disposition guards.
 - `test_docs.py`: behavioral regressions using temporary fixtures.
+- `test_source_ledger.py`: regressions for partial coverage, evidence, pin agreement, and false completion.
 - `requirements.txt`: pinned YAML parser.
 - `README.md`: prerequisites, commands, and proof limits.
 
@@ -75,7 +77,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-The [foundation assessment](../docs/Reviews/foundation-assessment.md) identifies actual runs. Unit fixtures exercise checker behavior; they are not consumer adherence trials.
+The [architecture assessment](../docs/Reviews/architecture-source-reconciliation.md) identifies the current increment's actual checks and fingerprints. Earlier assessments retain their own checked state. Unit fixtures exercise checker behavior; they are not consumer adherence trials.
 
 ## Constraints
 
