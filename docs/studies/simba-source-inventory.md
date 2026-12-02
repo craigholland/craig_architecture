@@ -1,8 +1,32 @@
+---
+id: simba-source-inventory
+title: "Simba source inventory and inspection record"
+summary: "Records the Simba source fingerprint, focused source map, inspection method, and verification limits."
+doc_class: reviews
+template_refs:
+  metadata: base_metadata@1.0.0
+  content: general_content@1.0.0
+status: active
+created: 2026-12-02
+last_reviewed: 2026-12-02
+owners: [craig-holland]
+tags: [simba, source-inventory, provenance, evidence]
+related:
+  - "./simba-architecture-study.md"
+  - "./simba-source-manifest.json"
+  - "../../README.md"
+supersedes: []
+---
+
 # Simba source inventory and inspection record
+
+## Context
 
 Status: local-source research provenance, 2026-12-02. This follow-on study was authorized after the original four-repository research. Its [analysis and opinion assessment](simba-architecture-study.md) remains non-binding research for Craig's review.
 
-## Source identity and authority
+## Content
+
+### Source identity and authority
 
 - Supplied root: `K:\keven\codex_repo\studies\simba`.
 - Context source: `README.md`; ChatGPT opinion: `relation_to_craig_architecture.txt`.
@@ -11,7 +35,7 @@ Status: local-source research provenance, 2026-12-02. This follow-on study was a
 - The supplied collection has no original Git repository metadata, branch, or commit SHA. File creation/last-write dates are not used as evidence of original development or adoption dates.
 - Original imports use `www.*` and `uhg.*`; the sibling folders are a study arrangement. Packaging, configuration, generated/external contracts, entry points, deployment history, and complete test/runtime dependencies are not reconstructed here.
 
-## Complete collection fingerprint
+### Complete collection fingerprint
 
 Every supplied file is listed in [simba-source-manifest.json](simba-source-manifest.json), with its POSIX-style relative path, raw byte length, and raw-byte SHA-256. No source bodies were copied into the research repository.
 
@@ -21,7 +45,7 @@ Collection SHA-256: `97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc5
 
 Total: **1,128 files, 7,057,153 bytes**. At closeout, every path, byte length, raw-file hash, and the collection fingerprint matched the intake snapshot.
 
-## Recursive coverage
+### Recursive coverage
 
 | Family | All supplied files | Non-generated Python files statically indexed | Main research concern |
 | --- | --- | --- | --- |
@@ -36,7 +60,7 @@ Total: **1,128 files, 7,057,153 bytes**. At closeout, every path, byte length, r
 
 The 716 `.py` files comprise 90 modules identified by `_pb2` naming and 626 other Python files. All 626 were statically indexed for imports, class bases, method names, and source locations; AST parsing succeeded with the available Python interpreter. This is a structural inventory, not a test result or exhaustive code review. The collection also includes 356 `.pyc` files. Generated code, bytecode, rendered assets, localization resources, and IDE metadata were inventoried/fingerprinted rather than treated as independently authored architectural guidance.
 
-## Focused source map
+### Focused source map
 
 The README and opinion were read in full. Other rows identify focused source examination, which may cover particular classes/methods plus their imports and nearby context rather than every line of a large file. IDs match the study. Links depend on retaining the sibling `studies/simba` collection; they are deliberately outside this independent repository. Line citations in the study refer to this fingerprinted version.
 
@@ -94,7 +118,7 @@ Additional supporting material was inspected for context:
 | [models/models/relationship.py](../../../studies/simba/models/models/relationship.py) | Legacy generic relationship object carries a removal TODO; not assumed to be the canonical association pattern. |
 | [models/models/information.py](../../../studies/simba/models/models/information.py) | Small persisted information example; does not define the opinion's generic DerivedInformation class. |
 
-## Opinion-to-source investigation
+### Opinion-to-source investigation
 
 The opinion's modeling, authority, temporal, construction, transaction, messaging, projection, reuse, and adoption sections were assessed against the source map. Searches and structural inspection distinguish proposals from named implementations:
 
@@ -105,8 +129,18 @@ The opinion's modeling, authority, temporal, construction, transaction, messagin
 - `History`/`ServiceObject` exist in both UHG and the application with different definitions. The study compares them rather than assuming same-name identity.
 - No complete production claim follows from importing models, declaring a constraint object, exposing a final-check method, buffering a message, or naming a class as a projection. The full runtime wiring and database migration state remain outside this study's evidence.
 
-## Checks and limits
+### Checks and limits
 
 The source collection is not imported or executed. No dependency installation, database operation, message publication, migration, or original test execution was performed. The static inventory uses only Python's standard library, reads source bytes, and parses syntax without writing `.pyc` files to the collection.
 
-Research integrity checks passed: the saved manifest matched the intake snapshot; all 1,128 source files remained unchanged; all forty focused source hashes and thirteen cited line ranges matched; 107 local links across the six research Markdown files resolved; and reference definitions/code fences were consistent. Staged whitespace validation is completed before the local research commit. No Simba file was edited. These checks support traceability of this bounded study; they do not establish independent architectural acceptance, operational correctness, or adoption of the opinion.
+At the Simba-study closeout, before ontology formatting, research integrity checks passed: the saved manifest matched the intake snapshot; all 1,128 source files remained unchanged; all forty focused source hashes and thirteen cited line ranges matched; 107 local links across the six research Markdown files resolved; and reference definitions/code fences were consistent. Staged whitespace validation is completed before the local research commit. No Simba file was edited. These checks support traceability of this bounded study; they do not establish independent architectural acceptance, operational correctness, or adoption of the opinion.
+
+## Notes Or Findings
+
+The manifest supports reproducible source identification. Its fingerprints and inspection checks do not establish production readiness or architectural acceptance.
+
+## Related Artifacts
+
+- [simba architecture study](./simba-architecture-study.md)
+- [simba source manifest](./simba-source-manifest.json)
+- [README](../../README.md)

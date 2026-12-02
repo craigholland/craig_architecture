@@ -1,8 +1,33 @@
+---
+id: simba-architecture-study
+title: "Simba: domain-modeling heritage and relevance to Craig Architecture"
+summary: "Assesses Simba modeling patterns and the supplied ChatGPT opinion against the historical source collection."
+doc_class: reviews
+template_refs:
+  metadata: base_metadata@1.0.0
+  content: general_content@1.0.0
+status: active
+created: 2026-12-02
+last_reviewed: 2026-12-02
+owners: [craig-holland]
+tags: [simba, domain-modeling, architecture-review, historical-analysis]
+related:
+  - "./simba-source-inventory.md"
+  - "./simba-source-manifest.json"
+  - "./craig-architecture-research-findings.md"
+  - "../../README.md"
+supersedes: []
+---
+
 # Simba: domain-modeling heritage and relevance to Craig Architecture
+
+## Context
 
 Status: research for Craig Holland's review, 2026-12-02. This study evaluates historical source and a supplied ChatGPT discussion draft. It does not adopt that draft, define new canon, or authorize changes to Simba or other projects.
 
-## Finding
+## Content
+
+### Finding
 
 Simba is useful to Craig Architecture because it supplies concrete examples of the distinctions a complex domain needs: enduring identity, capacities in which participants act, relationships that affect authority, effective-dated information, work with a lifecycle, specialized work data, requested operations, and recorded occurrences. These concepts give substance to the question of what the architectural core should mean. Dependency rules alone do not discover them.
 
@@ -12,7 +37,7 @@ ChatGPT's main distinction—learn from Simba's domain concepts without reproduc
 
 See the [source inventory](simba-source-inventory.md) for precise paths, source IDs, SHA-256 provenance, coverage, and limitations. The [collection manifest](simba-source-manifest.json) records all 1,128 supplied files without copying their contents. The [earlier findings](craig-architecture-research-findings.md) remain the comparison baseline for the four architectural reference repositories.
 
-## 1. Reading the collection and the opinion in context
+### 1. Reading the collection and the opinion in context
 
 The [README, S01][S01] identifies a curated extract of a healthcare/telemedicine application, rather than a complete repository or a buildable deployment. It describes the application-specific models, permissions, services, activities, commands, and events as portions of Simba's primary business microservice. UHG is described as a separately deployed common library consumed by Simba and other applications. The sibling folders in this collection do not establish the original package/deployment topology.
 
@@ -22,7 +47,7 @@ The [opinion, S02][S02], is `relation_to_craig_architecture.txt`, headed *Simba:
 
 The draft says Simba predates widespread adoption/publication of Clean Architecture and SOLID (lines 24–28). The extract supplies insufficient chronology to establish that claim. Architectural differences are observable without attributing them to an unverified historical timeline.
 
-### Assessment of the opinion's principal claims
+#### Assessment of the opinion's principal claims
 
 | Opinion claim or direction | Assessment against the supplied material |
 | --- | --- |
@@ -46,7 +71,7 @@ These qualifications strengthen the opinion's useful thesis: preserve business m
 
 The draft's three-discipline framing also needs supplementation. It discusses application-owned contracts and adapters but gives Hexagonal Architecture no dedicated treatment. Craig's research brief places consumer-owned ports and their explicit composition at the center of infrastructure independence. That emphasis should remain visible alongside DDD, Clean Architecture, and SOLID, together with the philosophy's evolutionary and human/AI working practices.
 
-## 2. Identity, roles, eligibility, and relationships
+### 2. Identity, roles, eligibility, and relationships
 
 [Party, S06][S06], is a persistent participant with Person and Organization specializations. [PartyRole, S07][S07], has its own inherited identity and a `party_id`; PersonRole and OrganizationRole represent different capacities. A Party can have multiple role instances without duplicating the Party itself. The active-role relationship filters terminated roles.
 
@@ -62,7 +87,7 @@ Specific association records clarify the range of modeling choices:
 
 **Interpretation for Craig Architecture:** choose identity, relationship identity, and temporal lifecycle according to domain meaning. A relationship that needs provenance, reassignment history, or behavior may merit its own entity. A simple association need not acquire a UUID merely to match a universal base class. Agent/runtime distinctions in the opinion are possible applications of this reasoning, not requirements established by Simba's healthcare source.
 
-## 3. Temporal information: useful semantics, incomplete guarantees
+### 3. Temporal information: useful semantics, incomplete guarantees
 
 There are multiple related implementations, not one interchangeable foundation:
 
@@ -81,7 +106,7 @@ These examples do **not** establish complete immutable or bitemporal persistence
 
 **Interpretation for Craig Architecture:** temporal meaning deserves explicit treatment when the domain needs it. Future guidance would need to distinguish effective time, recorded knowledge, audit attribution, definition revisions, and event history; specify allowed corrections; and assign enforcement to domain behavior and appropriate persistence constraints. The opinion's atomic immutable-history procedure is a proposal for that guidance, not a guarantee supplied by a `History` name.
 
-## 4. Contextual authorization and its architectural boundary
+### 4. Contextual authorization and its architectural boundary
 
 The source substantiates the opinion's strongest authorization insight: an actor's role alone may be insufficient. [HealthcareProviderPatientChecker, S18][S18], checks provider relationships, including dependant/guarantor paths. [PersonDependantChecker, S19][S19], tests the relevant guarantor relationship. [ServicesModelChecker, S17][S17], resolves different records back to their owning person, organization, or Activity so that policy can reason about the resource's context.
 
@@ -98,7 +123,7 @@ The [database commit hook, S23][S23], checks specific controller/no-commit flags
 
 **Interpretation for Craig Architecture:** domain-specific authority rules should be independently understandable and testable; application boundaries should supply the required actor/context, and infrastructure should obtain relationship information through deliberate contracts. Exact fail-closed semantics, cache lifetime, privilege handling, and revalidation points require a scoped security/application policy. Merely calling a role “Owner,” or making a property accessible, does not establish authenticated authority.
 
-## 5. Work identity, specialized data, and two Activity implementations
+### 5. Work identity, specialized data, and two Activity implementations
 
 The collection contains two related but distinct designs:
 
@@ -111,7 +136,7 @@ The factory pattern is concrete too. [ActivityCreator, S10][S10], registers subc
 
 **Interpretation for Craig Architecture:** work merits its own identity when assignment, accountability, deadlines, state, and specialized information are business concepts. A generic Activity framework is optional. Domain work, an operation request, an occurrence, and its transport envelope should remain distinguishable. Explicit invariants and a valid transition model matter more than the choice of metaclass, naming convention, or base class.
 
-## 6. A traced operation and the limits of message/transaction guarantees
+### 6. A traced operation and the limits of message/transaction guarantees
 
 The inspected creation path is concrete, rather than inferred from directory names:
 
@@ -132,7 +157,7 @@ The messaging durability limitation is directly visible:
 
 **Interpretation for Craig Architecture:** when durable publication matters, state commit, outgoing records, retries, duplicate effects, acknowledgement, and recovery need an explicit relationship. An outbox is one candidate implementation, as the opinion proposes; no mandatory outbox, broker, command framework, CQRS, or event sourcing has been adopted here. The actual end-to-end delivery guarantees remain unverified.
 
-## 7. Read representations, shared foundations, and coupling
+### 7. Read representations, shared foundations, and coupling
 
 [History views, S35][S35], construct named SQL views from underlying records. PersonNamesView derives search vectors from active names. PersonSearchProjection is a separately persisted table with a search index; its definition alone does not show its complete rebuild/refresh procedure. [The inbound PersonMapper, S36][S36], demonstrates translation from a service representation, but also directly queries the database while populating application models.
 
@@ -146,7 +171,7 @@ Actual inward independence is limited in the application model: Party imports da
 
 **Interpretation for Craig Architecture:** preserve conceptual owners and meaningful boundaries while allowing implementation to evolve. A cohesive library should earn independent ownership/versioning through stable semantics and actual reuse. Making every reusable idea inherit a common class or import a universal package would confuse philosophy with distribution machinery.
 
-## 8. Relationship to the broader philosophy
+### 8. Relationship to the broader philosophy
 
 | Craig Architecture concern | What Simba contributes | What still requires deliberate design |
 | --- | --- | --- |
@@ -162,7 +187,7 @@ Actual inward independence is limited in the application model: Party imports da
 
 The study therefore adds domain semantics to the earlier historical architecture analysis. Clean/Hexagonal guidance helps protect business meaning; SOLID helps keep its implementations cohesive and substitutable; DDD offers language for investigating models and consistency. Craig Architecture also retains its broader concerns about evolution, canonical state, understandable code, reviewable change, and honest evidence. Neither a three-discipline slogan nor a catalog of Simba base classes should replace that philosophy.
 
-## 9. Discussion inputs, not adopted decisions
+### 9. Discussion inputs, not adopted decisions
 
 1. **DDD status and scope.** Whether to adopt named strategic/tactical DDD guidance, and which parts should be optional or triggered by actual complexity. The opinion is a strong proposal, not approval.
 2. **Identity and responsibility.** When Party/Role is useful; when role definition, occupancy, assignment history, and execution binding need separate concepts; which semantics remain project-specific.
@@ -173,11 +198,22 @@ The study therefore adds domain semantics to the earlier historical architecture
 
 A useful next discussion would select one concrete example—such as a participant changing a role or a work item changing assignee—and identify the invariant, temporal meaning, authority, consistency boundary, and required capabilities. That would make future guidance reviewable without declaring a universal entity framework or starting a retrofit.
 
-## 10. Verification and limits
+### 10. Verification and limits
 
 The README and opinion were read in full. The seven source families were recursively inventoried; 626 Python files outside generated Protocol Buffer modules were statically indexed without importing them, and the focused implementations and supporting READMEs listed in the inventory were examined. Indexing the whole tree is not a claim to have close-read or reviewed every implementation path.
 
 No application, test, database, message receiver, migration, or dependency installer was run. Static parsing establishes inspectability, not test success, clinical correctness, production readiness, or end-to-end security/delivery guarantees. No Simba/UHG source was edited. The source manifest and file/line citations make this bounded study reproducible against the supplied extract.
+
+## Notes Or Findings
+
+The source observations and opinion assessment are review evidence. Proposed modeling guidance remains a discussion input and has not been adopted as canon.
+
+## Related Artifacts
+
+- [simba source inventory](./simba-source-inventory.md)
+- [simba source manifest](./simba-source-manifest.json)
+- [craig architecture research findings](./craig-architecture-research-findings.md)
+- [README](../../README.md)
 
 [S01]: ../../../studies/simba/README.md
 [S02]: ../../../studies/simba/relation_to_craig_architecture.txt

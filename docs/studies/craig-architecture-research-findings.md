@@ -1,10 +1,35 @@
+---
+id: craig-architecture-research-findings
+title: "Craig Architecture: research findings and open questions"
+summary: "Investigates established architectural concepts, interpretations, and unresolved questions for Craig review."
+doc_class: exploratory
+template_refs:
+  metadata: base_metadata@1.0.0
+  content: general_content@1.0.0
+status: active
+created: 2026-12-02
+last_reviewed: 2026-12-02
+owners: [craig-holland]
+tags: [architecture, research, open-questions, domain-modeling]
+related:
+  - "./craig-architecture-historical-evolution.md"
+  - "./source-inventory.md"
+  - "./simba-architecture-study.md"
+  - "../../README.md"
+supersedes: []
+---
+
 # Craig Architecture: research findings and open questions
+
+## Context
 
 Status: exploratory research for Craig's review, 2026-12-02. This document does not adopt or amend architectural canon. Craig Holland retains final architectural authority.
 
 Read with the [historical study](craig-architecture-historical-evolution.md) and [source inventory](source-inventory.md). “Historical evidence” below means statements in the inspected snapshots. “Interpretation” means this study's reading of that evidence. “Future question” means an unresolved choice, not an approved direction. Craig's assignment supplies the present emphasis on Hexagonal Architecture and interest in DDD; that instruction is distinguished from older adoption evidence.
 
-## 1. Established historical principles
+## Content
+
+### 1. Established historical principles
 
 | Principle | Historical evidence and qualification |
 | --- | --- |
@@ -20,7 +45,7 @@ Read with the [historical study](craig-architecture-historical-evolution.md) and
 
 Interpretation: the architecture's distinctive contribution includes how a system and its collaborators move toward maintainability. Clean Architecture, SOLID, Hexagonal Architecture, and DDD do not exhaust that philosophy.
 
-## 2. Established implementation guidance
+### 2. Established implementation guidance
 
 These are established in the historical documents within their stated scope, not automatically installed requirements of this new research repository.
 
@@ -33,7 +58,7 @@ These are established in the historical documents within their stated scope, not
 
 Interpretation: enforcement examples help expose specific classes of drift. A static import check cannot prove vocabulary ownership, correct invariants, useful decomposition, or genuine runtime substitution. The historical [example-tooling README][examples] makes that trust limit explicit.
 
-## 3. Important architectural disciplines
+### 3. Important architectural disciplines
 
 | Discipline | Complementary responsibility | Relationship to the evidence |
 | --- | --- | --- |
@@ -49,9 +74,9 @@ For external terminology, Robert Martin's [Clean Architecture explanation](https
 
 Applied to the historical guidance, SRP supports distinct orchestration and domain policy; OCP supports replacement through stable capability contracts; LSP requires adapters/fakes to preserve promised behavior; ISP favors small consumer-shaped ports; DIP keeps implementations dependent on inner contracts. This mapping is interpretation, not a newly adopted five-rule conformance test. A Protocol's matching method signatures alone do not prove semantic substitutability.
 
-## 4. Hexagonal Architecture and Ports/Protocols findings
+### 4. Hexagonal Architecture and Ports/Protocols findings
 
-### Four different concepts
+#### Four different concepts
 
 | Concept | Meaning in this study | Historical grounding |
 | --- | --- | --- |
@@ -62,7 +87,7 @@ Applied to the historical guidance, SRP supports distinct orchestration and doma
 
 Python's official [Protocol specification](https://typing.python.org/en/latest/spec/protocol.html) confirms structural conformance without required inheritance. That mechanism supplies typing, not consumer ownership, business meaning, or runtime wiring. ABCs can be appropriate when nominal identity or shared behavior has concrete value. Static typing is the default; runtime protocol checks are optional language mechanisms.
 
-### Source direction and runtime behavior
+#### Source direction and runtime behavior
 
 This illustrative source-dependency diagram uses one application-owned port. It is an explanatory interpretation of the prose, not a replacement historical diagram or prescribed package tree.
 
@@ -82,7 +107,7 @@ The adapter-to-port arrow expresses contract conformance. With Python structural
 
 Alistair Cockburn's [original Hexagonal Architecture article](https://alistair.cockburn.us/hexagonal-architecture) includes both driving interactions and external capabilities: adapters allow different devices, programs, tests, or databases to interact with the application. The historical Craig documents provide their most detailed port guidance for capabilities required by the inner consumer. A future taxonomy should clarify whether inbound use-case interfaces also receive the formal name “port”; the study does not impose that terminology.
 
-### Contract quality matters more than interface quantity
+#### Contract quality matters more than interface quantity
 
 The historical guidance supports repositories, gateways, notifications/publication, storage, model-provider capabilities, and useful time/identity seams. Craig's assignment adds examples such as credentials and external integration, without requiring a port for every capability. Extracting an abstraction still needs a meaningful consumer and a clear boundary.
 
@@ -90,7 +115,7 @@ An illustrative consumer asks to store an artifact or obtain a time input in app
 
 Not every dependency of the domain must be an external port. A value object, pure domain policy, or ordinary internal function can stay a direct inner dependency. Not every adapter is an Anti-Corruption Layer in the DDD sense, and not every repository contract is an aggregate repository.
 
-## 5. DDD-aligned historical concepts
+### 5. DDD-aligned historical concepts
 
 The following are historical evidence, with alignment classified rather than overstated:
 
@@ -108,11 +133,11 @@ The core summary at [Context Atlas lines 846–873][a-ddd] and the identical Old
 
 Finding: there is substantial compatible ground and a limited explicit acknowledgment of DDD. There is insufficient evidence to claim that the historical set already established the full strategic/tactical discipline requested for exploration now.
 
-## 6. Areas where DDD could be more explicitly formalized
+### 6. Areas where DDD could be more explicitly formalized
 
 These are investigation topics requiring Craig's decisions. The definitions are research aids, not requirements that every project implement every pattern.
 
-### Strategic concepts
+#### Strategic concepts
 
 | Topic | Working meaning | Future decision to investigate |
 | --- | --- | --- |
@@ -127,7 +152,7 @@ These are investigation topics requiring Craig's decisions. The definitions are 
 
 The [Evans-derived glossary](https://www.dddcommunity.org/resources/ddd_terms/) grounds language, context, and mapping terms. Evans's [indexed DDD reference](https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf) corroborates Shared Kernel, translation, and Published Language; full-document retrieval was unavailable. [Chapter 14 discussion with Evans](https://www.dddcommunity.org/uncategorized/ch14/) further addresses model sharing and translation. These sources do not grant adoption authority.
 
-### Tactical concepts
+#### Tactical concepts
 
 | Topic | Working meaning | Future decision to investigate |
 | --- | --- | --- |
@@ -147,7 +172,7 @@ The [DDD glossary](https://www.dddcommunity.org/resources/ddd_terms/) and Micros
 
 Research interpretation: DDD can supply the model and consistency boundaries inside Clean Architecture, while Hexagonal ports isolate required external capabilities. An application service could load domain state through a repository port, invoke an invariant-preserving transition, and arrange persistence/publication through outer implementations. Aggregate and delivery semantics must be decided before that illustration becomes a rule. No base class, generic repository, event bus, microservice deployment, or event store is authorized by this study.
 
-## 7. Potential tensions and unresolved architectural decisions
+### 7. Potential tensions and unresolved architectural decisions
 
 | ID | Evidence or tension | Current research disposition |
 | --- | --- | --- |
@@ -164,7 +189,7 @@ Research interpretation: DDD can supply the model and consistency boundaries ins
 
 T2 and T3 refer to [the target/dependency model][a-boundary] and [early-stage deviations][a-deviations]. T4 refers to [MAE local precedence][m-local] and [later contract constraints][a-template]. Other source pointers are supplied in the corresponding findings and the inventory.
 
-## 8. Questions requiring Craig's clarification
+### 8. Questions requiring Craig's clarification
 
 These questions remain open. They do not block completing this authorized research phase and are not silently delegated to the researcher.
 
@@ -180,6 +205,17 @@ These questions remain open. They do not block completing this authorized resear
 10. **Simba lessons:** Which of the [follow-on study's](simba-architecture-study.md) findings should become owner-reviewed modeling guidance: identity/capacity, first-class relationships, temporal semantics, contextual authority, or work lifecycles? Which belong in portable philosophy, supplements, or project bindings?
 
 The corrected Simba source location is `K:\keven\codex_repo\studies`, with material under `studies\simba`. The original four-repository phase deferred implementation assessment. Craig subsequently authorized the [Simba follow-on study](simba-architecture-study.md), which now examines those source families and the supplied ChatGPT discussion draft. Its findings remain research, not adoption of the opinion or a new architectural standard.
+
+## Notes Or Findings
+
+The proposed directions and open questions remain exploratory. Architectural adoption requires an explicit decision by Craig within its stated scope.
+
+## Related Artifacts
+
+- [craig architecture historical evolution](./craig-architecture-historical-evolution.md)
+- [source inventory](./source-inventory.md)
+- [simba architecture study](./simba-architecture-study.md)
+- [README](../../README.md)
 
 [m]: https://github.com/craigholland/multiagent_environment/blob/bb866853b2a05636eaa9a1e35ba72474ff1759ab/docs/Authoritative/Common/Specs/craig_architecture.md
 [m-port]: https://github.com/craigholland/multiagent_environment/blob/bb866853b2a05636eaa9a1e35ba72474ff1759ab/docs/Authoritative/Common/Specs/craig_architecture.md#L225-L241

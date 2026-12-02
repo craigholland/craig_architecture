@@ -1,8 +1,33 @@
+---
+id: craig-architecture-source-inventory
+title: "Source inventory and inspection record"
+summary: "Records source versions, inspection coverage, comparisons, and access limits for the four-repository architecture study."
+doc_class: reviews
+template_refs:
+  metadata: base_metadata@1.0.0
+  content: general_content@1.0.0
+status: active
+created: 2026-12-02
+last_reviewed: 2026-12-02
+owners: [craig-holland]
+tags: [architecture, provenance, source-inventory, evidence]
+related:
+  - "./craig-architecture-historical-evolution.md"
+  - "./craig-architecture-research-findings.md"
+  - "./simba-source-inventory.md"
+  - "../../README.md"
+supersedes: []
+---
+
 # Source inventory and inspection record
+
+## Context
 
 Status: research provenance, not new architectural canon. Inspection date: 2026-12-02, using Craig's supplied project sequence and scope.
 
-## Inspection method and boundaries
+## Content
+
+### Inspection method and boundaries
 
 The independent project directory was empty and was not a Git repository. It was initialized locally on `main`; a README and this study area were created. No remote, submodule, package, executable framework, release, or publication was created.
 
@@ -14,7 +39,7 @@ The source sets were recursively enumerated. Architecture, language, planning, A
 
 Historical statements, researcher interpretations, and open decisions are separated in the [evolution study](craig-architecture-historical-evolution.md) and [research findings](craig-architecture-research-findings.md). Document metadata is recorded as declared, not recertified. Source-repository authority does not automatically make these study documents or future synthesis authoritative.
 
-## Exact repository versions
+### Exact repository versions
 
 The reference URLs reproduce the requested branch locations. Per-file links below use immutable commit SHAs.
 
@@ -27,7 +52,7 @@ The reference URLs reproduce the requested branch locations. Per-file links belo
 
 The commit timestamp identifies the snapshot, not the origin or approval date of each idea. Old Coots's local `development` ref differed from `origin/development`; the live remote SHA above was chosen. Koios's local `development`/`origin/development` refs were behind the live remote. MAE and Context Atlas matched their live remote development tips.
 
-### Local checkout state at intake
+#### Local checkout state at intake
 
 | Repository | Checked-out branch | Local HEAD | Working-tree condition |
 | --- | --- | --- | --- |
@@ -38,7 +63,7 @@ The commit timestamp identifies the snapshot, not the origin or approval date of
 
 Uncommitted source material was deliberately excluded from historical claims. Reference checkout branches, HEADs, and porcelain status were compared again during closeout. See the verification record below.
 
-## Recursive inventory and document status
+### Recursive inventory and document status
 
 Paths in each table are relative to that section's named root. Every entry links to its exact committed location. `authoritative; active` and `APPROVED` are source declarations, not interchangeable status schemas. An index or legacy specification without front matter is identified by its role and placement; no missing approval metadata has been invented. YAML schema identifiers and recipe statuses are not treated as document-level adoption metadata.
 
@@ -51,9 +76,9 @@ Paths in each table are relative to that section's named root. Every entry links
 
 Total: 255 scoped files, including 254 text artifacts and one organizational image. Additional supporting entry points and bindings are listed separately.
 
-## Multi-Agent Environment: `docs/Authoritative/Common/Specs/`
+### Multi-Agent Environment: `docs/Authoritative/Common/Specs/`
 
-### (root)
+#### (root)
 
 | Document or artifact | Declared status | Observation |
 | --- | --- | --- |
@@ -66,22 +91,22 @@ Total: 255 scoped files, including 254 text artifacts and one organizational ima
 | [shared_layer.md](https://github.com/craigholland/multiagent_environment/blob/bb866853b2a05636eaa9a1e35ba72474ff1759ab/docs/Authoritative/Common/Specs/shared_layer.md) | No declared document front matter | Source index or MAE-specific supporting specification. |
 | [target_project_engagement_model.md](https://github.com/craigholland/multiagent_environment/blob/bb866853b2a05636eaa9a1e35ba72474ff1759ab/docs/Authoritative/Common/Specs/target_project_engagement_model.md) | No declared document front matter | Source index or MAE-specific supporting specification. |
 
-### artifacts
+#### artifacts
 
 | Document or artifact | Declared status | Observation |
 | --- | --- | --- |
 | [artifacts/README.md](https://github.com/craigholland/multiagent_environment/blob/bb866853b2a05636eaa9a1e35ba72474ff1759ab/docs/Authoritative/Common/Specs/artifacts/README.md) | No declared document front matter | Source index or MAE-specific supporting specification. |
 | [artifacts/mae_organizational_diagram.png](https://github.com/craigholland/multiagent_environment/blob/bb866853b2a05636eaa9a1e35ba72474ff1759ab/docs/Authoritative/Common/Specs/artifacts/mae_organizational_diagram.png) | Binary artifact; no document metadata | Organizational diagram; inventoried, not visually assessed. |
 
-## Context Atlas: `docs/Authoritative/Canon/`
+### Context Atlas: `docs/Authoritative/Canon/`
 
-### (root)
+#### (root)
 
 | Document or artifact | Declared status | Observation |
 | --- | --- | --- |
 | [README.md](https://github.com/craigholland/context-atlas/blob/8e9b8e41fe60850a6966eb9283bd55993bf4e76f/docs/Authoritative/Canon/README.md) | No declared document front matter | Source index or MAE-specific supporting specification. |
 
-### AgenticDevelopment
+#### AgenticDevelopment
 
 | Document or artifact | Declared status | Observation |
 | --- | --- | --- |
@@ -149,7 +174,7 @@ Total: 255 scoped files, including 254 text artifacts and one organizational ima
 | [AgenticDevelopment/Validation-Model.md](https://github.com/craigholland/context-atlas/blob/8e9b8e41fe60850a6966eb9283bd55993bf4e76f/docs/Authoritative/Canon/AgenticDevelopment/Validation-Model.md) | authoritative; active | Agentic model, protocol/workflow, catalog, or local guidance. |
 | [AgenticDevelopment/__ai__.md](https://github.com/craigholland/context-atlas/blob/8e9b8e41fe60850a6966eb9283bd55993bf4e76f/docs/Authoritative/Canon/AgenticDevelopment/__ai__.md) | No declared document front matter | Agentic model, protocol/workflow, catalog, or local guidance. |
 
-### Architecture
+#### Architecture
 
 | Document or artifact | Declared status | Observation |
 | --- | --- | --- |
@@ -170,7 +195,7 @@ Total: 255 scoped files, including 254 text artifacts and one organizational ima
 | [Architecture/example_ci_scripts/python/update_last_verified.py](https://github.com/craigholland/context-atlas/blob/8e9b8e41fe60850a6966eb9283bd55993bf4e76f/docs/Authoritative/Canon/Architecture/example_ci_scripts/python/update_last_verified.py) | No declared document front matter | Reference enforcement example; inspected statically, not executed. |
 | [Architecture/example_ci_scripts/python/validate_ai_docs.py](https://github.com/craigholland/context-atlas/blob/8e9b8e41fe60850a6966eb9283bd55993bf4e76f/docs/Authoritative/Canon/Architecture/example_ci_scripts/python/validate_ai_docs.py) | No declared document front matter | Reference enforcement example; inspected statically, not executed. |
 
-### Ontology
+#### Ontology
 
 | Document or artifact | Declared status | Observation |
 | --- | --- | --- |
@@ -181,7 +206,7 @@ Total: 255 scoped files, including 254 text artifacts and one organizational ima
 | [Ontology/general_content.md](https://github.com/craigholland/context-atlas/blob/8e9b8e41fe60850a6966eb9283bd55993bf4e76f/docs/Authoritative/Canon/Ontology/general_content.md) | active | Document trust/class or versioned authoring-template guidance. |
 | [Ontology/planning_content.md](https://github.com/craigholland/context-atlas/blob/8e9b8e41fe60850a6966eb9283bd55993bf4e76f/docs/Authoritative/Canon/Ontology/planning_content.md) | active | Document trust/class or versioned authoring-template guidance. |
 
-### RepoManagement
+#### RepoManagement
 
 | Document or artifact | Declared status | Observation |
 | --- | --- | --- |
@@ -199,15 +224,15 @@ Total: 255 scoped files, including 254 text artifacts and one organizational ima
 | [RepoManagement/RepoManagement-Glossary.md](https://github.com/craigholland/context-atlas/blob/8e9b8e41fe60850a6966eb9283bd55993bf4e76f/docs/Authoritative/Canon/RepoManagement/RepoManagement-Glossary.md) | authoritative; active | Repository governance or provider-specific supplement. |
 | [RepoManagement/__ai__.md](https://github.com/craigholland/context-atlas/blob/8e9b8e41fe60850a6966eb9283bd55993bf4e76f/docs/Authoritative/Canon/RepoManagement/__ai__.md) | No declared document front matter | Repository governance or provider-specific supplement. |
 
-## Old Coots: `docs/Authoritative/Canon/`
+### Old Coots: `docs/Authoritative/Canon/`
 
-### (root)
+#### (root)
 
 | Document or artifact | Declared status | Observation |
 | --- | --- | --- |
 | [README.md](https://github.com/craigholland/oldcoots/blob/f64f8b75f266e39f1b57bcffd666a99bf7600391/docs/Authoritative/Canon/README.md) | No declared document front matter | Source index or MAE-specific supporting specification. |
 
-### AgenticDevelopment
+#### AgenticDevelopment
 
 | Document or artifact | Declared status | Observation |
 | --- | --- | --- |
@@ -306,7 +331,7 @@ Total: 255 scoped files, including 254 text artifacts and one organizational ima
 | [AgenticDevelopment/Workflows/workflow.schema.yaml](https://github.com/craigholland/oldcoots/blob/f64f8b75f266e39f1b57bcffd666a99bf7600391/docs/Authoritative/Canon/AgenticDevelopment/Workflows/workflow.schema.yaml) | No declared document front matter | Schema, template, or workflow recipe; supporting artifact, not evidence of execution. |
 | [AgenticDevelopment/__ai__.md](https://github.com/craigholland/oldcoots/blob/f64f8b75f266e39f1b57bcffd666a99bf7600391/docs/Authoritative/Canon/AgenticDevelopment/__ai__.md) | No declared document front matter | Agentic model, protocol/workflow, catalog, or local guidance. |
 
-### Architecture
+#### Architecture
 
 | Document or artifact | Declared status | Observation |
 | --- | --- | --- |
@@ -328,7 +353,7 @@ Total: 255 scoped files, including 254 text artifacts and one organizational ima
 | [Architecture/example_ci_scripts/python/update_last_verified.py](https://github.com/craigholland/oldcoots/blob/f64f8b75f266e39f1b57bcffd666a99bf7600391/docs/Authoritative/Canon/Architecture/example_ci_scripts/python/update_last_verified.py) | No declared document front matter | Reference enforcement example; inspected statically, not executed. |
 | [Architecture/example_ci_scripts/python/validate_ai_docs.py](https://github.com/craigholland/oldcoots/blob/f64f8b75f266e39f1b57bcffd666a99bf7600391/docs/Authoritative/Canon/Architecture/example_ci_scripts/python/validate_ai_docs.py) | No declared document front matter | Reference enforcement example; inspected statically, not executed. |
 
-### CI
+#### CI
 
 | Document or artifact | Declared status | Observation |
 | --- | --- | --- |
@@ -342,7 +367,7 @@ Total: 255 scoped files, including 254 text artifacts and one organizational ima
 | [CI/README.md](https://github.com/craigholland/oldcoots/blob/f64f8b75f266e39f1b57bcffd666a99bf7600391/docs/Authoritative/Canon/CI/README.md) | authoritative; active | CI evidence/check/execution standard or supporting template. |
 | [CI/__ai__.md](https://github.com/craigholland/oldcoots/blob/f64f8b75f266e39f1b57bcffd666a99bf7600391/docs/Authoritative/Canon/CI/__ai__.md) | No declared document front matter | CI evidence/check/execution standard or supporting template. |
 
-### Ontology
+#### Ontology
 
 | Document or artifact | Declared status | Observation |
 | --- | --- | --- |
@@ -353,7 +378,7 @@ Total: 255 scoped files, including 254 text artifacts and one organizational ima
 | [Ontology/general_content.md](https://github.com/craigholland/oldcoots/blob/f64f8b75f266e39f1b57bcffd666a99bf7600391/docs/Authoritative/Canon/Ontology/general_content.md) | active | Document trust/class or versioned authoring-template guidance. |
 | [Ontology/planning_content.md](https://github.com/craigholland/oldcoots/blob/f64f8b75f266e39f1b57bcffd666a99bf7600391/docs/Authoritative/Canon/Ontology/planning_content.md) | active | Document trust/class or versioned authoring-template guidance. |
 
-### RepoManagement
+#### RepoManagement
 
 | Document or artifact | Declared status | Observation |
 | --- | --- | --- |
@@ -371,9 +396,9 @@ Total: 255 scoped files, including 254 text artifacts and one organizational ima
 | [RepoManagement/RepoManagement-Glossary.md](https://github.com/craigholland/oldcoots/blob/f64f8b75f266e39f1b57bcffd666a99bf7600391/docs/Authoritative/Canon/RepoManagement/RepoManagement-Glossary.md) | authoritative; active | Repository governance or provider-specific supplement. |
 | [RepoManagement/__ai__.md](https://github.com/craigholland/oldcoots/blob/f64f8b75f266e39f1b57bcffd666a99bf7600391/docs/Authoritative/Canon/RepoManagement/__ai__.md) | No declared document front matter | Repository governance or provider-specific supplement. |
 
-## Koios Cold: `docs/Authoritative/Canon/Architecture/`
+### Koios Cold: `docs/Authoritative/Canon/Architecture/`
 
-### (root)
+#### (root)
 
 | Document or artifact | Declared status | Observation |
 | --- | --- | --- |
@@ -383,13 +408,13 @@ Total: 255 scoped files, including 254 text artifacts and one organizational ima
 | [Craig-Architecture.md](https://github.com/craigholland/koios_cold/blob/e186358f0bd3c151e21a25ac0b434a9fa0f1b0e7/docs/Authoritative/Canon/Architecture/Craig-Architecture.md) | APPROVED | Architecture/supplement close reading and comparison. |
 | [README.md](https://github.com/craigholland/koios_cold/blob/e186358f0bd3c151e21a25ac0b434a9fa0f1b0e7/docs/Authoritative/Canon/Architecture/README.md) | APPROVED | Architecture/supplement close reading and comparison. |
 
-### AI_Guidance
+#### AI_Guidance
 
 | Document or artifact | Declared status | Observation |
 | --- | --- | --- |
 | [AI_Guidance/Craig-Architecture-AI-Guidance.md](https://github.com/craigholland/koios_cold/blob/e186358f0bd3c151e21a25ac0b434a9fa0f1b0e7/docs/Authoritative/Canon/Architecture/AI_Guidance/Craig-Architecture-AI-Guidance.md) | APPROVED | Architecture/supplement close reading and comparison. |
 
-## Additional supporting sources and relationships
+### Additional supporting sources and relationships
 
 These sources clarify adoption, authority, and project binding. They were read at the same SHA as their repository's reference set. They are not promoted into universal architectural requirements.
 
@@ -414,7 +439,7 @@ These sources clarify adoption, authority, and project binding. They were read a
 
 MAE's Common Specs table already includes project intent, topology, shared-layer boundaries, target-project engagement, and Codex-empowered application architecture. Its linked runtime/application details are project context; no runtime implementation correctness was assessed. The neighboring model/index links were checked against the committed trees. No missing relative target was found in the four primary architecture/specification directories.
 
-## Content comparison evidence
+### Content comparison evidence
 
 Git blob IDs identify byte content, not merely equivalent rendered Markdown. For common same-path files, equal blob IDs establish exact identity.
 
@@ -436,11 +461,11 @@ Git blob IDs identify byte content, not merely equivalent rendered Markdown. For
 
 Of the sixteen common Architecture files, twelve are identical: the ten example files, the core architecture, and the Python supplement. The four changed files are the Architecture index, AI guidance, planning/decomposition, and local-contract template.
 
-## Limited history checks
+### Limited history checks
 
 `git log <inspected-SHA> --follow -- <principal-path>` was consulted for the non-shallow reference objects. MAE's recorded movement includes `731b644` (2026-03-25, promote authoritative docs into root sections) and `d5f6e88` (2026-04-07, move Common specs). Context Atlas's path history includes `0ca219e` (2026-04-17, architecture docs), `6c0af53` (2026-04-18, separate planning/decomposition), and `13e6cca` (2026-04-20, Canon-layer reorganization). Old Coots's principal document traces to `a13aefa0` (2026-04-25, initial scaffold). These observations support the supplied lineage; they do not prove the first private articulation of the philosophy or all adoption decisions. Koios's temporary shallow snapshot cannot establish equivalent earlier path history.
 
-## External terminology research
+### External terminology research
 
 These sources clarify architectural disciplines rather than determine Craig Architecture's authority. Web content was inspected on 2026-12-02; URLs are mutable external references, not pinned project evidence.
 
@@ -457,7 +482,7 @@ These sources clarify architectural disciplines rather than determine Craig Arch
 | [Microsoft: tactical DDD](https://learn.microsoft.com/en-us/azure/architecture/microservices/model/tactical-domain-driven-design) | Entity/value/aggregate/service concepts. Implementation-specific recommendations remain contextual. |
 | [Microsoft: domain events](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/domain-events-design-implementation) | Domain occurrence versus integration publication. No .NET framework or broker requirement is adopted. |
 
-## Missing, inaccessible, excluded, or deferred material
+### Missing, inaccessible, excluded, or deferred material
 
 - The web browser/search tool could not open the four supplied GitHub directory pages. Authenticated Git transport successfully resolved and read all required committed source sets; this did not block the historical study. Source links may still require the reader's repository access.
 - Koios's latest remote commit required the independent temporary fetch described above. Its local untracked design and asset collections were neither historical source snapshots nor material authorized for republication.
@@ -466,6 +491,17 @@ These sources clarify architectural disciplines rather than determine Craig Arch
 - Simba references resolve to `K:\keven\codex_repo\studies`. At the close of the original four-repository phase, only its location had been checked and substantive assessment was deferred. Craig subsequently authorized the [Simba follow-on study](simba-architecture-study.md); its separate [inventory](simba-source-inventory.md) records the local extract and opinion document. The 255-file counts and pinned commits in this inventory continue to describe the original four reference sets. Nothing in the Simba directory was changed.
 - This is not a complete code, release, or implementation audit of any reference project. No reference tests, CI recipes, migration commands, or application code were executed.
 
-## Verification record
+### Verification record
 
-Document-integrity checks passed for all four requested deliverables: ten local links resolved; reference definitions resolved; 327 pinned GitHub file links and nineteen cited line ranges existed in their recorded snapshots; all 255 scoped files were represented; and comparison counts matched Git blobs. All four reference repository branches, HEADs, and porcelain working-tree states matched their intake baseline. Staged whitespace validation (`git diff --cached --check`) passed. These checks support document integrity and source traceability; they do not constitute Craig's architectural approval or an independent review. External terminology URLs were accessed as recorded above, rather than treated as immutable or exhaustively checked websites.
+At the original four-repository study closeout, before ontology formatting, document-integrity checks passed for all four requested deliverables: ten local links resolved; reference definitions resolved; 327 pinned GitHub file links and nineteen cited line ranges existed in their recorded snapshots; all 255 scoped files were represented; and comparison counts matched Git blobs. All four reference repository branches, HEADs, and porcelain working-tree states matched their intake baseline. Staged whitespace validation (`git diff --cached --check`) passed. These checks support document integrity and source traceability; they do not constitute Craig's architectural approval or an independent review. External terminology URLs were accessed as recorded above, rather than treated as immutable or exhaustively checked websites.
+
+## Notes Or Findings
+
+This inventory establishes provenance and bounded inspection evidence. It does not certify source implementation correctness or create architectural authority.
+
+## Related Artifacts
+
+- [craig architecture historical evolution](./craig-architecture-historical-evolution.md)
+- [craig architecture research findings](./craig-architecture-research-findings.md)
+- [simba source inventory](./simba-source-inventory.md)
+- [README](../../README.md)
