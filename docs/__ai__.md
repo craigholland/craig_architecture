@@ -24,6 +24,10 @@ related:
 - Authoritative/Canon/DomainModeling/README.md
 - Reviews/persistence-source-reconciliation.md
 - Authoritative/Canon/Persistence/README.md
+- Reviews/identity-authority-source-reconciliation.md
+- Authoritative/Canon/IdentityAndAuthority/README.md
+- Authoritative/Canon/AgenticDevelopment/contributor-authority.md
+- Authoritative/Canon/RepoManagement/operation-authority.md
 supersedes: []
 ---
 
@@ -49,7 +53,7 @@ Authoritative explanations use local requirements, rationale, and supporting exa
 
 ### Public API / Key Exports
 
-`docs/README.md` supplies task routes. The architecture index routes detailed design decisions. The local ontology defines document semantics and templates. Architecture, domain-modeling, and persistence guides explain approved obligations and applicable optional patterns; the Identity core decision still owns minimum requirements. Stronger state/authority guarantees remain planning proposals.
+`docs/README.md` supplies task routes. The architecture index routes detailed design decisions. The local ontology defines document semantics and templates. Architecture, domain-modeling, persistence, and identity/authority guides explain approved obligations and applicable optional patterns; the Identity core decision still owns minimum requirements. Stronger state/authority guarantees remain planning proposals.
 
 ### File Index
 
@@ -57,9 +61,11 @@ Authoritative explanations use local requirements, rationale, and supporting exa
 - `Authoritative/Canon/Architecture/`: principles, design, boundaries, components, behavior/state, evolution, and local contracts.
 - `Authoritative/Canon/DomainModeling/`: vocabulary/context mapping, identity/values, participation/relationships, time/correction, consistency, construction, and work/events. The parent documentation contract covers this coherent subtree.
 - `Authoritative/Canon/Persistence/`: state/projections, storage, transactions/concurrency, temporal storage, publication, schema evolution, and recovery. This parent contract covers the coherent subtree.
+- `Authoritative/Canon/IdentityAndAuthority/`: identity/authentication, acting context/policy, resource scope, evidence freshness, delegation/privilege, attribution, and authority boundaries. This parent contract covers the coherent subtree.
+- `Authoritative/Canon/AgenticDevelopment/contributor-authority.md` and `Authoritative/Canon/RepoManagement/operation-authority.md`: initial scoped discipline owners, covered here; wider catalogs/bindings remain unfinished.
 - `Authoritative/Identity/`: governing decisions and repository-specific authoring.
 - `Planning/buildout-status.md`: current work, gates, and next tasks.
-- `Reviews/persistence-source-reconciliation.md`: current state/persistence coverage, scoped source and author evidence, and pending decisions. Earlier assessments retain historical scope.
+- `Reviews/identity-authority-source-reconciliation.md`: current authority coverage, source scope and author evidence, and pending decisions. Earlier assessments retain historical scope.
 
 ### Known Gaps / Future-State Notes
 
@@ -82,7 +88,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-Use the [persistence assessment](Reviews/persistence-source-reconciliation.md) for this increment's checked state and limitations. Older assessments keep their own scope. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
+Use the [identity/authority assessment](Reviews/identity-authority-source-reconciliation.md) for this increment's checked state and limitations. Older assessments keep their own scope. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
 
 ## Constraints
 

@@ -29,6 +29,8 @@ related:
 - state-guarantee-candidates.md
 - ../Reviews/persistence-source-reconciliation.md
 - ../Authoritative/Canon/Persistence/README.md
+- authority-guarantee-candidates.md
+- ../Reviews/identity-authority-source-reconciliation.md
 supersedes: []
 ---
 
@@ -83,7 +85,11 @@ Recommendation remains applicability-first semantics, followed by opt-in or prec
 
 WP04 explains portable stored-meaning, compatibility, migration review, and recovery choices. A universal generator-only revision rule, common ORM base, or one registry shape is not adopted. WP11 owns stack-specific mechanisms and any proposed supplement prescriptions.
 
-The [candidate decision set](state-guarantee-candidates.md) now supplies precise applicability, proposed wording, alternatives, compatibility costs, and evidence for G1 projection recovery, G2 recoverable publication, G3 selective historical evidence, and G4 schema evolution. P3 authority freshness/revocation/revalidation policy remains WP05 work. All candidates remain draft and unapproved; explanatory guides and example policies do not resolve these standards decisions.
+The [candidate decision set](state-guarantee-candidates.md) now supplies precise applicability, proposed wording, alternatives, compatibility costs, and evidence for G1 projection recovery, G2 recoverable publication, G3 selective historical evidence, and G4 schema evolution. P3 authority freshness/revocation/revalidation choices are prepared separately in the authority candidate set below. All candidates remain draft and unapproved; explanatory guides and example policies do not resolve these standards decisions.
+
+### P3 authority candidates now prepared
+
+The [authority candidate set](authority-guarantee-candidates.md) supplies A1 protected-operation outcomes, A2 evidence freshness/revocation boundaries, A3 delegation/privileged scope, and A4 accountable evidence. Each has proposed wording, applicability, alternatives, compatibility costs, and real-boundary evidence expectations. These complete the prepared decision surface for the WP05 portion of P3, not its adoption. The state G1-G4 candidates remain unchanged and unapproved.
 
 ## Sequencing
 
@@ -104,3 +110,5 @@ Each proposed requirement has clear applicability, rationale, alternatives, comp
 - [Work status](buildout-status.md)
 - [Candidate decision set](state-guarantee-candidates.md)
 - [Persistence assessment](../Reviews/persistence-source-reconciliation.md)
+- [Authority candidates](authority-guarantee-candidates.md)
+- [Authority assessment](../Reviews/identity-authority-source-reconciliation.md)

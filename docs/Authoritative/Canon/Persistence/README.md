@@ -23,6 +23,7 @@ related:
 - ../../../../templates/schema-change-plan.md
 - ../../../../examples/state-change-and-publication.md
 - ../../../../examples/state-recovery-and-schema-change.md
+- ../IdentityAndAuthority/README.md
 supersedes: []
 ---
 
@@ -74,5 +75,6 @@ No relational database default, universal rebuildability, ORM base, migration ge
 
 - [Core obligations](../../Identity/core-profile-obligations.md)
 - [Domain modeling](../DomainModeling/README.md)
+- [Identity and contextual authority](../IdentityAndAuthority/README.md)
 - [State-decision aid](../../../../templates/state-boundary-decision.md)
 - [All task routes](../../../README.md)

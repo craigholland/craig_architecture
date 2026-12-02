@@ -22,6 +22,7 @@ related:
 - docs/Authoritative/Identity/approval-and-deviation-policy.md
 - docs/Reviews/domain-modeling-source-reconciliation.md
 - docs/Reviews/persistence-source-reconciliation.md
+- docs/Reviews/identity-authority-source-reconciliation.md
 supersedes: []
 ---
 
@@ -57,7 +58,7 @@ Reader guidance may depend on local canon, approved decisions, and self-containe
 - `docs/Planning/`: execution intent and source coverage.
 - `tools/`: checker implementation and regressions.
 - `templates/`: contextual authoring aids.
-- `examples/`: self-contained component maps, change walkthroughs, domain cases, and state/publication/recovery cases, with scope and proof limits.
+- `examples/`: self-contained architecture, domain, state, authority, and approval cases, with scope and proof limits.
 
 ### Known Gaps / Future-State Notes
 
@@ -81,7 +82,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-The [persistence assessment](docs/Reviews/persistence-source-reconciliation.md) records this increment's actual author checks and input fingerprints. Previous architecture/domain assessments retain their scoped evidence. These records are not CI execution or independent review.
+The [identity/authority assessment](docs/Reviews/identity-authority-source-reconciliation.md) records this increment's actual author checks and input fingerprints. Previous architecture/domain/persistence assessments retain their scoped evidence. These records are not CI execution or independent review.
 
 ## Constraints
 

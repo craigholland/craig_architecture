@@ -23,6 +23,7 @@ related:
 - ../../../../examples/component-contract-map.md
 - ../DomainModeling/README.md
 - ../Persistence/README.md
+- ../IdentityAndAuthority/README.md
 supersedes: []
 ---
 
@@ -50,6 +51,7 @@ Language-agnostic architecture guidance explaining the approved [core obligation
 | Choose storage, consistency, publication, or recovery semantics | [Persistence routes](../Persistence/README.md) | Bind guarantees to actual state/effect boundaries and evidence. |
 | Make a state change reproducible | [Behavior and state](behavior-and-state.md) | Expose inputs, valid transitions, failures, and external effects. |
 | Evolve a prototype or decompose a change | [Evolution and reviewability](evolution-and-reviewability.md) | Keep provisional work movable and assess the assembled outcome. |
+| Decide identity, contextual permission, or accountability | [Authority routes](../IdentityAndAuthority/README.md) | Find actor, operation/target, evidence, governing owner, and proof limits. |
 | Reconcile nearby guidance | [Local contracts](LocalContracts/local-contracts.md) | Keep scoped rules, facts, and checks current. |
 
 For a concrete starting point, use the [component-map aid](../../../../templates/component-contract-map.md), [worked component map](../../../../examples/component-contract-map.md), and [change walkthrough](../../../../examples/multi-boundary-change.md).
@@ -78,3 +80,4 @@ This index does not prescribe a package tree, a deployment architecture, or a un
 - [Worked example](../../../../examples/component-contract-map.md)
 - [Domain-modeling routes](../DomainModeling/README.md)
 - [Persistence routes](../Persistence/README.md)
+- [Authority routes](../IdentityAndAuthority/README.md)

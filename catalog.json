@@ -4,6 +4,22 @@
   "purpose": "Navigation to active authoritative documents and local templates; scope and approval still govern. This catalog is not an adoption profile.",
   "documents": [
     {
+      "id": "craig-architecture-accountability-evidence-aid",
+      "title": "Accountability Evidence Aid",
+      "summary": "Offers a proportionate record of actor, authority basis, revision, decision, effect, and verification limits.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "accountability",
+        "authoring-aid"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/accountability-evidence.md"
+    },
+    {
       "id": "craig-architecture-approval-and-deviation-policy",
       "title": "Craig Architecture Approval and Deviation Policy",
       "summary": "Records the Owner-approved rules for standards changes, delegated maintenance, downstream deviations, and release authority.",
@@ -39,6 +55,158 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "docs/Authoritative/Canon/Architecture/README.md"
+    },
+    {
+      "id": "craig-architecture-authority-acting-context-and-policy",
+      "title": "Acting Context and Authorization Policy",
+      "summary": "Explains decision inputs, policy ownership, enforcement, outcomes, obligations, and negative cases.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "identity",
+        "authority",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/acting-context-and-policy.md"
+    },
+    {
+      "id": "craig-architecture-authority-attribution-and-accountability",
+      "title": "Attribution, Evidence, and Accountability",
+      "summary": "Separates stable actors, transient execution, authorization basis, action outcomes, and evidence preservation.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "identity",
+        "authority",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/attribution-and-accountability.md"
+    },
+    {
+      "id": "craig-architecture-authority-authority-boundaries",
+      "title": "Product, Contributor, Repository, and Standards Authority",
+      "summary": "Assigns distinct owners to authority concerns and prevents evidence or capability from crossing scopes implicitly.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "identity",
+        "authority",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/authority-boundaries.md"
+    },
+    {
+      "id": "craig-architecture-authority-change-example",
+      "title": "Authority Changes During Queued Work",
+      "summary": "Demonstrates acceptance versus later effect authorization, revocation, unavailable evidence, and attributable outcomes.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "example",
+        "authority",
+        "accountability"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/authority-change-during-work.md"
+    },
+    {
+      "id": "craig-architecture-authority-decision-aid",
+      "title": "Authority Decision Aid",
+      "summary": "Offers a concise way to explain applicable actors, policy, scope, evidence, uncertainty, and enforcement.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "authority",
+        "authoring-aid"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/authority-decision.md"
+    },
+    {
+      "id": "craig-architecture-authority-delegation-and-privileged-operations",
+      "title": "Delegation and Privileged Operations",
+      "summary": "Explains bounded acting-for authority, service identities, intervention, handoff, and accountability.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "identity",
+        "authority",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/delegation-and-privileged-operations.md"
+    },
+    {
+      "id": "craig-architecture-authority-evidence-freshness-and-revocation",
+      "title": "Evidence Freshness, Revocation, and Decision Time",
+      "summary": "Distinguishes evidence age, validity, invalidation, in-flight work, and actual enforcement guarantees.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "identity",
+        "authority",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/evidence-freshness-and-revocation.md"
+    },
+    {
+      "id": "craig-architecture-authority-identity-and-authentication",
+      "title": "Actor Identity and Authentication Evidence",
+      "summary": "Distinguishes enduring actors, local accounts, external subjects, sessions, links, and authorization.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "identity",
+        "authority",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/identity-and-authentication.md"
+    },
+    {
+      "id": "craig-architecture-authority-resource-scope-and-relationships",
+      "title": "Resource Scope and Relationship Authority",
+      "summary": "Explains contextual grants, tenant and target boundaries, relationship traversal, visibility, and disclosure.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "identity",
+        "authority",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/resource-scope-and-relationships.md"
     },
     {
       "id": "craig-architecture-behavior-and-state",
@@ -113,6 +281,40 @@
       "path": "docs/Authoritative/Canon/Architecture/components-and-contracts.md"
     },
     {
+      "id": "craig-architecture-contextual-access-example",
+      "title": "Contextual Report Access",
+      "summary": "Demonstrates a complete local policy with permitted, wrong-scope, missing, stale, and unavailable-evidence cases.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "example",
+        "identity",
+        "authority"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/contextual-resource-access.md"
+    },
+    {
+      "id": "craig-architecture-contributor-authority",
+      "title": "Contributor Assignment and Delegation Authority",
+      "summary": "Owns the boundary between accountable agent assignments, delegated execution, workflow handoff, and capabilities.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "agentic-development",
+        "authority",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/contributor-authority.md"
+    },
+    {
       "id": "craig-architecture-contributor-entry",
       "title": "Contributor Entry",
       "summary": "Routes agents to scoped authority, working contracts, and actual repository checks.",
@@ -147,6 +349,24 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "docs/Authoritative/Identity/core-profile-obligations.md"
+    },
+    {
+      "id": "craig-architecture-delegated-approval-example",
+      "title": "Delegated Work and Revision-Bound Approval",
+      "summary": "Distinguishes delegated implementation, independent review, standards approval, local commits, and one authorized push.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "example",
+        "authority",
+        "approval",
+        "accountability"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/delegated-revision-approval.md"
     },
     {
       "id": "craig-architecture-design-principles",
@@ -453,6 +673,23 @@
       "path": "docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md"
     },
     {
+      "id": "craig-architecture-identity-authority-navigation",
+      "title": "Identity, Contextual Authority, and Accountability",
+      "summary": "Routes identity, acting context, resource scope, evidence, delegation, attribution, and operation-authority decisions.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "identity",
+        "authority",
+        "navigation"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/README.md"
+    },
+    {
       "id": "craig-architecture-initial-release-scope",
       "title": "Craig Architecture Initial Release Scope",
       "summary": "Defines the Owner-approved breadth of the initial documentation release separately from core-profile obligations and approval policy.",
@@ -735,6 +972,23 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "docs/Authoritative/Identity/repository-authoring.md"
+    },
+    {
+      "id": "craig-architecture-repository-operation-authority",
+      "title": "Repository Operation Authority",
+      "summary": "Owns distinctions among repository principals, operations, targets, review, approval, and publication authority.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "repo-management",
+        "authority",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/RepoManagement/operation-authority.md"
     },
     {
       "id": "craig-architecture-root-contract",
