@@ -1,7 +1,7 @@
 ---
 id: craig-architecture-initial-release-scope
 title: Craig Architecture Initial Release Scope
-summary: Defines the Owner-approved breadth of the initial documentation release while leaving profile obligations and approval policy unresolved.
+summary: Defines the Owner-approved breadth of the initial documentation release separately from core-profile obligations and approval policy.
 doc_class: authoritative
 template_refs:
   metadata: base_metadata@1.0.0
@@ -13,6 +13,7 @@ owners: [craig-holland]
 tags: [release-scope, documentation, architecture, governance, adoption]
 related:
   - ../../../README.md
+  - ./core-profile-obligations.md
   - ../../studies/craig-architecture-historical-evolution.md
   - ../../studies/craig-architecture-research-findings.md
   - ../../studies/simba-architecture-study.md
@@ -58,15 +59,16 @@ All documentation follows the adopted ontology and versioned metadata/content te
 
 Release readiness requires substantive, coherent guidance for included authoritative areas, appropriate application guidance, and consistent relationships between standards. Ontology, metadata, links, catalogs, and examples must be checked. Significant contradictions must be resolved before affected guidance becomes authoritative. Research and review evidence retain their own classes and safe-use boundaries.
 
-Published coverage and consumer obligations are separate decisions. The minimum obligations of the core profile and the approval rules for standards and downstream deviations remain unresolved. Individual modeling, consistency, authorization, and delivery prescriptions still require the relevant review and adoption decisions.
+Published coverage and consumer obligations are separate decisions. The [minimum core obligations](core-profile-obligations.md) have been approved separately. The approval rules for standards and downstream deviations remain unresolved. Individual modeling, consistency, authorization, and delivery prescriptions still require the relevant review and adoption decisions.
 
 ## Non-Goals
 
-This scope decision does not authorize publication, tagging, an external repository, a shared runtime framework, a uniform application model, a retrofit of reference projects, or automatic adoption of discussion material. It does not finalize repository topology or settle the remaining profile and approval-policy choices.
+This scope decision does not authorize publication, tagging, an external repository, a shared runtime framework, a uniform application model, a retrofit of reference projects, or automatic adoption of discussion material. It does not finalize repository topology or settle approval policy. The core obligations are owned by their separately approved decision.
 
 ## Related Artifacts
 
 - [Repository scope and documentation ontology](../../../README.md)
+- [Approved core-profile obligations](core-profile-obligations.md)
 - [Historical architecture study](../../studies/craig-architecture-historical-evolution.md)
 - [Research findings and open questions](../../studies/craig-architecture-research-findings.md)
 - [Simba modeling study](../../studies/simba-architecture-study.md)

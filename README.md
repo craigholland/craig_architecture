@@ -13,6 +13,7 @@ owners: [craig-holland]
 tags: [architecture, repository-scope, documentation-ontology, research]
 related:
   - "docs/Authoritative/Identity/initial-release-scope.md"
+  - "docs/Authoritative/Identity/core-profile-obligations.md"
   - "docs/studies/craig-architecture-historical-evolution.md"
   - "docs/studies/craig-architecture-research-findings.md"
   - "docs/studies/source-inventory.md"
@@ -32,9 +33,9 @@ The independent home for Craig Architecture: an evolving body of architectural p
 
 The intended documentation separates language-agnostic architectural canon, language-specific supplements, project-specific bindings, and local subsystem contracts. Neighboring engineering disciplines retain their own responsibilities.
 
-The repository is currently in its initial research phase. The historical study examines Multi-Agent Environment, Context Atlas, Old Coots, and Koios Cold; the Simba study examines domain-modeling heritage and its relevance to the philosophy.
+The repository is currently in research and first-release definition. The historical study examines Multi-Agent Environment, Context Atlas, Old Coots, and Koios Cold; the Simba study examines domain-modeling heritage and its relevance to the philosophy.
 
-Craig has approved the [comprehensive initial release scope](docs/Authoritative/Identity/initial-release-scope.md). The core profile obligations and standards/deviations approval policy remain under discussion. Scope approval does not authorize publication or adopt every prescription within that coverage.
+Craig has approved the [comprehensive initial release scope](docs/Authoritative/Identity/initial-release-scope.md) and [minimum core-profile obligations](docs/Authoritative/Identity/core-profile-obligations.md). Standards/deviations approval policy remains under discussion. These decisions do not authorize publication or adopt every prescription within the broader coverage.
 
 ## Binding Decisions
 
@@ -51,11 +52,12 @@ Maintain nearby links and ownership. Machine-readable supporting artifacts retai
 
 ## Non-Goals
 
-This research phase does not create an executable framework, shared library, release, external publication, or a definitive new architecture. The proposed repository topology and outstanding adoption choices remain under discussion.
+This phase does not create an executable framework, shared library, release, external publication, or a definitive new architecture. The proposed repository topology and approval policy remain under discussion.
 
 ## Related Artifacts
 
 - [Approved initial release scope](docs/Authoritative/Identity/initial-release-scope.md)
+- [Approved core-profile obligations](docs/Authoritative/Identity/core-profile-obligations.md)
 - [Historical evolution](docs/studies/craig-architecture-historical-evolution.md)
 - [Research findings and open questions](docs/studies/craig-architecture-research-findings.md)
 - [Source inventory and inspection method](docs/studies/source-inventory.md)
