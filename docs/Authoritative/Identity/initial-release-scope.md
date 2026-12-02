@@ -10,15 +10,13 @@ status: active
 created: 2026-12-02
 last_reviewed: 2026-12-02
 owners: [craig-holland]
-tags: [release-scope, documentation, architecture, governance, adoption]
+tags: [release-scope, documentation, architecture, governance, adoption, independence]
 related:
   - ../../../README.md
   - ./core-profile-obligations.md
   - ./approval-and-deviation-policy.md
   - ../../Planning/initial-release-buildout.md
-  - ../../studies/craig-architecture-historical-evolution.md
-  - ../../studies/craig-architecture-research-findings.md
-  - ../../studies/simba-architecture-study.md
+  - ../Canon/Ontology/Documentation-Ontology.md
 supersedes: []
 ---
 
@@ -30,7 +28,7 @@ Record Craig Holland's explicit agreement to the recommended comprehensive first
 
 ## Scope
 
-The initial release encompasses architectural philosophy, domain modeling, AI-assisted development, and supporting engineering governance. It draws from Old Coots's reusable canon, relevant lessons from its project bindings, later Koios refinements, the Simba study, and the recent modeling, local-contract, navigation, and versioned-adoption discussions.
+The initial release encompasses architectural philosophy, domain modeling, AI-assisted development, and supporting engineering governance. It presents Craig Architecture as a complete, independent guide. Required definitions, decisions, rationale, procedures, and examples are supplied locally, in the guide's own terms.
 
 ## Binding Decisions
 
@@ -41,7 +39,7 @@ The first release is intended to cover all of the following areas:
 | Architectural philosophy | Stable domain meaning, responsibility ownership, inward dependencies, canonical/derived state, determinism, Explore/Exploit, maintainability, and reviewable increments. |
 | Clean Architecture, SOLID, and Hexagonal Architecture | Complementary responsibilities, consumer-owned ports/contracts, adapters, boundary translation, source dependencies versus runtime invocation, explicit composition, and dependency injection. |
 | Language-agnostic domain modeling | Strategic/tactical DDD guidance, vocabulary, contexts and their relationships, entities, values, aggregates, invariants, services, repositories, factories, and events, with applicability criteria. |
-| Simba-derived modeling patterns | Identity/provenance, participants/capacities, associations, historical characteristics, temporal semantics, specialization, work identity/data, and invariant-preserving transitions. |
+| Identity, participation, history, and work modeling | Identity/provenance, participants/capacities, associations, historical characteristics, temporal semantics, specialization, work identity/data, and invariant-preserving transitions. |
 | Component and integration architecture | Logical ownership, public/private boundaries, cross-component interactions, shared capabilities, integration boundaries, and distinction from deployment choices. |
 | Persistence and consequential state changes | Domain/persistence separation, transactions, concurrency/integrity, metadata, migrations, read representations, recovery, and committed-state/outgoing-message relationships. |
 | Identity, authority, and accountability | Authentication/domain identity, acting capacity, permissions, relationships, privilege, consequential-boundary checks, audit, and distinct implementation/review/merge/release authority. |
@@ -51,13 +49,15 @@ The first release is intended to cover all of the following areas:
 | Verification and evidence | Architectural/behavioral verification, test scopes, independent QA, applicable visual/product checks, CI/QA evidence, exact-head freshness, skipped/blocked checks, and proof limits. |
 | Repository and release management | Principals, operation/target authorization, provider supplements, branch/review mechanisms, audit identity, specification releases, compatibility, and upgrades. |
 | Language and technology supplements | Existing Python and ORM/migration guidance, plus established frontend, TypeScript, and tool-specific guidance in appropriate supplements or skills, each with explicit coverage. |
-| Documentation, navigation, and external adoption | Old Coots ontology/templates, ownership/supersession, stable identifiers, reading routes, catalogs, pinned references, bindings, deviations, and upgrades. |
+| Documentation, navigation, and external adoption | Local ontology/templates, ownership/supersession, stable identifiers, reading routes, catalogs, pinned references, bindings, deviations, and upgrades. |
 
-Maintain a source-to-destination coverage record. Source material is explicitly incorporated, split, revised, superseded, retained as a project example, or excluded with a stated rationale. Reusable knowledge outside the source Architecture directory must be considered. Application-specific models and policy choices remain examples or bindings unless a portable principle is separately adopted.
+Maintain buildout coverage for every approved area. Authoring research and its disposition records remain separate from the guide. Published examples explain their domain and assumptions completely within this repository. Application-specific models and policy choices remain illustrative or project bindings unless a portable principle is separately adopted.
 
 ## Constraints
 
 All documentation follows the adopted ontology and versioned metadata/content templates. Neighboring disciplines retain distinct responsibilities within the collection.
+
+The guide's authority and completeness are local. Its explanations do not rely on comparisons with older versions, named source projects, or historical influences. All reader-facing requirements, necessary rationale, procedures, templates, and examples must be usable without another repository, publication, or authoring research record. This preserves the established ontology's meaning while supplying its complete definition here.
 
 Craig's additional aim is that agents can understand the collection easily and comprehensively and reasonably easily adhere to it. The buildout plan operationalizes this aim through navigation, procedures, examples, actual checks, and observed adherence scenarios. This authoring aim does not weaken the core or make unexplored prescriptions authoritative.
 
@@ -75,6 +75,4 @@ This scope decision does not authorize publication, tagging, an external reposit
 - [Approved core-profile obligations](core-profile-obligations.md)
 - [Approved approval and deviation policy](approval-and-deviation-policy.md)
 - [Buildout plan for review](../../Planning/initial-release-buildout.md)
-- [Historical architecture study](../../studies/craig-architecture-historical-evolution.md)
-- [Research findings and open questions](../../studies/craig-architecture-research-findings.md)
-- [Simba modeling study](../../studies/simba-architecture-study.md)
+- [Documentation ontology](../Canon/Ontology/Documentation-Ontology.md)

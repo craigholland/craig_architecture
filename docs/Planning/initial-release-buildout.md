@@ -1,7 +1,7 @@
 ---
 id: craig-architecture-initial-release-buildout
 title: Craig Architecture Initial Release Buildout Plan
-summary: Proposes a sequenced, traceable buildout of the comprehensive first edition with agent comprehension and practical adherence as release criteria.
+summary: Proposes a sequenced buildout of a comprehensive independent guide with agent comprehension, practical adherence, and local completeness as release criteria.
 doc_class: planning
 template_refs:
   metadata: base_metadata@1.0.0
@@ -10,12 +10,13 @@ status: draft
 created: 2026-12-02
 last_reviewed: 2026-12-02
 owners: [craig-holland]
-tags: [planning, documentation, initial-release, agent-usability, adoption, source-coverage]
+tags: [planning, documentation, initial-release, agent-usability, adoption, source-coverage, independence]
 related:
   - ../../README.md
   - ../Authoritative/Identity/initial-release-scope.md
   - ../Authoritative/Identity/core-profile-obligations.md
   - ../Authoritative/Identity/approval-and-deviation-policy.md
+  - ../Authoritative/Canon/Ontology/Documentation-Ontology.md
   - ../studies/source-inventory.md
   - ../studies/craig-architecture-historical-evolution.md
   - ../studies/craig-architecture-research-findings.md
@@ -31,9 +32,11 @@ supersedes: []
 
 Build a comprehensive, coherent first edition of Craig Architecture that an AI agent can understand in context and reasonably easily adhere to. Establish portable standards, practical procedures, appropriate supplements, discoverable local contracts, examples, verification, and reproducible downstream adoption.
 
+The result is a top-level authoritative guide defined completely within this repository. Present its architecture directly, without framing it through older versions, other projects, or historical influences. Understanding and applying the guide must be possible without any other repository, publication, or authoring research record.
+
 Success requires usable guidance as well as topic coverage: an agent can find applicable requirements, distinguish obligations from choices, execute bounded work through supported procedures, verify relevant outcomes, and recognize decisions outside its authority without repeatedly requiring Craig to relay routine work.
 
-Craig has approved release coverage, core obligations, approval rules, and the comprehension/adherence aim. This plan is prepared for review; its detailed topology, work packages, new normative text, tooling choices, and publication arrangements have not been adopted merely by requesting the plan. No work package below is claimed complete. Execution requires approval of this plan or an explicit bounded assignment. Publication remains separately authorized.
+Craig has approved release coverage, core obligations, approval rules, the comprehension/adherence aim, and the independent-guide requirement. This plan is prepared for review; its detailed topology, work packages, new normative text, tooling choices, and publication arrangements have not been adopted merely by requesting the plan. No work package below is claimed complete. Execution requires approval of this plan or an explicit bounded assignment. Publication remains separately authorized.
 
 ## Inputs
 
@@ -43,10 +46,11 @@ Craig has approved release coverage, core obligations, approval rules, and the c
 - [Comprehensive initial release scope](../Authoritative/Identity/initial-release-scope.md).
 - [Minimum core obligations](../Authoritative/Identity/core-profile-obligations.md).
 - [Approval and deviation policy](../Authoritative/Identity/approval-and-deviation-policy.md).
+- [Local documentation ontology](../Authoritative/Canon/Ontology/Documentation-Ontology.md).
 
 ### Evidence and source baselines
 
-The [four-project inventory](../studies/source-inventory.md), [historical study](../studies/craig-architecture-historical-evolution.md), [findings](../studies/craig-architecture-research-findings.md), and [Simba study/inventory](../studies/simba-source-inventory.md) establish the initial evidence. Source versions are inputs for comparison, not automatic adoption of every source rule.
+The [four-project inventory](../studies/source-inventory.md), [historical study](../studies/craig-architecture-historical-evolution.md), [findings](../studies/craig-architecture-research-findings.md), and [Simba study/inventory](../studies/simba-source-inventory.md) establish authoring evidence only. Source versions are inputs for comparison, not automatic adoption of every source rule. Retain this provenance in planning/research records for coverage accountability. It is outside the guide's authority, consumer catalog, and required reading routes; the completed guide does not refer readers to these records for definitions, requirements, rationale, or examples.
 
 | Source | Pinned baseline | Use |
 | --- | --- | --- |
@@ -60,11 +64,19 @@ The [source-disposition ledger](initial-release-source-disposition.json) seeds p
 
 ### Current repository and execution assumptions
 
-Approved decisions and research documents exist. The comprehensive canon, profiles, catalog, repository agent entry point, local `__ai__.md` coverage, durable checker, and release package do not yet exist. There is no Git remote or release artifact established by this plan. Existing research paths remain stable during initial buildout.
+Approved decisions, the local ontology/template set, and research documents exist. Localizing the established ontology records the independent-guide clarification; it does not complete WP01 or the comprehensive canon. Profiles, catalog, repository agent entry point, local `__ai__.md` coverage, durable checker, and release package do not yet exist. There is no Git remote or release artifact established by this plan. Existing research paths remain stable during initial buildout and outside adopter reading routes.
 
 Craig retains reserved approval. Codex can author and verify assigned documentation; independent review, maintainers, parallel capacity, and publication operators must be assigned explicitly. Roles below are responsibilities, not newly granted permissions or new agent appointments. Do not launch parallel agents or lanes without an authorized arrangement and known capacity.
 
 ## Proposed Work
+
+### Independent guide and authoring evidence
+
+Every reader-facing standard defines its subject, applicability, required behavior, rationale, and supported procedures locally. Supply complete local templates and self-contained examples. Existing pattern or technology names can be used where useful, with the needed explanation here. Avoid source-project terminology, comparisons with historical implementations, and references that make an external publication responsible for explaining a rule.
+
+Authoring records can preserve source hashes, comparisons, and dispositions. These records establish coverage and research provenance, not authority over the guide. A `project-example` disposition retains research evidence only; a guide example must be independently understandable with its own domain, assumptions, and supporting artifacts in this repository.
+
+Consumer navigation and profile resolution lead to local authoritative requirements and their local supporting artifacts. Separate maintainer research routes from that path. A complete snapshot must retain its meaning and usability with studies, the source ledger, external repositories, and external publications unavailable. Versioning and supersession remain supported lifecycle mechanisms; current guidance explains itself fully without requiring an earlier edition.
 
 ### Proposed destination topology and ownership
 
@@ -96,7 +108,7 @@ docs/
   Reviews/                         assessments and verification/review records
   Exploratory/                     unresolved design investigations
   Releases/                        actual shipment history and release records
-  studies/                         existing classified historical studies; preserve links
+  studies/                         maintainer research; outside adopter reading routes
 profiles/                          machine-readable selection of canonical standards
 templates/                         authoring aids linked to their normative owner
 examples/                          standalone illustrative cases and adoption examples
@@ -119,13 +131,13 @@ The author/custodian owns integration of assigned slices. Craig approves normati
 - **Inputs:** all pinned baselines, studies, approved decisions, and the seeded ledger.
 - **Outputs:** assessed ledger entries and a `reviews` coverage assessment under `docs/Reviews/`; source comparisons and decision references where text changes meaning.
 - **Work:** examine all 140 Old Coots Canon files and all 95 Identity files for portable meaning or project-only context; compare the other reference sets and route Simba examples. Exact duplicate content may share one assessment with comparison evidence, while retaining separate provenance rows.
-- **Acceptance:** each entry has a justified disposition: incorporated, split, revised, superseded, retained as a project example, or excluded with rationale; unresolved items have an owner and a dependent gate. Incorporation names actual destinations and governing decisions. No portable material disappears merely because it came from outside Architecture.
+- **Acceptance:** each entry has a justified disposition: incorporated, split, revised, superseded, retained as a project example in research, or excluded with rationale; unresolved items have an owner and a dependent gate. Incorporation names actual destinations and governing decisions. No portable material disappears merely because it came from outside Architecture. Reader-facing results stand on their own; source attribution and lineage stay in the authoring records.
 - **Verification:** source refs/hashes, ledger completeness, destination existence when disposition claims completion, and consistency between per-file results and coverage totals.
 
 ### WP01 — Establish ontology, navigation, local governance, and checks
 
 - **Outputs:** `docs/Authoritative/Canon/Ontology/`, repository entry documents and local contracts, `docs/README.md`, and a small documentation checker under `tools/` with its documented invocation and regression fixtures.
-- **Work:** make ontology/template references locally usable without private source access; preserve their meanings and independent versions. Define this repository's authoring, source-classification, navigation, and verification bindings. Establish how draft material stays visibly non-authoritative until adopted. Keep root agent instructions short and route to scoped requirements.
+- **Work:** use the local ontology/template set, preserve its established meanings and independent versions, and verify its complete local reference closure. Define this repository's authoring, source-classification, navigation, and verification bindings. Establish how draft material stays visibly non-authoritative until adopted. Keep root agent instructions short and route to scoped requirements, with separate maintainer-only research navigation.
 - **Acceptance:** an agent can identify its task's authority, read order, editing scope, applicable local contract, and actual check commands. Validate required metadata, class/template agreement, section structure, dates, IDs, exact link targets, and relevant fragments. Report the validation surface and limits honestly.
 - **Tooling boundary:** select and document a portable checker and YAML parsing support before advertising commands. Do not claim complete YAML support for an unacknowledged subset. Tooling is repository-owned documentation support; no runtime framework or mandatory consumer dependency follows. Dependency choices outside the existing documentation-only scope need explicit disposition.
 - **Review:** ontology-preserving adaptation is distinguished from semantic changes; Craig approves changes to ontology meaning and governance authority.
@@ -137,11 +149,11 @@ The author/custodian owns integration of assigned slices. Craig approves normati
 - **Acceptance:** every diagram agrees with the approved dependency invariant. Explain runtime invocation separately. Preserve migration-friendly exploration while forbidding reversed dependencies. Include boundary-placement and substitution examples; avoid mandatory package names, containers, deployment architecture, or interfaces without consumers.
 - **Source treatment:** use Old Coots portable canon and extract reusable component/contract-map lessons from Identity without universalizing its product capabilities.
 
-### WP03 — Develop language-agnostic domain modeling and Simba cases
+### WP03 — Develop language-agnostic domain modeling and self-contained cases
 
 - **Outputs:** `Canon/DomainModeling/`, pattern-selection guidance, and standalone examples.
-- **Coverage:** strategic language/context ownership and mapping; tactical identity/values, aggregates/roots, invariants, domain/application services, repositories, factories, transitions and events; Simba participant/capacity, meaningful associations, temporal characteristics, specialization, work identity/data, provenance, and behavior.
-- **Acceptance:** each pattern explains the problem, applicability, semantics/invariants, representation alternatives, examples, and misapplications. State what the core requires when the concern exists. Separate historical evidence from new recommendations. No mandatory Party, RoleAssignment, Activity, inheritance tree, UUID-for-everything, or universal value-object taxonomy.
+- **Coverage:** strategic language/context ownership and mapping; tactical identity/values, aggregates/roots, invariants, domain/application services, repositories, factories, transitions and events; participant/capacity, meaningful associations, temporal characteristics, specialization, work identity/data, provenance, and behavior.
+- **Acceptance:** each pattern explains the problem, applicability, semantics/invariants, representation alternatives, examples, and misapplications. State what the core requires when the concern exists. Explain cases as complete domains in this guide, without historical project names or external reading. No mandatory Party, RoleAssignment, Activity, inheritance tree, UUID-for-everything, or universal value-object taxonomy.
 - **Review:** owner approval of the resulting normative bundle. Do not turn the supplied ChatGPT draft into adopted doctrine through citation or copying.
 
 ### WP04 — Specify state, persistence, consistency, and publication boundaries
@@ -155,7 +167,7 @@ The author/custodian owns integration of assigned slices. Craig approves normati
 
 - **Outputs:** `Canon/IdentityAndAuthority/` with links to the distinct RepoManagement and agentic authority owners.
 - **Coverage:** enduring actor identity, authentication evidence, acting capacity, authorization inputs, resource relationships, privileged operations, authority freshness, audit attribution, and consequential-boundary checks.
-- **Acceptance:** explain actor/resource/operation context and policy ownership without prescribing Simba's ambient controller or Old Coots's product roles/provider choices. Provide positive and denied-operation examples, including stale/missing authority. Source lessons are qualified by what the extract proves.
+- **Acceptance:** explain actor/resource/operation context and policy ownership without prescribing a single controller, product role roster, or provider. Provide complete positive and denied-operation examples, including stale/missing authority. Qualify source evidence in the authoring records; explain the adopted rule and rationale locally.
 - **Review:** architectural and relevant security-oriented review; Craig approves new normative guidance or delegates a bounded compatible scope.
 
 ### WP06 — Make local AI contracts practical to maintain and follow
@@ -169,7 +181,7 @@ The author/custodian owns integration of assigned slices. Craig approves normati
 
 - **Outputs:** `Canon/AgenticDevelopment/` models, glossary, catalogs, protocol/workflow definitions, and portable templates/examples.
 - **Coverage:** accountable parent versus bounded specialist; roles, skills, modes and protocols; workflow composition; capacity; delegation, escalation, handoff, materialization, traceability, drift, and validation. Preserve established role/skill/frontend catalogs where useful.
-- **Acceptance:** distinguish portable semantics, project bindings, and runtime projections. Mode does not become role or protocol; Explore/Exploit maturity is not a runtime mode. Human/AI authority remains explicit. Avoid importing live Old Coots role names, branch gates, or runtime layouts as universal requirements.
+- **Acceptance:** distinguish portable semantics, project bindings, and runtime projections. Mode does not become role or protocol; Explore/Exploit maturity is not a runtime mode. Human/AI authority remains explicit. Define the portable model locally, with complete examples and explicit project-specific choices.
 
 ### WP08 — Specify discovery, planning, decomposition, and handoff
 
@@ -199,14 +211,14 @@ The author/custodian owns integration of assigned slices. Craig approves normati
 
 - **Outputs:** `Canon/Adoption/`, `profiles/`, `catalog.json`, project-binding/deviation templates, reading routes, compatibility mapping, and a standalone consumer example.
 - **Coverage:** approved core and conditional obligations; supplementary profile selection; immutable version/commit binding; scope and gaps; local decisions/deviations; upgrade impact; document IDs, prerequisites, related links, supersession, and independent template/schema versions.
-- **Acceptance:** catalog is derived from or checked against document metadata with one source of truth. Profile requirements resolve to actual canonical documents; examples and research cannot become obligations accidentally. A consumer can pin and navigate a local snapshot as well as available immutable links. A later upstream release does not automatically change consumer obligations.
+- **Acceptance:** catalog is derived from or checked against document metadata with one source of truth. Profile requirements resolve to actual local canonical documents; examples and research cannot become obligations accidentally. Consumer routes and the requirement closure stay within this guide and its local supporting artifacts. A consumer can pin and navigate a complete snapshot independently of external publications or previous editions. A later upstream release does not automatically change consumer obligations.
 - **Review:** Craig approves normative profile contents and version/compatibility semantics. The publication destination and initial release label are resolved before actual packaging/publishing authorization.
 
 ### WP13 — Demonstrate agent comprehension, practical adherence, and readiness
 
 - **Outputs:** a reproducible scenario/work packet set, observed review records under `docs/Reviews/`, corrected documentation/tooling, a coverage assessment, and a candidate artifact inventory. Actual release history is created only when shipment occurs.
 - **Prerequisites:** integrated drafts and candidate authoritative content from all preceding packages; an explicitly assigned reviewer or walkthrough agent for independent observations. This preparation task does not launch that agent or assert its review occurred.
-- **Trials:** run the scenarios below from durable repository/consumer inputs without relying on this chat or private memory. Record artifacts read, applicability decisions, actions/checks, unnecessary escalations, ambiguities, omissions, and outcomes. Timing/read volume can inform improvements; no invented score or arbitrary time limit establishes conformance.
+- **Trials:** run the scenarios below from a complete guide/consumer snapshot, with authoring studies, source-disposition records, historical projects, external publications, this chat, and private memory unavailable. Record artifacts read, applicability decisions, actions/checks, unnecessary escalations, ambiguities, omissions, and outcomes. Inspect links, profile resolution, and prose for external authority or historical framing as well as broken dependencies. Timing/read volume can inform improvements; no invented score or arbitrary time limit establishes conformance.
 - **Acceptance:** every approved coverage area has substantive reviewed guidance; source dispositions are complete; core obligations trace to readable requirements and actionable procedures/evidence; material trial failures are corrected or explicitly dispositioned by the appropriate owner. A well-formed catalog or passing linter alone does not establish readiness.
 
 ### Initial release coverage map
@@ -216,7 +228,7 @@ The author/custodian owns integration of assigned slices. Craig approves normati
 | Architectural philosophy | WP02 | Focused portable principles and evolution guidance. |
 | Clean Architecture, SOLID, Hexagonal | WP02 | Responsibilities, dependency/port/composition semantics and examples. |
 | Language-agnostic domain modeling | WP03 | Strategic/tactical guidance with applicability and alternatives. |
-| Simba modeling patterns | WP03–WP05 | Qualified cases for identity, history, work, relationships, and authority. |
+| Identity, participation, history, and work modeling | WP03–WP05 | Self-contained cases for identity, history, work, relationships, and authority. |
 | Component/integration architecture | WP02, WP04 | Public ownership/contracts and external/state integration boundaries. |
 | Persistence/consequential changes | WP04, WP11 | Portable semantics plus scoped stack mechanisms. |
 | Identity/authority/accountability | WP05, WP07, WP10 | Actor, application, agent, and repository authority remain distinct. |
@@ -267,7 +279,7 @@ Normative bundles follow the approved policy; coherent reviewed sets may receive
 | Tooling/parser and catalog/profile formats | WP01/WP12 select/document implementation choices within task scope; semantics/ontology changes follow reserved approval. A proposed command or manifest does not count as an executed check. |
 | Reviewer and parallel capacity | No independent reviewer or standing parallel lanes are currently appointed. Assign them explicitly when execution is authorized; preserve parent accountability and record actual review independence. |
 | Supplement completeness | WP11 records coverage inherited from actual sources. Existing frontend skill notes do not prove comprehensive standards for every language or framework. |
-| Self-contained adoption | Historical studies may retain clearly labeled external/local provenance. Released normative guidance, required templates, profiles, and working examples must not require private repositories, this chat, temporary caches, or `K:` workspace paths for understanding or compliance. |
+| Independent authority and self-contained adoption | The guide supplies its required definitions, rationale, requirements, procedures, templates, profiles, and examples locally. Source names, provenance, and historical comparisons stay in maintainer authoring records. WP01/WP12/WP13 verify the guide's complete local closure and its usability with all authoring research and external repositories/publications unavailable. |
 | Source availability and packaging | Original source repositories and Simba stay read-only. Do not republish raw source/asset collections. Candidate artifact selection and research availability are explicit before publication. |
 | Release version, destination, operators, and authority | Unselected. Resolve before packaging/publishing as required, without blocking independent drafting. No tag, remote, publication, or permission expansion follows from this plan. |
 
@@ -282,7 +294,7 @@ The documentation buildout reaches a release-ready candidate only when:
 3. The adopted ontology, class/body templates, metadata, IDs, links/fragments, related/supersession references, local contracts, catalogs, profiles, and examples pass their actual configured checks.
 4. Core obligations and feature-triggered semantics have clear applicability, procedures, examples, and observable evidence. The profiles do not mandate unused models or accidental tool choices.
 5. Agent trials demonstrate comprehension and practical adherence; material misunderstandings, unnecessary escalation, missing steps, and ineffective checks are corrected or explicitly dispositioned. Independent review is evidenced when claimed.
-6. A consumer can reconstruct the adopted scope and pinned version from a standalone checkout/snapshot, without hidden chat context or required private source dependencies.
+6. A consumer can reconstruct the adopted scope and pinned version and apply the guide from a complete snapshot, with all authoring research, external repositories/publications, previous editions, and chat context unavailable. Required references resolve locally; rule explanations and examples stand on their own, with no historical-influence framing or inherited external authority.
 7. Compatibility/version implications, material contradictions, review findings, and required decisions have explicit dispositions. Review and approval refer to the candidate state; later deltas are assessed.
 8. Craig receives the source coverage, actual verification and review evidence, residual limitations, and exact candidate inventory for content/release decisions. Content approval does not imply publication authorization.
 

@@ -15,8 +15,7 @@ related:
   - ../../../README.md
   - ./initial-release-scope.md
   - ./approval-and-deviation-policy.md
-  - ../../studies/craig-architecture-research-findings.md
-  - ../../studies/simba-architecture-study.md
+  - ../Canon/Ontology/Documentation-Ontology.md
 supersedes: []
 ---
 
@@ -24,7 +23,7 @@ supersedes: []
 
 ## Purpose
 
-Record Craig Holland's explicit agreement on 2026-12-02 to the recommended minimum core obligations. This is a decision for authoring the initial profile; it does not assert that a published profile already exists or that reference projects have demonstrated conformance.
+Record Craig Holland's explicit agreement on 2026-12-02 to the recommended minimum core obligations. This is a decision for authoring the initial profile; it does not assert that a published profile already exists or that any project has demonstrated conformance.
 
 ## Scope
 
@@ -88,5 +87,4 @@ This decision does not require one language, package tree, model hierarchy, tool
 - [Repository scope and ontology](../../../README.md)
 - [Approved initial release scope](initial-release-scope.md)
 - [Approved approval and deviation policy](approval-and-deviation-policy.md)
-- [Historical findings and open questions](../../studies/craig-architecture-research-findings.md)
-- [Simba modeling study](../../studies/simba-architecture-study.md)
+- [Documentation ontology](../Canon/Ontology/Documentation-Ontology.md)

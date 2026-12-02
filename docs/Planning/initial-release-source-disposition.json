@@ -2,7 +2,12 @@
   "artifact_schema": "craig-architecture-source-disposition-v1",
   "governing_document": "initial-release-buildout.md",
   "created": "2026-12-02",
-  "purpose": "Planning inventory for per-source disposition; routes are suggestions, and unassessed rows are not incorporation or approval evidence.",
+  "purpose": "Maintainer-only authoring inventory for source coverage; routes are suggestions, and unassessed rows are not incorporation or approval evidence. This record is outside the independent guide and adopter reading paths.",
+  "guide_independence": {
+    "authority": "Guide requirements and their explanations are defined completely in this repository; source records supply no inherited authority.",
+    "project_example": "Retained research evidence only. Guide examples must supply their own domain, assumptions, and supporting artifacts locally.",
+    "reader_dependencies": "The guide remains complete and usable when this ledger, studies, external repositories, publications, and earlier editions are unavailable."
+  },
   "allowed_dispositions": [
     "unassessed",
     "incorporated",
