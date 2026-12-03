@@ -1,0 +1,3596 @@
+{
+  "artifact_schema": "craig-architecture-candidate-inventory-v1",
+  "governing_document": "wp13-readiness-assessment.md",
+  "candidate_commit": "3c478168daea474772290fb6b3f798d145218216",
+  "collection_version": null,
+  "proposed_release_label": "1.0.0",
+  "is_release": false,
+  "profile_lifecycle": "active",
+  "repository_file_count": 281,
+  "repository_files": [
+    {
+      "path": ".gitattributes",
+      "mode": "100644",
+      "git_blob": "14e6a33d26aefec655d467d129b95c614f8d916d",
+      "bytes": 122,
+      "sha256": "2312c7af52b0a928f19a6b8ce62b2528f72db2ef1daf1209c1042d1797e8929a",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "git_blob": "4a1788adccd724393b5afad432ac7687d0bee612",
+      "bytes": 42,
+      "sha256": "06d649f1566d8e7833e575646456b937023895537a2341599fc8eceb5b329e38",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "AGENTS.md",
+      "mode": "100644",
+      "git_blob": "43ac72e72320d2f6b04db8ab2fd9433e0e81bf84",
+      "bytes": 2330,
+      "sha256": "f9e298767f2cfbf3b10fbf41b66775536a8eeaf62a472a9887f438c75adc93c7",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "git_blob": "bec1a53ecd993624ace89d8f07ce3dc0d4795aa5",
+      "bytes": 7439,
+      "sha256": "2595c0b287b77781929546f9a7a40197f2ad8713b46ec341346bde3f22e8d252",
+      "role": "consumer-source"
+    },
+    {
+      "path": "__ai__.md",
+      "mode": "100644",
+      "git_blob": "1ebc185922d1b83e05eed3618b0b40707a438e1e",
+      "bytes": 5346,
+      "sha256": "0699bf3810db109c3d6a4553d6ec614c0be985743d6258a2e30217b43e76561e",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "catalog.json",
+      "mode": "100644",
+      "git_blob": "aeafea1bfadc89eb784088dcb86c78ca4aa85ec5",
+      "bytes": 89751,
+      "sha256": "e744ea0c9fad02b0f31357dfdbf6ca276863471a9a24ce69e24b56f768488e55",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Adoption/README.md",
+      "mode": "100644",
+      "git_blob": "2877b3a7a348b43e002f1b098bde1b3169331e55",
+      "bytes": 3091,
+      "sha256": "66ba3cb65404a41900df0eb1d58639c784114cce988484cec0bd495fa382a213",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Adoption/binding-and-scope.md",
+      "mode": "100644",
+      "git_blob": "61ef36b6c838034d57acb0181b48f706fbb2116f",
+      "bytes": 3417,
+      "sha256": "f209c92c248ae1e47361c4151f939cabb85e55a77ebf39c545e7beca5217fc15",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Adoption/catalog-and-resolution.md",
+      "mode": "100644",
+      "git_blob": "5926c7fdc89e1a8f047783374bd0e1c18a6a0469",
+      "bytes": 3584,
+      "sha256": "0f08658533258f02d2d8f45ff5938544b407e94b13a3ff679a895bfee395c12b",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Adoption/consumer-snapshots.md",
+      "mode": "100644",
+      "git_blob": "0a00aa0412c089141e6c62bb9766899be5ed1053",
+      "bytes": 4469,
+      "sha256": "bb47b230216f51411b378fc3370fa30dadde492e7333d3d5a3406f3d625ff7f8",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Adoption/decisions-and-deviations.md",
+      "mode": "100644",
+      "git_blob": "1d1286bcec8969fc4efcc4f14da0c55de43bcfeb",
+      "bytes": 3123,
+      "sha256": "809c8c48c59920b430b65467b80c1871ea16112f7156b7c9be33d1482e802a72",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Adoption/profiles-and-obligations.md",
+      "mode": "100644",
+      "git_blob": "545c861c04b5dfd9906f102568a25cc6eca26ab9",
+      "bytes": 3558,
+      "sha256": "49e8af0afa184f9768b4e98f1269d2c5b66fece0ec5beaf076a8bb62dcfcaaab",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Adoption/version-and-compatibility.md",
+      "mode": "100644",
+      "git_blob": "13159dffdb7ad1366e157132d6fb536de4f12cd0",
+      "bytes": 3803,
+      "sha256": "3fd805d4bb9c7a6a8d02675952cfd067bba885a82ae4aff7926e915f4ab0ef3f",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/README.md",
+      "mode": "100644",
+      "git_blob": "ed3b0840b7cc3984499275e402b357ecdca1d053",
+      "bytes": 4792,
+      "sha256": "9b7e284e049c7db7b99202accca50a2e2df4c02a84e6880ad2dc2c508de96992",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/bindings-and-materialization.md",
+      "mode": "100644",
+      "git_blob": "ffbd8bd68dc737d9bad30cb75b652b1316f61e78",
+      "bytes": 5054,
+      "sha256": "943e0f4802ca48f1172791ce663a54d3ca8348ff3f8dfc3aa7711faee2d6bbe0",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/capability-catalog.md",
+      "mode": "100644",
+      "git_blob": "b8ba7529891d1a288b6b7d86846e25f0894d63b0",
+      "bytes": 7472,
+      "sha256": "00d9f644450ff04e6221506b9e9775b617ea4122a065c5888f04b11f69d15be1",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/capacity-and-coordination.md",
+      "mode": "100644",
+      "git_blob": "87a8c4793d8c6bca0e01695f980187dc37ee3a68",
+      "bytes": 4327,
+      "sha256": "3bbd601f8b73ae7e160676ba083477e78b21cfed425194b19f6877ac6bc1a32d",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/composition-and-capabilities.md",
+      "mode": "100644",
+      "git_blob": "e119f4ce2f62b06d028592a48f8890005472ffc3",
+      "bytes": 4611,
+      "sha256": "a4393c8075e1a5db41b0c88d1a65e55a130a26807837b24fca9d4f8fc14fe977",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/contributor-authority.md",
+      "mode": "100644",
+      "git_blob": "53adb081381dcfb0a21be546de7fe54817f2bd80",
+      "bytes": 3868,
+      "sha256": "17775fd44aa4dfb831cbebec06a5adc786111fe6943ffcb7df4432254b1a96ca",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/delegation-handoff-and-escalation.md",
+      "mode": "100644",
+      "git_blob": "39305ac352af64f8395002f3c159a46d0f0792ec",
+      "bytes": 4971,
+      "sha256": "1b2c08b6f62e02eb2be66be9993ad3d8504192d1d5681d6b4aa162f0cd776e0a",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/glossary.md",
+      "mode": "100644",
+      "git_blob": "5e62e03077fc8492a87a4f8573dd5622a4550406",
+      "bytes": 5818,
+      "sha256": "a3f907820891a18e8b1d1bba91ec06453a4b14cdb9e33d99f55aab57d27acdb4",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/protocols.md",
+      "mode": "100644",
+      "git_blob": "69936dbc338ec547acc9009514718e6c968cd050",
+      "bytes": 5824,
+      "sha256": "e5db504cb34c78a005df212b7b548c6c5569d34c51012818cb4e841015a85fc5",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/role-and-specialist-catalog.md",
+      "mode": "100644",
+      "git_blob": "b0d485934e2f397fe859b377944eb29df1f1bda1",
+      "bytes": 5398,
+      "sha256": "a5b5e55bfa3cb9135da68771eafaa668150ac74669bf41cd6977dc12d966f8b6",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/traceability-drift-and-validation.md",
+      "mode": "100644",
+      "git_blob": "e5840b439f060d800b1d9dcd9b3d33aa3797443d",
+      "bytes": 5561,
+      "sha256": "b2910c5c73db40c2e2c7a7ab8a2bddb80d47bf5b012323e643d81793b32d0186",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/workflows.md",
+      "mode": "100644",
+      "git_blob": "eb0295ea81d45faf0513827f87feda1b74c3f16a",
+      "bytes": 5690,
+      "sha256": "040df53e78e33c54b9703d0b0bee49a09a6cef789e35812522755d9650421396",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/README.md",
+      "mode": "100644",
+      "git_blob": "432e9b206411458813b69b6558d0d59db811f95c",
+      "bytes": 4421,
+      "sha256": "b55253e38f7848fa697bc242414b6477550bde6fb902a53280c5601e67471b99",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md",
+      "mode": "100644",
+      "git_blob": "5d3fed2a6ae18621880f9613709b1ecb123a4245",
+      "bytes": 5816,
+      "sha256": "c62660b24dd2e15cc41b6bc8d0f0fcbbc06de4c2e415aeb910e3b94f47e208e8",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md",
+      "mode": "100644",
+      "git_blob": "590e31b2222c18b98233213488c8d94d3770f06c",
+      "bytes": 4706,
+      "sha256": "ec02db81bc82b7344e297fda3151a35117d67957f090b55ff763cc0cf9a91ca2",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/reconciliation-and-authority.md",
+      "mode": "100644",
+      "git_blob": "857beeae269b7ae64eb4e994eebab428334e154e",
+      "bytes": 5074,
+      "sha256": "4c0b75c387edf45f9f5a1aec9b09d7faf4f5b211cd79f97cc53395ccf3fefbff",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md",
+      "mode": "100644",
+      "git_blob": "4be81f3ad5b30f1be191d086a5bc3f5c160ba607",
+      "bytes": 4553,
+      "sha256": "aef921bafd66d02866201505a82da22dd69b4b2d10e358fc73f11b66dd023633",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md",
+      "mode": "100644",
+      "git_blob": "723ff8592c5da43ea07dd7210d9150fe8dde6678",
+      "bytes": 5636,
+      "sha256": "9fec74146b91c3209cafd945ca0d0c8e6d52d60125b09b9b8681491d64f165f0",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/README.md",
+      "mode": "100644",
+      "git_blob": "95919315f04259a8ace4dd859fd42cc19bc687ed",
+      "bytes": 5032,
+      "sha256": "7198739334ec5e19b7be6c4d5c3254d742b546fa149bdcaac98c26d72bbca2dd",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/behavior-and-state.md",
+      "mode": "100644",
+      "git_blob": "7e2a1da025840cd7b89df6e1b6f0d0c171173ca7",
+      "bytes": 5200,
+      "sha256": "844a1c602dd29910cb04def29e31764095f8aa1cdd78c4d1aeed2e111b11ed9a",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/boundaries-and-composition.md",
+      "mode": "100644",
+      "git_blob": "380ed3489d14ed913170eefc3a0ca73c50d8da43",
+      "bytes": 5811,
+      "sha256": "227287e96b15b2837ace330783144cd88051020f6e1ecd9ee9c3f96f0551d8a2",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/components-and-contracts.md",
+      "mode": "100644",
+      "git_blob": "21031e2863b4fe1a14c9293f7ab51683e7a41b9e",
+      "bytes": 6986,
+      "sha256": "c29a870d3461e7737712ba2a930af9d462e2095042b8c286dfe1080e416b769a",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/design-principles.md",
+      "mode": "100644",
+      "git_blob": "cc9f73ce3c5106e1d2d7a6f0066fd54e9b0611e9",
+      "bytes": 5947,
+      "sha256": "794bf9fde3123b7091f2f9459b31dd33794fadc9b8a41a5b0da91bd6241900ad",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md",
+      "mode": "100644",
+      "git_blob": "e20a6cdf5879130fb189b5b274a9f4fbc0d0db44",
+      "bytes": 3805,
+      "sha256": "e37e82d52da8cfbcaee5843f0fbfa2c7a75ec689b00aae39c5435d165b9f843a",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/principles.md",
+      "mode": "100644",
+      "git_blob": "0b480cd5a5a30694796b5bf0e80914ea329818cd",
+      "bytes": 5777,
+      "sha256": "3a3cdd7c32244f910e91f6e670039b0cbdb590a50b7594ff63f83aaecca96c39",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/CI/README.md",
+      "mode": "100644",
+      "git_blob": "7183d62a2b438d0b15f90bd0a1e6d6218cbb42b7",
+      "bytes": 2694,
+      "sha256": "b4c3589a6429f42b7138d083325f4d72963a201ec9af1b17cedffc90e41bd2d3",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/CI/automation-and-trust.md",
+      "mode": "100644",
+      "git_blob": "12e60a5f276774c7ab755262cb45e823435d453e",
+      "bytes": 3166,
+      "sha256": "1640e2c80cac22464e736ccf1a6ab4c52a6fc5eb99d202b8145d3886ca95b027",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/CI/check-selection-and-execution.md",
+      "mode": "100644",
+      "git_blob": "573b041e10a15058bd7f66c2e5e64a86edf401a4",
+      "bytes": 3313,
+      "sha256": "4263a361cad913ab9840cea3bce2cfcb7658161515163a5806f81aaa8b54e885",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/CI/packets-and-finalization.md",
+      "mode": "100644",
+      "git_blob": "16f29468a0bd34127ecaee65b4f2d373e56ef766",
+      "bytes": 3372,
+      "sha256": "847f1aa5fd083564778e3469a76112a2f1f7bd08362f073e28ec0f0a9220e729",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/README.md",
+      "mode": "100644",
+      "git_blob": "765a10c6120973f0973d5af3e124d219da02cb77",
+      "bytes": 5450,
+      "sha256": "55ae51bae414a63dba5b6a0f9213a346a35dc03794f515165ca4a19c481528ce",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/behavior-and-construction.md",
+      "mode": "100644",
+      "git_blob": "1d0792d1e0903f1ce44a8e2a1fb69ece608cdd29",
+      "bytes": 5131,
+      "sha256": "23e0cf0e9e6520e8e3d8489d6d86a419a16a535ea8bdcbaafcf686a3e1c000d1",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/identity-and-values.md",
+      "mode": "100644",
+      "git_blob": "c4e36eed69f6c164ed082e0aba49e78b76cf06ac",
+      "bytes": 4769,
+      "sha256": "786d01be03b38bffa4ec68780bc6d22f94e5accf7441a4b36ba63364f19be9cf",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/invariants-and-aggregates.md",
+      "mode": "100644",
+      "git_blob": "d3d1c93af4382fc8ef56cd1d421769bc9ee014fc",
+      "bytes": 4513,
+      "sha256": "dda33fb19ca2ba05cc46d6acac65214c8c584bb9a8c5dcc02b5eb1e72f88f7f7",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/language-and-contexts.md",
+      "mode": "100644",
+      "git_blob": "64af69a77a476d4a79ba5d6e056b582999f976e8",
+      "bytes": 4518,
+      "sha256": "a8dd5a7c078a7cbc2980667abe3cbff3756f1169d10d64c8700fe63ea4d025c3",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/participants-and-relationships.md",
+      "mode": "100644",
+      "git_blob": "0b15501030fa8bc5a43efc3de88e0a7ed2f079b4",
+      "bytes": 4960,
+      "sha256": "11730af97e51e714fd9036b7380171e70f014b923a57002c0aaa04e5053e94b0",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/temporal-meaning.md",
+      "mode": "100644",
+      "git_blob": "0241847fdce4cd01744ba411037596923b1bfb12",
+      "bytes": 4745,
+      "sha256": "a0901eaed6209a01b52d794a4c38540a1e9a475926fae44c266ca02f1f1a9e06",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/work-and-events.md",
+      "mode": "100644",
+      "git_blob": "a75c113016e53caf29863d73544a8c5e3b2e7718",
+      "bytes": 5125,
+      "sha256": "c1461275b2ac2e6fd51979d6e8a1940df8ddaf4af6edffc935b9438f559a3953",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/README.md",
+      "mode": "100644",
+      "git_blob": "e3e77b9edf0255073d8016267d2b85a8084648f5",
+      "bytes": 5021,
+      "sha256": "af024547656a7ff10024444f792a062f0224ba2b8adb4a05748ead2a2ebc0ae5",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/acting-context-and-policy.md",
+      "mode": "100644",
+      "git_blob": "9b404f4dd7fb82b2343500d870a5ca8fb36788cd",
+      "bytes": 5007,
+      "sha256": "798542a879fb0b51a7a6306b8e6ff55d112ec4b073d62c4ec32346abd4717e2b",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/attribution-and-accountability.md",
+      "mode": "100644",
+      "git_blob": "632260b319ae41bdd9e6bc74e564e8e2a122c233",
+      "bytes": 4535,
+      "sha256": "377541b7610aa36ee950e152e8ecd206f36ddc37ecb96796b4be123a1a0729e5",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/authority-boundaries.md",
+      "mode": "100644",
+      "git_blob": "5f171b6cf489ab0b501e7e27008a37d609608ecf",
+      "bytes": 4609,
+      "sha256": "b5db6aba1be304717d90aca60759b8aee9b47406a076e05615aede0d442c86b0",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/delegation-and-privileged-operations.md",
+      "mode": "100644",
+      "git_blob": "c7b013d631befb0bef6db438a04bd70a43fca388",
+      "bytes": 4410,
+      "sha256": "64fef234afb3d0268f52e8612e83c9223d40f80ab126acd044cca70fdbc44ae9",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/evidence-freshness-and-revocation.md",
+      "mode": "100644",
+      "git_blob": "6f25b4ec348f158110a891ec7bcd895a1c0eae16",
+      "bytes": 4651,
+      "sha256": "f8c860c6947a1f2252254cfddf54d316ad784bafd5e069878c83fe186179fd17",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/identity-and-authentication.md",
+      "mode": "100644",
+      "git_blob": "b10dafd3a5192aa79777b8a2f33ac78336f8e8b0",
+      "bytes": 4380,
+      "sha256": "c58dce5bd00b17788ee46911bcc3249f993eb6cf1b136f0bc26cba9093c2dcd8",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/resource-scope-and-relationships.md",
+      "mode": "100644",
+      "git_blob": "14a840247868f65f95c42d393cd313d2636d1be7",
+      "bytes": 4115,
+      "sha256": "e37fddb9d98f4148536cf159bcd0a570f64cd91e3c6901d062667ed41874b7a6",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/Documentation-Ontology.md",
+      "mode": "100644",
+      "git_blob": "7b910ff9a470a0d0de5e1bf6334293e9f2b1fa33",
+      "bytes": 9488,
+      "sha256": "a81ac4b30037faccbd22e698f9a2ba1beffee1eac9690890e657b37fd64ed997",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/README.md",
+      "mode": "100644",
+      "git_blob": "ce8a6eb4c488c9beaa259595d0663f235b8386a1",
+      "bytes": 3997,
+      "sha256": "6f43712dad03409c08d9ba9efc92d3c8da1f30f110b52ca0808481b73e359765",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/authoritative_content.md",
+      "mode": "100644",
+      "git_blob": "92cf5164a579bfe2c66bc5ed0db45270347a8531",
+      "bytes": 1580,
+      "sha256": "04949ce9d0499bd918df8df8509c652a799c1afa718d4be9d9f0ee42f69d7ff6",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/base_metadata.md",
+      "mode": "100644",
+      "git_blob": "150b8a8e2c0d8c4b04f860f49c5cc21014e37b0f",
+      "bytes": 3187,
+      "sha256": "274a7eb09a9fd5888e116691db403f48c5063b4e92466142eef8f4bfad114830",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/general_content.md",
+      "mode": "100644",
+      "git_blob": "8b2d7a7aea833a8a5f0e3e83a885f08f0e7085df",
+      "bytes": 1463,
+      "sha256": "b854f40ac4c47f85e6a77ac946c49ac8d3f50e3f863191348211a72790baedc3",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/planning_content.md",
+      "mode": "100644",
+      "git_blob": "4aee62535cd392bc24f6a916aff459618abb5e71",
+      "bytes": 1613,
+      "sha256": "f090dae95e7eeb48412d1b231a37fb8379debabe7a6e4e3a4f24b3e8d3d5c74a",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/README.md",
+      "mode": "100644",
+      "git_blob": "39c94cc9907ed4964938fdac5da576dd61758e9f",
+      "bytes": 5055,
+      "sha256": "4702b7d8cd2f57303475c4ef037bdff4176b7dac3e5a5ca6d8263b72ee61b569",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/publication-and-retries.md",
+      "mode": "100644",
+      "git_blob": "10d308b059d64dcbbf71a1403bc4945cdf9eec47",
+      "bytes": 5571,
+      "sha256": "f48e9803178e893938fd3c08c9974d93d0c5f99a572520aabdc7133f4b4ecc74",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/recovery-and-verification.md",
+      "mode": "100644",
+      "git_blob": "c092d6e0be17e846996fa2fd6143d8091c542b39",
+      "bytes": 4830,
+      "sha256": "94ea86815d82ba54730f226a6c7d60a17bb1d336b88911631689e9fd7c0b4da2",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/schema-evolution.md",
+      "mode": "100644",
+      "git_blob": "b9fb395622823ec8f4c745e6553b2b34fb995f12",
+      "bytes": 5435,
+      "sha256": "2c5beff1ccf13491dc5a327211c03737457c76774de7a07ae7112738ec782e7d",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/state-ownership-and-projections.md",
+      "mode": "100644",
+      "git_blob": "85153a2d8d8aa699b911264230c095a28b30ea68",
+      "bytes": 4573,
+      "sha256": "4673cd01887f52a7453ab47e5a6b99ce70580936b901f57a848c8af7dcdb334c",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/storage-contracts.md",
+      "mode": "100644",
+      "git_blob": "9e48b3fb4ce153b8930b0059db6a0869e941ef1f",
+      "bytes": 4444,
+      "sha256": "b51d27e7fdb526c6c30b40ccd2b0ff0722085e0c1cbae7f7f588e54dabbc071b",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/temporal-storage-and-correction.md",
+      "mode": "100644",
+      "git_blob": "d3e967b66fa178656d7c8570b589e8d33b2cf192",
+      "bytes": 4700,
+      "sha256": "77c9ea15778a8ae0c65b6e52cbf42c71b66f60c14c507fa32cc14f3668279412",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md",
+      "mode": "100644",
+      "git_blob": "582fc98bbba10b9e10c0b5355f9732615cb01cb9",
+      "bytes": 5237,
+      "sha256": "0aefc38f97bea75748fcd168afe4e5c4398d06ed952e87aa19ada1ac9c8d1d59",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Planning/README.md",
+      "mode": "100644",
+      "git_blob": "86aa0f54477f1467c9fb268ded65f1aa114a2c76",
+      "bytes": 5129,
+      "sha256": "14bd1bf540b2d5915a08aeb7de823712bd7d05fc32cfd40693884fd4344ff4a2",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Planning/architecture-assessment.md",
+      "mode": "100644",
+      "git_blob": "c15abe4d4be0ef5dedde94e1db80d14b1925d697",
+      "bytes": 5347,
+      "sha256": "5965b09346289231df400793339b8e758aa7c565210a10e062c9c053fcb8da2d",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md",
+      "mode": "100644",
+      "git_blob": "a6fa489a6843e6ef30e53c6bdf86f78726f159e9",
+      "bytes": 5414,
+      "sha256": "404d7747c6944975af9b5ee8cdeda0fed5b5d480561bfd92d214b19dac438d5c",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md",
+      "mode": "100644",
+      "git_blob": "2c82b5acb7ee4903446ae5899447b125e37a5dd6",
+      "bytes": 4472,
+      "sha256": "ba31c7c7efd7b2643437943abbefcfc5287fbf8cc26d938490ebceb759aaaf5b",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+      "mode": "100644",
+      "git_blob": "c107408a97602f4b9178afc8cf145f440eccd4ec",
+      "bytes": 5791,
+      "sha256": "98bf53088ffeddb98e87516e034c141b9bda8d5e192265fa90672f1260904ab2",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Planning/grounded-discovery.md",
+      "mode": "100644",
+      "git_blob": "20b3d4e86d96fa02aa147eee307d290acdd37280",
+      "bytes": 5228,
+      "sha256": "297488ecd23e506e639747e324d7adb7dece585116a1c0b54402629d06983838",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Planning/intent-and-readiness.md",
+      "mode": "100644",
+      "git_blob": "d8adafbd2706b89eb5cc4b1ab99a7b078b94923d",
+      "bytes": 4990,
+      "sha256": "0cf38d1ec384a3e87120bfb058d5bda0997704a9aa124e005f5fa8ee8f3b0198",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md",
+      "mode": "100644",
+      "git_blob": "80411f4c7033f7a44c2fb70e3aa3c7e80c4de48c",
+      "bytes": 5750,
+      "sha256": "78db4437db7c501d0502bb64c0d8e5ef5a5594b9c49580093932ff15f25b5655",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/RepoManagement/README.md",
+      "mode": "100644",
+      "git_blob": "0a1d79eae6a0f0f506060d0d21456448ad423882",
+      "bytes": 2822,
+      "sha256": "50a1378e610239bfee5eba009e457f5c811e234c13908bbe3bcb11378497af1f",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/RepoManagement/audit-and-delivery.md",
+      "mode": "100644",
+      "git_blob": "9ed3d12417f74d77c14614e32b19bc22881f328c",
+      "bytes": 3063,
+      "sha256": "4f313b0bf7ea9a894e3938e16a5740c2fe195e0ff21dbfe46a4ca8a6a910a505",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/RepoManagement/branches-and-integration.md",
+      "mode": "100644",
+      "git_blob": "97b4c6be1792481f7f577249df906042b57b82ed",
+      "bytes": 3144,
+      "sha256": "f35416d99e31dd56827a6cece3cbc3ac4b6718db0bb89b6758e46f07f70c7816",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/RepoManagement/delegated-maintenance.md",
+      "mode": "100644",
+      "git_blob": "c9a36712a5924e16a3af67f734085b7610960fc8",
+      "bytes": 3018,
+      "sha256": "1548856c19e6137b7d757f63d66241a1bd080e04fd858701668131a766c41203",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/RepoManagement/operation-authority.md",
+      "mode": "100644",
+      "git_blob": "6fed655a24acd46ef8d2b4f1c96e258b7b2786e8",
+      "bytes": 4032,
+      "sha256": "2911c4b6c0944c8bf84e2d2c5bbb0d2669fe91e0484c1bad503a3e8c9434ec87",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/RepoManagement/principals-and-permissions.md",
+      "mode": "100644",
+      "git_blob": "1c4fec4b3697f8dbd83a9a839dea300edbea9707",
+      "bytes": 3263,
+      "sha256": "f4ac9b4ba33203cf4b69ab885c644d5e5ce7b0317a016a226299c0e2e5fb1355",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/AgentRuntime/README.md",
+      "mode": "100644",
+      "git_blob": "31430892330ca9548cbddc4b1ee2cefe3744cffc",
+      "bytes": 3024,
+      "sha256": "c6ba02d3b553e0ed533f4b99f853a1dd74537a026a01b37418f4e461ad24b656",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Frontend/README.md",
+      "mode": "100644",
+      "git_blob": "4e73efc95a4ea4c2a8e257ecda46123691b72451",
+      "bytes": 2840,
+      "sha256": "9505c0ed3498ffab2ac30a758b4ecc0ae2c703ccf22e7fd073b8f82711e9e6cf",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Frontend/styling-tooling-and-desktop.md",
+      "mode": "100644",
+      "git_blob": "e8e782a7b5e2a78152fdd2ac9ad353245365e3fc",
+      "bytes": 3513,
+      "sha256": "91007ca38dfe4fc47633fbf7b7cf7f94e0d60e74b13ba1dd1b4416180cf39eb8",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Frontend/typed-ui-and-state.md",
+      "mode": "100644",
+      "git_blob": "882cc972879eea188c08c3a87fee2eed9717b76f",
+      "bytes": 3063,
+      "sha256": "61bec8afb83d2ba0d4ecb3f4b22256ed7b2846c6f7f87160d29a7df4d17ec7ff",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/GitHub/README.md",
+      "mode": "100644",
+      "git_blob": "f568b4893ede9da8899aa119fedcde421bd3fa20",
+      "bytes": 3476,
+      "sha256": "5f0605408ce2b634b386c91b9e1237c05756008545190480dd010fc847958476",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Python/README.md",
+      "mode": "100644",
+      "git_blob": "3ad281a3dc8025ee80d7143967b06090a98ed3e4",
+      "bytes": 3611,
+      "sha256": "af350eaaedcb709758eba79b16a946058f41b96d957ce3073ec20e9a1b1b2374",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Python/models-wiring-and-tests.md",
+      "mode": "100644",
+      "git_blob": "5c50172d5a9ba58c43c30044cd45bc27f629ab6f",
+      "bytes": 3613,
+      "sha256": "8f5e8f380f95172a319196f5382d4935eeb1bd945224402fc91a18da8defbc71",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Python/orm-and-migrations.md",
+      "mode": "100644",
+      "git_blob": "9eae4cef3a2f142c2326c4ab8adf287a827a0219",
+      "bytes": 3959,
+      "sha256": "81539ff30c1bedcc6ed24fcf25a454b00ecdcd0c039c67540bd3426bcb2582cf",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Python/packages-and-contracts.md",
+      "mode": "100644",
+      "git_blob": "9982ceda343a7bd4d63e20bebcf30712333a632c",
+      "bytes": 3583,
+      "sha256": "2ed19ab1dd6a0d17ba68c914b399eff45ec80e4a5364893fcdf620c3031b1384",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/README.md",
+      "mode": "100644",
+      "git_blob": "7f40cef394311b9b05faef15bc5f3280d132f341",
+      "bytes": 3102,
+      "sha256": "490c3bd88bea6c29d8bf3e861d0beae1dd6ee9d509a9c96d672c6cbdac00f652",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Verification/README.md",
+      "mode": "100644",
+      "git_blob": "32456c639c4603aa3729011be42b2592c2c9872f",
+      "bytes": 3367,
+      "sha256": "40d53b3dfff56f0a81e4dfbaa56d0c5bab67ebd95e44dc5a7aadfd6725d85d70",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Verification/evidence-and-freshness.md",
+      "mode": "100644",
+      "git_blob": "ce12f7b84f19a5dd40a76d765b7a3ac55852f58f",
+      "bytes": 3694,
+      "sha256": "c876ac7103ea04d7a624fff6d9865662218ce79618dd63fb41e6353c23f472f6",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Verification/gate-and-risk-disposition.md",
+      "mode": "100644",
+      "git_blob": "4a6a6c4bc0f0de377ecf42e6dc24faafcd7bc5e1",
+      "bytes": 3505,
+      "sha256": "b6f3cc61f388251f3fa8d68c0cb03e7748a6e0fde5b8397182b020a1faa5da2e",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Verification/independent-review-and-findings.md",
+      "mode": "100644",
+      "git_blob": "768652346220dc09f03c887be3ac8da734f5cdc3",
+      "bytes": 3556,
+      "sha256": "ee3f13d3487a49e0021331c1bcd0fc66efcf5bc36ad2e51025a603f7a53a7cef",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Verification/scope-and-negative-paths.md",
+      "mode": "100644",
+      "git_blob": "120bc4981c3be8fe8a6da68c5b0425d92a8fe50d",
+      "bytes": 3641,
+      "sha256": "300961c4e25e7a87164736cbfe9e8ca502c5ef96f2b51a4ca0b4505a54071f6e",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Verification/visual-product-review.md",
+      "mode": "100644",
+      "git_blob": "c1cb83fe0d725bda91e99fc02bea80622647bbad",
+      "bytes": 3106,
+      "sha256": "63c81f027743a40bfa9864b613a2617cae91a04f925021c55580fc0c2d6b7108",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Identity/approval-and-deviation-policy.md",
+      "mode": "100644",
+      "git_blob": "ecdc0deecd01088bf4177ab75724e9ff03a21af4",
+      "bytes": 7574,
+      "sha256": "37b131bccb5a7df7047463e4d47689a1589a2c6607f347991eba9c7712c200da",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+      "mode": "100644",
+      "git_blob": "b2f0deb7a83933f8f1ac1289198b19e3f1284a2b",
+      "bytes": 6999,
+      "sha256": "c41dd92f7e2716826e7b5a6001a3aa81bd467f0c7f7538582669ea3be76d8e08",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Identity/initial-profile-and-version-policy.md",
+      "mode": "100644",
+      "git_blob": "1338103f626e0c46b37b954b8b5e48e668f59b0e",
+      "bytes": 5967,
+      "sha256": "211ccc5bf6aba8cd6e4cfef7f7790e383d0297ef8572d529a6b2d57846f40656",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Identity/initial-release-scope.md",
+      "mode": "100644",
+      "git_blob": "112812a70ba0a97f0dd296722cfd517d76373aee",
+      "bytes": 7294,
+      "sha256": "ee6bf70c20dd0729cf1950304581d92f44d0422999f6cbb1f2e77c5b151308b8",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Authoritative/Identity/repository-authoring.md",
+      "mode": "100644",
+      "git_blob": "c87feea6d0b18b7ce861378b70e03158c4e98f92",
+      "bytes": 7963,
+      "sha256": "f547ace77c1948af660d2cf65dac836f26a49188fe45b4c886aed6b8a64f4443",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Authoritative/Identity/repository-operations.md",
+      "mode": "100644",
+      "git_blob": "69091c71bc55f74c56673415fb32de30316f4039",
+      "bytes": 2583,
+      "sha256": "efe64871b15912bb9c39867cec38fa5c9339de156197d7cfd407cc7296dd2deb",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Planning/adoption-and-versioning-candidates.md",
+      "mode": "100644",
+      "git_blob": "cd69971a938046973d9081b122776fe9d2d07acc",
+      "bytes": 3932,
+      "sha256": "84ab7d86f7eab6b7f7eb5955cee7808d1409a97d54d6c88d982c0c3c26ae27ac",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Planning/agentic-guarantee-candidates.md",
+      "mode": "100644",
+      "git_blob": "42b612ec7dbc78dafaa4a8c0f04458895a97bd52",
+      "bytes": 4544,
+      "sha256": "47b230c8e356d6fd4c97a22f5783af8207716846cac00bc476543a5fae2ba24d",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Planning/architecture-decision-proposals.md",
+      "mode": "100644",
+      "git_blob": "7e63c6101819dde1e99823ca59a29ab54d211c5c",
+      "bytes": 9006,
+      "sha256": "953150d2be3699891931254c679aa94eff21f8ca7ec4d3e4e59ee02bb5fefbd0",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Planning/assurance-and-stack-candidates.md",
+      "mode": "100644",
+      "git_blob": "5ac0a5f6e58ef0973fe3e9f65ac9093f9a177ccc",
+      "bytes": 3632,
+      "sha256": "1c956b61f25233fd4557820c5ba2c59dc8090a88de4f3369060e77d652898d97",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Planning/authority-guarantee-candidates.md",
+      "mode": "100644",
+      "git_blob": "aeea2c60300b309aac185ea22987d39e093f85ef",
+      "bytes": 11835,
+      "sha256": "803b87ee08503e1f7787901f678486d30068bc6f4951450f52822fb19a5c3a42",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Planning/buildout-status.md",
+      "mode": "100644",
+      "git_blob": "8c3487e9e2c647e1fceaeef4d80f5e0503b7df76",
+      "bytes": 10494,
+      "sha256": "0e4aade309eb92ff4ffa7764559f6d9689c8d17b29739f7cb0df83c41a479eab",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Planning/initial-release-buildout.md",
+      "mode": "100644",
+      "git_blob": "bbd6b5b0e8494e9477047f162e47453d36ca4bf0",
+      "bytes": 38402,
+      "sha256": "249b4489559c3f85e10497100608cbdc9615651c6809a279bb501a117e6a3e1d",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Planning/initial-release-decision-bundle.md",
+      "mode": "100644",
+      "git_blob": "cbdb8f4d9ea29d7df46e8c128d32e339335ffb6b",
+      "bytes": 9536,
+      "sha256": "9021f413734260a1e8a973e43bd764826b7e66c17e0847d18433aab38f4aa832",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Planning/initial-release-decision-explanation.md",
+      "mode": "100644",
+      "git_blob": "09455c50dfaed2d1ae01bf10922a02b4ff8f31df",
+      "bytes": 5960,
+      "sha256": "4a76447c09834536933b21466b203f8aa31a6e31ab688f7e645257553e5b3a70",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Planning/initial-release-source-disposition.json",
+      "mode": "100644",
+      "git_blob": "e2ed57ad03edef63e550a62df7d7537eff9b0ee1",
+      "bytes": 1706624,
+      "sha256": "87af870e8afd2547be1abafb4b65feebf195b4272c2aea00a6d9034a68af2f76",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Planning/maintainer-entry.md",
+      "mode": "100644",
+      "git_blob": "c85c78e6eba2e0d63f1995e45375d0803917ef1d",
+      "bytes": 1703,
+      "sha256": "b09d57bcd5a89d4c1e3dfbd8b6f7be32ca2ca047a26ddf9ee0205a570fdb1907",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Planning/state-guarantee-candidates.md",
+      "mode": "100644",
+      "git_blob": "1d658166c9c63072fab8513304f7de5c0d13220c",
+      "bytes": 11642,
+      "sha256": "979ce800a7284c371c4d46695e6fbc075c8823a66a4a8cdc9f1890ccfb8d2e0f",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Planning/wp13-execution.md",
+      "mode": "100644",
+      "git_blob": "a4da8ba01524eaaf12ab8aeedb02dc2590da726e",
+      "bytes": 5003,
+      "sha256": "8512ae0e470c295493860f04dfb0709f11f38aa286a90498403127f10840f98a",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/README.md",
+      "mode": "100644",
+      "git_blob": "e56213a19dfc72fbb0b49ff88fb470e59ba38229",
+      "bytes": 8585,
+      "sha256": "274dbe2861376ab8cb0e84c351d281bee75512e70150aff2cbbe4e687723b5c7",
+      "role": "consumer-source"
+    },
+    {
+      "path": "docs/Reviews/adoption-observations.json",
+      "mode": "100644",
+      "git_blob": "abdd6e244ea795212ce649e69b2d1be8cb4a3941",
+      "bytes": 41546,
+      "sha256": "d208045b933d6e34e5ee36903274cf7deb67026cca15c8552aa34fc0c0a65991",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/adoption-source-inputs.json",
+      "mode": "100644",
+      "git_blob": "d9b7d2d721b0b000d9212fbb06d39e939d116af8",
+      "bytes": 372564,
+      "sha256": "17d44dfb47df97f45c1129c0a961f354d796b5d634f61a92d0e0aacac0dad5c8",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/adoption-source-reconciliation.md",
+      "mode": "100644",
+      "git_blob": "e1cd8ed41ed2079fa560fb20cc2ee2634f55e3fb",
+      "bytes": 8647,
+      "sha256": "3960d73620212e5b81646f1492e1d0dc4614b41a5f51a3804f26f0fe173af39a",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/agentic-development-check-inputs.json",
+      "mode": "100644",
+      "git_blob": "ea842ca36f8c19431ce0fb88c23489655b9ae958",
+      "bytes": 25018,
+      "sha256": "a55d08babc6afd08cea83de9a13331d7b4f78f2bda036b6a48078748d6c0c811",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/agentic-development-source-inputs.json",
+      "mode": "100644",
+      "git_blob": "547d2c816ea854996a8fe82ae5a0a01268b0537a",
+      "bytes": 343624,
+      "sha256": "2e8ba652fb87a91bfe82058a515fe31a1200708ca883321e0dc6764bf3664a0c",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/agentic-development-source-observations.json",
+      "mode": "100644",
+      "git_blob": "7191e92e82b159e2d8bf5bbe8a4d5d771dcc6f5a",
+      "bytes": 23416,
+      "sha256": "bc3042826dd4ed7b7d4a7bda98ce4dc0738715a06eb9d6e2757477d421af4d41",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/agentic-development-source-reconciliation.md",
+      "mode": "100644",
+      "git_blob": "c9cd8f76676ab070e3f4fe05c5a0ba96d85435ad",
+      "bytes": 15066,
+      "sha256": "4fa8369ab464ddd5e5830353155dbf527326110722c6b8800eaf67496c247d7a",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/architecture-check-inputs.json",
+      "mode": "100644",
+      "git_blob": "0723d94abd95ea6fa38f8fb20854692e67895715",
+      "bytes": 9378,
+      "sha256": "247df917ffe762a75d2fcefdd97d8ddbe1c7ba654a1084b34a0cc6d9afeec3a3",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/architecture-source-inputs.json",
+      "mode": "100644",
+      "git_blob": "299960128445100dcf7931d1dc27b8357d6621cb",
+      "bytes": 10930,
+      "sha256": "b26a5e4d90927a8a1075ce158c9d6681951999c673325c2875b162bc19257a99",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/architecture-source-reconciliation.md",
+      "mode": "100644",
+      "git_blob": "3d6b3240b97ec01508db67811ccd91a9ff7f6737",
+      "bytes": 11104,
+      "sha256": "9b9e69e3fe1a06ec50187c6c12ab27c72be506412c5e31b75e8ea182e1c0000d",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/assurance-check-inputs.json",
+      "mode": "100644",
+      "git_blob": "5e96d2ee073837c0f84d88175cea2ac5696a7b51",
+      "bytes": 37660,
+      "sha256": "b481ca36f476e30ae77ab889fff24898d2f62f196ddf29dac463cbf2037701c1",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/assurance-observations.json",
+      "mode": "100644",
+      "git_blob": "795787705195ba6cda77501a47483c50378113ef",
+      "bytes": 30195,
+      "sha256": "26abc0b29e18a2ee8badc7274402ea664865b55562fe297910acee511df02272",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/assurance-source-inputs.json",
+      "mode": "100644",
+      "git_blob": "62629e617f60ae168a04e3bfaabef21bf76c63b3",
+      "bytes": 381892,
+      "sha256": "c323712e7067e108307e64535ddfc5b4a7f2bc5707b28f97ee8c8e01355a2646",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/assurance-source-reconciliation.md",
+      "mode": "100644",
+      "git_blob": "b0f6d090cb7877baccaa888759ec8634cba589a6",
+      "bytes": 18457,
+      "sha256": "996dac49ce9b8a719f1bdc9308f49db014b6bc145f7f96223c95c7efda105bd2",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/domain-modeling-check-inputs.json",
+      "mode": "100644",
+      "git_blob": "4a03c773922d07d7b541580f0e239c8b767a24b1",
+      "bytes": 12139,
+      "sha256": "3067337521e84b8d363ffbddada7fdce58e76b22f955b7ea0fe2edcb1d588173",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/domain-modeling-source-inputs.json",
+      "mode": "100644",
+      "git_blob": "1388860d24fa6488feb911ee56c6b5e397dff069",
+      "bytes": 27636,
+      "sha256": "3a706925f4061a7a06220950386a99cc07aaa30101796d69ddd5bcce3c5f58e1",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/domain-modeling-source-reconciliation.md",
+      "mode": "100644",
+      "git_blob": "304bd44733b0b4b2213ab80e19b5d7b2803ae2cf",
+      "bytes": 15546,
+      "sha256": "14aac51dc51e15b077e1c1c22b49a52e45eae4a93b0be8f7bec4634b86d4abcf",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/final-source-inputs.json",
+      "mode": "100644",
+      "git_blob": "ef02efa7a22cdce69ccb06f313a5be0d611077b1",
+      "bytes": 2157286,
+      "sha256": "ce367bf0477ce4989ac3182eb58834b204facab3cb591aa7a6933f4937748644",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/final-source-reconciliation.md",
+      "mode": "100644",
+      "git_blob": "8e2cac755b3bfb0453c282a946fe17cbaee86506",
+      "bytes": 6183,
+      "sha256": "1d4bba6b70f125cfd4d9da42b85481ef0a354655403428782a5f3f2475c442d8",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/foundation-assessment.md",
+      "mode": "100644",
+      "git_blob": "e26acdc1e1559094c073a0b1a4dd7f65c697830e",
+      "bytes": 4760,
+      "sha256": "13511febabd9b9c3f435e0f2910178414db61999a49443c5bd815a66836a2676",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/foundation-check-inputs.json",
+      "mode": "100644",
+      "git_blob": "fba2759f9e5234be1c6dc61e76f2ac6718c12212",
+      "bytes": 8413,
+      "sha256": "0fca5efbbb6fe92e427b3b57adc3cee118adb35bbec350307637d83787aea450",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/identity-authority-check-inputs.json",
+      "mode": "100644",
+      "git_blob": "c218ff21057c0f58aac5ab40e4b2a41d9e9d95df",
+      "bytes": 18835,
+      "sha256": "d950fb0c7d33e7f73bff3a3315b862f7f008d2e4733cb40f6a53885d90057d16",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/identity-authority-source-inputs.json",
+      "mode": "100644",
+      "git_blob": "012289950e67e2e6ce4cadf1ada674e3cfa2466d",
+      "bytes": 30839,
+      "sha256": "afa39bd4264cee5994c6f16136c9cb34cc4b1d876a5352ec46c80ca902d6bfbb",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/identity-authority-source-reconciliation.md",
+      "mode": "100644",
+      "git_blob": "1530375dbe7f69894c1bbc40be3e5a99bb6dbb13",
+      "bytes": 17914,
+      "sha256": "9ede882c85f9f3263c32d0462927733aa5d9fc837582c767583320bf52ced390",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/local-contract-check-inputs.json",
+      "mode": "100644",
+      "git_blob": "02ac30831f2c7a2a1a56f2566673942ce0770091",
+      "bytes": 21130,
+      "sha256": "fc204fae4de6db84492e1666824e5fb5acb5dcbf5dca48b65c8a03d2d3ff0d41",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/local-contract-checker-observations.json",
+      "mode": "100644",
+      "git_blob": "e0a0a81f78de23c44112b1d13866e3e9aeef7093",
+      "bytes": 43604,
+      "sha256": "bf99e3f79ba7b7525e19887cf78781e47e6f12191a20ad5d3d83f0489086b871",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/local-contract-source-inputs.json",
+      "mode": "100644",
+      "git_blob": "3732ef5f75e52f8395eb3234735accd2b0e52815",
+      "bytes": 26774,
+      "sha256": "94ef0aea2e71310f646af3f2a58587d7f5a0d5c1a93e6286d2498a77a1201a88",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/local-contract-source-reconciliation.md",
+      "mode": "100644",
+      "git_blob": "9761cd7f217637ba62c43e4744d925614aa9efc6",
+      "bytes": 16454,
+      "sha256": "eaf179d4fc0d85c11e14b2d1f9e3f4f56a17354477a0886194f22991b3c1152c",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/persistence-check-inputs.json",
+      "mode": "100644",
+      "git_blob": "5505b9d4016cbaca39fa677d62db4722a669aa8e",
+      "bytes": 15139,
+      "sha256": "69b0b4f35789d8bdf3fddfa32fbee32fbdaef865a5a7f41ef2f13388b8958dad",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/persistence-source-inputs.json",
+      "mode": "100644",
+      "git_blob": "a5934382e0b2d9730f7cfb6447ff2d14eb5189a3",
+      "bytes": 19680,
+      "sha256": "28aee4b2f884553c59643ae4f75f606ea813181bbe1119a05c2929eb293eae9e",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/persistence-source-reconciliation.md",
+      "mode": "100644",
+      "git_blob": "83598cb69dc444ba67c070ac36979cf052651274",
+      "bytes": 14689,
+      "sha256": "5f52dbe4a857aff2694dacdd185718e3a01fa231e4fd9a459e8dd40d98e49716",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/planning-check-inputs.json",
+      "mode": "100644",
+      "git_blob": "6e291581242668717a57795c956aff64dfda62bf",
+      "bytes": 27934,
+      "sha256": "131c85356cdd0dba5bb504926c65c0f193fd330d450c09fdcb5ebceae370f03d",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/planning-observations.json",
+      "mode": "100644",
+      "git_blob": "6532076e01f8ee5378aec571b4fd3942a7816a4c",
+      "bytes": 24153,
+      "sha256": "2f42360e52247bf2e81ef454c8f3b666613833f0a62fb8b59584e015cbbb0d01",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/planning-source-inputs.json",
+      "mode": "100644",
+      "git_blob": "d2c716517dd37f42142e7993fee2b89049b286fb",
+      "bytes": 153838,
+      "sha256": "ae15358a16bcf9dfde0f2421c953a3803af08979ce9dcdf4ef047e902b88c4a4",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/planning-source-reconciliation.md",
+      "mode": "100644",
+      "git_blob": "c56c0f3a658e4ff945bfbbd00f0adc7e060e210e",
+      "bytes": 14291,
+      "sha256": "68e2fbbb3eceb1594bea5de8ea4fd9cf5159fd70f0822b6a179c02b60d2dbe8b",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13-readiness-assessment.md",
+      "mode": "100644",
+      "git_blob": "5fe63c954e3ded0abd0d576a1fb146afd1df7e10",
+      "bytes": 14747,
+      "sha256": "9cfd0710b8617a76dc658c12e52a9f280eef248fff874df3ca93f421ce54be97",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/audit_followup.py",
+      "mode": "100644",
+      "git_blob": "01c64812f1fac67d3271d4e372502c0242a81263",
+      "bytes": 3205,
+      "sha256": "ad4a17b47538de4cf7be69b06898c9bc6f2fa8771121b560703bad36803124e0",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/check_navigation_delta.py",
+      "mode": "100644",
+      "git_blob": "6e41ecc77f0aadc2a8560c444aa5856ce93eb0a5",
+      "bytes": 2289,
+      "sha256": "db2b37288667d2c615a956bf7b4e6ccd01aa6dd1989dfe10998211c599b60a2f",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/check_profile_delta.py",
+      "mode": "100644",
+      "git_blob": "ab80d8e2288945e253ec79ef40f740809269e3dc",
+      "bytes": 1558,
+      "sha256": "04b3fbca77b0e7bff0727964c821e5b75f1de7c75ec21a0c27af0fac2c4d24d8",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/commands.jsonl",
+      "mode": "100644",
+      "git_blob": "d1ea2268663330881c6cb969c9f547dc7cedbd10",
+      "bytes": 49349,
+      "sha256": "978f605baf9c1181f832a535825f12954163618424107b39ff0df6196d9432b0",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/comparison-facts.json",
+      "mode": "100644",
+      "git_blob": "1e304f5efb12f8d912fc5dbb8df5a16aaa493619",
+      "bytes": 1775,
+      "sha256": "f0d794a0d85c99525aad1bb046e01cff54f7778279259477ea3d31646262a697",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/delivery-manifest.json",
+      "mode": "100644",
+      "git_blob": "9194f3f7cfa7d7a15a7a293ed1aeca9c45a5e2f9",
+      "bytes": 4288,
+      "sha256": "e35d3c86e2326d95945e63d11ef0238e2b1845f59964f9676f4303357f96b253",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/input-integrity-after.json",
+      "mode": "100644",
+      "git_blob": "9c2213775556f55665470c798e1a0ceec0e1baf1",
+      "bytes": 502,
+      "sha256": "a18b691aec305147aa87057b920b5f9abd98e0a0ec4544035d2faab2c2fd7316",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/input-inventory-before.json",
+      "mode": "100644",
+      "git_blob": "e6cf60506e6f91dcfde7bc8b17e933459c9a874f",
+      "bytes": 163761,
+      "sha256": "acd8fb5c6173bbc841062cd9c333d35ac0a74217b144133a2434e6ed83f4738e",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/navigation-delta-check.json",
+      "mode": "100644",
+      "git_blob": "94afc2354a25c55f3ceeb09d3280ffb8cc1e8743",
+      "bytes": 3040,
+      "sha256": "60e62ba2996b2c8c8b68813acc74480029b1021172eda4e31e581fb0835821ac",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/normalize_reports.py",
+      "mode": "100644",
+      "git_blob": "ff44d6cbe573767d3b6ab71316f84c5652437021",
+      "bytes": 2492,
+      "sha256": "82d549e8a6b301280b078153fe11284cc92bea2a7a4653b097a9217f2cbbbcd3",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/old-new-file-delta.json",
+      "mode": "100644",
+      "git_blob": "7f912e7c8c1ae4321c422e0de183faf5dc9dfb5c",
+      "bytes": 1370,
+      "sha256": "1ad445c645e7db3d0e62eab21d61d45097629514aabc6d8ce8f22e20afc9a6c0",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/old-new.diff",
+      "mode": "100644",
+      "git_blob": "0d7eb43d9e289b4879ddcffdbfa3a6b083dd94ac",
+      "bytes": 59991,
+      "sha256": "4818b0130caec7809a5e9fab83c50332d8b89e63f5a38c0340749b0ecf3558a1",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/parsed_reads.jsonl",
+      "mode": "100644",
+      "git_blob": "52585fc53dd8101d6180f075759a91edc9097ea8",
+      "bytes": 12338,
+      "sha256": "b8aeda6252fdd10b0255f5ef608018782a564111ae7c207108b263adb8457228",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/profile-wording-delta-check.json",
+      "mode": "100644",
+      "git_blob": "873bf82c6f342bf1a996d68f8924ff426b870f3e",
+      "bytes": 1345,
+      "sha256": "3a91e07ac0c5d708c4d986dd06986956e1f4517e88edd5ae333959ff3e6107df",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/reads.jsonl",
+      "mode": "100644",
+      "git_blob": "4782dbeb39a9c131ffb2d8cbbecb2c81cbdcd9db",
+      "bytes": 62769,
+      "sha256": "b21672e125448c40826f3ea475ba5f3381f9d058141544e24884955debbed81a",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/report-ontology-check.json",
+      "mode": "100644",
+      "git_blob": "432bf5d5181394b5ac3bbbe8216d9e216a4c855e",
+      "bytes": 931,
+      "sha256": "8b1a7469ae2a40c085d7ab48fdf84be549d9cd29429ba6af7587f116a882a111",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/retention.json",
+      "mode": "100644",
+      "git_blob": "733a21d3c82d08e47d90ff8976d93f187fd2c2d3",
+      "bytes": 8531,
+      "sha256": "20f408af05600113cdf3618a390799b7384bd53e11785ccbe6d683d94fe4be90",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/review.md",
+      "mode": "100644",
+      "git_blob": "26dc108604ce2b5c2daa1106f48973606ff5e1fc",
+      "bytes": 22727,
+      "sha256": "ae813370b9e48d815ce005a536493ec92833adac2b7760ff445fb8e4006837ab",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/review_probe.py",
+      "mode": "100644",
+      "git_blob": "9e76765c0256589c860c87351c089eb189070dbc",
+      "bytes": 5407,
+      "sha256": "00350703c854f4d47f22442cc542f02be40a5a149dbcb9573089aa72319fdaec",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/review_read.py",
+      "mode": "100644",
+      "git_blob": "03474b576f1379c389376c1d342438e6e2931253",
+      "bytes": 1507,
+      "sha256": "ff1295570c25b2d3f32b84096a7e180e6d95747039bb7d0f81e994426ec3fb21",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/run_checks.py",
+      "mode": "100644",
+      "git_blob": "0f88026d7c412145d503ed995e805aa7e7ceeb66",
+      "bytes": 4632,
+      "sha256": "67b419eaddf941be10ecd1f5365ee74283f85c5820365baacd9b2ed1b92071d0",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/supplement.md",
+      "mode": "100644",
+      "git_blob": "1a410d4a7b035a973598b9851814301a6e961dec",
+      "bytes": 12579,
+      "sha256": "4c46925d8a9cea4ae10945b39305419715ddaa384e8f53c6ad46c14be4c6a89b",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/t01r-independent-audit.json",
+      "mode": "100644",
+      "git_blob": "e381cb855cd46f195eec21a42f73d5f06071ec0c",
+      "bytes": 885,
+      "sha256": "366bc10b4f944a69519c585fb85d583352539507c10e98278f7a7c3b9e2f8105",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/t06r-independent-audit.json",
+      "mode": "100644",
+      "git_blob": "3e756b3dd73b881d39e01fd6913046f6dff6fd50",
+      "bytes": 1047,
+      "sha256": "0e13aa68d0ae130f3621151206b43bdcdbac98881dd7a21340c96c501fa77ba1",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/validate_reports.py",
+      "mode": "100644",
+      "git_blob": "98aaef67a12314bbc21dfecdcc5462182948d83f",
+      "bytes": 1337,
+      "sha256": "e84ae8de1a3488e397e8f8f5cedfeca2cded9dcd765d5630d2133393850cb386",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/write_delivery_manifest.py",
+      "mode": "100644",
+      "git_blob": "ac6b5855ce062dbf961f680f81ead9a98dc693f7",
+      "bytes": 1261,
+      "sha256": "7e9e456779116bc030d8a0c01f918618bfeff87618124b7943f1163cfde57934",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/baseline-files.json",
+      "mode": "100644",
+      "git_blob": "4acbf3b6b3977729eee83fc3f985ead0d7eb6d78",
+      "bytes": 32047,
+      "sha256": "339464f8c00b87a2eb2884367f8f08f7d394352ff77fde05c989ddbacf9e31ef",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/candidate-profile-check.json",
+      "mode": "100644",
+      "git_blob": "7f732ff6709dd5dfcb8c74687d2d01cfcc27701c",
+      "bytes": 425,
+      "sha256": "f738bc3d77dd77630a005ab51210a01a0acf282f2bf20c155f001527ed9d8aa2",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/documentation-check.json",
+      "mode": "100644",
+      "git_blob": "838502a03b63cebb8bffa63c875f757003d456f6",
+      "bytes": 439,
+      "sha256": "0e5eebc17424b1a6729cd5593bff5b6f5dd0ec25606cbbc31e6aa9391cb73d7a",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/file-reads.json",
+      "mode": "100644",
+      "git_blob": "e247bbe3bda88e4db01af1ecbd80dc9cf5267c21",
+      "bytes": 10360,
+      "sha256": "d7647c0954194df21d55d16c5857c12e87410f82ea4a34d8fc868e691ac42033",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/illustrative-evidence-check.json",
+      "mode": "100644",
+      "git_blob": "4e20d009510303fdc0b78b9ba3abb65ebd9ae355",
+      "bytes": 411,
+      "sha256": "a4ed994fa028c8fa99cf523b1ee91125ec0ea4049d37fef26aa112b2234c7628",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/integrity-comparison.json",
+      "mode": "100644",
+      "git_blob": "dd82936e4e058deca2a158b22e65c674dad1f425",
+      "bytes": 273,
+      "sha256": "d0c54c2eef4f1d2ac920f00f09b24ac0d0047796b161ec716439794f5236e2ce",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/manifest-inspection.json",
+      "mode": "100644",
+      "git_blob": "611c91e4c78fe0de2e7e9bf377d2809a7f7c76cf",
+      "bytes": 217,
+      "sha256": "385ba8d320cf449fe5f3a3437a8461a7bd29d3dd6c9e973bec08f6fe9c71f2a7",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/pilot-tests.json",
+      "mode": "100644",
+      "git_blob": "a0658af6011c29eee343b5b5a1a2af5b42aefbcb",
+      "bytes": 699,
+      "sha256": "b5678bf435c7f19b85eb347f603f46d8fc91a0f05f48cca250e0bdd4a8dd6cc7",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/reads.jsonl",
+      "mode": "100644",
+      "git_blob": "ef99fa89636129379df186f7b8ad796b2415417d",
+      "bytes": 9234,
+      "sha256": "cdd8a859dcc3fa92287a66bd7b22a7080846ded7265ceb9dc96f559889565ca4",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/retention.json",
+      "mode": "100644",
+      "git_blob": "746f0ae9d0915c0280e3664dc03cedc15117a803",
+      "bytes": 4926,
+      "sha256": "c5a920259b47b622a9e9a3c5f89d5f79f1c600288c57a38677ed525efe796eac",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/review-evidence.json",
+      "mode": "100644",
+      "git_blob": "c047d3a1d79a3c8fdd990edae966f17e5dc33c4d",
+      "bytes": 5816,
+      "sha256": "dbc323743bc751510637ecd1e5e34bb817b045b3a2690253d6b25dbbfa336cb1",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/review-notes.md",
+      "mode": "100644",
+      "git_blob": "40295ea3ad877c953877318a8ac95589b8d8437b",
+      "bytes": 10301,
+      "sha256": "1a12cac8c96aab34c29c36c8e03415ce5590df62e1bccfb6df09f6117eb07b27",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/snapshot-verify.json",
+      "mode": "100644",
+      "git_blob": "7a8b491c6a46ac60b2baf3898afec3fe535a92fb",
+      "bytes": 434,
+      "sha256": "1c89eb3fe4c7842687f3a4bab1855dba85dafe629e9ee08c970c5d8b0f987cf2",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T01.json",
+      "mode": "100644",
+      "git_blob": "a296685f67a6963cf2a45c0f41b82cd86f3bf84b",
+      "bytes": 442211,
+      "sha256": "7687c197be7838374d78518f0449d551af152030365708f3b8a70c9d8fde9715",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T01R.json",
+      "mode": "100644",
+      "git_blob": "eb1a725bdeaa8ec11ab2c861d2d223f5c6019ca8",
+      "bytes": 699234,
+      "sha256": "a6f51bfdf626babadf373600751b2bd8280765069a805695223d6d84ccf5196d",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T02.json",
+      "mode": "100644",
+      "git_blob": "3ad02e7ee3b7a7142fda6596c350a4ddd62cca9d",
+      "bytes": 127872,
+      "sha256": "e52c1112df7e5c902ab0522d4481aeef71e5077524f09613eac4aa93ef89a637",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T03.json",
+      "mode": "100644",
+      "git_blob": "f686ee0081acb77b8c2473e804b01f8c685fe110",
+      "bytes": 802976,
+      "sha256": "fa6a5863dfaa2d8433ba647555ddd0364025697371ffdf14a8e57bffab15dab0",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T04.json",
+      "mode": "100644",
+      "git_blob": "0cc22b7932cfec87b5b6b48fada91d8f022843e9",
+      "bytes": 473408,
+      "sha256": "1fe18dfe4832617cd2695813657b359b8e1ec7f2b82dd4ce9a46afc8c40cdd5d",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T05.json",
+      "mode": "100644",
+      "git_blob": "a231a6a39d84e3d49f1a5d0d4f527280e26e1a37",
+      "bytes": 267086,
+      "sha256": "31e9fa34c023a6c0f468e34c267e3713198bac74b971ad6f6d1fc17f12a7381b",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T06.json",
+      "mode": "100644",
+      "git_blob": "03f8a21dfbf051105e9a832abf0adb68aac0ea0f",
+      "bytes": 336069,
+      "sha256": "40c9fc8b5726ea1d5a4309d46b42a9f91260aa89986b0c88af82dcc38ceb8e3a",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T06R.json",
+      "mode": "100644",
+      "git_blob": "aff5cafe166f5eb7e97d5910b1a540c282cb9255",
+      "bytes": 570176,
+      "sha256": "1eb6a2018283ab15db4c80643b3b186d4837da497f4c71b3bc3497e27eac6690",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/__ai__.md",
+      "mode": "100644",
+      "git_blob": "1a306caad372d3751059fce3c60bb969d4342150",
+      "bytes": 8017,
+      "sha256": "ab98160b4a7030c3ee34fd330d71cb7c285c67c5ac596878b713e80c57b0ffad",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/studies/craig-architecture-historical-evolution.md",
+      "mode": "100644",
+      "git_blob": "dbe602a1ee4d61bd256010b9f15536dca4fd7ff0",
+      "bytes": 25828,
+      "sha256": "cd116f0d80afa62903a464e0586c838987480ed7d5580bb1aa58ac06d32f6334",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/studies/craig-architecture-research-findings.md",
+      "mode": "100644",
+      "git_blob": "cda55a8e3249d088149227e5f229540e4d548ce5",
+      "bytes": 31733,
+      "sha256": "8f228c39192f22c4516676af1a9bc35aadf7bf30fb917ade4cef48e67220f058",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/studies/simba-architecture-study.md",
+      "mode": "100644",
+      "git_blob": "3d4948d87fac4f0e66cd15c9dc6a4a628ce1a912",
+      "bytes": 32290,
+      "sha256": "01be2e50bd76e933de56cf312f2d8ddba5ae63abd23f0b235cfaa209f6d1a3cd",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/studies/simba-source-inventory.md",
+      "mode": "100644",
+      "git_blob": "26eddb7d8eb01b7ed10b999f82179895ae10ae7b",
+      "bytes": 19211,
+      "sha256": "1c6a5ad564e95bb5113dab0b1abd374e314c3187a9bede5e476a8031e9c534e3",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/studies/simba-source-manifest.json",
+      "mode": "100644",
+      "git_blob": "8b386fcf907ff50c2043878e671f1810556f70a2",
+      "bytes": 176372,
+      "sha256": "084d73e7f22884cf8d4a18adfd715330831d39c42c862634e6b089b4e0c5aa21",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "docs/studies/source-inventory.md",
+      "mode": "100644",
+      "git_blob": "235217af43c16fb212b7ceaac21e1c5b263adbfa",
+      "bytes": 101366,
+      "sha256": "cbdee72350dd6d2052c0c5dc3e2bd52c9c9a51234fe70461b1f6ffa1599c29b9",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "examples/authority-change-during-work.md",
+      "mode": "100644",
+      "git_blob": "b203d532b420aff93a2db2db474be2b8e03e7456",
+      "bytes": 5779,
+      "sha256": "7b24aaec440cae25291628b9fe292cdaed5fe4881cd447935892ed1ec23d5b48",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/bounded-delegation-and-return.md",
+      "mode": "100644",
+      "git_blob": "051612822a136a66bbdb53ea78616024bfede3da",
+      "bytes": 6044,
+      "sha256": "6fc3212505a56581de825095bd58b72a7202fcc09825561c2025a505fe7e1824",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/compact-adoption-record.md",
+      "mode": "100644",
+      "git_blob": "9a4e6e2908ee0af65434aeba2341043df28f18e3",
+      "bytes": 4423,
+      "sha256": "1253127da80eb037ed264082289510a0ef7d3ccef69828064152323d88be15c3",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/component-contract-map.md",
+      "mode": "100644",
+      "git_blob": "dc0447eea3663585d49dce2c8f704c25be879b40",
+      "bytes": 8255,
+      "sha256": "a67662e71b6d871fd94baf10a989cb52b53f3f41fa59fd6f45f063592b8eec9c",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/contextual-resource-access.md",
+      "mode": "100644",
+      "git_blob": "55f31570a37dbc5a2db32a9c68127797b210492c",
+      "bytes": 5513,
+      "sha256": "59e50cd9be0b25b781d18691a8c1b84444d011795c77d6e0906f0b8d6caeb0d0",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/delegated-revision-approval.md",
+      "mode": "100644",
+      "git_blob": "a408bd8da15cc0cc86fb3b51f9d456e2fb5fd529",
+      "bytes": 4974,
+      "sha256": "731e59ddf485f2f63687b5ecdabcd7dd0d487f9bda4ecd7484f698b7a2f6019d",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/domain-context-map.md",
+      "mode": "100644",
+      "git_blob": "6ad1312662d1f8a8e3bcd7c39bfa8dedfba41087",
+      "bytes": 4654,
+      "sha256": "e090f9ce1741d2dd6acde4a671a28ed19133a7fb887d30fdca34f4e1e4787144",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/domain-identity-and-history.md",
+      "mode": "100644",
+      "git_blob": "ebfacfc56bbaa1201363eb4a85bb7105ba1f8ee6",
+      "bytes": 5483,
+      "sha256": "87c80a187180cae3c9ea5afe73d1b521ebc7f0ad94f2f03e4a164d5114fb173e",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/domain-work-lifecycle.md",
+      "mode": "100644",
+      "git_blob": "6f591568176919d0fefe1148f0c77b03c0b069f3",
+      "bytes": 6756,
+      "sha256": "e01b14afcf362b02c5b49aa02c26a013f1e99c166723ec0e3c3484dcaf18dae5",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/evidence/checks.example.json",
+      "mode": "100644",
+      "git_blob": "2a4e5789e18328d6dffa9e21fb5ad27db3d2c0c9",
+      "bytes": 790,
+      "sha256": "3195a0bb3b425b372a8ee6b56a2e935dca359e60e12aa597aa5a39a13824b537",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/evidence/checks.schema.json",
+      "mode": "100644",
+      "git_blob": "b0c077abc96286f43819c98cff44246bc3271e18",
+      "bytes": 3639,
+      "sha256": "0d56eec2db1992ab97892643e098445ddcbede3a95452d250b94bcb7b7f027d5",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/evidence/finalization.example.json",
+      "mode": "100644",
+      "git_blob": "a3ad473b99c090459503465b15ccc85c900d991c",
+      "bytes": 566,
+      "sha256": "a96af38d8a376e11411e6f1c534c81de8d73ae3455190c1319bb572da1fa1cf6",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/evidence/finalization.schema.json",
+      "mode": "100644",
+      "git_blob": "1040fa7710f6dd076f12bb2b8b4cf52471b1ee6c",
+      "bytes": 1751,
+      "sha256": "e3f20bcafafbe0add100fd1a08d450bd16f0b854288bcb1f8fc017c77aa59d05",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/grounded-capability-change.md",
+      "mode": "100644",
+      "git_blob": "c38d1a57defd545a72d4c1efd46979f4e660eaf6",
+      "bytes": 12911,
+      "sha256": "5b8632ad299332ce9bbc9458b9fbfddee4607bcb2f89f2226e91f686ff5ee19b",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/local-contract-reconciliation.md",
+      "mode": "100644",
+      "git_blob": "e4caf7abfa5f195cec55f3ffe97f0bd411a2d6d0",
+      "bytes": 6103,
+      "sha256": "d2ae3353a93985c2307d1e8c1b6965a577196afa2be1444f7ec4160064a23c2c",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/local-contract-subtree.md",
+      "mode": "100644",
+      "git_blob": "ba43c1e6a0cabd6b5dda0f74f89dff098501a32b",
+      "bytes": 3846,
+      "sha256": "7aa986247859f9355dcabefe730535b5045db6939556daab43cd405420531e94",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/multi-boundary-change.md",
+      "mode": "100644",
+      "git_blob": "c65181bd5692c31a1e572e6985d3e6a591fae5e1",
+      "bytes": 6861,
+      "sha256": "d74478d4a6597bc28445629d5cca136f5e58f4d27ed597865c2ad1d0628c6ef7",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/python/README.md",
+      "mode": "100644",
+      "git_blob": "f0d45fed34eca4d8e5f310bb666eaa741f73723e",
+      "bytes": 4123,
+      "sha256": "dde4b3ba9cec4150ca8c33c2f3d86cf871635acfe83e0336264381e27b256a94",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/python/migration_demo.py",
+      "mode": "100644",
+      "git_blob": "10a8d3e78b9825ed2518e931db6f3148a6ce8090",
+      "bytes": 2705,
+      "sha256": "babb377735592add6c3e0695e707ecc891849fabeb447956c0e233ca7adca9b8",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/python/pyproject.toml",
+      "mode": "100644",
+      "git_blob": "057991cb47c4c0fa5c6822c7746bb050191f5991",
+      "bytes": 379,
+      "sha256": "c56a3c354029255070fe99de364c65da6cd003af5b784b88c4e7209fd24596a7",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/__init__.py",
+      "mode": "100644",
+      "git_blob": "32721554e89224b5eb844544eae3f66c4d4f405a",
+      "bytes": 129,
+      "sha256": "24b88d65d820c39b2a99ef70ee016c893b951a6b03e4a9cb97846938d036986a",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/adapters.py",
+      "mode": "100644",
+      "git_blob": "059b8b010320512200020f0654a6d56440a6dd36",
+      "bytes": 351,
+      "sha256": "36c31c9ec22997bd79045c267e559358e60ed58b4ddef45a5a4846d847b8ad7b",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/application.py",
+      "mode": "100644",
+      "git_blob": "2787f7cd13d65c4ad0a54e1d1be869811592bf9f",
+      "bytes": 257,
+      "sha256": "5e09ccf4d7e98ed0b65a37721d2c041f4db90fa8ef0979388ba5e70ff2493295",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/bootstrap.py",
+      "mode": "100644",
+      "git_blob": "e99eb3e7a139a8b69917c30559e612ff111bbd38",
+      "bytes": 188,
+      "sha256": "7c6d143af3036d5d348370a1e35109ae663d66872f40e83efa126a8ab122bfba",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/domain.py",
+      "mode": "100644",
+      "git_blob": "d1ebf5a5289413f06f8788f2a43d42ea63aa5aef",
+      "bytes": 573,
+      "sha256": "07dad33f33716d6abe757511c8144238bf35b0b4ab1e4d770754cddd796ff85c",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/orm.py",
+      "mode": "100644",
+      "git_blob": "62ee404659edc091783d8f3f72a46cf2b18ba19d",
+      "bytes": 481,
+      "sha256": "883a2904aeba37089740034305c2cc0986eb01d8218367d601b2e4615779a48b",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/ports.py",
+      "mode": "100644",
+      "git_blob": "69918334ec30ac6eb98f3d4eae163111d15bb3dc",
+      "bytes": 188,
+      "sha256": "3b77d3b44a25885abb6fd45a788a8494368481443f72057717081b311acde814",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/python/tests/test_flow.py",
+      "mode": "100644",
+      "git_blob": "d18517da8b91b85bd7df54c84f326d7d64c32b1d",
+      "bytes": 1943,
+      "sha256": "e4d1464cc122bcc1af3faac8c797dbf268c4e08f92a5d83558f13b65e3b76466",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/repository-operation-handoff.md",
+      "mode": "100644",
+      "git_blob": "66e81e578765674b4262e55a37ccc9920e11da4e",
+      "bytes": 2892,
+      "sha256": "28d79bbc489bab48ae2266fc15d2a53d90040a3009246e3de6eada3235081625",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/runtime-projection-and-drift.md",
+      "mode": "100644",
+      "git_blob": "97e5081512e8a338811fa3a53cb95ed9cdbeb329",
+      "bytes": 5325,
+      "sha256": "20a7a25321919e8aac4576ce47a2e2ff574d80cab50bdf4409e72c759ef404d2",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/single-contributor-workflow.md",
+      "mode": "100644",
+      "git_blob": "600c486cb1b392593b60dfaa41b7bd55555ef940",
+      "bytes": 4700,
+      "sha256": "7bdf3dae0d807944cfa11fd0f80879f0785146a04948c60b6887b3c5bec09175",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/state-change-and-publication.md",
+      "mode": "100644",
+      "git_blob": "340d397ab3969471e3174ebd66877a65e59c499c",
+      "bytes": 6859,
+      "sha256": "c3479cffb20f9950710df5a0c55262f45f909e726f25da6b3205c1048713027c",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/state-recovery-and-schema-change.md",
+      "mode": "100644",
+      "git_blob": "b758edd89596987db529b0d8d0ac7687f01cc524",
+      "bytes": 6769,
+      "sha256": "b4e7b99354a7958f843389b1f6bea7e00bf81997e95864ae215199db6e5714ae",
+      "role": "consumer-source"
+    },
+    {
+      "path": "examples/verification-packet.md",
+      "mode": "100644",
+      "git_blob": "12684eac1c0463db085210e61c9401218c7252f1",
+      "bytes": 3911,
+      "sha256": "5dfef0972b89cf200a3b097cafffd826d9b15994ed0888c6e273a28eb7aa1a02",
+      "role": "consumer-source"
+    },
+    {
+      "path": "profiles/README.md",
+      "mode": "100644",
+      "git_blob": "a02f26a901cc1e7ab5e398e442b71602db22f482",
+      "bytes": 2871,
+      "sha256": "85cb12d2fb7637a3573a1469e97ea055eb9bf61035f8696d97db07fd20610e07",
+      "role": "consumer-source"
+    },
+    {
+      "path": "profiles/core.json",
+      "mode": "100644",
+      "git_blob": "e6846522251059ea5612043065100b313461b323",
+      "bytes": 8865,
+      "sha256": "ff15a5feec912caebbb932c878ac96779f2b3674623371de4e8e47ec8bd880b1",
+      "role": "consumer-source"
+    },
+    {
+      "path": "profiles/core.md",
+      "mode": "100644",
+      "git_blob": "5a458e587181658efb226a14ef978f5669c8e0d7",
+      "bytes": 2618,
+      "sha256": "c75a14d99b1670cecf772c6fa1bbf10f75564dc7f2cfe5840a8fabcb04e8bdd6",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/accountability-evidence.md",
+      "mode": "100644",
+      "git_blob": "985f7bd8163ab5a9aec844139e640ae00a723368",
+      "bytes": 3028,
+      "sha256": "49e7e00141b6eb9df0180c17a3e695a9ce198172915d39689c26f33096dc0199",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/agent-runtime-mapping.md",
+      "mode": "100644",
+      "git_blob": "a242b512ac3b53ca6b8f9d2965d4aff6de2cfdf2",
+      "bytes": 2818,
+      "sha256": "d49c7328b5d6bf71ebb624568c8fd9b20bdf1902b09eccb91af463f22cf525c8",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/agent-work-record.md",
+      "mode": "100644",
+      "git_blob": "b958695f279a6c2049179e473959baee7ea4023a",
+      "bytes": 2743,
+      "sha256": "101e784ec46179d719f75203e834394595fc338fcb36e4931ac8a3031f70fcf0",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/agent-workflow.md",
+      "mode": "100644",
+      "git_blob": "ec5045c726849a63f12f74dbbf285f4fa77baf39",
+      "bytes": 2960,
+      "sha256": "83c4836e3fc79314ab4e361e0111890258370f16f012b5580217623109e2f858",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/architecture-discovery.md",
+      "mode": "100644",
+      "git_blob": "51912beb9ea4adbdb115dba524bb8c530f858914",
+      "bytes": 2966,
+      "sha256": "4a7b7abecf64e79eb74dbd457c9a0fb9c772a01dc4b391a6fe37f49534010f0a",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/authority-decision.md",
+      "mode": "100644",
+      "git_blob": "6e16660165c10fbc0314f66ac8321852128e626f",
+      "bytes": 2950,
+      "sha256": "ad96b7e523d556d5bb508ce7c5f3a40ae476d361cf0c67c424bda2a1be6d6845",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/bounded-task-plan.md",
+      "mode": "100644",
+      "git_blob": "d7d227880e57e10e96e9c450618e2583287706ce",
+      "bytes": 3127,
+      "sha256": "c6474094f5be413bf17b9cb99416faa89e9bb27f70eeeb147ba51c31430f8ea8",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/change-intake.md",
+      "mode": "100644",
+      "git_blob": "eacfe246bdf6d609aff21fb6c6136496fda065bd",
+      "bytes": 2394,
+      "sha256": "e9d58300d477a6d56618828fd5de9818ee55c47ebd4ac1e0f787a4e4cac13917",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/component-contract-map.md",
+      "mode": "100644",
+      "git_blob": "20846752695d5aeca298dbec746edfa8e2ea4c92",
+      "bytes": 2941,
+      "sha256": "a52e6f9231e7d93679fd982fd69536c662ddfc5dc7341af566efce105c8fbec3",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/contract-reconciliation.md",
+      "mode": "100644",
+      "git_blob": "c092a157f3dca35f22b975c3eb26245da8dcc761",
+      "bytes": 2904,
+      "sha256": "454a9d0a5024281aa5d5d289acd0741507d9fdd84eab458035841b13a9e065e2",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/deviation-record.md",
+      "mode": "100644",
+      "git_blob": "5081ffe6aa3df3fe45dc9dd5463b513dd7d9d2ce",
+      "bytes": 1981,
+      "sha256": "4ca6daba7e4ab06eabc22058cc2b9b27ad57e604ec937b8539003f33c8a7325e",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/domain-model-decision.md",
+      "mode": "100644",
+      "git_blob": "7bdda17161451047731b48e3a2483a434a660e01",
+      "bytes": 3388,
+      "sha256": "8473e041725143b0da79a075b223eaf8be49f6adad6b67f0d5a75359dc6b05a5",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/local-contract.md",
+      "mode": "100644",
+      "git_blob": "dc3835b375d85ea54533977f667c3da2fd4a464f",
+      "bytes": 4781,
+      "sha256": "03edebd41d77106fcc2ba0c04da152b539bd4feeb216cbd701b7da3898fe5f61",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/project-binding.md",
+      "mode": "100644",
+      "git_blob": "3a1a0646247b8ac2c7509500cc568e0f9574a5c1",
+      "bytes": 2105,
+      "sha256": "87fc63534f4db7e26f95af758dedba7be755d8304d6af772d63c0d44cbc3d1db",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/repository-operation-binding.md",
+      "mode": "100644",
+      "git_blob": "e50c9114a313508cc71fad94f30e7b9dc314897e",
+      "bytes": 1944,
+      "sha256": "e75fcfa2a9b88b07635073efee547586fdd9e1b550a4d3fe1ab1ee4fc11c1d77",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/review-record.md",
+      "mode": "100644",
+      "git_blob": "be7c17779b0501890fbd14afe74f810fa2f63be6",
+      "bytes": 1945,
+      "sha256": "d44fd9d578e188faaf847c21745205bfb9e7f80fd70d341406d7f8d9138ef2a2",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/schema-change-plan.md",
+      "mode": "100644",
+      "git_blob": "41422451aac220d0ea9c218edb0d2561a181975f",
+      "bytes": 2925,
+      "sha256": "c11c2f22cacfcce2b431d7069a291ed537bf443eff8b9be5dce84e9d0ade2415",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/state-boundary-decision.md",
+      "mode": "100644",
+      "git_blob": "0830dc5ba1e53c9a0a902f8ac23e672ed877d394",
+      "bytes": 3142,
+      "sha256": "4ad2b4471128f6c79049ebff129c23a9be48cf7d4511d92fc7d272cdddfdc8ae",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/upgrade-assessment.md",
+      "mode": "100644",
+      "git_blob": "17a9d7528d389ad6bcfc8b82e6a10b669df2616b",
+      "bytes": 2013,
+      "sha256": "24a5f7d453693727281e6efdbc5ec74480103aee810c9aace6324d1990eeffb2",
+      "role": "consumer-source"
+    },
+    {
+      "path": "templates/verification-profile.md",
+      "mode": "100644",
+      "git_blob": "f3c09fe78e56cffc5699755e47ce354d6cb08013",
+      "bytes": 1950,
+      "sha256": "31d386f47556b4f74dfaa811cb1eb05286923c7f6f989100fa37911789819675",
+      "role": "consumer-source"
+    },
+    {
+      "path": "tools/README.md",
+      "mode": "100644",
+      "git_blob": "c143c6e3ade77b0fa37ee0a3c56f6a972cfaafc0",
+      "bytes": 6977,
+      "sha256": "76bf176750d9ad6e45814275caef33a19100ef23282e190a68e90d803b448be4",
+      "role": "consumer-source"
+    },
+    {
+      "path": "tools/__ai__.md",
+      "mode": "100644",
+      "git_blob": "2004186201726bf333204a18c1bb2ba85bf72fd4",
+      "bytes": 6180,
+      "sha256": "b2697d51967a4b0961579bb9845c2cacdd6a1c1d00eacba648df83358251afcf",
+      "role": "maintainer/source-research/evidence/tooling binding"
+    },
+    {
+      "path": "tools/adoption.py",
+      "mode": "100644",
+      "git_blob": "ff929ba5f8618f28712d28431e87aafd5f33929c",
+      "bytes": 22805,
+      "sha256": "c4124efa06d265aa0eaac6a4d01abf2cda39daeaf4ea5861d9a241abef791947",
+      "role": "consumer-source"
+    },
+    {
+      "path": "tools/check_examples.py",
+      "mode": "100644",
+      "git_blob": "0c9d08e13ee62e014e774d84db102815f4eb5258",
+      "bytes": 5733,
+      "sha256": "1a886ca380f37f0d6d77b5f6ae0d4a50f0f7e39f2c9147b212b2ad9e7a573835",
+      "role": "consumer-source"
+    },
+    {
+      "path": "tools/doclib.py",
+      "mode": "100644",
+      "git_blob": "246845f779ce7eca99ce2bff1fc104b189517bbc",
+      "bytes": 15430,
+      "sha256": "5db2dddef58ba22d793f3c2f68f963506ff68970178b83c6f9d4b23753703495",
+      "role": "consumer-source"
+    },
+    {
+      "path": "tools/docs.py",
+      "mode": "100644",
+      "git_blob": "157d2459727ff405e040975e7c1dfa157063bfac",
+      "bytes": 1593,
+      "sha256": "e8149760e035adaad91fdd5023bac3538117ae2b045734ff5e6e46c7ab6ccbcd",
+      "role": "consumer-source"
+    },
+    {
+      "path": "tools/requirements.txt",
+      "mode": "100644",
+      "git_blob": "e05e128d229764f46a1ae8deda81dd5d98388542",
+      "bytes": 33,
+      "sha256": "a607e34f8f3c405d7e17bd059a081662f806a4d6fcf7101fb9bd2ed06c3d0e2a",
+      "role": "consumer-source"
+    },
+    {
+      "path": "tools/source_ledger.py",
+      "mode": "100644",
+      "git_blob": "0c9b3b4be456734cc3ccde2a0c0b4e8e56923f51",
+      "bytes": 5387,
+      "sha256": "4e44a751868eb10e743997fec4ce945c91ccfe5b28e6a2f998e431aa72965807",
+      "role": "consumer-source"
+    },
+    {
+      "path": "tools/test_adoption.py",
+      "mode": "100644",
+      "git_blob": "bc350ae9ee4ba1172c6d20582a738340f360f25e",
+      "bytes": 9130,
+      "sha256": "b2cfe778967281a1f2c3ccdf4da3c15fefc91b29d333f581e06291597843282b",
+      "role": "consumer-source"
+    },
+    {
+      "path": "tools/test_docs.py",
+      "mode": "100644",
+      "git_blob": "5ff5cd6ae9d7ce00c49d7ce9daffaf9ddfef67df",
+      "bytes": 10497,
+      "sha256": "674308ea45a55298ac9e7dc63ec3f8d76e0c402b7c5c338d1f67e42d8e7bfc70",
+      "role": "consumer-source"
+    },
+    {
+      "path": "tools/test_examples.py",
+      "mode": "100644",
+      "git_blob": "731f249ef9b98972a1f206469c2634b65cb59593",
+      "bytes": 4767,
+      "sha256": "0a81d15c13d97b5a338331e293e78d41dd117c49f0fa9d3ee63ee8a2c8e5c3f9",
+      "role": "consumer-source"
+    },
+    {
+      "path": "tools/test_source_ledger.py",
+      "mode": "100644",
+      "git_blob": "98706e7331aa15a1015eb09c4ed9a2ca3571b40e",
+      "bytes": 3760,
+      "sha256": "4c63539a862ec9ae04d4c046fa98e2aeafbe5f715df424dbbd109846978bd133",
+      "role": "consumer-source"
+    }
+  ],
+  "working_checkout_line_ending_differences": [
+    {
+      "path": "docs/Authoritative/Canon/Architecture/behavior-and-state.md",
+      "working_bytes": 5297,
+      "working_sha256": "a1d6e287ba2bad612cc118a729ae04d72d4ba849605d62da7ba824ab04fb02b3",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/boundaries-and-composition.md",
+      "working_bytes": 5922,
+      "working_sha256": "b4eade62da8557ae3eb7c273b3b9b3eb259cb8afb1ca0258e60211b29a0d7b9f",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/components-and-contracts.md",
+      "working_bytes": 7088,
+      "working_sha256": "f8e2b2763a15d3a347c979d63c432c73c8e0595ba4d096a016debf03bd1bceea",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/design-principles.md",
+      "working_bytes": 6042,
+      "working_sha256": "ba440f48ca9e44fe5eb0a0e29e7512b0a699416dccd98874f8009d9c112a8528",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md",
+      "working_bytes": 3884,
+      "working_sha256": "27eec4009539c88c44b6a22870c567cec55f1bbe44f0a8347899c8ea82278d02",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/principles.md",
+      "working_bytes": 5878,
+      "working_sha256": "5995fc856ac07d3076d668d4ae31f55ad9506a24b7b9207807e8e3d03f40b61f",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/Documentation-Ontology.md",
+      "working_bytes": 9748,
+      "working_sha256": "41656fd9e88b043bac6387fb6a9e349d4270d7cbf4805cfcac08f9a71547290f",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/authoritative_content.md",
+      "working_bytes": 1642,
+      "working_sha256": "419eb30de80889541b4f55968b70f53e5d03cb92d1891e89d58be7dd286a842e",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/base_metadata.md",
+      "working_bytes": 3248,
+      "working_sha256": "990cfafc5f870b07d719fadf582f9865872e7fb65b0ac537dc7ed0a00691a868",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/general_content.md",
+      "working_bytes": 1516,
+      "working_sha256": "ba9eb0013b3a28754124ca436fa046b15f65d70fa3d5c03a38972e0cf3b478de",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/planning_content.md",
+      "working_bytes": 1678,
+      "working_sha256": "cfe63f0128ddfce0ddd447621664bcab4c6e12d9f251a3bd0bacdd67e34eec01",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/Reviews/architecture-check-inputs.json",
+      "working_bytes": 9642,
+      "working_sha256": "44e206411e6cd3401fde45342d5d63fdb9480655ce265a4e824035e8c2a68861",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/Reviews/architecture-source-inputs.json",
+      "working_bytes": 11153,
+      "working_sha256": "2f3f6749ab3f2d4b30905d078b89d7a1b3c7ae5a5ce4640a1152d3e81410e78d",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/Reviews/architecture-source-reconciliation.md",
+      "working_bytes": 11229,
+      "working_sha256": "a8228e545fbff0a9da0d1ce3dc8d8ef007511b879c192ddde658717f0d252b73",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/Reviews/foundation-assessment.md",
+      "working_bytes": 4836,
+      "working_sha256": "1dc1544eb57b6dc27918f99eae27ab1887a6e45b936d66f4250294aec811d191",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/Reviews/foundation-check-inputs.json",
+      "working_bytes": 8644,
+      "working_sha256": "cd3a53d40142bf793eed86c6f5afb14778325f60bbd308312263ff0a750cdc79",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/studies/craig-architecture-historical-evolution.md",
+      "working_bytes": 26036,
+      "working_sha256": "d281a54c07b93f61f0e9cb16f0fc68482c73ad0d48edb99ab61626a3d1850295",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/studies/craig-architecture-research-findings.md",
+      "working_bytes": 31979,
+      "working_sha256": "c38b832b34095dc4c1e739ae69d43697c014845f44e4eebdd6ad3070f98042b2",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/studies/simba-architecture-study.md",
+      "working_bytes": 32547,
+      "working_sha256": "244bfad0e22631847143a04c0261b0da67823b374e32ce2717cc28755daca5fd",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/studies/simba-source-inventory.md",
+      "working_bytes": 19357,
+      "working_sha256": "1d71cf09c74f8df4fdebe795798567bf600d4950f2e66abc8104849bbad41662",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/studies/simba-source-manifest.json",
+      "working_bytes": 177508,
+      "working_sha256": "2d1ca780eeb9c4db76cea6025bd21c9bbae4ee7bdb307922c253b9669de78b32",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "docs/studies/source-inventory.md",
+      "working_bytes": 101873,
+      "working_sha256": "399ba9bf8acb32bbeece03f6edd17a1264194e8ccc3c506f43b7747243d64c3c",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "examples/component-contract-map.md",
+      "working_bytes": 8380,
+      "working_sha256": "7bf6eb1b302f29ed5c4e0bfe01ae485a965f33bbbc22d410a28df1dac1e12a25",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    },
+    {
+      "path": "templates/component-contract-map.md",
+      "working_bytes": 3009,
+      "working_sha256": "09f208b263af5eed70eea0dbf5db752d5dc2ee1a11cf8b36a5771309d74c1407",
+      "difference": "Working checkout CRLF/LF only; inventory hashes exact committed Git bytes."
+    }
+  ],
+  "consumer_snapshot_manifest": {
+    "artifact_schema": "craig-architecture-diagnostic-snapshot-v1",
+    "source_commit": "3c478168daea474772290fb6b3f798d145218216",
+    "collection_version": null,
+    "is_release": false,
+    "files": [
+      {
+        "path": "README.md",
+        "origin": "source",
+        "bytes": 7439,
+        "sha256": "2595c0b287b77781929546f9a7a40197f2ad8713b46ec341346bde3f22e8d252"
+      },
+      {
+        "path": "catalog.json",
+        "origin": "derived-catalog",
+        "bytes": 86469,
+        "sha256": "b296caac358e36ddab033971bff8240a64e114152f16da7d2ce9f765dd89a7d4"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Adoption/README.md",
+        "origin": "source",
+        "bytes": 3091,
+        "sha256": "66ba3cb65404a41900df0eb1d58639c784114cce988484cec0bd495fa382a213"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Adoption/binding-and-scope.md",
+        "origin": "source",
+        "bytes": 3417,
+        "sha256": "f209c92c248ae1e47361c4151f939cabb85e55a77ebf39c545e7beca5217fc15"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Adoption/catalog-and-resolution.md",
+        "origin": "source",
+        "bytes": 3584,
+        "sha256": "0f08658533258f02d2d8f45ff5938544b407e94b13a3ff679a895bfee395c12b"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Adoption/consumer-snapshots.md",
+        "origin": "source",
+        "bytes": 4469,
+        "sha256": "bb47b230216f51411b378fc3370fa30dadde492e7333d3d5a3406f3d625ff7f8"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Adoption/decisions-and-deviations.md",
+        "origin": "source",
+        "bytes": 3123,
+        "sha256": "809c8c48c59920b430b65467b80c1871ea16112f7156b7c9be33d1482e802a72"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Adoption/profiles-and-obligations.md",
+        "origin": "source",
+        "bytes": 3558,
+        "sha256": "49e8af0afa184f9768b4e98f1269d2c5b66fece0ec5beaf076a8bb62dcfcaaab"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Adoption/version-and-compatibility.md",
+        "origin": "source",
+        "bytes": 3803,
+        "sha256": "3fd805d4bb9c7a6a8d02675952cfd067bba885a82ae4aff7926e915f4ab0ef3f"
+      },
+      {
+        "path": "docs/Authoritative/Canon/AgenticDevelopment/README.md",
+        "origin": "source",
+        "bytes": 4792,
+        "sha256": "9b7e284e049c7db7b99202accca50a2e2df4c02a84e6880ad2dc2c508de96992"
+      },
+      {
+        "path": "docs/Authoritative/Canon/AgenticDevelopment/bindings-and-materialization.md",
+        "origin": "source",
+        "bytes": 5054,
+        "sha256": "943e0f4802ca48f1172791ce663a54d3ca8348ff3f8dfc3aa7711faee2d6bbe0"
+      },
+      {
+        "path": "docs/Authoritative/Canon/AgenticDevelopment/capability-catalog.md",
+        "origin": "source",
+        "bytes": 7472,
+        "sha256": "00d9f644450ff04e6221506b9e9775b617ea4122a065c5888f04b11f69d15be1"
+      },
+      {
+        "path": "docs/Authoritative/Canon/AgenticDevelopment/capacity-and-coordination.md",
+        "origin": "source",
+        "bytes": 4327,
+        "sha256": "3bbd601f8b73ae7e160676ba083477e78b21cfed425194b19f6877ac6bc1a32d"
+      },
+      {
+        "path": "docs/Authoritative/Canon/AgenticDevelopment/composition-and-capabilities.md",
+        "origin": "source",
+        "bytes": 4611,
+        "sha256": "a4393c8075e1a5db41b0c88d1a65e55a130a26807837b24fca9d4f8fc14fe977"
+      },
+      {
+        "path": "docs/Authoritative/Canon/AgenticDevelopment/contributor-authority.md",
+        "origin": "source",
+        "bytes": 3868,
+        "sha256": "17775fd44aa4dfb831cbebec06a5adc786111fe6943ffcb7df4432254b1a96ca"
+      },
+      {
+        "path": "docs/Authoritative/Canon/AgenticDevelopment/delegation-handoff-and-escalation.md",
+        "origin": "source",
+        "bytes": 4971,
+        "sha256": "1b2c08b6f62e02eb2be66be9993ad3d8504192d1d5681d6b4aa162f0cd776e0a"
+      },
+      {
+        "path": "docs/Authoritative/Canon/AgenticDevelopment/glossary.md",
+        "origin": "source",
+        "bytes": 5818,
+        "sha256": "a3f907820891a18e8b1d1bba91ec06453a4b14cdb9e33d99f55aab57d27acdb4"
+      },
+      {
+        "path": "docs/Authoritative/Canon/AgenticDevelopment/protocols.md",
+        "origin": "source",
+        "bytes": 5824,
+        "sha256": "e5db504cb34c78a005df212b7b548c6c5569d34c51012818cb4e841015a85fc5"
+      },
+      {
+        "path": "docs/Authoritative/Canon/AgenticDevelopment/role-and-specialist-catalog.md",
+        "origin": "source",
+        "bytes": 5398,
+        "sha256": "a5b5e55bfa3cb9135da68771eafaa668150ac74669bf41cd6977dc12d966f8b6"
+      },
+      {
+        "path": "docs/Authoritative/Canon/AgenticDevelopment/traceability-drift-and-validation.md",
+        "origin": "source",
+        "bytes": 5561,
+        "sha256": "b2910c5c73db40c2e2c7a7ab8a2bddb80d47bf5b012323e643d81793b32d0186"
+      },
+      {
+        "path": "docs/Authoritative/Canon/AgenticDevelopment/workflows.md",
+        "origin": "source",
+        "bytes": 5690,
+        "sha256": "040df53e78e33c54b9703d0b0bee49a09a6cef789e35812522755d9650421396"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Architecture/LocalContracts/README.md",
+        "origin": "source",
+        "bytes": 4421,
+        "sha256": "b55253e38f7848fa697bc242414b6477550bde6fb902a53280c5601e67471b99"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md",
+        "origin": "source",
+        "bytes": 5816,
+        "sha256": "c62660b24dd2e15cc41b6bc8d0f0fcbbc06de4c2e415aeb910e3b94f47e208e8"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md",
+        "origin": "source",
+        "bytes": 4706,
+        "sha256": "ec02db81bc82b7344e297fda3151a35117d67957f090b55ff763cc0cf9a91ca2"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Architecture/LocalContracts/reconciliation-and-authority.md",
+        "origin": "source",
+        "bytes": 5074,
+        "sha256": "4c0b75c387edf45f9f5a1aec9b09d7faf4f5b211cd79f97cc53395ccf3fefbff"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md",
+        "origin": "source",
+        "bytes": 4553,
+        "sha256": "aef921bafd66d02866201505a82da22dd69b4b2d10e358fc73f11b66dd023633"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md",
+        "origin": "source",
+        "bytes": 5636,
+        "sha256": "9fec74146b91c3209cafd945ca0d0c8e6d52d60125b09b9b8681491d64f165f0"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Architecture/README.md",
+        "origin": "source",
+        "bytes": 5032,
+        "sha256": "7198739334ec5e19b7be6c4d5c3254d742b546fa149bdcaac98c26d72bbca2dd"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Architecture/behavior-and-state.md",
+        "origin": "source",
+        "bytes": 5200,
+        "sha256": "844a1c602dd29910cb04def29e31764095f8aa1cdd78c4d1aeed2e111b11ed9a"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Architecture/boundaries-and-composition.md",
+        "origin": "source",
+        "bytes": 5811,
+        "sha256": "227287e96b15b2837ace330783144cd88051020f6e1ecd9ee9c3f96f0551d8a2"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Architecture/components-and-contracts.md",
+        "origin": "source",
+        "bytes": 6986,
+        "sha256": "c29a870d3461e7737712ba2a930af9d462e2095042b8c286dfe1080e416b769a"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Architecture/design-principles.md",
+        "origin": "source",
+        "bytes": 5947,
+        "sha256": "794bf9fde3123b7091f2f9459b31dd33794fadc9b8a41a5b0da91bd6241900ad"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md",
+        "origin": "source",
+        "bytes": 3805,
+        "sha256": "e37e82d52da8cfbcaee5843f0fbfa2c7a75ec689b00aae39c5435d165b9f843a"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Architecture/principles.md",
+        "origin": "source",
+        "bytes": 5777,
+        "sha256": "3a3cdd7c32244f910e91f6e670039b0cbdb590a50b7594ff63f83aaecca96c39"
+      },
+      {
+        "path": "docs/Authoritative/Canon/CI/README.md",
+        "origin": "source",
+        "bytes": 2694,
+        "sha256": "b4c3589a6429f42b7138d083325f4d72963a201ec9af1b17cedffc90e41bd2d3"
+      },
+      {
+        "path": "docs/Authoritative/Canon/CI/automation-and-trust.md",
+        "origin": "source",
+        "bytes": 3166,
+        "sha256": "1640e2c80cac22464e736ccf1a6ab4c52a6fc5eb99d202b8145d3886ca95b027"
+      },
+      {
+        "path": "docs/Authoritative/Canon/CI/check-selection-and-execution.md",
+        "origin": "source",
+        "bytes": 3313,
+        "sha256": "4263a361cad913ab9840cea3bce2cfcb7658161515163a5806f81aaa8b54e885"
+      },
+      {
+        "path": "docs/Authoritative/Canon/CI/packets-and-finalization.md",
+        "origin": "source",
+        "bytes": 3372,
+        "sha256": "847f1aa5fd083564778e3469a76112a2f1f7bd08362f073e28ec0f0a9220e729"
+      },
+      {
+        "path": "docs/Authoritative/Canon/DomainModeling/README.md",
+        "origin": "source",
+        "bytes": 5450,
+        "sha256": "55ae51bae414a63dba5b6a0f9213a346a35dc03794f515165ca4a19c481528ce"
+      },
+      {
+        "path": "docs/Authoritative/Canon/DomainModeling/behavior-and-construction.md",
+        "origin": "source",
+        "bytes": 5131,
+        "sha256": "23e0cf0e9e6520e8e3d8489d6d86a419a16a535ea8bdcbaafcf686a3e1c000d1"
+      },
+      {
+        "path": "docs/Authoritative/Canon/DomainModeling/identity-and-values.md",
+        "origin": "source",
+        "bytes": 4769,
+        "sha256": "786d01be03b38bffa4ec68780bc6d22f94e5accf7441a4b36ba63364f19be9cf"
+      },
+      {
+        "path": "docs/Authoritative/Canon/DomainModeling/invariants-and-aggregates.md",
+        "origin": "source",
+        "bytes": 4513,
+        "sha256": "dda33fb19ca2ba05cc46d6acac65214c8c584bb9a8c5dcc02b5eb1e72f88f7f7"
+      },
+      {
+        "path": "docs/Authoritative/Canon/DomainModeling/language-and-contexts.md",
+        "origin": "source",
+        "bytes": 4518,
+        "sha256": "a8dd5a7c078a7cbc2980667abe3cbff3756f1169d10d64c8700fe63ea4d025c3"
+      },
+      {
+        "path": "docs/Authoritative/Canon/DomainModeling/participants-and-relationships.md",
+        "origin": "source",
+        "bytes": 4960,
+        "sha256": "11730af97e51e714fd9036b7380171e70f014b923a57002c0aaa04e5053e94b0"
+      },
+      {
+        "path": "docs/Authoritative/Canon/DomainModeling/temporal-meaning.md",
+        "origin": "source",
+        "bytes": 4745,
+        "sha256": "a0901eaed6209a01b52d794a4c38540a1e9a475926fae44c266ca02f1f1a9e06"
+      },
+      {
+        "path": "docs/Authoritative/Canon/DomainModeling/work-and-events.md",
+        "origin": "source",
+        "bytes": 5125,
+        "sha256": "c1461275b2ac2e6fd51979d6e8a1940df8ddaf4af6edffc935b9438f559a3953"
+      },
+      {
+        "path": "docs/Authoritative/Canon/IdentityAndAuthority/README.md",
+        "origin": "source",
+        "bytes": 5021,
+        "sha256": "af024547656a7ff10024444f792a062f0224ba2b8adb4a05748ead2a2ebc0ae5"
+      },
+      {
+        "path": "docs/Authoritative/Canon/IdentityAndAuthority/acting-context-and-policy.md",
+        "origin": "source",
+        "bytes": 5007,
+        "sha256": "798542a879fb0b51a7a6306b8e6ff55d112ec4b073d62c4ec32346abd4717e2b"
+      },
+      {
+        "path": "docs/Authoritative/Canon/IdentityAndAuthority/attribution-and-accountability.md",
+        "origin": "source",
+        "bytes": 4535,
+        "sha256": "377541b7610aa36ee950e152e8ecd206f36ddc37ecb96796b4be123a1a0729e5"
+      },
+      {
+        "path": "docs/Authoritative/Canon/IdentityAndAuthority/authority-boundaries.md",
+        "origin": "source",
+        "bytes": 4609,
+        "sha256": "b5db6aba1be304717d90aca60759b8aee9b47406a076e05615aede0d442c86b0"
+      },
+      {
+        "path": "docs/Authoritative/Canon/IdentityAndAuthority/delegation-and-privileged-operations.md",
+        "origin": "source",
+        "bytes": 4410,
+        "sha256": "64fef234afb3d0268f52e8612e83c9223d40f80ab126acd044cca70fdbc44ae9"
+      },
+      {
+        "path": "docs/Authoritative/Canon/IdentityAndAuthority/evidence-freshness-and-revocation.md",
+        "origin": "source",
+        "bytes": 4651,
+        "sha256": "f8c860c6947a1f2252254cfddf54d316ad784bafd5e069878c83fe186179fd17"
+      },
+      {
+        "path": "docs/Authoritative/Canon/IdentityAndAuthority/identity-and-authentication.md",
+        "origin": "source",
+        "bytes": 4380,
+        "sha256": "c58dce5bd00b17788ee46911bcc3249f993eb6cf1b136f0bc26cba9093c2dcd8"
+      },
+      {
+        "path": "docs/Authoritative/Canon/IdentityAndAuthority/resource-scope-and-relationships.md",
+        "origin": "source",
+        "bytes": 4115,
+        "sha256": "e37fddb9d98f4148536cf159bcd0a570f64cd91e3c6901d062667ed41874b7a6"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Ontology/Documentation-Ontology.md",
+        "origin": "source",
+        "bytes": 9488,
+        "sha256": "a81ac4b30037faccbd22e698f9a2ba1beffee1eac9690890e657b37fd64ed997"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Ontology/README.md",
+        "origin": "source",
+        "bytes": 3997,
+        "sha256": "6f43712dad03409c08d9ba9efc92d3c8da1f30f110b52ca0808481b73e359765"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Ontology/authoritative_content.md",
+        "origin": "source",
+        "bytes": 1580,
+        "sha256": "04949ce9d0499bd918df8df8509c652a799c1afa718d4be9d9f0ee42f69d7ff6"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Ontology/base_metadata.md",
+        "origin": "source",
+        "bytes": 3187,
+        "sha256": "274a7eb09a9fd5888e116691db403f48c5063b4e92466142eef8f4bfad114830"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Ontology/general_content.md",
+        "origin": "source",
+        "bytes": 1463,
+        "sha256": "b854f40ac4c47f85e6a77ac946c49ac8d3f50e3f863191348211a72790baedc3"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Ontology/planning_content.md",
+        "origin": "source",
+        "bytes": 1613,
+        "sha256": "f090dae95e7eeb48412d1b231a37fb8379debabe7a6e4e3a4f24b3e8d3d5c74a"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Persistence/README.md",
+        "origin": "source",
+        "bytes": 5055,
+        "sha256": "4702b7d8cd2f57303475c4ef037bdff4176b7dac3e5a5ca6d8263b72ee61b569"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Persistence/publication-and-retries.md",
+        "origin": "source",
+        "bytes": 5571,
+        "sha256": "f48e9803178e893938fd3c08c9974d93d0c5f99a572520aabdc7133f4b4ecc74"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Persistence/recovery-and-verification.md",
+        "origin": "source",
+        "bytes": 4830,
+        "sha256": "94ea86815d82ba54730f226a6c7d60a17bb1d336b88911631689e9fd7c0b4da2"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Persistence/schema-evolution.md",
+        "origin": "source",
+        "bytes": 5435,
+        "sha256": "2c5beff1ccf13491dc5a327211c03737457c76774de7a07ae7112738ec782e7d"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Persistence/state-ownership-and-projections.md",
+        "origin": "source",
+        "bytes": 4573,
+        "sha256": "4673cd01887f52a7453ab47e5a6b99ce70580936b901f57a848c8af7dcdb334c"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Persistence/storage-contracts.md",
+        "origin": "source",
+        "bytes": 4444,
+        "sha256": "b51d27e7fdb526c6c30b40ccd2b0ff0722085e0c1cbae7f7f588e54dabbc071b"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Persistence/temporal-storage-and-correction.md",
+        "origin": "source",
+        "bytes": 4700,
+        "sha256": "77c9ea15778a8ae0c65b6e52cbf42c71b66f60c14c507fa32cc14f3668279412"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md",
+        "origin": "source",
+        "bytes": 5237,
+        "sha256": "0aefc38f97bea75748fcd168afe4e5c4398d06ed952e87aa19ada1ac9c8d1d59"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Planning/README.md",
+        "origin": "source",
+        "bytes": 5129,
+        "sha256": "14bd1bf540b2d5915a08aeb7de823712bd7d05fc32cfd40693884fd4344ff4a2"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Planning/architecture-assessment.md",
+        "origin": "source",
+        "bytes": 5347,
+        "sha256": "5965b09346289231df400793339b8e758aa7c565210a10e062c9c053fcb8da2d"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md",
+        "origin": "source",
+        "bytes": 5414,
+        "sha256": "404d7747c6944975af9b5ee8cdeda0fed5b5d480561bfd92d214b19dac438d5c"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md",
+        "origin": "source",
+        "bytes": 4472,
+        "sha256": "ba31c7c7efd7b2643437943abbefcfc5287fbf8cc26d938490ebceb759aaaf5b"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "origin": "source",
+        "bytes": 5791,
+        "sha256": "98bf53088ffeddb98e87516e034c141b9bda8d5e192265fa90672f1260904ab2"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Planning/grounded-discovery.md",
+        "origin": "source",
+        "bytes": 5228,
+        "sha256": "297488ecd23e506e639747e324d7adb7dece585116a1c0b54402629d06983838"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Planning/intent-and-readiness.md",
+        "origin": "source",
+        "bytes": 4990,
+        "sha256": "0cf38d1ec384a3e87120bfb058d5bda0997704a9aa124e005f5fa8ee8f3b0198"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md",
+        "origin": "source",
+        "bytes": 5750,
+        "sha256": "78db4437db7c501d0502bb64c0d8e5ef5a5594b9c49580093932ff15f25b5655"
+      },
+      {
+        "path": "docs/Authoritative/Canon/RepoManagement/README.md",
+        "origin": "source",
+        "bytes": 2822,
+        "sha256": "50a1378e610239bfee5eba009e457f5c811e234c13908bbe3bcb11378497af1f"
+      },
+      {
+        "path": "docs/Authoritative/Canon/RepoManagement/audit-and-delivery.md",
+        "origin": "source",
+        "bytes": 3063,
+        "sha256": "4f313b0bf7ea9a894e3938e16a5740c2fe195e0ff21dbfe46a4ca8a6a910a505"
+      },
+      {
+        "path": "docs/Authoritative/Canon/RepoManagement/branches-and-integration.md",
+        "origin": "source",
+        "bytes": 3144,
+        "sha256": "f35416d99e31dd56827a6cece3cbc3ac4b6718db0bb89b6758e46f07f70c7816"
+      },
+      {
+        "path": "docs/Authoritative/Canon/RepoManagement/delegated-maintenance.md",
+        "origin": "source",
+        "bytes": 3018,
+        "sha256": "1548856c19e6137b7d757f63d66241a1bd080e04fd858701668131a766c41203"
+      },
+      {
+        "path": "docs/Authoritative/Canon/RepoManagement/operation-authority.md",
+        "origin": "source",
+        "bytes": 4032,
+        "sha256": "2911c4b6c0944c8bf84e2d2c5bbb0d2669fe91e0484c1bad503a3e8c9434ec87"
+      },
+      {
+        "path": "docs/Authoritative/Canon/RepoManagement/principals-and-permissions.md",
+        "origin": "source",
+        "bytes": 3263,
+        "sha256": "f4ac9b4ba33203cf4b69ab885c644d5e5ce7b0317a016a226299c0e2e5fb1355"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Supplements/AgentRuntime/README.md",
+        "origin": "source",
+        "bytes": 3024,
+        "sha256": "c6ba02d3b553e0ed533f4b99f853a1dd74537a026a01b37418f4e461ad24b656"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Supplements/Frontend/README.md",
+        "origin": "source",
+        "bytes": 2840,
+        "sha256": "9505c0ed3498ffab2ac30a758b4ecc0ae2c703ccf22e7fd073b8f82711e9e6cf"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Supplements/Frontend/styling-tooling-and-desktop.md",
+        "origin": "source",
+        "bytes": 3513,
+        "sha256": "91007ca38dfe4fc47633fbf7b7cf7f94e0d60e74b13ba1dd1b4416180cf39eb8"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Supplements/Frontend/typed-ui-and-state.md",
+        "origin": "source",
+        "bytes": 3063,
+        "sha256": "61bec8afb83d2ba0d4ecb3f4b22256ed7b2846c6f7f87160d29a7df4d17ec7ff"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Supplements/GitHub/README.md",
+        "origin": "source",
+        "bytes": 3476,
+        "sha256": "5f0605408ce2b634b386c91b9e1237c05756008545190480dd010fc847958476"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Supplements/Python/README.md",
+        "origin": "source",
+        "bytes": 3611,
+        "sha256": "af350eaaedcb709758eba79b16a946058f41b96d957ce3073ec20e9a1b1b2374"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Supplements/Python/models-wiring-and-tests.md",
+        "origin": "source",
+        "bytes": 3613,
+        "sha256": "8f5e8f380f95172a319196f5382d4935eeb1bd945224402fc91a18da8defbc71"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Supplements/Python/orm-and-migrations.md",
+        "origin": "source",
+        "bytes": 3959,
+        "sha256": "81539ff30c1bedcc6ed24fcf25a454b00ecdcd0c039c67540bd3426bcb2582cf"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Supplements/Python/packages-and-contracts.md",
+        "origin": "source",
+        "bytes": 3583,
+        "sha256": "2ed19ab1dd6a0d17ba68c914b399eff45ec80e4a5364893fcdf620c3031b1384"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Supplements/README.md",
+        "origin": "source",
+        "bytes": 3102,
+        "sha256": "490c3bd88bea6c29d8bf3e861d0beae1dd6ee9d509a9c96d672c6cbdac00f652"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Verification/README.md",
+        "origin": "source",
+        "bytes": 3367,
+        "sha256": "40d53b3dfff56f0a81e4dfbaa56d0c5bab67ebd95e44dc5a7aadfd6725d85d70"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Verification/evidence-and-freshness.md",
+        "origin": "source",
+        "bytes": 3694,
+        "sha256": "c876ac7103ea04d7a624fff6d9865662218ce79618dd63fb41e6353c23f472f6"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Verification/gate-and-risk-disposition.md",
+        "origin": "source",
+        "bytes": 3505,
+        "sha256": "b6f3cc61f388251f3fa8d68c0cb03e7748a6e0fde5b8397182b020a1faa5da2e"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Verification/independent-review-and-findings.md",
+        "origin": "source",
+        "bytes": 3556,
+        "sha256": "ee3f13d3487a49e0021331c1bcd0fc66efcf5bc36ad2e51025a603f7a53a7cef"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Verification/scope-and-negative-paths.md",
+        "origin": "source",
+        "bytes": 3641,
+        "sha256": "300961c4e25e7a87164736cbfe9e8ca502c5ef96f2b51a4ca0b4505a54071f6e"
+      },
+      {
+        "path": "docs/Authoritative/Canon/Verification/visual-product-review.md",
+        "origin": "source",
+        "bytes": 3106,
+        "sha256": "63c81f027743a40bfa9864b613a2617cae91a04f925021c55580fc0c2d6b7108"
+      },
+      {
+        "path": "docs/Authoritative/Identity/approval-and-deviation-policy.md",
+        "origin": "source",
+        "bytes": 7574,
+        "sha256": "37b131bccb5a7df7047463e4d47689a1589a2c6607f347991eba9c7712c200da"
+      },
+      {
+        "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+        "origin": "source",
+        "bytes": 6999,
+        "sha256": "c41dd92f7e2716826e7b5a6001a3aa81bd467f0c7f7538582669ea3be76d8e08"
+      },
+      {
+        "path": "docs/Authoritative/Identity/initial-profile-and-version-policy.md",
+        "origin": "source",
+        "bytes": 5967,
+        "sha256": "211ccc5bf6aba8cd6e4cfef7f7790e383d0297ef8572d529a6b2d57846f40656"
+      },
+      {
+        "path": "docs/Authoritative/Identity/initial-release-scope.md",
+        "origin": "source",
+        "bytes": 7294,
+        "sha256": "ee6bf70c20dd0729cf1950304581d92f44d0422999f6cbb1f2e77c5b151308b8"
+      },
+      {
+        "path": "docs/README.md",
+        "origin": "source",
+        "bytes": 8585,
+        "sha256": "274dbe2861376ab8cb0e84c351d281bee75512e70150aff2cbbe4e687723b5c7"
+      },
+      {
+        "path": "examples/authority-change-during-work.md",
+        "origin": "source",
+        "bytes": 5779,
+        "sha256": "7b24aaec440cae25291628b9fe292cdaed5fe4881cd447935892ed1ec23d5b48"
+      },
+      {
+        "path": "examples/bounded-delegation-and-return.md",
+        "origin": "source",
+        "bytes": 6044,
+        "sha256": "6fc3212505a56581de825095bd58b72a7202fcc09825561c2025a505fe7e1824"
+      },
+      {
+        "path": "examples/compact-adoption-record.md",
+        "origin": "source",
+        "bytes": 4423,
+        "sha256": "1253127da80eb037ed264082289510a0ef7d3ccef69828064152323d88be15c3"
+      },
+      {
+        "path": "examples/component-contract-map.md",
+        "origin": "source",
+        "bytes": 8255,
+        "sha256": "a67662e71b6d871fd94baf10a989cb52b53f3f41fa59fd6f45f063592b8eec9c"
+      },
+      {
+        "path": "examples/contextual-resource-access.md",
+        "origin": "source",
+        "bytes": 5513,
+        "sha256": "59e50cd9be0b25b781d18691a8c1b84444d011795c77d6e0906f0b8d6caeb0d0"
+      },
+      {
+        "path": "examples/delegated-revision-approval.md",
+        "origin": "source",
+        "bytes": 4974,
+        "sha256": "731e59ddf485f2f63687b5ecdabcd7dd0d487f9bda4ecd7484f698b7a2f6019d"
+      },
+      {
+        "path": "examples/domain-context-map.md",
+        "origin": "source",
+        "bytes": 4654,
+        "sha256": "e090f9ce1741d2dd6acde4a671a28ed19133a7fb887d30fdca34f4e1e4787144"
+      },
+      {
+        "path": "examples/domain-identity-and-history.md",
+        "origin": "source",
+        "bytes": 5483,
+        "sha256": "87c80a187180cae3c9ea5afe73d1b521ebc7f0ad94f2f03e4a164d5114fb173e"
+      },
+      {
+        "path": "examples/domain-work-lifecycle.md",
+        "origin": "source",
+        "bytes": 6756,
+        "sha256": "e01b14afcf362b02c5b49aa02c26a013f1e99c166723ec0e3c3484dcaf18dae5"
+      },
+      {
+        "path": "examples/evidence/checks.example.json",
+        "origin": "source",
+        "bytes": 790,
+        "sha256": "3195a0bb3b425b372a8ee6b56a2e935dca359e60e12aa597aa5a39a13824b537"
+      },
+      {
+        "path": "examples/evidence/checks.schema.json",
+        "origin": "source",
+        "bytes": 3639,
+        "sha256": "0d56eec2db1992ab97892643e098445ddcbede3a95452d250b94bcb7b7f027d5"
+      },
+      {
+        "path": "examples/evidence/finalization.example.json",
+        "origin": "source",
+        "bytes": 566,
+        "sha256": "a96af38d8a376e11411e6f1c534c81de8d73ae3455190c1319bb572da1fa1cf6"
+      },
+      {
+        "path": "examples/evidence/finalization.schema.json",
+        "origin": "source",
+        "bytes": 1751,
+        "sha256": "e3f20bcafafbe0add100fd1a08d450bd16f0b854288bcb1f8fc017c77aa59d05"
+      },
+      {
+        "path": "examples/grounded-capability-change.md",
+        "origin": "source",
+        "bytes": 12911,
+        "sha256": "5b8632ad299332ce9bbc9458b9fbfddee4607bcb2f89f2226e91f686ff5ee19b"
+      },
+      {
+        "path": "examples/local-contract-reconciliation.md",
+        "origin": "source",
+        "bytes": 6103,
+        "sha256": "d2ae3353a93985c2307d1e8c1b6965a577196afa2be1444f7ec4160064a23c2c"
+      },
+      {
+        "path": "examples/local-contract-subtree.md",
+        "origin": "source",
+        "bytes": 3846,
+        "sha256": "7aa986247859f9355dcabefe730535b5045db6939556daab43cd405420531e94"
+      },
+      {
+        "path": "examples/multi-boundary-change.md",
+        "origin": "source",
+        "bytes": 6861,
+        "sha256": "d74478d4a6597bc28445629d5cca136f5e58f4d27ed597865c2ad1d0628c6ef7"
+      },
+      {
+        "path": "examples/python/README.md",
+        "origin": "source",
+        "bytes": 4123,
+        "sha256": "dde4b3ba9cec4150ca8c33c2f3d86cf871635acfe83e0336264381e27b256a94"
+      },
+      {
+        "path": "examples/python/migration_demo.py",
+        "origin": "source",
+        "bytes": 2705,
+        "sha256": "babb377735592add6c3e0695e707ecc891849fabeb447956c0e233ca7adca9b8"
+      },
+      {
+        "path": "examples/python/pyproject.toml",
+        "origin": "source",
+        "bytes": 379,
+        "sha256": "c56a3c354029255070fe99de364c65da6cd003af5b784b88c4e7209fd24596a7"
+      },
+      {
+        "path": "examples/python/src/guide_fixture/__init__.py",
+        "origin": "source",
+        "bytes": 129,
+        "sha256": "24b88d65d820c39b2a99ef70ee016c893b951a6b03e4a9cb97846938d036986a"
+      },
+      {
+        "path": "examples/python/src/guide_fixture/adapters.py",
+        "origin": "source",
+        "bytes": 351,
+        "sha256": "36c31c9ec22997bd79045c267e559358e60ed58b4ddef45a5a4846d847b8ad7b"
+      },
+      {
+        "path": "examples/python/src/guide_fixture/application.py",
+        "origin": "source",
+        "bytes": 257,
+        "sha256": "5e09ccf4d7e98ed0b65a37721d2c041f4db90fa8ef0979388ba5e70ff2493295"
+      },
+      {
+        "path": "examples/python/src/guide_fixture/bootstrap.py",
+        "origin": "source",
+        "bytes": 188,
+        "sha256": "7c6d143af3036d5d348370a1e35109ae663d66872f40e83efa126a8ab122bfba"
+      },
+      {
+        "path": "examples/python/src/guide_fixture/domain.py",
+        "origin": "source",
+        "bytes": 573,
+        "sha256": "07dad33f33716d6abe757511c8144238bf35b0b4ab1e4d770754cddd796ff85c"
+      },
+      {
+        "path": "examples/python/src/guide_fixture/orm.py",
+        "origin": "source",
+        "bytes": 481,
+        "sha256": "883a2904aeba37089740034305c2cc0986eb01d8218367d601b2e4615779a48b"
+      },
+      {
+        "path": "examples/python/src/guide_fixture/ports.py",
+        "origin": "source",
+        "bytes": 188,
+        "sha256": "3b77d3b44a25885abb6fd45a788a8494368481443f72057717081b311acde814"
+      },
+      {
+        "path": "examples/python/tests/test_flow.py",
+        "origin": "source",
+        "bytes": 1943,
+        "sha256": "e4d1464cc122bcc1af3faac8c797dbf268c4e08f92a5d83558f13b65e3b76466"
+      },
+      {
+        "path": "examples/repository-operation-handoff.md",
+        "origin": "source",
+        "bytes": 2892,
+        "sha256": "28d79bbc489bab48ae2266fc15d2a53d90040a3009246e3de6eada3235081625"
+      },
+      {
+        "path": "examples/runtime-projection-and-drift.md",
+        "origin": "source",
+        "bytes": 5325,
+        "sha256": "20a7a25321919e8aac4576ce47a2e2ff574d80cab50bdf4409e72c759ef404d2"
+      },
+      {
+        "path": "examples/single-contributor-workflow.md",
+        "origin": "source",
+        "bytes": 4700,
+        "sha256": "7bdf3dae0d807944cfa11fd0f80879f0785146a04948c60b6887b3c5bec09175"
+      },
+      {
+        "path": "examples/state-change-and-publication.md",
+        "origin": "source",
+        "bytes": 6859,
+        "sha256": "c3479cffb20f9950710df5a0c55262f45f909e726f25da6b3205c1048713027c"
+      },
+      {
+        "path": "examples/state-recovery-and-schema-change.md",
+        "origin": "source",
+        "bytes": 6769,
+        "sha256": "b4e7b99354a7958f843389b1f6bea7e00bf81997e95864ae215199db6e5714ae"
+      },
+      {
+        "path": "examples/verification-packet.md",
+        "origin": "source",
+        "bytes": 3911,
+        "sha256": "5dfef0972b89cf200a3b097cafffd826d9b15994ed0888c6e273a28eb7aa1a02"
+      },
+      {
+        "path": "profiles/README.md",
+        "origin": "source",
+        "bytes": 2871,
+        "sha256": "85cb12d2fb7637a3573a1469e97ea055eb9bf61035f8696d97db07fd20610e07"
+      },
+      {
+        "path": "profiles/core.json",
+        "origin": "source",
+        "bytes": 8865,
+        "sha256": "ff15a5feec912caebbb932c878ac96779f2b3674623371de4e8e47ec8bd880b1"
+      },
+      {
+        "path": "profiles/core.md",
+        "origin": "source",
+        "bytes": 2618,
+        "sha256": "c75a14d99b1670cecf772c6fa1bbf10f75564dc7f2cfe5840a8fabcb04e8bdd6"
+      },
+      {
+        "path": "templates/accountability-evidence.md",
+        "origin": "source",
+        "bytes": 3028,
+        "sha256": "49e7e00141b6eb9df0180c17a3e695a9ce198172915d39689c26f33096dc0199"
+      },
+      {
+        "path": "templates/agent-runtime-mapping.md",
+        "origin": "source",
+        "bytes": 2818,
+        "sha256": "d49c7328b5d6bf71ebb624568c8fd9b20bdf1902b09eccb91af463f22cf525c8"
+      },
+      {
+        "path": "templates/agent-work-record.md",
+        "origin": "source",
+        "bytes": 2743,
+        "sha256": "101e784ec46179d719f75203e834394595fc338fcb36e4931ac8a3031f70fcf0"
+      },
+      {
+        "path": "templates/agent-workflow.md",
+        "origin": "source",
+        "bytes": 2960,
+        "sha256": "83c4836e3fc79314ab4e361e0111890258370f16f012b5580217623109e2f858"
+      },
+      {
+        "path": "templates/architecture-discovery.md",
+        "origin": "source",
+        "bytes": 2966,
+        "sha256": "4a7b7abecf64e79eb74dbd457c9a0fb9c772a01dc4b391a6fe37f49534010f0a"
+      },
+      {
+        "path": "templates/authority-decision.md",
+        "origin": "source",
+        "bytes": 2950,
+        "sha256": "ad96b7e523d556d5bb508ce7c5f3a40ae476d361cf0c67c424bda2a1be6d6845"
+      },
+      {
+        "path": "templates/bounded-task-plan.md",
+        "origin": "source",
+        "bytes": 3127,
+        "sha256": "c6474094f5be413bf17b9cb99416faa89e9bb27f70eeeb147ba51c31430f8ea8"
+      },
+      {
+        "path": "templates/change-intake.md",
+        "origin": "source",
+        "bytes": 2394,
+        "sha256": "e9d58300d477a6d56618828fd5de9818ee55c47ebd4ac1e0f787a4e4cac13917"
+      },
+      {
+        "path": "templates/component-contract-map.md",
+        "origin": "source",
+        "bytes": 2941,
+        "sha256": "a52e6f9231e7d93679fd982fd69536c662ddfc5dc7341af566efce105c8fbec3"
+      },
+      {
+        "path": "templates/contract-reconciliation.md",
+        "origin": "source",
+        "bytes": 2904,
+        "sha256": "454a9d0a5024281aa5d5d289acd0741507d9fdd84eab458035841b13a9e065e2"
+      },
+      {
+        "path": "templates/deviation-record.md",
+        "origin": "source",
+        "bytes": 1981,
+        "sha256": "4ca6daba7e4ab06eabc22058cc2b9b27ad57e604ec937b8539003f33c8a7325e"
+      },
+      {
+        "path": "templates/domain-model-decision.md",
+        "origin": "source",
+        "bytes": 3388,
+        "sha256": "8473e041725143b0da79a075b223eaf8be49f6adad6b67f0d5a75359dc6b05a5"
+      },
+      {
+        "path": "templates/local-contract.md",
+        "origin": "source",
+        "bytes": 4781,
+        "sha256": "03edebd41d77106fcc2ba0c04da152b539bd4feeb216cbd701b7da3898fe5f61"
+      },
+      {
+        "path": "templates/project-binding.md",
+        "origin": "source",
+        "bytes": 2105,
+        "sha256": "87fc63534f4db7e26f95af758dedba7be755d8304d6af772d63c0d44cbc3d1db"
+      },
+      {
+        "path": "templates/repository-operation-binding.md",
+        "origin": "source",
+        "bytes": 1944,
+        "sha256": "e75fcfa2a9b88b07635073efee547586fdd9e1b550a4d3fe1ab1ee4fc11c1d77"
+      },
+      {
+        "path": "templates/review-record.md",
+        "origin": "source",
+        "bytes": 1945,
+        "sha256": "d44fd9d578e188faaf847c21745205bfb9e7f80fd70d341406d7f8d9138ef2a2"
+      },
+      {
+        "path": "templates/schema-change-plan.md",
+        "origin": "source",
+        "bytes": 2925,
+        "sha256": "c11c2f22cacfcce2b431d7069a291ed537bf443eff8b9be5dce84e9d0ade2415"
+      },
+      {
+        "path": "templates/state-boundary-decision.md",
+        "origin": "source",
+        "bytes": 3142,
+        "sha256": "4ad2b4471128f6c79049ebff129c23a9be48cf7d4511d92fc7d272cdddfdc8ae"
+      },
+      {
+        "path": "templates/upgrade-assessment.md",
+        "origin": "source",
+        "bytes": 2013,
+        "sha256": "24a5f7d453693727281e6efdbc5ec74480103aee810c9aace6324d1990eeffb2"
+      },
+      {
+        "path": "templates/verification-profile.md",
+        "origin": "source",
+        "bytes": 1950,
+        "sha256": "31d386f47556b4f74dfaa811cb1eb05286923c7f6f989100fa37911789819675"
+      },
+      {
+        "path": "tools/README.md",
+        "origin": "source",
+        "bytes": 6977,
+        "sha256": "76bf176750d9ad6e45814275caef33a19100ef23282e190a68e90d803b448be4"
+      },
+      {
+        "path": "tools/adoption.py",
+        "origin": "source",
+        "bytes": 22805,
+        "sha256": "c4124efa06d265aa0eaac6a4d01abf2cda39daeaf4ea5861d9a241abef791947"
+      },
+      {
+        "path": "tools/check_examples.py",
+        "origin": "source",
+        "bytes": 5733,
+        "sha256": "1a886ca380f37f0d6d77b5f6ae0d4a50f0f7e39f2c9147b212b2ad9e7a573835"
+      },
+      {
+        "path": "tools/doclib.py",
+        "origin": "source",
+        "bytes": 15430,
+        "sha256": "5db2dddef58ba22d793f3c2f68f963506ff68970178b83c6f9d4b23753703495"
+      },
+      {
+        "path": "tools/docs.py",
+        "origin": "source",
+        "bytes": 1593,
+        "sha256": "e8149760e035adaad91fdd5023bac3538117ae2b045734ff5e6e46c7ab6ccbcd"
+      },
+      {
+        "path": "tools/requirements.txt",
+        "origin": "source",
+        "bytes": 33,
+        "sha256": "a607e34f8f3c405d7e17bd059a081662f806a4d6fcf7101fb9bd2ed06c3d0e2a"
+      },
+      {
+        "path": "tools/source_ledger.py",
+        "origin": "source",
+        "bytes": 5387,
+        "sha256": "4e44a751868eb10e743997fec4ce945c91ccfe5b28e6a2f998e431aa72965807"
+      },
+      {
+        "path": "tools/test_adoption.py",
+        "origin": "source",
+        "bytes": 9130,
+        "sha256": "b2cfe778967281a1f2c3ccdf4da3c15fefc91b29d333f581e06291597843282b"
+      },
+      {
+        "path": "tools/test_docs.py",
+        "origin": "source",
+        "bytes": 10497,
+        "sha256": "674308ea45a55298ac9e7dc63ec3f8d76e0c402b7c5c338d1f67e42d8e7bfc70"
+      },
+      {
+        "path": "tools/test_examples.py",
+        "origin": "source",
+        "bytes": 4767,
+        "sha256": "0a81d15c13d97b5a338331e293e78d41dd117c49f0fa9d3ee63ee8a2c8e5c3f9"
+      },
+      {
+        "path": "tools/test_source_ledger.py",
+        "origin": "source",
+        "bytes": 3760,
+        "sha256": "4c63539a862ec9ae04d4c046fa98e2aeafbe5f715df424dbbd109846978bd133"
+      }
+    ]
+  },
+  "consumer_manifest_sha256": "44b46d1cfcf4603119d9d4a96a5a82fd1225ebb265f108dcbc2678af75f69037",
+  "consumer_source_bytes_match_candidate": true,
+  "tooling_regression_evidence": {
+    "tests_passed": 71,
+    "tested_code_revision": "38b4d6f555ea1df6eca313af0f7f52a126de3f2c",
+    "candidate_tooling_code_identical": true,
+    "compared_paths": [
+      "tools/adoption.py",
+      "tools/check_examples.py",
+      "tools/doclib.py",
+      "tools/docs.py",
+      "tools/requirements.txt",
+      "tools/source_ledger.py",
+      "tools/test_adoption.py",
+      "tools/test_docs.py",
+      "tools/test_examples.py",
+      "tools/test_source_ledger.py"
+    ],
+    "later_consumer_deltas": "Two reader Scope sections and one profile wording clarification, independently reviewed; no implementation/schema/requirement change."
+  },
+  "checks": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "tools/docs.py",
+        "check"
+      ],
+      "cwd": "candidate repository",
+      "exit_code": 0,
+      "stdout": "Checked 183 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "tools/docs.py",
+        "sources"
+      ],
+      "cwd": "candidate repository",
+      "exit_code": 0,
+      "stdout": "Source dispositions: excluded=11, revised=379\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "tools/check_examples.py"
+      ],
+      "cwd": "candidate repository",
+      "exit_code": 0,
+      "stdout": "PASS (illustrative schemas/consistency only; no commands executed)\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "tools/adoption.py",
+        "check"
+      ],
+      "cwd": "candidate repository",
+      "exit_code": 0,
+      "stdout": "PASS (local structure/integrity only; no approval, conformance or independent trial)\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "tools/docs.py",
+        "catalog",
+        "--check"
+      ],
+      "cwd": "candidate repository",
+      "exit_code": 0,
+      "stdout": "Checked 183 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "tools/docs.py",
+        "check"
+      ],
+      "cwd": "consumer/spec",
+      "exit_code": 0,
+      "stdout": "Checked 145 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "tools/adoption.py",
+        "check"
+      ],
+      "cwd": "consumer/spec",
+      "exit_code": 0,
+      "stdout": "PASS (local structure/integrity only; no approval, conformance or independent trial)\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "tools/adoption.py",
+        "verify",
+        "--snapshot",
+        "."
+      ],
+      "cwd": "consumer/spec",
+      "exit_code": 0,
+      "stdout": "PASS (local structure/integrity only; no approval, conformance or independent trial)\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "tools/check_examples.py"
+      ],
+      "cwd": "consumer/spec",
+      "exit_code": 0,
+      "stdout": "PASS (illustrative schemas/consistency only; no commands executed)\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "consumer project",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_empty_and_combined (test_counts.CountTests.test_empty_and_combined) ... ok\ntest_external_types_rejected (test_counts.CountTests.test_external_types_rejected) ... ok\ntest_negative_rejected (test_counts.CountTests.test_negative_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.000s\n\nOK\n"
+    }
+  ],
+  "excluded_from_subject": [
+    "This inventory and its subsequent assessment/evidence-pointer update are produced after the exact candidate commit."
+  ],
+  "limits": [
+    "Candidate inventory is not a release/package/publication authorization.",
+    "Repository tree includes maintainer/research/evidence artifacts; consumer selection is separately enumerated and excludes them.",
+    "Fresh walkthroughs and independent review retain their exact earlier subjects/delta supplements; not every final file was re-trialed.",
+    "Integrity checks do not independently authenticate the repository or claim production conformance."
+  ]
+}

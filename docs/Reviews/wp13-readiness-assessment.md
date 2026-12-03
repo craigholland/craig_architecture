@@ -21,6 +21,7 @@ related:
 - wp13/independent/review-notes.md
 - ../Planning/wp13-execution.md
 - ../Planning/buildout-status.md
+- initial-release-candidate-inventory.json
 supersedes: []
 ---
 
@@ -110,7 +111,17 @@ This assessment governs `craig-architecture-wp13-trial-packet-v1`: trial ID/sour
 
 To reconstruct a case, export its exact `source_commit` with the supplied diagnostic exporter into a new directory. Restore only that packet's non-spec project files at their declared relative paths after checking containment and hashes; do not overwrite spec/. Inspect the actual local source/checks, then run its declared relevant tests or standard unittest discovery. The packet supplies the complete post-task files and task; T05's deliberate legacy departure and T06's saved old binding remain visible. No source study, chat or external original project is needed. This process is not an instruction to execute arbitrary packet strings.
 
-Normal repository structure/catalog, source-ledger, illustrative schemas, active profile and tooling regression checks have passed for this increment. The current code suite contains 71 tests, including active-profile owner/plan rejection. Exact final candidate identity/inventory is recorded in the subsequent evidence step, avoiding a circular containing-commit claim.
+Normal repository structure/catalog, source-ledger, illustrative schemas, active profile and tooling regression checks have passed for this increment. The current code suite contains 71 tests, including active-profile owner/plan rejection.
+
+### Exact candidate inventory and final observations
+
+The [candidate inventory](initial-release-candidate-inventory.json) identifies committed candidate **`3c478168daea474772290fb6b3f798d145218216`**: **281 repository files** and a separate **171-file consumer payload**. The consumer contains **145 Markdown artifacts**, an active core mapping and a metadata-derived catalog. All 170 source-origin payload files were compared byte-for-byte with that commit's Git objects; the remaining catalog is derived from supplied metadata. Maintainer studies, ledger, plans/reviews and repository contracts are outside that consumer selection.
+
+Native format `craig-architecture-candidate-inventory-v1`, governed here, records the exact commit, per-file mode/blob/byte/hash identity, repository-versus-consumer selection, full consumer manifest/digest, actual commands/results, tooling-code comparison and limits. The inventory hashes exact committed bytes. Twenty-four inherited working-checkout paths differ only in CRLF/LF representation; this is recorded separately and no source edit was invented. The exported source copy uses the committed bytes.
+
+All ten final repository/consumer commands passed, including 183 repository-document checks, the source ledger, catalog freshness, example schemas, active profile, exported closure and three generated-pilot behavior tests. The 71-test tooling implementation is byte-identical between the tested activation commit and this candidate; the only later consumer deltas are two reader Scope sections and the profile wording clarification, independently reviewed. Old and fresh trial records retain their own actual subjects rather than claiming every final file was re-trialed.
+
+This inventory and its assessment pointer are a subsequent evidence-only commit. They do not hash their own containing commit or alter the consumer selection. No collection release number, tag, destination or publication action is created by the candidate record.
 
 
 ## Notes Or Findings
@@ -123,5 +134,6 @@ Items 1–3 are technically prepared within the recorded scope: informed initial
 - [Final source assessment](final-source-reconciliation.md)
 - [Initial independent review](wp13/independent/review-notes.md)
 - [Final independent evidence](wp13/final/review.md)
+- [Exact candidate inventory](initial-release-candidate-inventory.json)
 - [WP13 execution](../Planning/wp13-execution.md)
 - [Current status](../Planning/buildout-status.md)
