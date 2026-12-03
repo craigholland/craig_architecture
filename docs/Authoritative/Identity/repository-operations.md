@@ -36,7 +36,9 @@ Current standards buildout and separately authorized publication actions. The ap
 
 Craig remains standards Owner. The approved buildout authorizes Codex to author/reconcile documentation, maintain scoped repository tooling/bindings, run checks and create local commits. Each explicitly requested push authorizes that bounded source publication; it does not establish a standing merge/tag/release/administration grant.
 
-The `origin` remote identifies GitHub repository `craigholland/craig_architecture`; the current working branch is `main`. Repository credentials are supplied by the host; their secret values, authenticated principal identity, App topology and effective permission scopes are not established by this document. Commit identity alone does not prove the push principal.
+The [DACE execution record](../../Planning/dace-g2-execution.md) records a separate, temporary delegation to Codex for DACE-only dispatch, technical review and revisions, and merging passing DACE PRs at their exact reviewed heads. The merge authority ends when DACE is complete. Craig retains reserved changes to architectural meaning, physical moves, release/version and deployment; the delegation does not cover unrelated work or administration.
+
+The `origin` remote identifies GitHub repository `craigholland/craig_architecture`; the integration branch is `main`. Repository credentials are supplied by the host; their secret values, authenticated principal identity, App topology and effective permission scopes are not established by this document. Commit identity alone does not prove the push principal.
 
 Use actual local checks and source/input state before handoff. Verify remote ref identity after an authorized push. Standards content approval, source push, formal versioned release, tag, deployment, provider configuration and hosted CI setup remain separate actions with their own actual authority.
 

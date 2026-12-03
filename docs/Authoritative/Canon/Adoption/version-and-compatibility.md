@@ -30,7 +30,7 @@ Keep obligations stable across upstream evolution and assess upgrades deliberate
 
 ## Scope
 
-Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. The approved selection/version policy governs core activation and compatibility; release assignment and publication remain separately scoped.
+For comparing an existing immutable binding with a candidate and deciding whether to switch under the [approved selection/version policy](../../Identity/initial-profile-and-version-policy.md).
 
 ## Binding Decisions
 
@@ -52,14 +52,13 @@ Metadata and content templates retain the versions declared in their native head
 
 ## Constraints
 
-Use the exact adopted revision and actual scope. A catalog, example, passing checker, or draft profile does not establish approval or conformance.
+Approval to switch an adopter's binding does not assign a collection release or authorize publication.
 
 ## Non-Goals
 
-No mandatory language, model hierarchy, framework, provider, document-per-directory layout, or adoption of every catalog entry.
+No automatic upgrade on a new branch head, tag, or release.
 
 ## Related Artifacts
 
 - [Adoption routes](README.md)
-- [Core obligations](../../Identity/core-profile-obligations.md)
-- [Approval policy](../../Identity/approval-and-deviation-policy.md)
+- [Existing binding](binding-and-scope.md)

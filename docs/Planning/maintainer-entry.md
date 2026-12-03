@@ -36,13 +36,19 @@ Route authorized contributors to live repository instructions and buildout evide
 
 ## Proposed Work
 
-Read the [approved plan](initial-release-buildout.md), [status](buildout-status.md), selected source-disposition package and relevant child contract. Maintainer source checks use `python tools/docs.py sources`. Ordinary guide users need none of these records.
+### Current maintenance
 
-For the additional architectural-standards pass, use the [H02–H08 reconciliation](../Reviews/lighthouse-source-reconciliation.md), its exact source witness and command evidence. That assessment extends source coverage without replacing earlier reviews or changing the approved core/version policy; remaining historical findings retain separate scope.
+- [DACE G2 execution and scoped authority](dace-g2-execution.md) gives the current gate, assignments and temporary delegation; use the [issue register](dace-issue-register.md) and [live DACE issue](https://github.com/craigholland/craig_architecture/issues/2) for the bounded work and handoffs.
+- [Frozen comparison](dace-comparison-addendum.md), [baseline trials](../Reviews/dace-11a-baseline-trials.md), and [preservation checkpoint](../Reviews/dace-g2-preservation.md#per-increment-review-rule) explain the comparison subjects and what each increment must preserve. Keep different subjects and fixture corrections distinct; prior evidence is not a fresh final trial.
+- [Repository checks](../../tools/README.md) supplies setup and exact commands. Use the relevant local contract, run the declared document/catalog, source, example, adoption and tool checks, and report their actual scope. `python tools/docs.py sources` checks the disposition ledger; it does not establish semantic approval.
+
+### Earlier buildout and research
+
+The [initial buildout plan](initial-release-buildout.md), [buildout status](buildout-status.md), [adoption candidates](adoption-and-versioning-candidates.md), [integrated readiness assessment](../Reviews/wp13-readiness-assessment.md), and [H02–H08 source reconciliation](../Reviews/lighthouse-source-reconciliation.md) remain available with their original subjects. These are maintainer references, not prerequisites for reading the guide or adopting a practice.
 
 ## Sequencing
 
-Follow the current bounded assignment and actual authority. Consumer routes remain available through the root README and documentation navigation.
+Read the current, bounded assignment and verify its actual authority before editing or publishing. For ordinary use, start with [guide navigation](../README.md) or [Adoption routes](../Authoritative/Canon/Adoption/README.md), not the records above.
 
 ## Risks And Unknowns
 
@@ -54,6 +60,6 @@ Current maintenance inputs are discoverable without becoming required consumer r
 
 ## Related Artifacts
 
-- [Plan](initial-release-buildout.md)
-- [Status](buildout-status.md)
-- [AD candidates](adoption-and-versioning-candidates.md)
+- [DACE execution plan](dace-execution-plan.md)
+- [DACE consolidation analysis](../Reviews/dace-07-consolidation-analysis.md)
+- [Repository checks](../../tools/README.md)

@@ -30,7 +30,7 @@ Explains stable actors, runtime identities, operation families and enforcement l
 
 ## Scope
 
-Practical explanation under the approved core and actual project assignment. Select mechanisms proportionately; additional profile or provider choices do not become universal obligations.
+For matching an authorized actor and operation to actual provider enforcement on a named repository or target.
 
 ## Binding Decisions
 
@@ -46,11 +46,11 @@ Preserve existing scoped authorization. When authority is missing, prepare the c
 
 ## Constraints
 
-The approved core and applicable rule/operation owners govern. Evidence, role names, available tools and example formats do not grant approval or consequential operations. Use actual current project inputs and preserve existing compatible authorization.
+Verify the eligible principal and effective controls separately from project permission. Do not copy credential secrets into the binding.
 
 ## Non-Goals
 
-No universal role roster, evidence format, runtime, provider, branch ladder, language framework, or automatic publication.
+No required role-to-account mapping or universal credential lifetime.
 
 ## Related Artifacts
 

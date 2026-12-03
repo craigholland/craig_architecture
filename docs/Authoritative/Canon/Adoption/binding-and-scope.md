@@ -30,13 +30,13 @@ Make adoption inspectable without creating a large parallel specification.
 
 ## Scope
 
-Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. The approved selection/version policy governs core activation and compatibility; release assignment and publication remain separately scoped.
+For a project choosing to bind a guide revision, define what the binding covers before assessing conformance. Use the [approved core](../../Identity/core-profile-obligations.md) for minimum requirements.
 
 ## Binding Decisions
 
 ### One concise starting record
 
-Use the [binding aid](../../../../templates/project-binding.md) or an equivalent ontology-compliant record. Identify the collection/repository, immutable full commit, assigned release label if any, selected profile revision, covered paths or capabilities, exclusions, accountable owner and relevant local contracts. A branch, tag name, URL or current checkout alone can move; retain the resolved commit and locally available content.
+Read the [ontology](../Ontology/Documentation-Ontology.md) before interpreting guidance as binding. Use the [binding aid](../../../../templates/project-binding.md) or an equivalent ontology-compliant record. Identify the collection/repository, immutable full commit, assigned release label if any, selected profile revision, covered paths or capabilities, exclusions, accountable owner and relevant local contracts. A branch, tag name, URL or current checkout alone can move; retain the resolved commit and locally available content.
 
 Separate intended adoption from demonstrated conformance. An unreleased snapshot can support a pilot, but it has no invented release number. Distinguish the active core selection from the still-unreleased collection and record any actual pending decisions. Account for every universal obligation and consider each conditional concern. A conditional concern may be inapplicable with a scope-specific reason; an unmet universal obligation is a gap.
 
@@ -50,14 +50,14 @@ Incremental adoption identifies what is covered now, excluded surfaces, migratio
 
 ## Constraints
 
-Use the exact adopted revision and actual scope. A catalog, example, passing checker, or draft profile does not establish approval or conformance.
+Limit the conformance claim to the recorded scope, exact revision and observed evidence. An example binding cannot establish conformance for the project.
 
 ## Non-Goals
 
-No mandatory language, model hierarchy, framework, provider, document-per-directory layout, or adoption of every catalog entry.
+No second specification or new checker is required.
 
 ## Related Artifacts
 
 - [Adoption routes](README.md)
-- [Core obligations](../../Identity/core-profile-obligations.md)
-- [Approval policy](../../Identity/approval-and-deviation-policy.md)
+- [Assess all core concerns](profiles-and-obligations.md)
+- [Classify choices, deviations and gaps](decisions-and-deviations.md)

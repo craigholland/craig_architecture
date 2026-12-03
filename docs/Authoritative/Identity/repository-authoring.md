@@ -50,7 +50,7 @@ Explanations of approved core obligations identify their normative owner. Additi
 
 Find the topic owner through [task routes](../../README.md). Read its governing decision, local contract, and actual neighboring artifacts. Make a bounded change, reconcile affected contract sections, run checks, and hand off with actual scope and remaining decisions. Routine authorized work proceeds without repeated approval requests.
 
-Required reader explanations, rationale, definitions, and examples belong here. Keep provenance in maintainer planning/research records, outside consumer routes.
+Required reader explanations, rationale, definitions, and examples belong here. Keep provenance in maintainer planning/research records, outside consumer routes. The [maintainer entry](../../Planning/maintainer-entry.md) links current execution records, preservation evidence and repository checks without making them adopter prerequisites.
 
 ### Local document binding
 

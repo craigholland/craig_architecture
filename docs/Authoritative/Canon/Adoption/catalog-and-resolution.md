@@ -30,7 +30,7 @@ Define derived navigation and resolve a complete local reading set.
 
 ## Scope
 
-Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. The approved selection/version policy governs core activation and compatibility; release assignment and publication remain separately scoped.
+For adopters resolving document IDs and maintainers generating derived lookup. Use the [local ontology](../Ontology/Documentation-Ontology.md) to interpret class, status, scope and authority before treating any result as binding.
 
 ## Binding Decisions
 
@@ -43,7 +43,7 @@ The source of truth is document metadata and native headers. Generate with `pyth
 ### Resolution procedure
 
 1. Resolve the binding's full commit and selected profile at that commit.
-2. Resolve a document ID through metadata/catalog to its local path. Check class, lifecycle, scope, actual approval and any explicit supersession.
+2. Resolve a document ID through metadata/catalog to its local path. Use the ontology to check class, lifecycle, scope, actual approval and any explicit supersession.
 3. Resolve the statement and applicable native metadata/content template versions. Read necessary prerequisites and explanation through local links.
 4. Keep requirement-owner pointers distinct from supporting reading and optional examples. Missing or contradictory required content is a gap; do not silently use upstream HEAD or research to fill it.
 
@@ -51,14 +51,13 @@ The native `profiles/core.json` is a native lookup artifact governed by [profile
 
 ## Constraints
 
-Use the exact adopted revision and actual scope. A catalog, example, passing checker, or draft profile does not establish approval or conformance.
+Resolve against the pinned snapshot. A passing lookup does not authenticate an approval or prove conformance.
 
 ## Non-Goals
 
-No mandatory language, model hierarchy, framework, provider, document-per-directory layout, or adoption of every catalog entry.
+The catalog is not a second requirements owner or an adoption profile.
 
 ## Related Artifacts
 
 - [Adoption routes](README.md)
-- [Core obligations](../../Identity/core-profile-obligations.md)
-- [Approval policy](../../Identity/approval-and-deviation-policy.md)
+- [Pin the binding](binding-and-scope.md)
