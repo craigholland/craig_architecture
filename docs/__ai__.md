@@ -91,7 +91,7 @@ Authoritative explanations use local requirements, rationale, and supporting exa
 
 ### Known Gaps / Future-State Notes
 
-The integrated breadth and all bounded source authoring treatments are complete; the core selection/version policy is approved. The earlier six scenario types, later-policy repeats and independent reviews retain their original subjects. They are not the pending matched DACE trials. Formal shipment and production/runtime certification remain outside this documentation pass.
+The integrated breadth and bounded source treatments are complete; the core selection/version policy is approved. Historical scenario reviews keep their original subjects. The [DACE assessment](Reviews/dace-12-integrated-assessment.md) links the frozen paired trials and separates architectural passes from protocol and measurement limits. Craig's G7 acceptance remains pending. Formal shipment and production/runtime certification remain outside this documentation pass.
 
 ### Cross-Folder Contracts
 

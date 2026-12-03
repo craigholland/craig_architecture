@@ -31,7 +31,7 @@ supersedes: []
 
 ## Objective
 
-Simplify finding, understanding and correctly applying Craig Architecture. Craig approved G2 Option A on 2026-12-03: logical reorganization at existing paths. DACE-02, the baseline trials and consolidation analysis are complete; continuous preservation remains active. Follow the [current execution and delivery record](dace-g2-execution.md) and the [master specification](DACE-master-specification.md). The [issue register](dace-issue-register.md) retains the original registration snapshot; current assignments and path ownership are recorded on their issues.
+Simplify finding, understanding and correctly applying Craig Architecture. Craig approved G2 Option A on 2026-12-03: logical reorganization at existing paths. The guide, preservation and paired trials are complete within their recorded scopes; the [integrated assessment](../Reviews/dace-12-integrated-assessment.md) is for Craig's pending G7 decision. Follow the [current execution record](dace-g2-execution.md) and [master specification](DACE-master-specification.md). The [issue register](dace-issue-register.md) retains the original registration snapshot; issues record current assignments and path ownership.
 
 ## Inputs
 
@@ -51,7 +51,7 @@ Simplify finding, understanding and correctly applying Craig Architecture. Craig
 
 ### Current execution boundary
 
-The [dated delivery checkpoint](dace-g2-execution.md#verified-delivery-and-authority-checkpoint--2026-12-03) records PRs #21–25, the accepted frozen-baseline comparison and receipt evidence for direct dispatch. Craig's standing delegation lets Codex dispatch, review, request revisions and merge passing exact-head DACE PRs until the initiative is complete. No reserved approval or collection release transfers. G3 review is effect-based: bounded explanation implementing approved G2 proceeds on assignment; material normative changes still go to their existing owner. A/H01 and B/H13 were separately approved and implemented in PRs #27 and #28; see the [current disposition](dace-g3-decision-proposal.md#deferred-decisions--exact-source-evidence-and-designs-still-required). PRs #26–30 are merged. [DACE-10](https://github.com/craigholland/craig_architecture/issues/16) is the current bounded integration assignment; independent review and a freeze of the merged guide and preparation precede final trial actors. The accepted [frozen comparison](dace-comparison-addendum.md) distinguishes corrective fixture/tool effects from guide-reading effects.
+The [dated delivery checkpoint](dace-g2-execution.md#verified-delivery-and-authority-checkpoint--2026-12-03) retains the original correction/dispatch evidence. Craig's standing delegation lets Codex dispatch, review, request revisions and merge passing exact-head DACE PRs until actual completion; it does not transfer reserved approvals or release. G3 remains effect-based; the two exact approved additions A/H01 and B/H13 are implemented in #27 and #28. #31 froze the reviewed guide, #33 records preservation and #32 contains completed G6 evidence. The [accepted comparison](dace-comparison-addendum.md) retains the unproven reading target separately from demonstrated architecture quality. #18 records the recommendation, not G7 acceptance.
 
 ### Common child-issue contract
 
@@ -94,7 +94,7 @@ Quality and efficiency remain separate: completion/pass/fail and severity-weight
 4. **G2, approved:** Option A uses four logical layers at existing paths/IDs. DACE-11A and continuous DACE-09 are released; DACE-07 may analyze without competing edits. Any physical move still requires an explicit compatibility decision with demonstrated benefit. No approval follows from the illustrative numbered tree. See the [current execution record](dace-g2-execution.md).
 5. **Bounded corrections and G3 design:** implement only authorized C01/C02/C03 and relevant layer/practice choices. Keep correction-only comparisons distinguishable from documentation effects where they affect trial fixtures; record unchanged versus corrected local-project inputs explicitly.
 6. **G4/G5:** content owners deliver coherent increments; DACE-10 integrates the approved map, routes and mechanics with per-increment preservation/checks. Meaning changes follow actual approval policy.
-7. **G6/G7:** run matched final trials and assess all deltas, open findings and limitations; Craig reviews/accepts. Release assignment/publication remains separately unauthorized.
+7. **G6 evidence collected; G7 pending:** final task pairs, failures and limits are in #32. Independently review #18's [assessment](../Reviews/dace-12-integrated-assessment.md); Craig decides whether to accept with the unproven reading target and documented protocol limits. Release assignment/publication remains separately unauthorized.
 
 ## Risks And Unknowns
 

@@ -48,9 +48,9 @@ Execute Craig's explicit G2 approval of **Option A: logical reorganization at ex
 | --- | --- |
 | DACE-02 #4 | Complete: Craig approved Option A. Codex records the decision; the comparison remains available with its original simulated alternatives. |
 | DACE-11A #7 | Complete: PR #22 merged all eight attempts and the assessment; 7/8 adequate, with T04's critical failure preserved. No trial actor owns guide content. |
-| DACE-09 #6 | Active throughout: Codex owns additive preservation records, not edits to audited documents. |
+| DACE-09 #6 | Complete: additive preservation and source reconciliation merged in #33; historical content was not rewritten. |
 | DACE-07 #5 | Complete: the corrected analysis-only PR #21 merged at the subject below; no canonical edits. |
-| Corrections and root entry | C01–C03 merged. Dot owns the root README for the bounded DACE-03 assignment (#11); the other consumer paths retain their own workstream owners. |
+| Corrections and root entry | C01-C03 merged separately; DACE-03's root orientation is complete in #26. |
 
 The existing per-path workstream map remains the coordination baseline. Before a later content PR, its issue names the actual implementer and exact paths. DACE-03 owns the root introduction; DACE-08 owns docs task navigation; DACE-04 owns portable canon; DACE-05 owns practices/discovery; DACE-06 coordinates adopter governance; DACE-10 integrates mechanics. No overlapping authoritative edits or implied approval transfer.
 
@@ -86,7 +86,7 @@ G3 reviews the effect of a change. Explanatory implementation within the approve
 
 ### Integrated implementation status — 2026-12-03
 
-PRs #26–30 are merged through `3da0f7bfef58995f17ce3502d154a1491f976e05`: root entry, portable canon, modular practices, governance and eight task routes. The original paths and owner IDs remain. Under [Issue #16](https://github.com/craigholland/craig_architecture/issues/16), DACE-10 reconciles the assembled guide and evidence. Independent review and merge must precede a final guide freeze. G6 matched trials and G7 assessment/Craig acceptance remain pending; no collection version or release has been assigned.
+PRs #26-30 deliver the approved root, canon, practices, governance and eight task routes at existing paths. #31 independently verified integration and froze the trial guide at `f4a75ba29d4c95b732707593c40e323d1f3237c4`. Preservation #33 and final evidence #32 merged later and do not move that pin. See [DACE-12](../Reviews/dace-12-integrated-assessment.md) for completed technical evidence, bounded architectural results, protocol/measurement limits and a recommendation. G7 remains Craig's decision; there is no assigned collection version or release.
 
 Craig [explicitly approved](https://github.com/craigholland/craig_architecture/issues/2#issuecomment-7393100823) the two exact [A/H01 and B/H13 additions](https://github.com/craigholland/craig_architecture/issues/2#issuecomment-7392917356). [A/H01](../Authoritative/Canon/Persistence/state-ownership-and-projections.md#state-recovery-limits-honestly), merged in PR #27, is a qualified rebuildability preference, with actual recovery limits and exceptions. [B/H13](../Authoritative/Canon/Supplements/Python/orm-and-migrations.md#selectable-generated-revision-origin-policy), merged in PR #28, is a selectable generator-origin policy for an explicitly bound migration scope, not a blanket mandate. The core, ontology and existing selected standards remain unchanged. The other recovered practices and their retained or excluded meanings are recorded in the [practice source map](../Reviews/dace-05-practice-source-map.md). The [independent P3 audit](https://github.com/craigholland/craig_architecture/issues/16#issuecomment-7393658576) reviewed the earlier merged subject `e7499b3f5af3d33b05888c67aff783cf6e2c6935`; this current-status correction does not change that review's subject.
 
@@ -106,7 +106,7 @@ Craig [explicitly approved](https://github.com/craigholland/craig_architecture/i
 
 ## Exit Criteria
 
-DACE-02, DACE-07 and DACE-11A are complete; preserve the original inputs and failed T04 outcome. DACE-09 remains active. Compare final trials under the accepted policy only once the integrated changes are ready; the documented reading target and final quality target have not been demonstrated. Other workstreams retain their actual dependencies and material G3 decisions.
+DACE-02, DACE-07 and DACE-11A are complete; the original inputs and failed baseline T04 outcome remain preserved. DACE-09 preservation is complete in #33. The [final trials](../Reviews/dace-11b-final-trials.md) passed the architectural rubric in 8/8 tasks without regressing any prior passing score or adequate critical criterion; T04 criterion 5 is now adequate (2/2). T01 omitted the required opening listing and T03 failed strict temp confinement on its first install. Those are protocol deviations, not architecture failures. The median-of-eight reading target remains unproven. The [integrated assessment](../Reviews/dace-12-integrated-assessment.md) is evidence for Craig's pending G7 decision, not acceptance.
 
 ## Related Artifacts
 
