@@ -90,9 +90,11 @@ Codex independently reviews each bounded implementation. Separate corrective eff
 
 ### Deferred decisions — exact source evidence and designs still required
 
-H01's rebuildability preference is not a universal full-rebuild guarantee. Current guidance requires honest authority/refresh/recovery descriptions and states limits. DACE-04 should present an exact proposed preferred default, legitimate exceptions and effect on existing scope before seeking approval. Retain current meaning meanwhile.
+At the proposal subject, H01 was held for exact wording, legitimate exceptions and approval. The existing authority/refresh/recovery guidance remained in effect meanwhile; no universal full-rebuild guarantee was proposed.
 
-H09–H14 require source-level asset/requirement reconciliation under the existing ledger and separate content owners. In particular, no generator-only migration policy, fixed role roster, required CI provider or automatic contract engine is approved by this packet. Existing selected standards remain intact. DACE-07 recommendations map consolidation candidates to DACE-04/05/06; similarity alone cannot authorize deleting them.
+At the proposal checkpoint, H09–H14 required source-level asset/requirement reconciliation under the existing ledger and separate content owners. In particular, no generator-only migration policy, fixed role roster, required CI provider or automatic contract engine is approved by this packet. Existing selected standards remain intact. DACE-07 recommendations map consolidation candidates to DACE-04/05/06; similarity alone cannot authorize deleting them.
+
+**Current disposition (2026-12-03):** Craig [explicitly approved](https://github.com/craigholland/craig_architecture/issues/2#issuecomment-7393100823) the two exact [A/H01 and B/H13 additions](https://github.com/craigholland/craig_architecture/issues/2#issuecomment-7392917356). [A/H01](../Authoritative/Canon/Persistence/state-ownership-and-projections.md#state-recovery-limits-honestly), merged in PR #27, is a qualified rebuildability preference, with actual recovery limits and exceptions. [B/H13](../Authoritative/Canon/Supplements/Python/orm-and-migrations.md#selectable-generated-revision-origin-policy), merged in PR #28, is a selectable generator-origin policy for an explicitly bound migration scope, not a blanket mandate. The core, ontology and existing selected standards remain unchanged. This later decision is limited to the two exact approved additions; it does not retroactively change the proposal subject.
 
 ## Sequencing
 
@@ -106,11 +108,11 @@ H09–H14 require source-level asset/requirement reconciliation under the existi
 - A friendly introductory sentence can still alter apparent applicability. Preserve exact owner meaning and explicitly distinguish selective practice use from formal conformance.
 - An omnibus G3 approval would obscure incomplete historical recovery or pending consolidation analysis. Stage decisions rather than infer blanket authority.
 - Baseline reading includes discovery overhead and failed reads; literal tokens are not provider totals. Do not claim measured improvement before comparable final trials.
-- Merged DACE-07 and C03 satisfy those delivery dependencies, not the remaining source-design work or its separate assignments.
+- At the proposal checkpoint, DACE-07 and C03 satisfied only their delivery dependencies. Subsequent implementation retains separate review and approval boundaries.
 
 ## Exit Criteria
 
-Each material decision has concrete wording, owner, consequences, dependencies and explicit disposition from its authority. Explanatory changes preserve that meaning and proceed under actual assignments. Deferred H01/H09–H14 decisions remain unresolved; this record grants no physical move, policy expansion, collection release or deployment.
+Each material decision has concrete wording, owner, consequences, dependencies and explicit disposition from its authority. Explanatory changes preserve that meaning and proceed under actual assignments. A/H01 and B/H13 are approved and implemented as noted above. The [practice source map](../Reviews/dace-05-practice-source-map.md) records treatment and limits for the remaining recovered practices; it does not grant broader adoption. This record grants no physical move, policy expansion, collection release or deployment.
 
 ## Related Artifacts
 

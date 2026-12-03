@@ -68,7 +68,7 @@ Authoritative explanations use local requirements, rationale, and supporting exa
 
 ### Public API / Key Exports
 
-`docs/README.md` supplies task routes. The architecture index routes detailed design decisions. The local ontology defines document semantics and templates. Architecture, domain-modeling, persistence, and identity/authority guides explain approved obligations and applicable optional patterns; the Identity core decision still owns minimum requirements. Agentic-development guidance adds portable models, selectable patterns, and practical procedures under the scoped contributor-authority owner. Planning guidance connects objective-specific discovery, architecture assessment, coherent decomposition, worker intake and assembled handoff to these existing owners. Verification/CI, operation and supplement explanations preserve these owners; stronger state, authority, automation and assurance/stack guarantees remain unselected for the initial shared core; the core selection/version policy is approved. Adoption guidance resolves the exact core mapping without activating those choices.
+`docs/README.md` supplies eight engineering-objective routes with a starting set, conditional owners and stopping points. The Adoption bridge separates using a practice from binding and assessing the approved core. The architecture index routes detailed design decisions. The local ontology defines document semantics and templates. Architecture, domain-modeling, persistence, and identity/authority guides explain approved obligations and applicable optional patterns; the Identity core decision still owns minimum requirements. Agentic-development guidance adds portable models, selectable patterns, and practical procedures under the scoped contributor-authority owner. Planning guidance connects objective-specific discovery, architecture assessment, coherent decomposition, worker intake and assembled handoff to these existing owners. Verification/CI, operation and supplement explanations preserve these owners; stronger state, authority, automation and assurance/stack guarantees remain unselected for the initial shared core; the core selection/version policy is approved. Adoption guidance resolves the exact core mapping without activating those choices.
 
 ### File Index
 
@@ -80,17 +80,18 @@ Authoritative explanations use local requirements, rationale, and supporting exa
 - `Authoritative/Canon/AgenticDevelopment/`: scoped contributor-authority owner, task routes, glossary, composition, role/skill catalogs, protocols/workflows, capacity, materialization, and drift/validation. This parent documentation contract covers the coherent subtree.
 - `Authoritative/Canon/Planning/`: readiness, relevant discovery, architecture assessment, dependency-aware decomposition, code-shape review, bounded task intake, and assembled handoff. This parent contract covers the coherent subtree.
 - `Authoritative/Canon/Verification/` and `Authoritative/Canon/CI/`: scoped proof/review, freshness, profiles, packet and automation-trust guidance.
-- `Authoritative/Canon/RepoManagement/`: existing operation authority owner plus principal, target, audit and delegated-maintenance routes.
+- `Authoritative/Canon/RepoManagement/`: existing operation authority owner plus topic-specific principal, target, audit and delegated-maintenance routes.
 - `Authoritative/Canon/Supplements/`: bounded Python/ORM, frontend/tooling/desktop, GitHub and runtime-projection guidance, including the selected Python implementation standard and its fixture mappings. This parent contract covers these coherent guide subtrees.
-- `Authoritative/Canon/Adoption/`: pinned scope, profile resolution, deviations/gaps, upgrades, derived navigation and diagnostic consumer closure.
+- `Authoritative/Canon/Adoption/`: independent practice discovery and formal adoption routes; pinned scope, profile resolution, deviations/gaps, upgrades, derived navigation and diagnostic consumer closure.
 - `Authoritative/Identity/`: governing decisions and repository-specific authoring.
-- `Planning/buildout-status.md`: current work, gates, and next tasks.
+- `Planning/maintainer-entry.md`: current execution and checks with prior buildout and provenance kept separate from consumer routes.
+- `Planning/buildout-status.md`: initial buildout checkpoint and current follow-through.
 - `Reviews/assurance-source-reconciliation.md`: current WP09–WP11 coverage, reading/routing limits, native example/schema and local fixture observations, and author evidence. Earlier assessments retain their original scope.
 - `Reviews/lighthouse-source-reconciliation.md`: additional H02–H08 requirement-level reconciliation and native provenance/check evidence; earlier assessments are retained unchanged.
 
 ### Known Gaps / Future-State Notes
 
-The integrated breadth and all bounded source authoring treatments are complete; the core selection/version policy is approved. Independent reviews and all six scenario types with later-policy repeats are recorded. Formal shipment and production/runtime certification remain outside this documentation pass.
+The integrated breadth and all bounded source authoring treatments are complete; the core selection/version policy is approved. The earlier six scenario types, later-policy repeats and independent reviews retain their original subjects. They are not the pending matched DACE trials. Formal shipment and production/runtime certification remain outside this documentation pass.
 
 ### Cross-Folder Contracts
 

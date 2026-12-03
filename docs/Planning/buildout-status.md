@@ -57,6 +57,8 @@ Craig approved the approach and authorized execution on 2026-12-02. The [buildou
 
 ### Current increment
 
+The table below is the earlier initial-buildout checkpoint; its evidence and counts retain that subject.
+
 | Package | Current result | Remaining work |
 | --- | --- | --- |
 | WP00 | All 390 bounded authoring dispositions complete: 379 revised and 11 excluded. Immutable source identities, prior completed package treatment and prior pending notes/evidence are retained. Final scope explicitly accounts for unselected product/runtime remainder. | No unfinished source-selection item. Source runtime/production certification is outside this result. |
@@ -78,7 +80,7 @@ The [final source assessment](../Reviews/final-source-reconciliation.md) complet
 
 ### Next bounded work
 
-Review the [integrated readiness assessment](../Reviews/wp13-readiness-assessment.md) and exact candidate inventory. Items 1–3 are prepared within the recorded scope. A separate release task must settle final content acceptance, exact assigned version, destination/included artifacts and permitted publication operations. The proposed label remains 1.0.0; this pass creates no tag or release.
+The [integrated readiness assessment](../Reviews/wp13-readiness-assessment.md) and its candidate inventory describe the earlier buildout subject, not DACE acceptance. The [current DACE execution record](dace-g2-execution.md) tracks the merged root, canon, practice, governance and task routes, the two separately approved additions, and the frozen comparison. DACE-10 integration is in review scope; G6 final trials and G7 assessment/acceptance are pending. A separate release task would settle the exact version, destination, included artifacts and authorized publication operations. The collection release remains unassigned.
 
 ## Sequencing
 
