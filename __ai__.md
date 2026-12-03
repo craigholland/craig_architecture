@@ -69,7 +69,7 @@ Reader guidance may depend on local canon, approved decisions, and self-containe
 
 ### Known Gaps / Future-State Notes
 
-The first-edition readiness assessment retains its earlier subject. The [DACE assessment](docs/Reviews/dace-12-integrated-assessment.md) distinguishes the stronger architectural result from protocol deviations and the unproven reading target; Craig's G7 acceptance is pending. The core profile and compatibility policy are approved; the collection version and formal shipment remain unassigned. Selected local fixtures do not establish cross-platform/frontend/provider/runtime execution. Source hosting exists; hosted CI and a formal versioned release remain unestablished.
+The first-edition readiness assessment retains its earlier subject. The [DACE assessment](docs/Reviews/dace-12-integrated-assessment.md) distinguishes the stronger architectural result from protocol deviations and the unproven reading target; Craig [accepted G7](docs/Reviews/dace-g7-acceptance.md) with those limits; only administrative closeout follows. The core profile and compatibility policy are approved; the collection version and formal shipment remain unassigned. Selected local fixtures do not establish cross-platform/frontend/provider/runtime execution. Source hosting exists; hosted CI and a formal versioned release remain unestablished.
 
 ### Cross-Folder Contracts
 

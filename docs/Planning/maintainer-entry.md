@@ -38,7 +38,7 @@ Route authorized contributors to live repository instructions and buildout evide
 
 ### Current maintenance
 
-- [DACE G2 execution and scoped authority](dace-g2-execution.md) records current status and delegation. [The integrated assessment](../Reviews/dace-12-integrated-assessment.md) is the next read for Craig's pending G7 decision. The [live DACE issue](https://github.com/craigholland/craig_architecture/issues/2) holds bounded assignments and handoffs; the [issue register](dace-issue-register.md) is the original registration.
+- [Craig's G7 acceptance](../Reviews/dace-g7-acceptance.md) records the completed scope and its limits. The [integrated assessment](../Reviews/dace-12-integrated-assessment.md) remains the pre-decision recommendation. Follow the [DACE execution record](dace-g2-execution.md) and [initiative issue](https://github.com/craigholland/craig_architecture/issues/2) for administrative closeout and the end of DACE-only delegation; the [issue register](dace-issue-register.md) is the original registration.
 - [Frozen comparison](dace-comparison-addendum.md), [baseline trials](../Reviews/dace-11a-baseline-trials.md), [final trials](../Reviews/dace-11b-final-trials.md) and [preservation witness](../Reviews/dace-09-preservation-and-source-reconciliation.md) retain distinct pins, failures and source identities. Fixture/tool corrections are not measured reading improvements.
 - [Repository checks](../../tools/README.md) supplies setup and exact commands. Use the relevant local contract, run the declared document/catalog, source, example, adoption and tool checks, and report their actual scope. `python tools/docs.py sources` checks the disposition ledger; it does not establish semantic approval.
 

@@ -80,7 +80,7 @@ The [final source assessment](../Reviews/final-source-reconciliation.md) complet
 
 ### Next bounded work
 
-The [initial integrated readiness assessment](../Reviews/wp13-readiness-assessment.md) and candidate inventory keep their earlier buildout subject. DACE-10's reviewed merge froze the guide at `f4a75ba29d4c95b732707593c40e323d1f3237c4`. Preservation and final trials are collected; the [current DACE assessment](../Reviews/dace-12-integrated-assessment.md) reports architectural quality, protocol limits and the unproven reading target. Craig's G7 decision is pending. Collection version, destination, exact release artifacts and publication authority remain separate and unassigned.
+The [initial integrated readiness assessment](../Reviews/wp13-readiness-assessment.md) and candidate inventory keep their earlier buildout subject. DACE-10's reviewed merge froze the guide at `f4a75ba29d4c95b732707593c40e323d1f3237c4`. Preservation and final trials are collected; the [current DACE assessment](../Reviews/dace-12-integrated-assessment.md) reports architectural quality, protocol limits and the unproven reading target. Craig [accepted G7](../Reviews/dace-g7-acceptance.md) with the documented limits; reviewed recording and issue closure are administrative closeout. Collection version, destination, exact release artifacts and publication authority remain separate and unassigned.
 
 ## Sequencing
 
