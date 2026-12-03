@@ -36,6 +36,7 @@ Simplify finding, understanding and correctly applying Craig Architecture. Craig
 
 - Craig's 2026-12-03 approval of the seven recommendations and G0-only authorization.
 - Craig's subsequent explicit G1 approval of the baseline/issue structure, issue creation and DACE-02 design; no broader execution is inferred.
+- Craig's later explicit authorization on 2026-12-03 to push unpublished preparation/design work and open a pull request. This grants Git/PR publication, with G2, merge and substantive implementation still gated.
 - [Read-only baseline and actual counts](../Reviews/dace-01-baseline.md), [native measurement evidence](../Reviews/dace-assets/baseline.json), [preservation witness](../Reviews/dace-assets/preservation.json) and [baseline checks](../Reviews/dace-assets/baseline-checks.json).
 - [Preserved R01–R06 findings and fresh reproductions](../Reviews/post-pass-a-independent-review.md).
 - Existing core/profile/version/approval/ontology owners, local contracts and tools. No selected-standard activation, new ontology class, runtime or project directory layout follows from this proposal.
@@ -44,7 +45,7 @@ Simplify finding, understanding and correctly applying Craig Architecture. Craig
 
 ### Approved umbrella issue
 
-**[DACE — Simplify architecture consumption while preserving knowledge and compatibility](https://github.com/craigholland/craig_architecture/issues/2).** Track G0–G7, dependencies, one implementation owner per authoritative document, historical preservation, decisions and honest evidence. The parent carries a self-contained execution brief and exact approved input identities, rather than copying the full master or supplying an alternative requirements owner. Repository preparation/design files remain local; issue publication is authorized separately from Git or collection publication.
+**[DACE — Simplify architecture consumption while preserving knowledge and compatibility](https://github.com/craigholland/craig_architecture/issues/2).** Track G0–G7, dependencies, one implementation owner per authoritative document, historical preservation, decisions and honest evidence. The parent carries a self-contained execution brief and exact approved input identities, rather than copying the full master or supplying an alternative requirements owner. Craig has now explicitly authorized Git/PR publication of the preparation/design package; collection publication and later implementation retain their separate gates.
 
 ### Common child-issue contract
 

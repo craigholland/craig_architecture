@@ -36,6 +36,8 @@ G0 is approved for specification corrections, the read-only inventory and the pr
 
 Craig subsequently approved the baseline and proposed issue structure on 2026-12-03 and authorized creation of the umbrella/child issues and beginning DACE-02. The [issue register](dace-issue-register.md) records that G1 authorization and actual issue relationships. DACE-02 is design-only; substantive restructuring remains behind G2 and later applicable gates. Other workstreams, corrective implementation and live trials are not dispatched by issue creation.
 
+Craig then explicitly authorized pushing all unpublished work and presenting it in a pull request on 2026-12-03. That authorization covers Git/PR publication of this preparation and design package; it does not approve G2, merge, substantive restructuring, corrective implementation or a collection release. Earlier review and registration records retain their pre-publication subjects.
+
 The original nineteen numbered subjects are retained for traceability; their order now follows the seven ontology planning sections rather than their former top-level numbering.
 
 ### 1. Mission
@@ -1349,7 +1351,7 @@ It should make good engineering easier, not make developers work harder to satis
 
 That philosophy applies not only to the software we build, but also to the architecture and documentation we create to help others build software.
 
-**Execution authorization:** G0 preparation is complete. Craig's subsequent G1 approval on 2026-12-03 authorizes creation of the approved issue backlog and DACE-02 design. No substantive restructuring, normative change, corrective implementation, live trial dispatch, release assignment, Git publication or collection publication is authorized at this stage. Creating the expressly requested GitHub issues is within the current scope.
+**Execution authorization:** G0 preparation is complete. Craig's G1 approval on 2026-12-03 authorizes creation of the approved issue backlog and DACE-02 design. His subsequent explicit request authorizes pushing unpublished work in a pull request. No substantive restructuring, normative change, corrective implementation, live trial dispatch, merge, release assignment or collection publication is authorized at this stage.
 
 ## Related Artifacts
 
