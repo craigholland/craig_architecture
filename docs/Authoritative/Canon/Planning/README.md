@@ -33,7 +33,7 @@ Help an agent turn intent into a coherent change that another contributor can ex
 
 ## Scope
 
-Practical explanation of bounded work, ownership, deliberate evolution, local contracts, and meaningful verification under the approved core. The [core](../../Identity/core-profile-obligations.md) owns minimum obligations; this guide adds no universal planning schema or work hierarchy.
+Use this route to decide whether to inspect, scope, assign, sequence or hand back a change. Start at the current decision; the [core](../../Identity/core-profile-obligations.md) retains its obligations for ownership, bounded work and verification.
 
 ## Binding Decisions
 
@@ -65,11 +65,11 @@ Use the ontology's `planning` class for a proposed execution plan, `reviews` for
 
 ## Constraints
 
-Apply actual assignment and project governance. Planning records do not override requirements owners or grant consequential operations. Preserve existing authorization for routine compatible work; unresolved decisions hold their dependent work.
+At intake, hold the step that depends on unresolved authority, scope, or an owner decision. Continue compatible work that is already authorized. At handoff, name the affected acceptance criterion and eligible next owner rather than converting planned work or a check into permission.
 
 ## Non-Goals
 
-No required project-management tool, fixed artifact ladder, agent roster, branch scheme, or runtime framework.
+No required artifact ladder: use the smallest task note that carries the scope, checks and return.
 
 ## Related Artifacts
 

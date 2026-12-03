@@ -89,6 +89,8 @@ python -m unittest discover -s tools -p "test_*.py"
 
 Fix or report failures against their owner. Reconcile this section when the actual checks change.
 
+For changes to the optional [local-contract diagnostics example](examples/local-contract-diagnostics/README.md#try-it-on-disposable-fixtures), run its declared disposable standard-library tests. The example reports candidate observations only; it does not enforce contracts or choose commands.
+
 For changes to the Python fixture, also run its [declared editable installation, tests and disposable migration command](examples/python/README.md#setup-and-tested-commands). Its selected Python, record-identity and SQLite transaction rules are bounded examples, not a mandatory consumer stack.
 
 ### Verification Evidence

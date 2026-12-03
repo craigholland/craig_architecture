@@ -32,7 +32,7 @@ Split work so each contribution is understandable and its assembled outcome rema
 
 ## Scope
 
-Practical explanation of bounded work, ownership, deliberate evolution, local contracts, and meaningful verification under the approved core. The [core](../../Identity/core-profile-obligations.md) owns minimum obligations; this guide adds no universal planning schema or work hierarchy.
+Use this to split an objective into independently verifiable work and expose the dependencies needed for assembly. The [core](../../Identity/core-profile-obligations.md) remains the requirement owner.
 
 ## Binding Decisions
 
@@ -70,11 +70,11 @@ Ask whether the reviewer can understand behavior, boundaries, risks, and proof i
 
 ## Constraints
 
-Apply actual assignment and project governance. Planning records do not override requirements owners or grant consequential operations. Preserve existing authorization for routine compatible work; unresolved decisions hold their dependent work.
+Do not dispatch a slice that needs an unresolved contract or owner decision. Continue separable authorized slices and name the integration owner and check.
 
 ## Non-Goals
 
-No required project-management tool, fixed artifact ladder, agent roster, branch scheme, or runtime framework.
+No required task hierarchy or branch per slice; decompose only where it saves coordination or risk.
 
 ## Related Artifacts
 

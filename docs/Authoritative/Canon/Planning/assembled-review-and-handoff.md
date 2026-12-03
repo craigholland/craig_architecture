@@ -32,7 +32,7 @@ Make the assembled task understandable at its next boundary rather than rely on 
 
 ## Scope
 
-Practical explanation of bounded work, ownership, deliberate evolution, local contracts, and meaningful verification under the approved core. The [core](../../Identity/core-profile-obligations.md) owns minimum obligations; this guide adds no universal planning schema or work hierarchy.
+Use this when returning joined work or deciding whether a later delta invalidates an earlier check. Verify the assembled subject, not only its parts. The [core](../../Identity/core-profile-obligations.md) remains the requirement owner.
 
 ## Binding Decisions
 
@@ -62,11 +62,11 @@ Proceed to subsequent work when the existing assignment and sequencing authorize
 
 ## Constraints
 
-Apply actual assignment and project governance. Planning records do not override requirements owners or grant consequential operations. Preserve existing authorization for routine compatible work; unresolved decisions hold their dependent work.
+An incomplete acceptance or stale result holds the dependent integration claim, not other already authorized work. Report the affected criterion, exact checked state and eligible owner.
 
 ## Non-Goals
 
-No required project-management tool, fixed artifact ladder, agent roster, branch scheme, or runtime framework.
+A concise return can suffice. Handoff does not approve publication or require a separate packet.
 
 ## Related Artifacts
 

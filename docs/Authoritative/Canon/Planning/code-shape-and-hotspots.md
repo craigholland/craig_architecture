@@ -31,7 +31,7 @@ Expose structural risk while the plan can still change cheaply.
 
 ## Scope
 
-Practical explanation of bounded work, ownership, deliberate evolution, local contracts, and meaningful verification under the approved core. The [core](../../Identity/core-profile-obligations.md) owns minimum obligations; this guide adds no universal planning schema or work hierarchy.
+Use this when a proposed change exposes unclear ownership, mixed responsibilities or excessive shape cost. Inspect the actual consumers and coupling before splitting code. The [core](../../Identity/core-profile-obligations.md) remains the requirement owner.
 
 ## Binding Decisions
 
@@ -61,11 +61,11 @@ Explain the meaningful hotspot and response in the assessment/task: reuse the ex
 
 ## Constraints
 
-Apply actual assignment and project governance. Planning records do not override requirements owners or grant consequential operations. Preserve existing authorization for routine compatible work; unresolved decisions hold their dependent work.
+If changing a seam would alter a shared contract or require an unapproved owner transfer, keep that change on hold and continue the scoped inspection or safe corrections.
 
 ## Non-Goals
 
-No required project-management tool, fixed artifact ladder, agent roster, branch scheme, or runtime framework.
+No line-count cutoff, split quota or mandatory directory ladder.
 
 ## Related Artifacts
 

@@ -35,7 +35,7 @@ Help a project introduce useful local guidance and automation in proportion to i
 
 ## Scope
 
-Implementation choices for the [approved core](../../../Identity/core-profile-obligations.md). Projects bind their ontology, source scopes, commands, and tooling. This guide does not install a workflow, publish a profile, or prescribe a universal runner/schema.
+Use this guide to pilot local contracts in one coherent area or refine existing coverage. The pilot can stand alone using the project's adopted documentation conventions. The [approved core](../../../Identity/core-profile-obligations.md) retains all existing ontology and binding obligations for formal adopters. Nothing here selects an architecture, installs a workflow, or prescribes a universal runner/schema.
 
 ## Binding Decisions
 
@@ -46,6 +46,8 @@ Establish the adoption scope and accountable owner. Use a root/parent contract f
 Follow the adopted ontology's document class, metadata, and content templates. The [authoring aid](../../../../../templates/local-contract.md) is ordinary guidance, not a new native template or metadata axis. Here, native metadata/content templates have their own declared versions; aids and guide content are pinned by the chosen repository revision. Consumers record their specification/version/immutable-revision binding under the core rather than assuming every aid needs another version field.
 
 Do not blindly copy a section hierarchy, shell, provider workflow, or freshness field into a project with a different binding. Structural validation and command discovery must agree with the actual adopted shape. A parser expecting second-level headings can skip a contract whose local ontology nests those sections under third-level headings.
+
+Try one boundary before expanding: in the [counting subtree walkthrough](../../../../../examples/local-contract-subtree.md), inspect a coherent source area and its parent contract. Record the actual owner, purpose, rules, allowed dependencies, public surfaces, known gaps, and a runnable check with its scope. Keep inherited owners, overlaps and exclusions explicit; use the [existing aid](../../../../../templates/local-contract.md) only if it helps. A correct contract can be reviewed and left unchanged. That conclusion is not evidence a check ran.
 
 ### Choose automation by claim
 
@@ -58,7 +60,7 @@ Do not blindly copy a section hierarchy, shell, provider workflow, or freshness 
 | Verification executor | Trusted command source, shell/cwd/setup, operation scope, effects/credentials, error handling, and actual selected steps. |
 | Evidence writer | Real check results/input identity, actor, omissions, output scope, and separate write/publication authority. |
 
-An index can list a check without running it. A freshness heuristic can flag a likely gap without proving it. Select a useful small amount of automation and make its limits inspectable. No executable Markdown engine is required; contributors can invoke approved commands directly.
+An index can list a check without running it. A freshness heuristic can flag a likely gap without proving it. Select a useful small amount of automation and make its limits inspectable. No executable Markdown engine is required; contributors can invoke approved commands directly. The [optional diagnostic example](../../../../../examples/local-contract-diagnostics/README.md) reports before/after owner candidates, stamp-only changes, and configured Python import findings without executing or writing anything. Interpret scope and authority before acting on its suggestions.
 
 ### Keep execution and writes deliberate
 

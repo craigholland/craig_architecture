@@ -30,7 +30,7 @@ Routes selected checks, trustworthy execution, evidence packets and hosted-provi
 
 ## Scope
 
-Practical explanation under the approved core and actual project assignment. Select mechanisms proportionately; additional profile or provider choices do not become universal obligations.
+Use this route to select checks and explain what actually ran, or to assess a pipeline's evidence before relying on it. Hosted jobs and automated packets apply only under the project's selected verification and operation policies.
 
 ## Binding Decisions
 
@@ -42,11 +42,11 @@ Use core minimum evidence for simple work. A manifest-driven profile, machine ev
 
 ## Constraints
 
-The approved core and applicable rule/operation owners govern. Evidence, role names, available tools and example formats do not grant approval or consequential operations. Use actual current project inputs and preserve existing compatible authorization.
+Verify the actual command, selected inputs, checked revision and effect scope. A job or packet cannot authorize credentials, writeback or publication; follow the [operation owner](../RepoManagement/operation-authority.md) before enabling those effects.
 
 ## Non-Goals
 
-No universal role roster, evidence format, runtime, provider, branch ladder, language framework, or automatic publication.
+No compulsory CI provider, machine evidence format or automatic publication from a green job.
 
 ## Related Artifacts
 

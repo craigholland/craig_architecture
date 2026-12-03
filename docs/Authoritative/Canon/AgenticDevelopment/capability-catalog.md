@@ -74,6 +74,12 @@ Portable capability meanings. Technology names below identify optional ecosystem
 | Operational readiness | Required outcomes, gates, authority, and current evidence. | Proceed/hold recommendation with missing evidence and decisions; a recommendation is not publication approval. |
 | Recovery triage | Broken/ambiguous state and prior records. | Cause categories, preserved partial work, bounded restoration or escalation, and re-entry action. |
 
+### Diagnose, recover and rework
+
+- **Reproduce before attributing cause.** Pin the failing revision, input, command and environment; retain the first failure. Compare the smallest discriminating observation against code, data, environment and contract drift. Separate what happened from what you infer. Severity is impact if a finding is true; confidence is how strongly the evidence supports it. Low confidence warrants a focused check, not an invented pass or dismissal.
+- **Choose the recovery action.** Retry only a transient operation with known or reconciled effects under its repeat contract. Roll back only to a known acceptable state with authority and a verified restore path; rollback is not proof that an external effect was undone. Hold affected work if state, evidence or authority is uncertain. Repair a diagnosed cause within scope, or escalate a reserved decision with the blocked invariant, evidence and fallback. A permitted manual or read-only fallback can preserve progress but cannot claim the original operation succeeded.
+- **Return each reviewed finding.** Tie it to the checked subject, expected and observed behavior, impact and confidence. The producer fixes with refreshed evidence, demonstrates why it does not reproduce, or asks the eligible owner to defer it. The reviewer assesses the evidence at the revised subject and records disposition and remaining gaps. See the [worked review record](../../../../examples/review-and-rework.md); use the [assembled handoff aid](../../../../templates/agent-work-record.md) for the actual return.
+
 ### Apply a capability
 
 For the chosen row, bind actual inputs, method, expected result, and meaningful verification in the assignment or relevant skill definition. The [composition guide](composition-and-capabilities.md) supplies the reusable contract concerns. Do not load or formalize the entire catalog for one change. A project may add capabilities, combine techniques, or use another language while preserving responsibility and authority distinctions.

@@ -32,13 +32,15 @@ Maps portable boundaries into Python packaging, contracts, composition and meani
 
 ## Scope
 
-Practical explanation under the approved core and actual project assignment. Select mechanisms proportionately; additional profile or provider choices do not become universal obligations.
+Use this guide when placing types, choosing package seams or binding checks for Python code. The portable rule owners still govern meaning; the implementation standard and ORM policies apply only when their actual scope is selected.
 
 ## Binding Decisions
 
 Projects explicitly selecting the [Python implementation standard](implementation-standard.md) apply its native ownership, centralized domain-error, consolidated consuming-contract, absolute-import and Google-style production-docstring requirements to their covered active code. Bind source scope and exact namespace/areas locally. These are Python-specific requirements; they do not change the universal core or mandate a technology stack.
 
-Use [packages/contracts](packages-and-contracts.md) for module and port design, [models/wiring/tests](models-wiring-and-tests.md) for behavior, and [ORM/migrations](orm-and-migrations.md) only for that selected stack.
+Use [packages/contracts](packages-and-contracts.md) for module and port design, [models/wiring/tests](models-wiring-and-tests.md) for behavior, and [ORM/migrations](orm-and-migrations.md) only for that selected stack. The [implementation standard](implementation-standard.md) owns the selected conventions; the routes explain how to use them.
+
+For example, do not place a reusable reservation interval inside a service validation model or let native code import the ORM row that stores it. Keep interval meaning with the domain, translate incoming values at the appropriate boundary, and wire the adapter from outside. Check the native rejection separately from adapter translation; passing static import checks alone cannot establish ownership.
 
 | Concern | Practical stance |
 | --- | --- |
@@ -57,11 +59,11 @@ Ruff, mypy and pytest are useful conventional choices once adopted/configured; t
 
 ## Constraints
 
-The approved core and applicable rule/operation owners govern. Evidence, role names, available tools and example formats do not grant approval or consequential operations. Use actual current project inputs and preserve existing compatible authorization.
+Use the current project's declared package, tool configuration and covered scope. A named formatter, ORM or example command is not proof that it is installed, required or authorized to touch an external database. Follow the [operation owner](../../RepoManagement/operation-authority.md) for consequential execution.
 
 ## Non-Goals
 
-No universal role roster, evidence format, runtime, provider, branch ladder, language framework, or automatic publication.
+No Python, package layout, ORM, toolchain or file-size gate is mandated by this route.
 
 ## Related Artifacts
 

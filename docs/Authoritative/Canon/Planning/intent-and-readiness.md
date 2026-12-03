@@ -31,7 +31,7 @@ Make the desired outcome and authority concrete before turning uncertainty into 
 
 ## Scope
 
-Practical explanation of bounded work, ownership, deliberate evolution, local contracts, and meaningful verification under the approved core. The [core](../../Identity/core-profile-obligations.md) owns minimum obligations; this guide adds no universal planning schema or work hierarchy.
+Use this when turning a goal into a testable outcome or deciding whether a task is ready to start. The [core](../../Identity/core-profile-obligations.md) remains the requirement owner.
 
 ## Binding Decisions
 
@@ -66,11 +66,11 @@ A worker-ready plan can still require execution authorization, an unavailable en
 
 ## Constraints
 
-Apply actual assignment and project governance. Planning records do not override requirements owners or grant consequential operations. Preserve existing authorization for routine compatible work; unresolved decisions hold their dependent work.
+If a reserved meaning or missing prerequisite changes the result, ask its eligible owner and hold that dependent step. Do not ask again for already authorized routine work.
 
 ## Non-Goals
 
-No required project-management tool, fixed artifact ladder, agent roster, branch scheme, or runtime framework.
+No mandatory intake ceremony or planning packet for a well-scoped change.
 
 ## Related Artifacts
 

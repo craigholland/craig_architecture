@@ -32,7 +32,7 @@ Translate discovered truth into bounded technical direction while preserving imp
 
 ## Scope
 
-Practical explanation of bounded work, ownership, deliberate evolution, local contracts, and meaningful verification under the approved core. The [core](../../Identity/core-profile-obligations.md) owns minimum obligations; this guide adds no universal planning schema or work hierarchy.
+Use this when deciding whether to reuse, reshape or replace an existing capability. Compare options against the needed outcome, actual owners and inspected dependencies. The [core](../../Identity/core-profile-obligations.md) remains the requirement owner.
 
 ## Binding Decisions
 
@@ -66,11 +66,11 @@ An assessment records inspected surfaces, findings, alternatives, confidence, ri
 
 ## Constraints
 
-Apply actual assignment and project governance. Planning records do not override requirements owners or grant consequential operations. Preserve existing authorization for routine compatible work; unresolved decisions hold their dependent work.
+Hold only decisions whose owner, current behavior or material dependency is still unknown. Record the evidence gap instead of inferring authority or replacing the actual requirement owner.
 
 ## Non-Goals
 
-No required project-management tool, fixed artifact ladder, agent roster, branch scheme, or runtime framework.
+A short assessment can suffice; no scorecard or prescribed decomposition follows.
 
 ## Related Artifacts
 

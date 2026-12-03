@@ -48,6 +48,12 @@ Outcome: when no appointment slots exist, the screen says “No slots available�
 | Reconcile | Producer / execution | Review the contract's affected sections. If behavior ownership and public rules remain accurate, record that conclusion without manufacturing a prose change. |
 | Return | Producer / handoff | Identify changed artifacts/state, actual checks, open gaps, and requested task-owner acceptance. A completed local change does not deploy itself. |
 
+### Optional feature PR delivery
+
+If this project selects a feature PR and authorizes publication, use its verified integration base and inspect the actual working tree before branching. The narrow edit above can stay one change. For a larger feature, checkpoint coherent internal slices only when useful; reassemble and verify the whole feature before opening or updating the one PR. Report what ran against the exact assembled head and what could not be checked.
+
+For the same empty-state change, a review might find that a fetch error was treated as empty. Preserve the reported failure, add a case distinguishing failure from empty, repair the mapping, then refresh behavior and preview evidence affected by the new head. Send the revised head, finding disposition, actual checks, remaining gaps and requested integration action using the [work record](../templates/agent-work-record.md). The [worked review record](review-and-rework.md) shows how those observations can be assessed. The actor who opened the PR is not thereby an independent reviewer or authorized integrator.
+
 ### Illustrative return and exception
 
 Suppose the behavior check passed but the local preview could not start. The return says: “Empty-state text and assertion updated; behavior check passed at the identified working state. Rendered layout/interaction remains unverified because preview startup failed. Loading/failure/populated source paths were inspected but not rendered. Please assess the remaining preview gap before accepting the task.” The actor does not invent a screenshot pass or call the self-check independent QA.
