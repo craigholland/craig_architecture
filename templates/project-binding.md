@@ -38,6 +38,16 @@ Exact source repository and full commit; assigned release label or unreleased st
 
 Start a proposed change as `planning`. Record technical findings as `reviews`; use `authoritative` for an actual adopted decision within its authority. Replace placeholders and use the local ontology. Link existing owners/evidence instead of copying their prose. One concise record may cover related concerns if scope remains clear.
 
+### If you select an additional practice or standard
+
+Use a short note in the same binding. For each selection, capture only what applies:
+
+- **Owner and revision:** Link the owning document ID and section, pin the full guide commit, and record a separate standard revision only if its owner declares one.
+- **Scope and mapping:** Name the covered source paths, record types or use cases, what is excluded, and where the implementation or local contract puts the selection into practice.
+- **Prerequisites and evidence:** Link the actual prerequisites and how they are met. Record available verification, gaps, and any deviations with their approval status. A planned check is not evidence.
+
+If nothing additional is selected, say so. Using a language, finding a catalog entry, or borrowing an example does not select a standard. A practice can be used on its own under its actual scope and prerequisites without claiming core conformance. A formal core claim still accounts for every universal obligation and each conditional concern under its [applicability rules](../docs/Authoritative/Canon/Adoption/profiles-and-obligations.md).
+
 ## Constraints
 
 A copied aid, local deviation or accepted gap does not change upstream obligations or establish conformance. Keep review, approval, execution and publication distinct.

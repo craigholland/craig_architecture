@@ -39,6 +39,8 @@ Illustrative project semantics: a pure total_count function accepts nonnegative 
 
 Keep the actual full source commit, active profile lifecycle, unassigned collection version, covered paths, accountable project owner and local-contract path in one binding. Use the supplied snapshot manifest/generated binding for the exact pin; do not copy a branch name or fabricate a release. A short Markdown binding is also permitted. The [ontology](../docs/Authoritative/Canon/Ontology/README.md) supplies its metadata/body shape.
 
+**Additional standards selected: none.** The binding covers the pure `total_count` function in `src/counts.py` and its tests. Python is the implementation language, not a selection of the [Python implementation standard](../docs/Authoritative/Canon/Supplements/Python/implementation-standard.md). There are no persisted records or database operations to bind to the [Record Identity Standard](../docs/Authoritative/Canon/Persistence/record-identity-standard.md) or the [transaction ownership and resource-lifetime standard](../docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md#transaction-ownership-and-resource-lifetime-standard). The core accounting below still applies to this illustrative binding.
+
 The following compact table can live inside that binding. Evidence can point to existing files and one check record; no separate document or validator for each row is needed.
 
 | Concern | Counting-project decision/evidence route |
