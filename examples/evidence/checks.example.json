@@ -1,0 +1,27 @@
+{
+  "schema": "guide-checks-example-v1",
+  "is_example": true,
+  "evidence_id": "illustrative-001",
+  "checked_head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "scope": "fictional bounded capability",
+  "producer": "illustrative author; no real run",
+  "checks": [
+    {
+      "id": "behavior",
+      "required": true,
+      "result": "pass",
+      "command": "illustrative behavior-check; never executed from this packet",
+      "cwd": ".",
+      "exit_code": 0,
+      "reason": ""
+    }
+  ],
+  "aggregate": "pass",
+  "review": {
+    "status": "not_performed",
+    "passes": [],
+    "findings": [],
+    "coverage": "This fixture demonstrates execution record shape only.",
+    "limits": "No actual check execution, independent reviewer, gate acceptance or provider observation."
+  }
+}

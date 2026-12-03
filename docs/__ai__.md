@@ -34,6 +34,11 @@ related:
 - Reviews/agentic-development-source-reconciliation.md
 - Authoritative/Canon/Planning/README.md
 - Reviews/planning-source-reconciliation.md
+- Reviews/assurance-source-reconciliation.md
+- Authoritative/Canon/Verification/README.md
+- Authoritative/Canon/CI/README.md
+- Authoritative/Canon/RepoManagement/README.md
+- Authoritative/Canon/Supplements/README.md
 supersedes: []
 ---
 
@@ -59,7 +64,7 @@ Authoritative explanations use local requirements, rationale, and supporting exa
 
 ### Public API / Key Exports
 
-`docs/README.md` supplies task routes. The architecture index routes detailed design decisions. The local ontology defines document semantics and templates. Architecture, domain-modeling, persistence, and identity/authority guides explain approved obligations and applicable optional patterns; the Identity core decision still owns minimum requirements. Agentic-development guidance adds portable models, selectable patterns, and practical procedures under the scoped contributor-authority owner. Planning guidance connects objective-specific discovery, architecture assessment, coherent decomposition, worker intake and assembled handoff to these existing owners. Stronger state, authority, and agentic automation guarantees remain planning proposals.
+`docs/README.md` supplies task routes. The architecture index routes detailed design decisions. The local ontology defines document semantics and templates. Architecture, domain-modeling, persistence, and identity/authority guides explain approved obligations and applicable optional patterns; the Identity core decision still owns minimum requirements. Agentic-development guidance adds portable models, selectable patterns, and practical procedures under the scoped contributor-authority owner. Planning guidance connects objective-specific discovery, architecture assessment, coherent decomposition, worker intake and assembled handoff to these existing owners. Verification/CI, operation and supplement explanations preserve these owners; stronger state, authority, automation and assurance/stack profile guarantees remain planning proposals.
 
 ### File Index
 
@@ -70,10 +75,12 @@ Authoritative explanations use local requirements, rationale, and supporting exa
 - `Authoritative/Canon/IdentityAndAuthority/`: identity/authentication, acting context/policy, resource scope, evidence freshness, delegation/privilege, attribution, and authority boundaries. This parent contract covers the coherent subtree.
 - `Authoritative/Canon/AgenticDevelopment/`: scoped contributor-authority owner, task routes, glossary, composition, role/skill catalogs, protocols/workflows, capacity, materialization, and drift/validation. This parent documentation contract covers the coherent subtree.
 - `Authoritative/Canon/Planning/`: readiness, relevant discovery, architecture assessment, dependency-aware decomposition, code-shape review, bounded task intake, and assembled handoff. This parent contract covers the coherent subtree.
-- `Authoritative/Canon/RepoManagement/operation-authority.md`: scoped repository-operation owner; wider provider bindings remain unfinished.
+- `Authoritative/Canon/Verification/` and `Authoritative/Canon/CI/`: scoped proof/review, freshness, profiles, packet and automation-trust guidance.
+- `Authoritative/Canon/RepoManagement/`: existing operation authority owner plus principal, target, audit and delegated-maintenance routes.
+- `Authoritative/Canon/Supplements/`: bounded Python/ORM, frontend/tooling/desktop, GitHub and runtime-projection guidance. This parent contract covers these coherent guide subtrees.
 - `Authoritative/Identity/`: governing decisions and repository-specific authoring.
 - `Planning/buildout-status.md`: current work, gates, and next tasks.
-- `Reviews/planning-source-reconciliation.md`: current planning coverage, source qualifications, checker correction, scope/check observations, and author evidence. Earlier assessments retain their original scope.
+- `Reviews/assurance-source-reconciliation.md`: current WP09–WP11 coverage, reading/routing limits, native example/schema and local fixture observations, and author evidence. Earlier assessments retain their original scope.
 
 ### Known Gaps / Future-State Notes
 
@@ -90,13 +97,14 @@ Run from the repository root after the environment setup in the tool instruction
 ```text
 python tools/docs.py check
 python tools/docs.py sources
+python tools/check_examples.py
 ```
 
 Fix or report failures against their owner. Reconcile this section when the actual checks change.
 
 ### Verification Evidence
 
-Use the [planning assessment](Reviews/planning-source-reconciliation.md) for this increment's checked state and limitations. Older assessments keep their own scope. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
+Use the [assurance/supplement assessment](Reviews/assurance-source-reconciliation.md) for this increment's checked state and limitations. Older assessments keep their own scope. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
 
 ## Constraints
 

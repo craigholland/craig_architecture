@@ -22,6 +22,7 @@ related:
 - ../AgenticDevelopment/contributor-authority.md
 - ../IdentityAndAuthority/authority-boundaries.md
 - ../../../../examples/delegated-revision-approval.md
+- README.md
 supersedes: []
 ---
 
@@ -33,7 +34,7 @@ Keep repository operations bound to actual principals, targets, conditions, and 
 
 ## Scope
 
-The repository-operation boundary under the [core](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). Detailed provider/principal/branch/release bindings remain with adopting projects and later focused guidance.
+The repository-operation boundary under the [core](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). The [operation routes](README.md) supply focused principal/target/audit/maintenance explanations; adopting projects select their provider and concrete controls.
 
 ## Binding Decisions
 

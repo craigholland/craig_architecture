@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:craig-architecture:example:checks:1",
+  "title": "Illustrative checks contract",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "guide-checks-example-v1"
+    },
+    "is_example": {
+      "const": true
+    },
+    "evidence_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "checked_head": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "producer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "result": {
+            "enum": [
+              "pass",
+              "fail",
+              "blocked",
+              "skipped"
+            ]
+          },
+          "command": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cwd": {
+            "type": "string",
+            "minLength": 1
+          },
+          "exit_code": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "required",
+          "result",
+          "command",
+          "cwd",
+          "exit_code",
+          "reason"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "aggregate": {
+      "enum": [
+        "pass",
+        "fail",
+        "blocked"
+      ]
+    },
+    "review": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "not_performed",
+            "illustrative"
+          ]
+        },
+        "passes": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "code",
+              "architecture",
+              "security",
+              "product"
+            ]
+          }
+        },
+        "findings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "severity": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence": {
+                "type": "string",
+                "minLength": 1
+              },
+              "disposition": {
+                "type": "string",
+                "minLength": 1
+              },
+              "decision_owner": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "severity",
+              "evidence",
+              "disposition",
+              "decision_owner"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "coverage": {
+          "type": "string",
+          "minLength": 1
+        },
+        "limits": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "status",
+        "passes",
+        "findings",
+        "coverage",
+        "limits"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema",
+    "is_example",
+    "evidence_id",
+    "checked_head",
+    "scope",
+    "producer",
+    "checks",
+    "aggregate",
+    "review"
+  ],
+  "additionalProperties": false
+}

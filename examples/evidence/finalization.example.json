@@ -1,0 +1,18 @@
+{
+  "schema": "guide-finalization-example-v1",
+  "is_example": true,
+  "observation_mode": "illustrative",
+  "evidence_id": "illustrative-001",
+  "checked_head": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "observed_head": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "digest_basis": "canonical-json",
+  "evidence_digest": "9fc034f39c7752bfbb8f3faf0fc3d9ba9d339abed1edce5078e8717c6dae461b",
+  "delta": [
+    {
+      "path": "examples/evidence/checks.example.json",
+      "classification": "evidence",
+      "reviewed": true
+    }
+  ],
+  "rerun_required": false
+}

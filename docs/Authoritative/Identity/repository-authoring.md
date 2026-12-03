@@ -62,9 +62,9 @@ The root contract covers tracked project files except generated environments/cac
 
 ### Runnable checks
 
-The [tool instructions](../../../tools/README.md) give setup and commands. Use Python 3.10 or newer with the pinned development requirement in `tools/requirements.txt`. The ignored `.venv` is documentation tooling, not a consumer runtime framework.
+The [tool instructions](../../../tools/README.md) give setup and commands. Use Python 3.10 or newer with the pinned development requirements in `tools/requirements.txt`. The ignored `.venv` is documentation tooling, not a consumer runtime framework.
 
-Run document checks, source-ledger checks, and checker regression tests. Document checks include catalog freshness. Regenerate the catalog after indexed metadata changes. No checker executes Markdown instructions.
+Run document checks, source-ledger checks, illustrative packet/schema checks, and checker regression tests. Document checks include catalog freshness. Regenerate the catalog after indexed metadata changes. No checker executes Markdown instructions.
 
 ### Native artifacts
 
@@ -73,6 +73,8 @@ Run document checks, source-ledger checks, and checker regression tests. Documen
 The source-disposition ledger uses its declared format and allowed dispositions. `destinations` and `review_evidence` are repository-root-relative paths. Completed dispositions require rationale and supporting assessment. Incorporation, revision, split, supersession, and example dispositions identify actual destinations. These coverage records are separate from consumer navigation. Ledger checks inspect structure and local references; upstream identity verification is recorded separately.
 
 An optional `package_assessments` mapping records partial work using work-package IDs from the governing plan. Each assessment has `state`, `notes`, and optional local `destinations` and `review_evidence` lists. `covered` requires actual destinations and evidence for that source portion; `routed` requires evidence explaining why another discipline owns it; `pending` records unfinished work. These are native coverage states, not new document ontology axes. A pending package prevents a completed whole-source disposition. Keep the source `unassessed` until its final treatment is complete; covering one portion does not complete a whole package or grant approval.
+
+Example evidence schemas govern only their explicitly marked example packets; `tools/check_examples.py` supplies read-only schema and selected cross-record consistency checks. Optional Python fixture code/packaging has a separate tested scope. Neither creates a universal profile.
 
 Review artifacts may govern native checked-input manifests and controlled-copy observations. The local-contract assessment owns its observation record: candidate paths/contract chains from an author scope review, actual probe inputs/results, and declared limits. These are evidence artifacts, not ontology axes, automated glob evaluation, or additional adopter requirements.
 

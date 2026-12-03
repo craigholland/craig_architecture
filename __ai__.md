@@ -26,6 +26,7 @@ related:
 - docs/Reviews/local-contract-source-reconciliation.md
 - docs/Reviews/agentic-development-source-reconciliation.md
 - docs/Reviews/planning-source-reconciliation.md
+- docs/Reviews/assurance-source-reconciliation.md
 supersedes: []
 ---
 
@@ -61,11 +62,11 @@ Reader guidance may depend on local canon, approved decisions, and self-containe
 - `docs/Planning/`: execution intent and source coverage.
 - `tools/`: checker implementation and regressions.
 - `templates/`: contextual authoring aids.
-- `examples/`: self-contained architecture, domain, state, authority, approval, local-contract, agentic-development, and grounded planning cases, with scope and proof limits.
+- `examples/`: self-contained architecture, domain, state, authority, approval, local-contract, agentic-development, grounded planning, operation and verification cases. It also owns self-contained evidence schemas/packets and the optional installed Python/ORM fixture, with explicit proof limits.
 
 ### Known Gaps / Future-State Notes
 
-The comprehensive first edition, published profiles, technology supplements, independent reviews, and agent adherence trials remain unfinished. Source hosting is established through the initial authorized push; hosted CI and a formal versioned release are not established.
+The comprehensive first edition, published profiles, independent reviews, and agent adherence trials remain unfinished. Selected technology guidance and local fixtures exist; cross-platform/frontend/provider/runtime execution is not established. Source hosting is established through the initial authorized push; hosted CI and a formal versioned release are not established.
 
 ### Cross-Folder Contracts
 
@@ -78,6 +79,7 @@ Run from the repository root after the environment setup in the tool instruction
 ```text
 python tools/docs.py check
 python tools/docs.py sources
+python tools/check_examples.py
 python -m unittest discover -s tools -p "test_*.py"
 ```
 
@@ -85,7 +87,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-The [planning assessment](docs/Reviews/planning-source-reconciliation.md) records this increment's scoped source uptake/routing, class-region checker repair, author scope review, actual checks, and input fingerprints. Earlier assessments retain their own checked scope and controlled-copy observations. These records are not CI execution, independent review, or agent adherence trials.
+The [assurance/supplement assessment](docs/Reviews/assurance-source-reconciliation.md) records WP09–WP11 source qualifications, local schema/consistency and Python/ORM execution, scope review, actual checks and primary inputs. Earlier assessments retain their own checked scope and controlled-copy observations. These records are not CI execution, independent review, or agent adherence trials.
 
 ## Constraints
 

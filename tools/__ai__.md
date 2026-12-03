@@ -22,6 +22,7 @@ related:
 - ../docs/Reviews/local-contract-source-reconciliation.md
 - ../docs/Reviews/agentic-development-source-reconciliation.md
 - ../docs/Reviews/planning-source-reconciliation.md
+- ../docs/Reviews/assurance-source-reconciliation.md
 supersedes: []
 ---
 
@@ -43,11 +44,11 @@ Use safe parsing. Report malformed data and broken references with nonzero statu
 
 ### Allowed Dependencies
 
-Python standard library and the pinned PyYAML development dependency. Inputs are local documents and declared native artifacts. No application framework, credential service, hosted provider, or original source checkout is required.
+Python standard library plus pinned PyYAML and jsonschema development dependencies. Optional ORM example dependencies belong to that fixture extra. Inputs are local documents and declared native artifacts. No application framework, credential service, hosted provider, or original source checkout is required.
 
 ### Public API / Key Exports
 
-`python tools/docs.py check` checks Markdown and catalog. `catalog` regenerates navigation; `catalog --check` checks freshness. `sources` checks whole-source dispositions, source-set pin agreement, and optional package coverage without contacting source repositories. `--root PATH` selects a snapshot. Library functions are internal CLI/test support, not a published consumer API.
+`python tools/docs.py check` checks Markdown and catalog. `catalog` regenerates navigation; `catalog --check` checks freshness. `sources` checks whole-source dispositions, source-set pin agreement, and optional package coverage without contacting source repositories. `check_examples.py --root PATH` validates the fixed illustrative packet/schema set and consistency only. `--root PATH` selects a snapshot. Library functions are internal CLI/test support, not a published consumer API.
 
 ### File Index
 
@@ -56,7 +57,9 @@ Python standard library and the pinned PyYAML development dependency. Inputs are
 - `source_ledger.py`: local source identity/count/pin agreement, package coverage, and completed-disposition guards.
 - `test_docs.py`: behavioral regressions using temporary fixtures, including class-region versus nested-topic collisions and retained rejection of wrong regional classes.
 - `test_source_ledger.py`: regressions for partial coverage, evidence, pin agreement, and false completion.
-- `requirements.txt`: pinned YAML parser.
+- `check_examples.py`: read-only local example JSON Schema and cross-record consistency validation; no packet command execution or reference fetching.
+- `test_examples.py`: regressions for misleading result/freshness/digest claims and example markers.
+- `requirements.txt`: pinned YAML and JSON Schema tooling dependencies.
 - `README.md`: prerequisites, commands, and proof limits.
 
 ### Known Gaps / Future-State Notes
@@ -74,6 +77,7 @@ Run from the repository root after the environment setup in the tool instruction
 ```text
 python tools/docs.py check
 python tools/docs.py sources
+python tools/check_examples.py
 python -m unittest discover -s tools -p "test_*.py"
 ```
 
@@ -81,7 +85,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-The [planning assessment](../docs/Reviews/planning-source-reconciliation.md) records the class-region correction, its positive/negative regressions and controlled-copy observations, plus assembled repository checks. Earlier assessments retain their own scope. The checker does not prove planning completeness, arbitrary agent workflow semantics, materialization alignment, or live agent adherence.
+The [assurance/supplement assessment](../docs/Reviews/assurance-source-reconciliation.md) records the new packet/schema checker, meaningful negative regressions and assembled snapshot checks. Earlier assessments retain their own scope. The checker does not prove planning completeness, arbitrary agent workflow semantics, materialization alignment, or live agent adherence.
 
 ## Constraints
 

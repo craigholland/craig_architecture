@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:craig-architecture:example:finalization:1",
+  "title": "Illustrative finalization contract",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "guide-finalization-example-v1"
+    },
+    "is_example": {
+      "const": true
+    },
+    "observation_mode": {
+      "const": "illustrative"
+    },
+    "evidence_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "checked_head": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "observed_head": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "digest_basis": {
+      "enum": [
+        "canonical-json",
+        "normalized-text",
+        "raw-bytes"
+      ]
+    },
+    "evidence_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "delta": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "classification": {
+            "enum": [
+              "evidence",
+              "documentation",
+              "implementation"
+            ]
+          },
+          "reviewed": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "path",
+          "classification",
+          "reviewed"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "rerun_required": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "schema",
+    "is_example",
+    "observation_mode",
+    "evidence_id",
+    "checked_head",
+    "observed_head",
+    "digest_basis",
+    "evidence_digest",
+    "delta",
+    "rerun_required"
+  ],
+  "additionalProperties": false
+}

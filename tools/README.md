@@ -23,6 +23,8 @@ related:
 - ../__ai__.md
 - ../docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md
 - ../examples/local-contract-reconciliation.md
+- ../examples/verification-packet.md
+- ../examples/python/README.md
 supersedes: []
 ---
 
@@ -46,19 +48,20 @@ Use Python 3.10 or newer. Create an isolated environment:
 python -m venv .venv
 ```
 
-On Windows, substitute `.venv/Scripts/python.exe` for the following `python` commands. On a POSIX shell, use `.venv/bin/python`. Activation is optional. Install the pinned parser once:
+On Windows, substitute `.venv/Scripts/python.exe` for the following `python` commands. On a POSIX shell, use `.venv/bin/python`. Activation is optional. Install the pinned parser/schema dependencies once:
 
 ```text
 python -m pip install -r tools/requirements.txt
 ```
 
-The parser is a development dependency. The guide's meanings and rules are defined locally.
+The parser and schema library are development dependencies. The guide's meanings and rules are defined locally.
 
 ### Normal verification
 
 ```text
 python tools/docs.py check
 python tools/docs.py sources
+python tools/check_examples.py
 python -m unittest discover -s tools -p "test_*.py"
 ```
 
@@ -85,9 +88,12 @@ Generation validates documents first and writes only `catalog.json`. `--check` w
 | Guide independence | Authoritative documents/templates have no checked external links, research dependencies, or known source-project names in prose. |
 | Catalog | Generated navigation matches current authoritative metadata. |
 | Source ledger | Dispositions, identities, source-set counts/pins, local destination/evidence records, and optional package assessments are consistent. Pending package work prevents whole-source completion. |
+| Illustrative packet | `check_examples.py` checks self-contained example JSON Schemas, result/aggregate/digest/subject/delta consistency and example markers. No commands or remote schema references are executed/fetched. |
 | Regression suite | Known invalid and misleading cases fail while supported legitimate cases pass. |
 
 Discovery prunes `.git`, `.venv`, `__pycache__`, `node_modules`, and `.pytest_cache`. It checks other `.md` files, including maintained studies. Native ontology headers are checked separately. Fenced illustrative templates are not mistaken for live metadata or links.
+
+The optional [Python/ORM fixture](../examples/python/README.md) has its own explicit editable install and locally exercised test/migration commands. It is separate from normal documentation validation and is not a required consumer stack.
 
 ## Constraints
 

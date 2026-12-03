@@ -579,6 +579,70 @@
       "path": "docs/Authoritative/Canon/AgenticDevelopment/workflows.md"
     },
     {
+      "id": "craig-architecture-docs-authoritative-canon-ci-automation-and-trust",
+      "title": "Automation Selection, Execution and Writeback Trust",
+      "summary": "Distinguishes structural automation, real verification and authority to mutate evidence.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "ci",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/CI/automation-and-trust.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-ci-check-selection-and-execution",
+      "title": "Check Selection and Execution",
+      "summary": "Explains explicit profiles, context, applicability and honest aggregate outcomes.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "ci",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/CI/check-selection-and-execution.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-ci-packets-and-finalization",
+      "title": "Evidence Packets and Final-Head Observation",
+      "summary": "Explains machine record choices, self-reference, later deltas and durable finalization.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "ci",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/CI/packets-and-finalization.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-ci-readme",
+      "title": "CI and Repeatable Verification Routes",
+      "summary": "Routes selected checks, trustworthy execution, evidence packets and hosted-provider observations.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "ci",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/CI/README.md"
+    },
+    {
       "id": "craig-architecture-docs-authoritative-canon-planning-architecture-assessment",
       "title": "Architecture Assessment for Planned Change",
       "summary": "Explains planning resolution, rule implications, reuse choices, new seams, and actionable technical guidance.",
@@ -705,6 +769,358 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-repomanagement-audit-and-delivery",
+      "title": "Repository Audit and Delivery Evidence",
+      "summary": "Explains identity, review/approval/action lineage, result verification and release boundaries.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "repomanagement",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/RepoManagement/audit-and-delivery.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-repomanagement-branches-and-integration",
+      "title": "Branches, Targets and Integration Decisions",
+      "summary": "Explains source/target meaning, review state, current deltas and separate merge authority.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "repomanagement",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/RepoManagement/branches-and-integration.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-repomanagement-delegated-maintenance",
+      "title": "Bounded Repository Maintenance",
+      "summary": "Explains usable delegation, scope changes and review/publication boundaries for routine maintenance.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "repomanagement",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/RepoManagement/delegated-maintenance.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-repomanagement-principals-and-permissions",
+      "title": "Repository Principals and Permission Boundaries",
+      "summary": "Explains stable actors, runtime identities, operation families and enforcement limits.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "repomanagement",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/RepoManagement/principals-and-permissions.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-repomanagement-readme",
+      "title": "Repository Operations Decision Routes",
+      "summary": "Routes principals, target-scoped operations, audit and provider bindings through the existing authority owner.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "repomanagement",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/RepoManagement/README.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-supplements-agentruntime-readme",
+      "title": "Agent Runtime Projection Binding",
+      "summary": "Maps governed semantics to runtime discovery and generated assets without a vendor-specific runtime assumption.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "supplements-agentruntime",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Supplements/AgentRuntime/README.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-supplements-frontend-readme",
+      "title": "Frontend Implementation and Experience Routes",
+      "summary": "Maps typed boundaries, UI state, styling, build tooling and desktop capabilities to the portable guide.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "supplements-frontend",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Supplements/Frontend/README.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-supplements-frontend-styling-tooling-and-desktop",
+      "title": "CSS, Frontend Tooling and Desktop Boundaries",
+      "summary": "Preserves responsive styling, Vite, optional Tailwind and Tauri capabilities with explicit scope.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "supplements-frontend",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Supplements/Frontend/styling-tooling-and-desktop.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-supplements-frontend-typed-ui-and-state",
+      "title": "TypeScript Boundaries and React State",
+      "summary": "Explains runtime uncertainty, explicit component contracts and coherent interaction state.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "supplements-frontend",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Supplements/Frontend/typed-ui-and-state.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-supplements-github-readme",
+      "title": "GitHub Repository Operation Mapping",
+      "summary": "Explains App scope, PR operations, rules/protection and audit without claiming configured enforcement.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "supplements-github",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Supplements/GitHub/README.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-supplements-python-models-wiring-and-tests",
+      "title": "Python Models, Wiring and Tests",
+      "summary": "Explains model choice by responsibility, explicit dependencies, error translation and architectural test scope.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "supplements-python",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Supplements/Python/models-wiring-and-tests.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-supplements-python-orm-and-migrations",
+      "title": "SQLAlchemy Metadata and Alembic Migrations",
+      "summary": "Explains a selected ORM stack with explicit metadata, import-safe registry and reviewed generated changes.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "supplements-python",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Supplements/Python/orm-and-migrations.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-supplements-python-packages-and-contracts",
+      "title": "Python Packages, Ports and Import Safety",
+      "summary": "Explains installable boundaries, structural versus nominal contracts and safe public exports.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "supplements-python",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Supplements/Python/packages-and-contracts.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-supplements-python-readme",
+      "title": "Python Implementation Routes",
+      "summary": "Maps portable boundaries into Python packaging, contracts, composition and meaningful verification.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "supplements-python",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Supplements/Python/README.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-supplements-readme",
+      "title": "Language and Technology Supplements",
+      "summary": "Routes selected stack mechanisms without redefining the portable architecture.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "supplements",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Supplements/README.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-verification-evidence-and-freshness",
+      "title": "Evidence Identity, Digests and Freshness",
+      "summary": "Makes evidence reconstructible while keeping hashes and timestamps distinct from truth.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "verification",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Verification/evidence-and-freshness.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-verification-gate-and-risk-disposition",
+      "title": "Gate Verification and Risk Decisions",
+      "summary": "Keeps evidence production, review judgment, gate sufficiency and consequential authority distinct.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "verification",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Verification/gate-and-risk-disposition.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-verification-independent-review-and-findings",
+      "title": "Independent Review and Findings",
+      "summary": "Separates substantive inspection, tool observations, corrective work and acceptance authority.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "verification",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Verification/independent-review-and-findings.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-verification-readme",
+      "title": "Verification and Review Routes",
+      "summary": "Routes changed behavior through checks, substantive review, evidence and eligible decisions.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "verification",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Verification/README.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-verification-scope-and-negative-paths",
+      "title": "Behavior, Invariants and Negative Paths",
+      "summary": "Selects proof at domain, orchestration, adapter and assembled boundaries.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "verification",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Verification/scope-and-negative-paths.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-verification-visual-product-review",
+      "title": "Visual and Product Verification",
+      "summary": "Defines useful rendered and scenario evidence without equating screenshots with acceptance.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "verification",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Verification/visual-product-review.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-identity-repository-operations",
+      "title": "Repository Operational Binding",
+      "summary": "Records current repository operation scope without inventing principals or provider enforcement.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "project-binding",
+        "repo-management"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Identity/repository-operations.md"
     },
     {
       "id": "craig-architecture-documentation-contract",
@@ -1025,6 +1441,38 @@
       "path": "examples/grounded-capability-change.md"
     },
     {
+      "id": "craig-architecture-examples-python-readme",
+      "title": "Runnable Python and ORM Fixture",
+      "summary": "Provides a small installed-package example and an isolated generated-migration demonstration.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "python",
+        "worked-example"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/python/README.md"
+    },
+    {
+      "id": "craig-architecture-examples-repository-operation-handoff",
+      "title": "Repository Operation and Revision Handoff",
+      "summary": "Demonstrates bounded push authority, later deltas and separately reserved merge/release decisions.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "worked-example",
+        "repo-management"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/repository-operation-handoff.md"
+    },
+    {
       "id": "craig-architecture-examples-runtime-projection-and-drift",
       "title": "Runtime Projection Ownership and Drift Repair",
       "summary": "Shows a standalone mapping, generated versus hand-maintained ownership, and honest proof limits.",
@@ -1055,6 +1503,22 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "examples/single-contributor-workflow.md"
+    },
+    {
+      "id": "craig-architecture-examples-verification-packet",
+      "title": "Illustrative Verification Packet and Finalization",
+      "summary": "Defines local example schemas and read-only validation with explicit proof limits.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "verification",
+        "worked-example"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/verification-packet.md"
     },
     {
       "id": "craig-architecture-identity-authority-navigation",
@@ -1675,6 +2139,51 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "templates/change-intake.md"
+    },
+    {
+      "id": "craig-architecture-templates-repository-operation-binding",
+      "title": "Repository Operation Binding Aid",
+      "summary": "Supports concise inspectable records for the selected scope.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "authoring-aid"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/repository-operation-binding.md"
+    },
+    {
+      "id": "craig-architecture-templates-review-record",
+      "title": "Review Scope and Findings Aid",
+      "summary": "Supports concise inspectable records for the selected scope.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "authoring-aid"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/review-record.md"
+    },
+    {
+      "id": "craig-architecture-templates-verification-profile",
+      "title": "Verification Profile Selection Aid",
+      "summary": "Supports concise inspectable records for the selected scope.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "authoring-aid"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/verification-profile.md"
     },
     {
       "id": "craig-architecture-tools-contract",

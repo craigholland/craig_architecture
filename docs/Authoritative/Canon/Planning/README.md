@@ -20,6 +20,8 @@ related:
 - ../../Identity/approval-and-deviation-policy.md
 - ../Ontology/Documentation-Ontology.md
 - ../../../../examples/grounded-capability-change.md
+- ../Verification/README.md
+- ../CI/README.md
 supersedes: []
 ---
 
@@ -52,6 +54,8 @@ For an already authorized small change, inspect its owner, actual affected imple
 For larger or uncertain work, separate discovery findings, decisions, proposed execution, and approval. The [intake aid](../../../../templates/change-intake.md), [discovery aid](../../../../templates/architecture-discovery.md), and [task aid](../../../../templates/bounded-task-plan.md) help where reconstruction would otherwise be difficult. They are optional content aids, not new ontology templates or mandatory machine packets.
 
 The [worked capability change](../../../../examples/grounded-capability-change.md) supplies a baseline, objective, inspected surfaces, a resolved question, architecture choices, sequenced tasks, acceptance cases, and an assembled handoff. All project assumptions and illustrative outcomes are defined locally.
+
+For actual check/review selection and evidence, use [verification routes](../Verification/README.md) and [CI routes](../CI/README.md).
 
 ### Preserve rule ownership
 

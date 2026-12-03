@@ -1,0 +1,950 @@
+{
+  "artifact_schema": "craig-architecture-assurance-observations-v1",
+  "governing_document": "assurance-source-reconciliation.md",
+  "source_schema_observations": [
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/QA-Evidence-Schema.yaml",
+      "schema_check": "pass",
+      "note": "Meta-schema structure only; no real CI/QA instance or semantic gate validated."
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/QA-Finalization-Schema.yaml",
+      "schema_check": "pass",
+      "note": "Meta-schema structure only; no real CI/QA instance or semantic gate validated."
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/CI/CI-Evidence-Schema.yaml",
+      "schema_check": "pass",
+      "note": "Meta-schema structure only; no real CI/QA instance or semantic gate validated."
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/CI/CI-Finalization-Schema.yaml",
+      "schema_check": "pass",
+      "note": "Meta-schema structure only; no real CI/QA instance or semantic gate validated."
+    }
+  ],
+  "source_integrity_scope": {
+    "git_references": 213,
+    "curated_references": 10,
+    "collection_files": 1128,
+    "note": "Read-only tree/blob and complete curated membership/raw fingerprint verification. No original source imports, execution or mutation."
+  },
+  "actual_fixture_runs": {
+    "tool_regressions": 53,
+    "python_fixture_tests": 6,
+    "packet_validation": "pass",
+    "migration_demo": "generated revision structurally inspected; upgrade/check/downgrade/re-upgrade in new temporary SQLite database; pass",
+    "environment": {
+      "Python": "3.14.2",
+      "PyYAML": "6.0.4",
+      "jsonschema": "4.26.0",
+      "SQLAlchemy": "2.1.9",
+      "Alembic": "1.20.1"
+    }
+  },
+  "limits": [
+    "Synthetic packet data is not real CI/QA evidence.",
+    "Frontend/native/provider/runtime execution and independent review not performed.",
+    "Actual ORM observation applies only to the pinned temporary SQLite fixture."
+  ],
+  "author_scope_and_integrity_audit": {
+    "candidate_paths": 205,
+    "changed_paths": 67,
+    "reader_paths": [
+      "README.md",
+      "__ai__.md",
+      "docs/Authoritative/Canon/CI/README.md",
+      "docs/Authoritative/Canon/CI/automation-and-trust.md",
+      "docs/Authoritative/Canon/CI/check-selection-and-execution.md",
+      "docs/Authoritative/Canon/CI/packets-and-finalization.md",
+      "docs/Authoritative/Canon/Planning/README.md",
+      "docs/Authoritative/Canon/RepoManagement/README.md",
+      "docs/Authoritative/Canon/RepoManagement/audit-and-delivery.md",
+      "docs/Authoritative/Canon/RepoManagement/branches-and-integration.md",
+      "docs/Authoritative/Canon/RepoManagement/delegated-maintenance.md",
+      "docs/Authoritative/Canon/RepoManagement/operation-authority.md",
+      "docs/Authoritative/Canon/RepoManagement/principals-and-permissions.md",
+      "docs/Authoritative/Canon/Supplements/AgentRuntime/README.md",
+      "docs/Authoritative/Canon/Supplements/Frontend/README.md",
+      "docs/Authoritative/Canon/Supplements/Frontend/styling-tooling-and-desktop.md",
+      "docs/Authoritative/Canon/Supplements/Frontend/typed-ui-and-state.md",
+      "docs/Authoritative/Canon/Supplements/GitHub/README.md",
+      "docs/Authoritative/Canon/Supplements/Python/README.md",
+      "docs/Authoritative/Canon/Supplements/Python/models-wiring-and-tests.md",
+      "docs/Authoritative/Canon/Supplements/Python/orm-and-migrations.md",
+      "docs/Authoritative/Canon/Supplements/Python/packages-and-contracts.md",
+      "docs/Authoritative/Canon/Supplements/README.md",
+      "docs/Authoritative/Canon/Verification/README.md",
+      "docs/Authoritative/Canon/Verification/evidence-and-freshness.md",
+      "docs/Authoritative/Canon/Verification/gate-and-risk-disposition.md",
+      "docs/Authoritative/Canon/Verification/independent-review-and-findings.md",
+      "docs/Authoritative/Canon/Verification/scope-and-negative-paths.md",
+      "docs/Authoritative/Canon/Verification/visual-product-review.md",
+      "docs/Authoritative/Identity/repository-authoring.md",
+      "docs/Authoritative/Identity/repository-operations.md",
+      "docs/README.md",
+      "docs/__ai__.md",
+      "examples/python/README.md",
+      "examples/repository-operation-handoff.md",
+      "examples/verification-packet.md",
+      "templates/repository-operation-binding.md",
+      "templates/review-record.md",
+      "templates/verification-profile.md",
+      "tools/README.md",
+      "tools/__ai__.md"
+    ],
+    "source_references_verified": 223,
+    "distinct_raw_identities": 187,
+    "source_rows_changed": 223,
+    "source_identity_and_prior_other_assessments_preserved": true,
+    "whole_source_dispositions": {
+      "revised": 138,
+      "unassessed": 250,
+      "excluded": 2
+    },
+    "selected_packages": {
+      "WP09": {
+        "covered": 66,
+        "routed": 58
+      },
+      "WP10": {
+        "covered": 53,
+        "routed": 31
+      },
+      "WP11": {
+        "covered": 39,
+        "routed": 21
+      }
+    },
+    "unchanged_prior_evidence_and_unmodified_tool_content": 31,
+    "older_checkout_line_endings_differing_from_commit": [
+      "docs/Reviews/architecture-check-inputs.json",
+      "docs/Reviews/architecture-source-inputs.json",
+      "docs/Reviews/architecture-source-reconciliation.md",
+      "docs/Reviews/foundation-assessment.md",
+      "docs/Reviews/foundation-check-inputs.json"
+    ],
+    "scope_review": "Author path-to-contract mapping reviewed against root/docs/tools responsibilities; not automated glob or semantic conformance evaluation.",
+    "contract_sha256": {
+      "__ai__.md": "971f1713256d3b31e75ec1d6583fa4c7226f00a126c9a18fb71809ded22c16c5",
+      "docs/__ai__.md": "1ac5257cd3bf001c24caead55c36fdc0786b880d7d5fd8e828b0171fb58ab39f",
+      "tools/__ai__.md": "8ca888d5fcc8043e9b9eee7e89d7994d0cfe2dab8877503b814f23d5841dc05e"
+    },
+    "contract_chains": {
+      ".gitignore": [
+        "__ai__.md"
+      ],
+      "AGENTS.md": [
+        "__ai__.md"
+      ],
+      "README.md": [
+        "__ai__.md"
+      ],
+      "__ai__.md": [
+        "__ai__.md"
+      ],
+      "catalog.json": [
+        "__ai__.md"
+      ],
+      "docs/Authoritative/Canon/AgenticDevelopment/README.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/AgenticDevelopment/bindings-and-materialization.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/AgenticDevelopment/capability-catalog.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/AgenticDevelopment/capacity-and-coordination.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/AgenticDevelopment/composition-and-capabilities.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/AgenticDevelopment/contributor-authority.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/AgenticDevelopment/delegation-handoff-and-escalation.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/AgenticDevelopment/glossary.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/AgenticDevelopment/protocols.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/AgenticDevelopment/role-and-specialist-catalog.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/AgenticDevelopment/traceability-drift-and-validation.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/AgenticDevelopment/workflows.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Architecture/LocalContracts/README.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Architecture/LocalContracts/reconciliation-and-authority.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Architecture/README.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Architecture/behavior-and-state.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Architecture/boundaries-and-composition.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Architecture/components-and-contracts.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Architecture/design-principles.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Architecture/principles.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/CI/README.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/CI/automation-and-trust.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/CI/check-selection-and-execution.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/CI/packets-and-finalization.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/DomainModeling/README.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/DomainModeling/behavior-and-construction.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/DomainModeling/identity-and-values.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/DomainModeling/invariants-and-aggregates.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/DomainModeling/language-and-contexts.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/DomainModeling/participants-and-relationships.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/DomainModeling/temporal-meaning.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/DomainModeling/work-and-events.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/IdentityAndAuthority/README.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/IdentityAndAuthority/acting-context-and-policy.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/IdentityAndAuthority/attribution-and-accountability.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/IdentityAndAuthority/authority-boundaries.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/IdentityAndAuthority/delegation-and-privileged-operations.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/IdentityAndAuthority/evidence-freshness-and-revocation.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/IdentityAndAuthority/identity-and-authentication.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/IdentityAndAuthority/resource-scope-and-relationships.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Ontology/Documentation-Ontology.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Ontology/README.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Ontology/authoritative_content.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Ontology/base_metadata.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Ontology/general_content.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Ontology/planning_content.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Persistence/README.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Persistence/publication-and-retries.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Persistence/recovery-and-verification.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Persistence/schema-evolution.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Persistence/state-ownership-and-projections.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Persistence/storage-contracts.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Persistence/temporal-storage-and-correction.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Planning/README.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Planning/architecture-assessment.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Planning/grounded-discovery.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Planning/intent-and-readiness.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/RepoManagement/README.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/RepoManagement/audit-and-delivery.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/RepoManagement/branches-and-integration.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/RepoManagement/delegated-maintenance.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/RepoManagement/operation-authority.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/RepoManagement/principals-and-permissions.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Supplements/AgentRuntime/README.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Supplements/Frontend/README.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Supplements/Frontend/styling-tooling-and-desktop.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Supplements/Frontend/typed-ui-and-state.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Supplements/GitHub/README.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Supplements/Python/README.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Supplements/Python/models-wiring-and-tests.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Supplements/Python/orm-and-migrations.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Supplements/Python/packages-and-contracts.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Supplements/README.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Verification/README.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Verification/evidence-and-freshness.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Verification/gate-and-risk-disposition.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Verification/independent-review-and-findings.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Verification/scope-and-negative-paths.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Canon/Verification/visual-product-review.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Identity/approval-and-deviation-policy.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Identity/core-profile-obligations.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Identity/initial-release-scope.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Identity/repository-authoring.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Authoritative/Identity/repository-operations.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Planning/agentic-guarantee-candidates.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Planning/architecture-decision-proposals.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Planning/assurance-and-stack-candidates.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Planning/authority-guarantee-candidates.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Planning/buildout-status.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Planning/initial-release-buildout.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Planning/initial-release-source-disposition.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Planning/state-guarantee-candidates.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/README.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/agentic-development-check-inputs.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/agentic-development-source-inputs.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/agentic-development-source-observations.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/agentic-development-source-reconciliation.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/architecture-check-inputs.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/architecture-source-inputs.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/architecture-source-reconciliation.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/assurance-check-inputs.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/assurance-observations.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/assurance-source-inputs.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/assurance-source-reconciliation.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/domain-modeling-check-inputs.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/domain-modeling-source-inputs.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/domain-modeling-source-reconciliation.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/foundation-assessment.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/foundation-check-inputs.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/identity-authority-check-inputs.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/identity-authority-source-inputs.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/identity-authority-source-reconciliation.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/local-contract-check-inputs.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/local-contract-checker-observations.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/local-contract-source-inputs.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/local-contract-source-reconciliation.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/persistence-check-inputs.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/persistence-source-inputs.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/persistence-source-reconciliation.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/planning-check-inputs.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/planning-observations.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/planning-source-inputs.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/Reviews/planning-source-reconciliation.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/__ai__.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/studies/craig-architecture-historical-evolution.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/studies/craig-architecture-research-findings.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/studies/simba-architecture-study.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/studies/simba-source-inventory.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/studies/simba-source-manifest.json": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "docs/studies/source-inventory.md": [
+        "__ai__.md",
+        "docs/__ai__.md"
+      ],
+      "examples/authority-change-during-work.md": [
+        "__ai__.md"
+      ],
+      "examples/bounded-delegation-and-return.md": [
+        "__ai__.md"
+      ],
+      "examples/component-contract-map.md": [
+        "__ai__.md"
+      ],
+      "examples/contextual-resource-access.md": [
+        "__ai__.md"
+      ],
+      "examples/delegated-revision-approval.md": [
+        "__ai__.md"
+      ],
+      "examples/domain-context-map.md": [
+        "__ai__.md"
+      ],
+      "examples/domain-identity-and-history.md": [
+        "__ai__.md"
+      ],
+      "examples/domain-work-lifecycle.md": [
+        "__ai__.md"
+      ],
+      "examples/evidence/checks.example.json": [
+        "__ai__.md"
+      ],
+      "examples/evidence/checks.schema.json": [
+        "__ai__.md"
+      ],
+      "examples/evidence/finalization.example.json": [
+        "__ai__.md"
+      ],
+      "examples/evidence/finalization.schema.json": [
+        "__ai__.md"
+      ],
+      "examples/grounded-capability-change.md": [
+        "__ai__.md"
+      ],
+      "examples/local-contract-reconciliation.md": [
+        "__ai__.md"
+      ],
+      "examples/local-contract-subtree.md": [
+        "__ai__.md"
+      ],
+      "examples/multi-boundary-change.md": [
+        "__ai__.md"
+      ],
+      "examples/python/README.md": [
+        "__ai__.md"
+      ],
+      "examples/python/migration_demo.py": [
+        "__ai__.md"
+      ],
+      "examples/python/pyproject.toml": [
+        "__ai__.md"
+      ],
+      "examples/python/src/guide_fixture/__init__.py": [
+        "__ai__.md"
+      ],
+      "examples/python/src/guide_fixture/adapters.py": [
+        "__ai__.md"
+      ],
+      "examples/python/src/guide_fixture/application.py": [
+        "__ai__.md"
+      ],
+      "examples/python/src/guide_fixture/bootstrap.py": [
+        "__ai__.md"
+      ],
+      "examples/python/src/guide_fixture/domain.py": [
+        "__ai__.md"
+      ],
+      "examples/python/src/guide_fixture/orm.py": [
+        "__ai__.md"
+      ],
+      "examples/python/src/guide_fixture/ports.py": [
+        "__ai__.md"
+      ],
+      "examples/python/tests/test_flow.py": [
+        "__ai__.md"
+      ],
+      "examples/repository-operation-handoff.md": [
+        "__ai__.md"
+      ],
+      "examples/runtime-projection-and-drift.md": [
+        "__ai__.md"
+      ],
+      "examples/single-contributor-workflow.md": [
+        "__ai__.md"
+      ],
+      "examples/state-change-and-publication.md": [
+        "__ai__.md"
+      ],
+      "examples/state-recovery-and-schema-change.md": [
+        "__ai__.md"
+      ],
+      "examples/verification-packet.md": [
+        "__ai__.md"
+      ],
+      "templates/accountability-evidence.md": [
+        "__ai__.md"
+      ],
+      "templates/agent-runtime-mapping.md": [
+        "__ai__.md"
+      ],
+      "templates/agent-work-record.md": [
+        "__ai__.md"
+      ],
+      "templates/agent-workflow.md": [
+        "__ai__.md"
+      ],
+      "templates/architecture-discovery.md": [
+        "__ai__.md"
+      ],
+      "templates/authority-decision.md": [
+        "__ai__.md"
+      ],
+      "templates/bounded-task-plan.md": [
+        "__ai__.md"
+      ],
+      "templates/change-intake.md": [
+        "__ai__.md"
+      ],
+      "templates/component-contract-map.md": [
+        "__ai__.md"
+      ],
+      "templates/contract-reconciliation.md": [
+        "__ai__.md"
+      ],
+      "templates/domain-model-decision.md": [
+        "__ai__.md"
+      ],
+      "templates/local-contract.md": [
+        "__ai__.md"
+      ],
+      "templates/repository-operation-binding.md": [
+        "__ai__.md"
+      ],
+      "templates/review-record.md": [
+        "__ai__.md"
+      ],
+      "templates/schema-change-plan.md": [
+        "__ai__.md"
+      ],
+      "templates/state-boundary-decision.md": [
+        "__ai__.md"
+      ],
+      "templates/verification-profile.md": [
+        "__ai__.md"
+      ],
+      "tools/README.md": [
+        "__ai__.md",
+        "tools/__ai__.md"
+      ],
+      "tools/__ai__.md": [
+        "__ai__.md",
+        "tools/__ai__.md"
+      ],
+      "tools/check_examples.py": [
+        "__ai__.md",
+        "tools/__ai__.md"
+      ],
+      "tools/doclib.py": [
+        "__ai__.md",
+        "tools/__ai__.md"
+      ],
+      "tools/docs.py": [
+        "__ai__.md",
+        "tools/__ai__.md"
+      ],
+      "tools/requirements.txt": [
+        "__ai__.md",
+        "tools/__ai__.md"
+      ],
+      "tools/source_ledger.py": [
+        "__ai__.md",
+        "tools/__ai__.md"
+      ],
+      "tools/test_docs.py": [
+        "__ai__.md",
+        "tools/__ai__.md"
+      ],
+      "tools/test_examples.py": [
+        "__ai__.md",
+        "tools/__ai__.md"
+      ],
+      "tools/test_source_ledger.py": [
+        "__ai__.md",
+        "tools/__ai__.md"
+      ]
+    },
+    "environment": {
+      "python": "3.14.2",
+      "PyYAML": "6.0.4"
+    }
+  },
+  "installed_fixture_and_tool_distribution_versions": {
+    "PyYAML": "6.0.4",
+    "jsonschema": "4.26.0",
+    "jsonschema-specifications": "2025.9.1",
+    "referencing": "0.37.0",
+    "rpds-py": "2026.9.1",
+    "attrs": "26.1.0",
+    "SQLAlchemy": "2.1.9",
+    "alembic": "1.20.1",
+    "Mako": "1.4.3",
+    "MarkupSafe": "3.0.4",
+    "typing-extensions": "4.16.0",
+    "craig-guide-fixture": "0.0.0"
+  },
+  "separate_copy_observations": {
+    "candidate_paths": 205,
+    "primary_fingerprints": 203,
+    "checks": [
+      {
+        "command": "check",
+        "exit_code": 0,
+        "output": "Checked 158 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n"
+      },
+      {
+        "command": "sources",
+        "exit_code": 0,
+        "output": "Source dispositions: excluded=2, revised=138, unassessed=250\nPASS (structural evidence; semantic review and approval remain separate)\n"
+      },
+      {
+        "command": "catalog --check",
+        "exit_code": 0,
+        "output": "Checked 158 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n"
+      },
+      {
+        "command": "check_examples",
+        "exit_code": 0,
+        "output": "PASS (illustrative schemas/consistency only; no commands executed)\n"
+      }
+    ],
+    "tool_regressions": {
+      "exit_code": 0,
+      "output": ".....................................................\n----------------------------------------------------------------------\nRan 53 tests in 0.479s\n\nOK\n"
+    },
+    "scope": "Copied maintained repository including maintainer records. Documentation/source/catalog/example checks and 53 tool regressions ran on copied code; optional Python fixture execution was performed in the primary installed fixture environment, not claimed independently installed in this copy."
+  }
+}
