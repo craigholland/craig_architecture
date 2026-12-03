@@ -30,7 +30,7 @@ Explains usable delegation, scope changes and review/publication boundaries for 
 
 ## Scope
 
-Practical explanation under the approved core and actual project assignment. Select mechanisms proportionately; additional profile or provider choices do not become universal obligations.
+For those granting or using bounded repository maintenance authority. Apply the project's assignment and the [operation authority owner](operation-authority.md) when a change crosses that boundary.
 
 ## Binding Decisions
 
@@ -44,11 +44,11 @@ For repeated automated maintenance, bind input trust, selection, allowed targets
 
 ## Constraints
 
-The approved core and applicable rule/operation owners govern. Evidence, role names, available tools and example formats do not grant approval or consequential operations. Use actual current project inputs and preserve existing compatible authorization.
+Keep routine work within the assigned operations, targets and limits. An authorization to repair or review does not, by itself, authorize publication.
 
 ## Non-Goals
 
-No universal role roster, evidence format, runtime, provider, branch ladder, language framework, or automatic publication.
+No required review bot, automated writeback or open-ended maintenance grant.
 
 ## Related Artifacts
 

@@ -30,7 +30,7 @@ Explains identity, review/approval/action lineage, result verification and relea
 
 ## Scope
 
-Practical explanation under the approved core and actual project assignment. Select mechanisms proportionately; additional profile or provider choices do not become universal obligations.
+For recording what happened after an authorized repository action, including source publication or a separately authorized release.
 
 ## Binding Decisions
 
@@ -44,11 +44,11 @@ Release/tag/deployment actions identify the approved candidate revision, include
 
 ## Constraints
 
-The approved core and applicable rule/operation owners govern. Evidence, role names, available tools and example formats do not grant approval or consequential operations. Use actual current project inputs and preserve existing compatible authorization.
+Verify the provider result for the exact action and revision. A local pass or content approval is not proof that a push, merge, tag or deployment occurred.
 
 ## Non-Goals
 
-No universal role roster, evidence format, runtime, provider, branch ladder, language framework, or automatic publication.
+No required evidence format or authority to publish a release.
 
 ## Related Artifacts
 

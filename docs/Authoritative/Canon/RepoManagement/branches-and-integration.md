@@ -30,7 +30,7 @@ Explains source/target meaning, review state, current deltas and separate merge 
 
 ## Scope
 
-Practical explanation under the approved core and actual project assignment. Select mechanisms proportionately; additional profile or provider choices do not become universal obligations.
+For contributors and integrators reconciling the actual source, target and reviewed delta before an authorized ref or integration change.
 
 ## Binding Decisions
 
@@ -46,11 +46,11 @@ Make explicit overrides visible: eligible actor, target/revision, reason, scope,
 
 ## Constraints
 
-The approved core and applicable rule/operation owners govern. Evidence, role names, available tools and example formats do not grant approval or consequential operations. Use actual current project inputs and preserve existing compatible authorization.
+Recheck the exact source and target and the gates that apply to them. A passing check does not authorize a ref update or establish provider protection.
 
 ## Non-Goals
 
-No universal role roster, evidence format, runtime, provider, branch ladder, language framework, or automatic publication.
+No required branch ladder or automatic merge, rebase or force push.
 
 ## Related Artifacts
 

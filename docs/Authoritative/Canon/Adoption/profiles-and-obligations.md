@@ -33,7 +33,7 @@ Separate collection breadth, adopted obligations, and optional guidance.
 
 ## Scope
 
-Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. The approved selection/version policy governs core activation and compatibility; release assignment and publication remain separately scoped.
+For formal adopters resolving the minimum obligations of their pinned core profile and identifying any separate standards the project selected.
 
 ## Binding Decisions
 
@@ -59,14 +59,14 @@ Resolve the profile, owning documents, templates and necessary explanation local
 
 ## Constraints
 
-Use the exact adopted revision and actual scope. A catalog, example, passing checker, or draft profile does not establish approval or conformance.
+Account for all ten universal obligations and all seven conditional concerns within the bound scope. Supporting guidance and optional standards do not become core obligations through catalog or profile links.
 
 ## Non-Goals
 
-No mandatory language, model hierarchy, framework, provider, document-per-directory layout, or adoption of every catalog entry.
+No extra record or checker per concern.
 
 ## Related Artifacts
 
 - [Adoption routes](README.md)
-- [Core obligations](../../Identity/core-profile-obligations.md)
-- [Approval policy](../../Identity/approval-and-deviation-policy.md)
+- [Bind the scope](binding-and-scope.md)
+- [Classify decisions and gaps](decisions-and-deviations.md)

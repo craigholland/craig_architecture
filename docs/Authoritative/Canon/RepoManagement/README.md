@@ -30,7 +30,7 @@ Routes principals, target-scoped operations, audit and provider bindings through
 
 ## Scope
 
-Practical explanation under the approved core and actual project assignment. Select mechanisms proportionately; additional profile or provider choices do not become universal obligations.
+For readers determining who may act, on what target, and how to verify the result. The [operation authority owner](operation-authority.md) defines the boundary; concrete controls come from the project.
 
 ## Binding Decisions
 
@@ -43,17 +43,15 @@ Practical explanation under the approved core and actual project assignment. Sel
 | Delegate routine maintenance | [Bounded maintenance](delegated-maintenance.md). |
 | Map to GitHub | [GitHub supplement](../Supplements/GitHub/README.md), project binding. |
 
-Portable semantics, provider mechanisms and project selections remain distinct. No role roster or broad credential supplies authority by itself. The [binding aid](../../../../templates/repository-operation-binding.md) and [worked operation case](../../../../examples/repository-operation-handoff.md) make the choices concrete.
-
-The [worked operation case](../../../../examples/repository-operation-handoff.md) illustrates exact operation/target authorization and evidence without configuring a provider or granting publication.
+Use the [binding aid](../../../../templates/repository-operation-binding.md) for project-specific choices and the [worked operation case](../../../../examples/repository-operation-handoff.md) to see operation, principal, target and result recorded together. Neither configures a provider or grants publication.
 
 ## Constraints
 
-The approved core and applicable rule/operation owners govern. Evidence, role names, available tools and example formats do not grant approval or consequential operations. Use actual current project inputs and preserve existing compatible authorization.
+Use the actual operation, target, principal and assignment before acting. The routes and worked examples do not grant permission.
 
 ## Non-Goals
 
-No universal role roster, evidence format, runtime, provider, branch ladder, language framework, or automatic publication.
+No default provider, branch ladder or automatic publication.
 
 ## Related Artifacts
 
