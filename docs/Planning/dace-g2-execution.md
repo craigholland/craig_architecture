@@ -106,7 +106,7 @@ Craig [explicitly approved](https://github.com/craigholland/craig_architecture/i
 
 ## Exit Criteria
 
-DACE-02, DACE-07 and DACE-11A are complete; preserve the original inputs and failed T04 outcome. DACE-09 remains active. Compare final trials under the accepted policy only once the integrated changes are ready; the documented reading target and final quality target have not been demonstrated. Other workstreams retain their actual dependencies and material G3 decisions.
+DACE-02, DACE-07 and DACE-11A are complete; the original inputs and failed baseline T04 outcome remain preserved. DACE-09 preservation is complete in #33. The [final trials](../Reviews/dace-11b-final-trials.md) passed the architectural rubric in 8/8 tasks without regressing any prior passing score or adequate critical criterion; T04 criterion 5 is now adequate (2/2). T01 omitted the required opening listing and T03 failed strict temp confinement on its first install. Those are protocol deviations, not architecture failures. The median-of-eight reading target remains unproven. The [integrated assessment](../Reviews/dace-12-integrated-assessment.md) is evidence for Craig's pending G7 decision, not acceptance.
 
 ## Related Artifacts
 
