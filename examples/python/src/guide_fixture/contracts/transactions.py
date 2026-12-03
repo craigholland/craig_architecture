@@ -11,6 +11,8 @@ class TransactionManager(Protocol):
     scope; nested scopes cannot change read-only mode. The outer scope alone
     commits/rolls back and releases resources on its owning worker. A failed
     commit acknowledgement can have unknown outcome; do not blindly retry it.
+    A secondary cleanup failure must not replace the primary error or its
+    outcome classification.
     """
 
     def transaction(self, *, read_only: bool = False) -> AbstractContextManager[None]:

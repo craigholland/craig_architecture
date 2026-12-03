@@ -7,7 +7,7 @@ Application behavior supplies identities; no Python/server UUID default is defin
 
 from uuid import UUID
 
-from sqlalchemy import ForeignKey, MetaData, String, UniqueConstraint, Uuid
+from sqlalchemy import ForeignKey, MetaData, String, Text, UniqueConstraint, Uuid
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 
 
@@ -23,7 +23,7 @@ class RequestRow(Base):
     __tablename__ = "request"
     __table_args__ = (UniqueConstraint("reference", name="uq_request_reference"),)
     uid: Mapped[UUID] = mapped_column(Uuid(as_uuid=True), primary_key=True)
-    reference: Mapped[str] = mapped_column(String(80), nullable=False)
+    reference: Mapped[str] = mapped_column(Text, nullable=False)
     status: Mapped[str] = mapped_column(String(20), nullable=False)
 
 
@@ -34,4 +34,4 @@ class RequestNoteRow(Base):
     __table_args__ = (UniqueConstraint("request_uid", name="uq_note_request_uid"),)
     uid: Mapped[UUID] = mapped_column(Uuid(as_uuid=True), primary_key=True)
     request_uid: Mapped[UUID] = mapped_column(ForeignKey("request.uid"), nullable=False)
-    text: Mapped[str] = mapped_column(String(200), nullable=False)
+    text: Mapped[str] = mapped_column(Text, nullable=False)

@@ -3,7 +3,7 @@
 from uuid import UUID
 
 from guide_fixture.domain import Request
-from guide_fixture.domain.errors import RequestNotFound
+from guide_fixture.domain.errors import PersistenceFailure, RequestNotFound
 
 
 class MemoryStore:
@@ -37,6 +37,10 @@ class MemoryStore:
 
         Args:
             request: Native request to create or replace in this isolated dictionary.
+        Raises:
+            PersistenceFailure: A different uid already holds the business reference.
         """
+        if any(row.uid != request.uid and row.reference == request.reference for row in self.rows.values()):
+            raise PersistenceFailure("request business reference must be unique")
         self.rows[request.uid] = request
         self.writes += 1
