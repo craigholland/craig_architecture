@@ -1,0 +1,14 @@
+{
+  "source": "C:\\Users\\craig\\AppData\\Local\\Temp\\craig-wp13-review-delta\\profile-wording-delta.json",
+  "source_sha256": "5b163403044c5a57965c52627892093623c0d6432f1cd4a3908552c887786052",
+  "path": "profiles/README.md",
+  "old_sha256": "f9a378b4317d5a2bd0eb0828182a7dec19a1368d3a3eb8da19885fd738c7a619",
+  "new_sha256": "85cb12d2fb7637a3573a1469e97ea055eb9bf61035f8696d97db07fd20610e07",
+  "old_matches38b": true,
+  "changed_lines": [
+    40
+  ],
+  "metadata_links_unchanged": true,
+  "old_line": "The checker compares all ten rows and seven concerns to the actual approved owner in order, checks unique IDs and canonical ownership, and checks candidate or approved-active lifecycle against its actual owning decision. Unassigned release versions remain rejected. It does not infer approval. Additional shared guarantees remain unselected under the approved initial scope.",
+  "new_line": "The checker compares all ten rows and seven concerns to the actual approved owner in order, checks unique IDs and canonical ownership, and checks candidate or approved-active lifecycle against its actual owning decision. An invented assigned collection version is rejected; null explicitly represents the unreleased collection. It does not authenticate approval. Additional shared guarantees remain unselected under the approved initial scope."
+}

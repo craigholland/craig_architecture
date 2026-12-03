@@ -68,7 +68,7 @@ Reader guidance may depend on local canon, approved decisions, and self-containe
 
 ### Known Gaps / Future-State Notes
 
-The integrated first-edition readiness assessment and trial evidence are in progress. The core profile and compatibility policy are approved; the collection version and formal shipment remain unassigned. Selected technology guidance and local fixtures exist; cross-platform/frontend/provider/runtime execution is not established. Source hosting is established through the initial authorized push; hosted CI and a formal versioned release are not established.
+The integrated first-edition readiness assessment and trial evidence are recorded. The core profile and compatibility policy are approved; the collection version and formal shipment remain unassigned. Selected technology guidance and local fixtures exist; cross-platform/frontend/provider/runtime execution is not established. Source hosting is established through the initial authorized push; hosted CI and a formal versioned release are not established.
 
 ### Cross-Folder Contracts
 
@@ -90,7 +90,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-The [adoption assessment](docs/Reviews/adoption-source-reconciliation.md) and [committed consumer observations](docs/Reviews/adoption-observations.json) record candidate/profile source qualifications, actual source-pinned consumer closure and tool/count checks. The assurance/supplement assessment retains WP09–WP11 fixture/evidence scope. Earlier assessments retain their own checked scope and controlled-copy observations. These records are not CI execution, independent review, or agent adherence trials.
+The [integrated readiness assessment](docs/Reviews/wp13-readiness-assessment.md) records approved core/compatibility selection, completed bounded source treatment, actual author/root/independent checks, six scenario types and fresh approved-policy repeats. Older assessments retain their exact subjects. Check passes are structural/behavioral evidence within stated scope; same-host model reviews, logical context confinement and selected fixture execution do not establish production certification or publication authority.
 
 ## Constraints
 

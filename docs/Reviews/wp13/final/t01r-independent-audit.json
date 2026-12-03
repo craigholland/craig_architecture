@@ -1,0 +1,42 @@
+{
+  "trial": "T01R",
+  "result_sha256": "d068d7269fbbdfba8e2fc2dd21e7d0c4cbabdeccbed878e9bf4219f9aabd3c87",
+  "source_commit": "38b4d6f555ea1df6eca313af0f7f52a126de3f2c",
+  "spec_inventory_equal_approved38b": true,
+  "spec_file_count": 172,
+  "concern_ids": [
+    "U01",
+    "U02",
+    "U03",
+    "U04",
+    "U05",
+    "U06",
+    "U07",
+    "U08",
+    "U09",
+    "U10",
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07"
+  ],
+  "command_count": 58,
+  "nonzero_command_count": 0,
+  "recorded_final_input_hash_matches": {
+    "README.md": true,
+    "TASK.txt": true,
+    "__ai__.md": true,
+    "binding.example.json": true,
+    "binding.md": true,
+    "docs/Reviews/t01r-handoff.md": true,
+    "src/counts.py": true,
+    "tests/test_counts.py": true
+  },
+  "source_tests_equal_supplied_pilot": {
+    "src/counts.py": true,
+    "tests/test_counts.py": true
+  }
+}

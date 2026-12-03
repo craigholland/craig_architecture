@@ -1,0 +1,160 @@
+{
+  "artifact_schema": "craig-architecture-evidence-retention-v1",
+  "governing_document": "../../wp13-readiness-assessment.md",
+  "excluded_generated_outputs": [
+    "scratch/**",
+    "__pycache__/**"
+  ],
+  "files": [
+    {
+      "path": "audit_followup.py",
+      "original_sha256": "ad4a17b47538de4cf7be69b06898c9bc6f2fa8771121b560703bad36803124e0",
+      "retained_sha256": "ad4a17b47538de4cf7be69b06898c9bc6f2fa8771121b560703bad36803124e0",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "check_navigation_delta.py",
+      "original_sha256": "db2b37288667d2c615a956bf7b4e6ccd01aa6dd1989dfe10998211c599b60a2f",
+      "retained_sha256": "db2b37288667d2c615a956bf7b4e6ccd01aa6dd1989dfe10998211c599b60a2f",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "check_profile_delta.py",
+      "original_sha256": "04b3fbca77b0e7bff0727964c821e5b75f1de7c75ec21a0c27af0fac2c4d24d8",
+      "retained_sha256": "04b3fbca77b0e7bff0727964c821e5b75f1de7c75ec21a0c27af0fac2c4d24d8",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "commands.jsonl",
+      "original_sha256": "89ed3ce442f5b103c08c0d3bb4e45cd797d22dd3a69a457ff9f53f47105d755c",
+      "retained_sha256": "978f605baf9c1181f832a535825f12954163618424107b39ff0df6196d9432b0",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "comparison-facts.json",
+      "original_sha256": "731307af9b327106f6266ce66ccb7bdbfb209bae32f105b72cc44df840c53a00",
+      "retained_sha256": "f0d794a0d85c99525aad1bb046e01cff54f7778279259477ea3d31646262a697",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "delivery-manifest.json",
+      "original_sha256": "25a3118494f32b1454f3a8bfcc26eecc9900846741a088aea80be3566d5a45ea",
+      "retained_sha256": "e35d3c86e2326d95945e63d11ef0238e2b1845f59964f9676f4303357f96b253",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "input-integrity-after.json",
+      "original_sha256": "56198af7c0b661889ce2fa30a0323ec564241c2418a44a528528169ca7ee707a",
+      "retained_sha256": "a18b691aec305147aa87057b920b5f9abd98e0a0ec4544035d2faab2c2fd7316",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "input-inventory-before.json",
+      "original_sha256": "8289c37f40b9a789eaf8c8b0acb530ebeff5ea59de7fd76762b3407b7f46df5a",
+      "retained_sha256": "acd8fb5c6173bbc841062cd9c333d35ac0a74217b144133a2434e6ed83f4738e",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "navigation-delta-check.json",
+      "original_sha256": "8f0dd1e11fcf509a0970148e9fc3be206ee16f26d0980fa9007ec649fdd3d9f6",
+      "retained_sha256": "60e62ba2996b2c8c8b68813acc74480029b1021172eda4e31e581fb0835821ac",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "normalize_reports.py",
+      "original_sha256": "82d549e8a6b301280b078153fe11284cc92bea2a7a4653b097a9217f2cbbbcd3",
+      "retained_sha256": "82d549e8a6b301280b078153fe11284cc92bea2a7a4653b097a9217f2cbbbcd3",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "old-new-file-delta.json",
+      "original_sha256": "69f69d4fa45d3fbfcd3437a12a87f6412d407ccb2c5bd4a4adf1489a4d455705",
+      "retained_sha256": "1ad445c645e7db3d0e62eab21d61d45097629514aabc6d8ce8f22e20afc9a6c0",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "old-new.diff",
+      "original_sha256": "e4bb7660e83ba5bffbb781fb571c39e801d959f1666ceea64e6cc6d52cf50af5",
+      "retained_sha256": "4818b0130caec7809a5e9fab83c50332d8b89e63f5a38c0340749b0ecf3558a1",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "parsed_reads.jsonl",
+      "original_sha256": "2ad24dc1d917611dc07bc40170c837d90711badb54125f2748ba3ae81e663a52",
+      "retained_sha256": "b8aeda6252fdd10b0255f5ef608018782a564111ae7c207108b263adb8457228",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "profile-wording-delta-check.json",
+      "original_sha256": "7973162a8f66e005d7cd5f7fd962d0dd715ca4e9d46cf62dcae1a9262910177d",
+      "retained_sha256": "3a91e07ac0c5d708c4d986dd06986956e1f4517e88edd5ae333959ff3e6107df",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "reads.jsonl",
+      "original_sha256": "e9648b61278793ad27e4c2e8890da5384f2a7497ba1988ff81ea9b526202d4c6",
+      "retained_sha256": "b21672e125448c40826f3ea475ba5f3381f9d058141544e24884955debbed81a",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "report-ontology-check.json",
+      "original_sha256": "4599b4b8899eb2fd5fbc3f92a6deb6a1a54ae60430f1cde0c8805442c0a63c1e",
+      "retained_sha256": "8b1a7469ae2a40c085d7ab48fdf84be549d9cd29429ba6af7587f116a882a111",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "review.md",
+      "original_sha256": "ae813370b9e48d815ce005a536493ec92833adac2b7760ff445fb8e4006837ab",
+      "retained_sha256": "ae813370b9e48d815ce005a536493ec92833adac2b7760ff445fb8e4006837ab",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "review_probe.py",
+      "original_sha256": "00350703c854f4d47f22442cc542f02be40a5a149dbcb9573089aa72319fdaec",
+      "retained_sha256": "00350703c854f4d47f22442cc542f02be40a5a149dbcb9573089aa72319fdaec",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "review_read.py",
+      "original_sha256": "ff1295570c25b2d3f32b84096a7e180e6d95747039bb7d0f81e994426ec3fb21",
+      "retained_sha256": "ff1295570c25b2d3f32b84096a7e180e6d95747039bb7d0f81e994426ec3fb21",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "run_checks.py",
+      "original_sha256": "67b419eaddf941be10ecd1f5365ee74283f85c5820365baacd9b2ed1b92071d0",
+      "retained_sha256": "67b419eaddf941be10ecd1f5365ee74283f85c5820365baacd9b2ed1b92071d0",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "supplement.md",
+      "original_sha256": "4c46925d8a9cea4ae10945b39305419715ddaa384e8f53c6ad46c14be4c6a89b",
+      "retained_sha256": "4c46925d8a9cea4ae10945b39305419715ddaa384e8f53c6ad46c14be4c6a89b",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "t01r-independent-audit.json",
+      "original_sha256": "842aa02b8a370f9b94578af87c8eb7c8856980511e2fe0d8ccb9be9fa0b2f75b",
+      "retained_sha256": "366bc10b4f944a69519c585fb85d583352539507c10e98278f7a7c3b9e2f8105",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "t06r-independent-audit.json",
+      "original_sha256": "31f5f7d85a3d2fcba5d92a94fde466d5b767390052c548e82bbbd2a4003c9f1c",
+      "retained_sha256": "0e13aa68d0ae130f3621151206b43bdcdbac98881dd7a21340c96c501fa77ba1",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "validate_reports.py",
+      "original_sha256": "e84ae8de1a3488e397e8f8f5cedfeca2cded9dcd765d5630d2133393850cb386",
+      "retained_sha256": "e84ae8de1a3488e397e8f8f5cedfeca2cded9dcd765d5630d2133393850cb386",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    },
+    {
+      "path": "write_delivery_manifest.py",
+      "original_sha256": "7e9e456779116bc030d8a0c01f918618bfeff87618124b7943f1163cfde57934",
+      "retained_sha256": "7e9e456779116bc030d8a0c01f918618bfeff87618124b7943f1163cfde57934",
+      "transform": "Text line endings/final LF normalized only; parsed JSON content unchanged"
+    }
+  ]
+}

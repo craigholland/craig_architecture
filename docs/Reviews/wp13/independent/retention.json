@@ -1,0 +1,103 @@
+{
+  "artifact_schema": "craig-architecture-evidence-retention-v1",
+  "governing_document": "../../wp13-readiness-assessment.md",
+  "reviewer_content_preserved": true,
+  "files": [
+    {
+      "path": "baseline-files.json",
+      "original_bytes": 32924,
+      "original_sha256": "7b993be3f1332d59de3a53275a0a637bbe6b6e512d9192065930ecfa463b5aba",
+      "retained_bytes": 32047,
+      "retained_sha256": "339464f8c00b87a2eb2884367f8f08f7d394352ff77fde05c989ddbacf9e31ef",
+      "transform": "CRLF normalized to LF; one final LF; words and parsed JSON content unchanged"
+    },
+    {
+      "path": "candidate-profile-check.json",
+      "original_bytes": 433,
+      "original_sha256": "0ee526f867deb9025ad1532ee5c327ccb07b5289522b52a57715b3758e116e09",
+      "retained_bytes": 425,
+      "retained_sha256": "f738bc3d77dd77630a005ab51210a01a0acf282f2bf20c155f001527ed9d8aa2",
+      "transform": "CRLF normalized to LF; one final LF; words and parsed JSON content unchanged"
+    },
+    {
+      "path": "documentation-check.json",
+      "original_bytes": 447,
+      "original_sha256": "59c7fcb648de15fecb36d23a3841a284eaf81e9764a0d00f4fabcb185199f285",
+      "retained_bytes": 439,
+      "retained_sha256": "0e5eebc17424b1a6729cd5593bff5b6f5dd0ec25606cbbc31e6aa9391cb73d7a",
+      "transform": "CRLF normalized to LF; one final LF; words and parsed JSON content unchanged"
+    },
+    {
+      "path": "file-reads.json",
+      "original_bytes": 10788,
+      "original_sha256": "ccc5448a94995834f86ca8f291d54f6d9cc3215b32cbfb61f5902f9d32f91437",
+      "retained_bytes": 10360,
+      "retained_sha256": "d7647c0954194df21d55d16c5857c12e87410f82ea4a34d8fc868e691ac42033",
+      "transform": "CRLF normalized to LF; one final LF; words and parsed JSON content unchanged"
+    },
+    {
+      "path": "illustrative-evidence-check.json",
+      "original_bytes": 419,
+      "original_sha256": "e2acf221083e314bde95794038114bfaed1c3e99283406669062957d6e89227d",
+      "retained_bytes": 411,
+      "retained_sha256": "a4ed994fa028c8fa99cf523b1ee91125ec0ea4049d37fef26aa112b2234c7628",
+      "transform": "CRLF normalized to LF; one final LF; words and parsed JSON content unchanged"
+    },
+    {
+      "path": "integrity-comparison.json",
+      "original_bytes": 281,
+      "original_sha256": "1af519cc925c4e73619de86e718bc5e9dc8d9ce299abc04165175dfa8ea2917f",
+      "retained_bytes": 273,
+      "retained_sha256": "d0c54c2eef4f1d2ac920f00f09b24ac0d0047796b161ec716439794f5236e2ce",
+      "transform": "CRLF normalized to LF; one final LF; words and parsed JSON content unchanged"
+    },
+    {
+      "path": "manifest-inspection.json",
+      "original_bytes": 226,
+      "original_sha256": "aac72266dfd34d7252a9a684d9124dde07bca98a289696cb03a5ce4260dc2448",
+      "retained_bytes": 217,
+      "retained_sha256": "385ba8d320cf449fe5f3a3437a8461a7bd29d3dd6c9e973bec08f6fe9c71f2a7",
+      "transform": "CRLF normalized to LF; one final LF; words and parsed JSON content unchanged"
+    },
+    {
+      "path": "pilot-tests.json",
+      "original_bytes": 707,
+      "original_sha256": "8b606898b1684e4c887b79d444222faf43551a8053379f25e04afe86456d3169",
+      "retained_bytes": 699,
+      "retained_sha256": "b5678bf435c7f19b85eb347f603f46d8fc91a0f05f48cca250e0bdd4a8dd6cc7",
+      "transform": "CRLF normalized to LF; one final LF; words and parsed JSON content unchanged"
+    },
+    {
+      "path": "reads.jsonl",
+      "original_bytes": 9309,
+      "original_sha256": "6d1439018d718a018a20b8433c7ac46059b1c6eed12202f1cbe97bf78e7a3aa8",
+      "retained_bytes": 9234,
+      "retained_sha256": "cdd8a859dcc3fa92287a66bd7b22a7080846ded7265ceb9dc96f559889565ca4",
+      "transform": "CRLF normalized to LF; one final LF; words and parsed JSON content unchanged"
+    },
+    {
+      "path": "review-evidence.json",
+      "original_bytes": 5818,
+      "original_sha256": "4550de362fabbbbc024886f7141731302fa639f662bc35bd9a3840bb932c6e50",
+      "retained_bytes": 5816,
+      "retained_sha256": "dbc323743bc751510637ecd1e5e34bb817b045b3a2690253d6b25dbbfa336cb1",
+      "transform": "CRLF normalized to LF; one final LF; words and parsed JSON content unchanged"
+    },
+    {
+      "path": "review-notes.md",
+      "original_bytes": 10303,
+      "original_sha256": "22365255055d38873c2b25b030456bd9b66c7bbc279e7b115f3e0f616de7c45e",
+      "retained_bytes": 10301,
+      "retained_sha256": "1a12cac8c96aab34c29c36c8e03415ce5590df62e1bccfb6df09f6117eb07b27",
+      "transform": "CRLF normalized to LF; one final LF; words and parsed JSON content unchanged"
+    },
+    {
+      "path": "snapshot-verify.json",
+      "original_bytes": 442,
+      "original_sha256": "0ca52814af681c2f6f7ab582731b057f2041f58b56f4e7c93b5ffd9f02d206bf",
+      "retained_bytes": 434,
+      "retained_sha256": "1c89eb3fe4c7842687f3a4bab1855dba85dafe629e9ee08c970c5d8b0f987cf2",
+      "transform": "CRLF normalized to LF; one final LF; words and parsed JSON content unchanged"
+    }
+  ]
+}

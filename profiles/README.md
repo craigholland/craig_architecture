@@ -37,7 +37,7 @@ The core mapping is approved and active under its existing obligation owner. The
 
 Fields are `artifact_schema`, `id`, `lifecycle`, `collection_version`, `owner` (document ID/path), `requirements` and `supporting_reading`. Each requirement has a unique stable `id`, `kind` (universal/conditional), exact `name`/`statement`, and an `owner` with document ID/path/fragment. Conditional statements include their concern label. Handles are stable lookup names, not ontology metadata axes. Supporting IDs resolve to active authoritative explanations and do not introduce obligations. No transitive requirement inheritance is implied by related links. `candidate` identifies a draft selection; `active` requires the local approved selection-policy owner.
 
-The checker compares all ten rows and seven concerns to the actual approved owner in order, checks unique IDs and canonical ownership, and checks candidate or approved-active lifecycle against its actual owning decision. Unassigned release versions remain rejected. It does not infer approval. Additional shared guarantees remain unselected under the approved initial scope.
+The checker compares all ten rows and seven concerns to the actual approved owner in order, checks unique IDs and canonical ownership, and checks candidate or approved-active lifecycle against its actual owning decision. An invented assigned collection version is rejected; null explicitly represents the unreleased collection. It does not authenticate approval. Additional shared guarantees remain unselected under the approved initial scope.
 
 ## Constraints
 

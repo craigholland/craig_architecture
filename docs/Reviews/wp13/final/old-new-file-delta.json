@@ -1,0 +1,30 @@
+{
+  "old": "C:\\Users\\craig\\AppData\\Local\\Temp\\craig-wp13-trials-mus7l6zj\\T01\\spec",
+  "new": "C:\\Users\\craig\\AppData\\Local\\Temp\\craig-wp13-approved-38b4d6f\\spec",
+  "changed": [
+    "README.md",
+    "catalog.json",
+    "docs/Authoritative/Canon/Adoption/README.md",
+    "docs/Authoritative/Canon/Adoption/binding-and-scope.md",
+    "docs/Authoritative/Canon/Adoption/catalog-and-resolution.md",
+    "docs/Authoritative/Canon/Adoption/consumer-snapshots.md",
+    "docs/Authoritative/Canon/Adoption/decisions-and-deviations.md",
+    "docs/Authoritative/Canon/Adoption/profiles-and-obligations.md",
+    "docs/Authoritative/Canon/Adoption/version-and-compatibility.md",
+    "docs/Authoritative/Canon/Architecture/LocalContracts/README.md",
+    "docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md",
+    "docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md",
+    "docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md",
+    "docs/Authoritative/Identity/initial-profile-and-version-policy.md",
+    "docs/README.md",
+    "examples/compact-adoption-record.md",
+    "profiles/README.md",
+    "profiles/core.json",
+    "profiles/core.md",
+    "snapshot-manifest.json",
+    "templates/project-binding.md",
+    "tools/README.md",
+    "tools/adoption.py",
+    "tools/test_adoption.py"
+  ]
+}

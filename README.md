@@ -52,11 +52,11 @@ An explicit aim is for AI agents to understand Craig Architecture easily and com
 
 ## Scope
 
-The intended documentation separates language-agnostic architectural canon, language-specific supplements, project-specific bindings, and local subsystem contracts. Neighboring engineering disciplines retain their own responsibilities.
+Craig Architecture supplies language-agnostic architectural guidance, domain modeling, state/persistence and authority guidance, local AI contracts, agentic development, planning, verification, repository operations and selected technology supplements. Focused topics, practical aids, self-contained examples and optional documentation checks support the collection.
 
-The repository is building its first release. Local ontology, approved decisions, focused architecture, domain-modeling, state/persistence, and identity/authority guidance, practical local-contract routes, portable agentic-development models and catalogs, grounded planning and task-intake guidance, verification/CI and repository-operation guidance, selected language/technology supplements, worked examples, task routes, local contracts, and documentation tooling are present. Adoption routes, an active core mapping, binding/deviation/upgrade aids, and diagnostic consumer snapshot tools are supplied. The core selection and compatibility policy are approved; integrated review/readiness and the separately scoped release remain. This is not yet the comprehensive initial release.
+Adoption starts with the [active core profile](profiles/core.md), the [approved selection/version policy](docs/Authoritative/Identity/initial-profile-and-version-policy.md) and [task routes](docs/README.md). The core owns minimum obligations; broader patterns and mechanisms follow their stated applicability and project selections. The collection has no assigned release version yet. Pin an immutable source commit and record actual scope and gaps.
 
-Craig has approved the [comprehensive initial release scope](docs/Authoritative/Identity/initial-release-scope.md), [minimum core-profile obligations](docs/Authoritative/Identity/core-profile-obligations.md), and [approval/deviation policy](docs/Authoritative/Identity/approval-and-deviation-policy.md). Start with [task reading routes](docs/README.md) or [adoption](docs/Authoritative/Canon/Adoption/README.md). The [approved core selection/version policy](docs/Authoritative/Identity/initial-profile-and-version-policy.md) activates the mapping while leaving the collection release unassigned.
+The [comprehensive scope](docs/Authoritative/Identity/initial-release-scope.md), [core obligations](docs/Authoritative/Identity/core-profile-obligations.md) and [approval/deviation policy](docs/Authoritative/Identity/approval-and-deviation-policy.md) govern locally.
 
 ## Binding Decisions
 

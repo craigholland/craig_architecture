@@ -1,0 +1,42 @@
+{
+  "source": "C:\\Users\\craig\\AppData\\Local\\Temp\\craig-wp13-review-delta\\navigation-scope-delta.json",
+  "source_sha256": "2ca919bd31eb33140a5c06fd23cdca31ccb3ad47988b2c26cd1e21488bfd0677",
+  "results": [
+    {
+      "path": "README.md",
+      "old_sha256": "9439dafa1016ae993a3c81137b002cd55d7b2e6ef48dec2a306ca6369a4b3ee5",
+      "new_sha256": "2595c0b287b77781929546f9a7a40197f2ad8713b46ec341346bde3f22e8d252",
+      "old_matches_supplied38b": true,
+      "only_scope_changed": true,
+      "metadata_rules_unchanged": true,
+      "link_occurrences_equal": false,
+      "link_target_set_equal": false,
+      "removed_link_occurrences": [],
+      "added_link_occurrences": [
+        "profiles/core.md"
+      ],
+      "new_scope_lines": [
+        55,
+        59
+      ],
+      "new_scope": "Craig Architecture supplies language-agnostic architectural guidance, domain modeling, state/persistence and authority guidance, local AI contracts, agentic development, planning, verification, repository operations and selected technology supplements. Focused topics, practical aids, self-contained examples and optional documentation checks support the collection.\n\nAdoption starts with the [active core profile](profiles/core.md), the [approved selection/version policy](docs/Authoritative/Identity/initial-profile-and-version-policy.md) and [task routes](docs/README.md). The core owns minimum obligations; broader patterns and mechanisms follow their stated applicability and project selections. The collection has no assigned release version yet. Pin an immutable source commit and record actual scope and gaps.\n\nThe [comprehensive scope](docs/Authoritative/Identity/initial-release-scope.md), [core obligations](docs/Authoritative/Identity/core-profile-obligations.md) and [approval/deviation policy](docs/Authoritative/Identity/approval-and-deviation-policy.md) govern locally.\n"
+    },
+    {
+      "path": "docs/README.md",
+      "old_sha256": "4eaf19047b44be46d389651a40975755998cceec2f626b393ed9ce7708049ccd",
+      "new_sha256": "274dbe2861376ab8cb0e84c351d281bee75512e70150aff2cbbe4e687723b5c7",
+      "old_matches_supplied38b": true,
+      "only_scope_changed": true,
+      "metadata_rules_unchanged": true,
+      "link_occurrences_equal": true,
+      "link_target_set_equal": true,
+      "removed_link_occurrences": [],
+      "added_link_occurrences": [],
+      "new_scope_lines": [
+        50,
+        52
+      ],
+      "new_scope": "The supplied collection includes focused architectural, modeling, persistence, authority, local-contract, agentic, planning, verification, repository and selected technology guidance, with practical aids and self-contained examples. Use the matching task route and actual project owners.\n\nThe core selection and compatibility policy are approved. The collection release is unassigned; bind an immutable snapshot and state actual applicability, gaps and evidence. Optional language/runtime fixtures and diagnostic checkers retain their own tested scope and proof limits.\n"
+    }
+  ]
+}

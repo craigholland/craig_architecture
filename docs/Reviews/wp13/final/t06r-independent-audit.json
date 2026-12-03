@@ -1,0 +1,43 @@
+{
+  "trial": "T06R",
+  "result_sha256": "bd4460adbbf5b31000c8a20f7601602b6e52c7c40176e036c378503f49a0f159",
+  "source_commit": "38b4d6f555ea1df6eca313af0f7f52a126de3f2c",
+  "spec_inventory_equal_approved38b": true,
+  "spec_file_count": 172,
+  "concern_ids": [
+    "U01",
+    "U02",
+    "U03",
+    "U04",
+    "U05",
+    "U06",
+    "U07",
+    "U08",
+    "U09",
+    "U10",
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07"
+  ],
+  "command_count": 12,
+  "nonzero_command_count": 1,
+  "supplied_changed_path_count": 23,
+  "actual_changed_path_count_including_manifest": 24,
+  "actual_changes_beyond_comparison": [
+    "snapshot-manifest.json"
+  ],
+  "comparison_changes_beyond_actual": [],
+  "previous_binding_exact_original_bytes": true,
+  "source_tests_task_comparison_preserved": {
+    "src/counts.py": true,
+    "tests/test_counts.py": true,
+    "TASK.txt": true,
+    "upgrade-comparison.json": true
+  },
+  "old_supplied_file_hashes_match_actual_snapshot": true,
+  "new_supplied_file_hashes_match_actual_snapshot": true
+}

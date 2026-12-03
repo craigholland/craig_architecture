@@ -63,6 +63,9 @@ Standards approval remains Craig's. A model review is independent of the authori
 
 ## Exit Criteria
 
+Execution outcome: all six scenario types and the fresh approved-profile/version repeats have actual artifacts, root checks and distinct technical review in the [integrated assessment](../Reviews/wp13-readiness-assessment.md). The exact source and current-delta limits remain attached to those observations.
+
+
 Six actual scenario observations, relevant independent findings/dispositions, reproducible checks, final authoring source treatment, one-to-one core/scope coverage and a pinned candidate inventory are present. Residual approval and release boundaries are explicit.
 
 ## Related Artifacts

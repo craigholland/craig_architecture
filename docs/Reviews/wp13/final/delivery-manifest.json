@@ -1,0 +1,135 @@
+{
+  "scope": "top-level reviewer-authored reports, logs, scripts and derived evidence only",
+  "files": [
+    {
+      "path": "audit_followup.py",
+      "bytes": 3205,
+      "sha256": "ad4a17b47538de4cf7be69b06898c9bc6f2fa8771121b560703bad36803124e0"
+    },
+    {
+      "path": "check_navigation_delta.py",
+      "bytes": 2289,
+      "sha256": "db2b37288667d2c615a956bf7b4e6ccd01aa6dd1989dfe10998211c599b60a2f"
+    },
+    {
+      "path": "check_profile_delta.py",
+      "bytes": 1558,
+      "sha256": "04b3fbca77b0e7bff0727964c821e5b75f1de7c75ec21a0c27af0fac2c4d24d8"
+    },
+    {
+      "path": "commands.jsonl",
+      "bytes": 49385,
+      "sha256": "89ed3ce442f5b103c08c0d3bb4e45cd797d22dd3a69a457ff9f53f47105d755c"
+    },
+    {
+      "path": "comparison-facts.json",
+      "bytes": 1822,
+      "sha256": "731307af9b327106f6266ce66ccb7bdbfb209bae32f105b72cc44df840c53a00"
+    },
+    {
+      "path": "input-integrity-after.json",
+      "bytes": 537,
+      "sha256": "56198af7c0b661889ce2fa30a0323ec564241c2418a44a528528169ca7ee707a"
+    },
+    {
+      "path": "input-inventory-before.json",
+      "bytes": 165054,
+      "sha256": "8289c37f40b9a789eaf8c8b0acb530ebeff5ea59de7fd76762b3407b7f46df5a"
+    },
+    {
+      "path": "navigation-delta-check.json",
+      "bytes": 3080,
+      "sha256": "8f0dd1e11fcf509a0970148e9fc3be206ee16f26d0980fa9007ec649fdd3d9f6"
+    },
+    {
+      "path": "normalize_reports.py",
+      "bytes": 2492,
+      "sha256": "82d549e8a6b301280b078153fe11284cc92bea2a7a4653b097a9217f2cbbbcd3"
+    },
+    {
+      "path": "old-new-file-delta.json",
+      "bytes": 1398,
+      "sha256": "69f69d4fa45d3fbfcd3437a12a87f6412d407ccb2c5bd4a4adf1489a4d455705"
+    },
+    {
+      "path": "old-new.diff",
+      "bytes": 60779,
+      "sha256": "e4bb7660e83ba5bffbb781fb571c39e801d959f1666ceea64e6cc6d52cf50af5"
+    },
+    {
+      "path": "parsed_reads.jsonl",
+      "bytes": 12381,
+      "sha256": "2ad24dc1d917611dc07bc40170c837d90711badb54125f2748ba3ae81e663a52"
+    },
+    {
+      "path": "profile-wording-delta-check.json",
+      "bytes": 1357,
+      "sha256": "7973162a8f66e005d7cd5f7fd962d0dd715ca4e9d46cf62dcae1a9262910177d"
+    },
+    {
+      "path": "reads.jsonl",
+      "bytes": 62932,
+      "sha256": "e9648b61278793ad27e4c2e8890da5384f2a7497ba1988ff81ea9b526202d4c6"
+    },
+    {
+      "path": "report-ontology-check.json",
+      "bytes": 960,
+      "sha256": "4599b4b8899eb2fd5fbc3f92a6deb6a1a54ae60430f1cde0c8805442c0a63c1e"
+    },
+    {
+      "path": "review.md",
+      "bytes": 22727,
+      "sha256": "ae813370b9e48d815ce005a536493ec92833adac2b7760ff445fb8e4006837ab"
+    },
+    {
+      "path": "review_probe.py",
+      "bytes": 5407,
+      "sha256": "00350703c854f4d47f22442cc542f02be40a5a149dbcb9573089aa72319fdaec"
+    },
+    {
+      "path": "review_read.py",
+      "bytes": 1507,
+      "sha256": "ff1295570c25b2d3f32b84096a7e180e6d95747039bb7d0f81e994426ec3fb21"
+    },
+    {
+      "path": "run_checks.py",
+      "bytes": 4632,
+      "sha256": "67b419eaddf941be10ecd1f5365ee74283f85c5820365baacd9b2ed1b92071d0"
+    },
+    {
+      "path": "supplement.md",
+      "bytes": 12579,
+      "sha256": "4c46925d8a9cea4ae10945b39305419715ddaa384e8f53c6ad46c14be4c6a89b"
+    },
+    {
+      "path": "t01r-independent-audit.json",
+      "bytes": 925,
+      "sha256": "842aa02b8a370f9b94578af87c8eb7c8856980511e2fe0d8ccb9be9fa0b2f75b"
+    },
+    {
+      "path": "t06r-independent-audit.json",
+      "bytes": 1088,
+      "sha256": "31f5f7d85a3d2fcba5d92a94fde466d5b767390052c548e82bbbd2a4003c9f1c"
+    },
+    {
+      "path": "validate_reports.py",
+      "bytes": 1337,
+      "sha256": "e84ae8de1a3488e397e8f8f5cedfeca2cded9dcd765d5630d2133393850cb386"
+    },
+    {
+      "path": "write_delivery_manifest.py",
+      "bytes": 1261,
+      "sha256": "7e9e456779116bc030d8a0c01f918618bfeff87618124b7943f1163cfde57934"
+    }
+  ],
+  "manifest_excludes_itself": true,
+  "excluded_subtrees": [
+    "scratch/"
+  ],
+  "exclusion_reason": "Generated test, migration and ontology-validation scratch is not deliverable evidence. No copied guide/test tree is included.",
+  "independent_command_count": 36,
+  "unexpected_independent_command_results": [],
+  "input_guide_and_original_trials_changed": false,
+  "main_report": "review.md",
+  "completed_bounded_supplement": "supplement.md"
+}

@@ -1,0 +1,49 @@
+{
+  "old_commit": "a15f1f923c28b2f1d4d67a4d78fa9633b66673b5",
+  "current_commit": "38b4d6f555ea1df6eca313af0f7f52a126de3f2c",
+  "old_profile_lifecycle": "candidate",
+  "current_profile_lifecycle": "active",
+  "current_collection_version": null,
+  "requirements_equal": true,
+  "requirements_count": 17,
+  "old_spec_file_count": 170,
+  "current_spec_file_count": 172,
+  "changed_spec_paths": [
+    "README.md",
+    "catalog.json",
+    "docs/Authoritative/Canon/Adoption/README.md",
+    "docs/Authoritative/Canon/Adoption/binding-and-scope.md",
+    "docs/Authoritative/Canon/Adoption/catalog-and-resolution.md",
+    "docs/Authoritative/Canon/Adoption/consumer-snapshots.md",
+    "docs/Authoritative/Canon/Adoption/decisions-and-deviations.md",
+    "docs/Authoritative/Canon/Adoption/profiles-and-obligations.md",
+    "docs/Authoritative/Canon/Adoption/version-and-compatibility.md",
+    "docs/Authoritative/Canon/Architecture/LocalContracts/README.md",
+    "docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md",
+    "docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md",
+    "docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md",
+    "docs/Authoritative/Identity/initial-profile-and-version-policy.md",
+    "docs/README.md",
+    "examples/compact-adoption-record.md",
+    "profiles/README.md",
+    "profiles/core.json",
+    "profiles/core.md",
+    "snapshot-manifest.json",
+    "templates/project-binding.md",
+    "tools/README.md",
+    "tools/adoption.py",
+    "tools/test_adoption.py"
+  ],
+  "old_trial_spec_inventory_equal": {
+    "T01": true,
+    "T02": true,
+    "T03": true,
+    "T04": true,
+    "T05": true,
+    "T06": true
+  },
+  "changed_areas": [
+    "Adoption",
+    "Architecture"
+  ]
+}

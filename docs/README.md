@@ -47,7 +47,9 @@ Help readers find applicable requirements and a next action without reading the 
 
 ## Scope
 
-The current buildout. Approved decisions, ontology, and core explanations are available. Domain-modeling, state/persistence, and identity/authority explanations with worked cases are available. Scoped contributor/repository authority owners, focused local-contract guidance, and portable agentic-development models, catalogs, protocols, workflow patterns, aids, and worked cases are supplied. Grounded discovery/planning, architecture assessment, task intake, dependency/cohesion review, and assembled handoff guidance are also supplied. Verification/CI, repository/provider, and selected language/technology supplements are supplied, including locally validated evidence examples and a runnable Python/ORM fixture. Adoption/profile mapping, binding/deviation/upgrade aids and research-free diagnostic snapshot tools are present; the core selection/version policy is approved and independent readiness evidence is being integrated. This is not yet the complete initial release.
+The supplied collection includes focused architectural, modeling, persistence, authority, local-contract, agentic, planning, verification, repository and selected technology guidance, with practical aids and self-contained examples. Use the matching task route and actual project owners.
+
+The core selection and compatibility policy are approved. The collection release is unassigned; bind an immutable snapshot and state actual applicability, gaps and evidence. Optional language/runtime fixtures and diagnostic checkers retain their own tested scope and proof limits.
 
 ## Binding Decisions
 

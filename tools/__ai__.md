@@ -88,7 +88,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-The [adoption assessment](../docs/Reviews/adoption-source-reconciliation.md) and [committed consumer observations](../docs/Reviews/adoption-observations.json) record candidate mapping/export/integrity regressions and actual source-pinned closure/checks. The assurance/supplement assessment retains its packet/schema and fixture scope. Earlier assessments retain their own scope. The checker does not prove planning completeness, arbitrary agent workflow semantics, materialization alignment, or live agent adherence.
+The [integrated readiness assessment](../docs/Reviews/wp13-readiness-assessment.md) records approved core/compatibility selection, completed bounded source treatment, actual author/root/independent checks, six scenario types and fresh approved-policy repeats. Older assessments retain their exact subjects. Check passes are structural/behavioral evidence within stated scope; same-host model reviews, logical context confinement and selected fixture execution do not establish production certification or publication authority.
 
 ## Constraints
 

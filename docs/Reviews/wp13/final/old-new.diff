@@ -1,0 +1,788 @@
+--- old/README.md
++++ current/README.md
+@@ -54,9 +54,9 @@
+ 
+ The intended documentation separates language-agnostic architectural canon, language-specific supplements, project-specific bindings, and local subsystem contracts. Neighboring engineering disciplines retain their own responsibilities.
+ 
+-The repository is building its first release. Local ontology, approved decisions, focused architecture, domain-modeling, state/persistence, and identity/authority guidance, practical local-contract routes, portable agentic-development models and catalogs, grounded planning and task-intake guidance, verification/CI and repository-operation guidance, selected language/technology supplements, worked examples, task routes, local contracts, and documentation tooling are present. Adoption routes, a candidate core mapping, binding/deviation/upgrade aids, and diagnostic consumer snapshot tools are supplied. Profile/version approval and release-readiness work remain. This is not yet the comprehensive initial release.
++The repository is building its first release. Local ontology, approved decisions, focused architecture, domain-modeling, state/persistence, and identity/authority guidance, practical local-contract routes, portable agentic-development models and catalogs, grounded planning and task-intake guidance, verification/CI and repository-operation guidance, selected language/technology supplements, worked examples, task routes, local contracts, and documentation tooling are present. Adoption routes, an active core mapping, binding/deviation/upgrade aids, and diagnostic consumer snapshot tools are supplied. The core selection and compatibility policy are approved; integrated review/readiness and the separately scoped release remain. This is not yet the comprehensive initial release.
+ 
+-Craig has approved the [comprehensive initial release scope](docs/Authoritative/Identity/initial-release-scope.md), [minimum core-profile obligations](docs/Authoritative/Identity/core-profile-obligations.md), and [approval/deviation policy](docs/Authoritative/Identity/approval-and-deviation-policy.md). Start with [task reading routes](docs/README.md) or [adoption](docs/Authoritative/Canon/Adoption/README.md). Candidate mapping and version proposals do not establish a published profile or release.
++Craig has approved the [comprehensive initial release scope](docs/Authoritative/Identity/initial-release-scope.md), [minimum core-profile obligations](docs/Authoritative/Identity/core-profile-obligations.md), and [approval/deviation policy](docs/Authoritative/Identity/approval-and-deviation-policy.md). Start with [task reading routes](docs/README.md) or [adoption](docs/Authoritative/Canon/Adoption/README.md). The [approved core selection/version policy](docs/Authoritative/Identity/initial-profile-and-version-policy.md) activates the mapping while leaving the collection release unassigned.
+ 
+ ## Binding Decisions
+ 
+--- old/catalog.json
++++ current/catalog.json
+@@ -1202,6 +1202,22 @@
+       "path": "docs/Authoritative/Canon/Verification/visual-product-review.md"
+     },
+     {
++      "id": "craig-architecture-docs-authoritative-identity-initial-profile-and-version-policy",
++      "title": "Core Profile and Collection Version Policy",
++      "summary": "Records the approved core selection, optional guidance boundary and compatibility rules.",
++      "doc_class": "authoritative",
++      "status": "active",
++      "tags": [
++        "initial-release",
++        "readiness"
++      ],
++      "template_refs": {
++        "metadata": "base_metadata@1.0.0",
++        "content": "authoritative_content@1.0.0"
++      },
++      "path": "docs/Authoritative/Identity/initial-profile-and-version-policy.md"
++    },
++    {
+       "id": "craig-architecture-documentation-navigation",
+       "title": "Documentation Navigation",
+       "summary": "Provides short task routes through the independent guide and separates adoption from repository maintenance.",
+@@ -1486,6 +1502,22 @@
+         "content": "authoritative_content@1.0.0"
+       },
+       "path": "examples/bounded-delegation-and-return.md"
++    },
++    {
++      "id": "craig-architecture-examples-compact-adoption-record",
++      "title": "A Compact Adoption Record",
++      "summary": "Show how a small project can account for the core without building extra governance machinery.",
++      "doc_class": "authoritative",
++      "status": "active",
++      "tags": [
++        "initial-release",
++        "readiness"
++      ],
++      "template_refs": {
++        "metadata": "base_metadata@1.0.0",
++        "content": "authoritative_content@1.0.0"
++      },
++      "path": "examples/compact-adoption-record.md"
+     },
+     {
+       "id": "craig-architecture-examples-grounded-capability-change",
+@@ -1963,6 +1995,22 @@
+         "content": "authoritative_content@1.0.0"
+       },
+       "path": "docs/Authoritative/Canon/Architecture/principles.md"
++    },
++    {
++      "id": "craig-architecture-profiles-core",
++      "title": "Core Profile",
++      "summary": "Select the approved ten universal obligations and seven conditional concerns without additional shared guarantees.",
++      "doc_class": "authoritative",
++      "status": "active",
++      "tags": [
++        "initial-release",
++        "readiness"
++      ],
++      "template_refs": {
++        "metadata": "base_metadata@1.0.0",
++        "content": "authoritative_content@1.0.0"
++      },
++      "path": "profiles/core.md"
+     },
+     {
+       "id": "craig-architecture-profiles-readme",
+--- old/docs/Authoritative/Canon/Adoption/README.md
++++ current/docs/Authoritative/Canon/Adoption/README.md
+@@ -29,7 +29,7 @@
+ 
+ ## Scope
+ 
+-Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. Candidate profile and release choices remain proposals.
++Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. The approved selection/version policy governs core activation and compatibility; release assignment and publication remain separately scoped.
+ 
+ ## Binding Decisions
+ 
+--- old/docs/Authoritative/Canon/Adoption/binding-and-scope.md
++++ current/docs/Authoritative/Canon/Adoption/binding-and-scope.md
+@@ -30,7 +30,7 @@
+ 
+ ## Scope
+ 
+-Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. Candidate profile and release choices remain proposals.
++Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. The approved selection/version policy governs core activation and compatibility; release assignment and publication remain separately scoped.
+ 
+ ## Binding Decisions
+ 
+@@ -38,9 +38,11 @@
+ 
+ Use the [binding aid](../../../../templates/project-binding.md) or an equivalent ontology-compliant record. Identify the collection/repository, immutable full commit, assigned release label if any, selected profile revision, covered paths or capabilities, exclusions, accountable owner and relevant local contracts. A branch, tag name, URL or current checkout alone can move; retain the resolved commit and locally available content.
+ 
+-Separate intended adoption from demonstrated conformance. An unreleased snapshot can support a pilot, but it has no invented release number. State the absence of a published profile and any pending decisions. Account for every universal obligation and consider each conditional concern. A conditional concern may be inapplicable with a scope-specific reason; an unmet universal obligation is a gap.
++Separate intended adoption from demonstrated conformance. An unreleased snapshot can support a pilot, but it has no invented release number. Distinguish the active core selection from the still-unreleased collection and record any actual pending decisions. Account for every universal obligation and consider each conditional concern. A conditional concern may be inapplicable with a scope-specific reason; an unmet universal obligation is a gap.
+ 
+ ### Keep the record small
++
++The [compact counting-project record](../../../../examples/compact-adoption-record.md) shows an inspectable short form. A custom machine schema/checker is optional; group related reasons and link existing evidence when that stays clear.
+ 
+ Link the actual rule/state/contract owners rather than copy the entire guide. One short binding and a coherent parent contract can be sufficient for a small project. Preserve necessary constraints and evidence, not repeated paperwork. Update affected facts when scope, implementation or authority changes.
+ 
+--- old/docs/Authoritative/Canon/Adoption/catalog-and-resolution.md
++++ current/docs/Authoritative/Canon/Adoption/catalog-and-resolution.md
+@@ -30,7 +30,7 @@
+ 
+ ## Scope
+ 
+-Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. Candidate profile and release choices remain proposals.
++Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. The approved selection/version policy governs core activation and compatibility; release assignment and publication remain separately scoped.
+ 
+ ## Binding Decisions
+ 
+@@ -47,7 +47,7 @@
+ 3. Resolve the statement and applicable native metadata/content template versions. Read necessary prerequisites and explanation through local links.
+ 4. Keep requirement-owner pointers distinct from supporting reading and optional examples. Missing or contradictory required content is a gap; do not silently use upstream HEAD or research to fill it.
+ 
+-The candidate `profiles/core.json` is a native lookup artifact governed by [profiles](../../../../profiles/README.md). Its handles do not add ordinary metadata fields. The checker compares its exact statements with the approved core owner and rejects inactive, example, plan or mismatched ownership. This verifies resolution, not architectural approval or a project's implementation.
++The native `profiles/core.json` is a native lookup artifact governed by [profiles](../../../../profiles/README.md). Its handles do not add ordinary metadata fields. The checker compares its exact statements with the approved core owner and its active lifecycle with the approved selection-policy owner and rejects inactive, example, plan or mismatched ownership. This verifies resolution and the presence/shape of the recorded decision, not independent authentication of approval or a project's implementation.
+ 
+ ## Constraints
+ 
+--- old/docs/Authoritative/Canon/Adoption/consumer-snapshots.md
++++ current/docs/Authoritative/Canon/Adoption/consumer-snapshots.md
+@@ -30,21 +30,21 @@
+ 
+ ## Scope
+ 
+-Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. Candidate profile and release choices remain proposals.
++Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. The approved selection/version policy governs core activation and compatibility; release assignment and publication remain separately scoped.
+ 
+ ## Binding Decisions
+ 
+-The diagnostic exporter in [tool usage](../../../../tools/README.md) reads only a full commit already available in the local Git object database. It performs no fetch and executes no document commands. It copies selected guide bytes, native ontology templates, optional aids/examples, the candidate profile and checker implementation. It omits maintainer plans/reviews/research, contributor bindings and the source ledger. A derived catalog covers only the supplied documents.
++The diagnostic exporter in [tool usage](../../../../tools/README.md) reads only a full commit already available in the local Git object database. It performs no fetch and executes no document commands. It copies selected guide bytes, native ontology templates, optional aids/examples, the selected core profile and checker implementation. It omits maintainer plans/reviews/research, contributor bindings and the source ledger. A derived catalog covers only the supplied documents.
+ 
+-The generated `snapshot-manifest.json` records the actual source commit and a SHA-256 for every copied or derived file, with source/derived origin distinguished. The wrapper creates an illustrative project binding to that snapshot. A clean diagnostic output is not a tagged release, published package, approved profile, independent review or agent adherence trial.
++The generated `snapshot-manifest.json` records the actual source commit and a SHA-256 for every copied or derived file, with source/derived origin distinguished. The wrapper creates an illustrative project binding to that snapshot. A clean diagnostic output is not a tagged release, published package, approval authentication, independent review or agent adherence trial.
+ 
+ The native `craig-architecture-diagnostic-snapshot-v1` object contains `source_commit`, null `collection_version`, false `is_release`, and `files` rows with relative `path`, `origin` (`source` or `derived-catalog`), byte count and SHA-256. The manifest excludes itself to avoid a circular digest. Verification checks inventory and internal integrity; offline hashes alone do not authenticate the claimed source repository or approve its contents. The exporter establishes its observed source through the local Git tree. The implementation's explicit selection is the diagnostic distribution boundary, not a new obligation profile.
+ 
+ The wrapper's native `craig-architecture-binding-example-v1` object carries `is_example`, source repository/commit, collection version, profile/lifecycle, `conformance: not_claimed`, scope/exclusions, an illustrative accountable owner and seventeen obligation records. Each has a handle, rationale and `planned`, `gap` or conditional `not_applicable` state. Generation claims no satisfied obligation; universal concerns cannot be inapplicable. This example format is not required for downstream adoption records.
+ 
+-The selection fails closed when guide links or metadata require an omitted artifact. Source Markdown is not rewritten to hide that dependency. Consumer checks operate entirely on supplied content. The example has a small integer-count function, source-area contract and explicit gap/applicability records. It claims no conformance; the profile is a candidate and no collection version is assigned. Its `spec/` copy is derived from the immutable source, not an alternative requirement owner.
++The selection fails closed when guide links or metadata require an omitted artifact. Source Markdown is not rewritten to hide that dependency. Consumer checks operate entirely on supplied content. The example has a small integer-count function, source-area contract and explicit gap/applicability records. It claims no conformance; the profile is active while no collection version is assigned. Its `spec/` copy is derived from the immutable source, not an alternative requirement owner.
+ 
+-When a profile/version is approved, update the binding and tooling deliberately against that revision rather than silently change candidate semantics. Preserve checksum verification, local references and the example's proof limits. Offline documentation meaning is independent of the Python development dependencies needed to execute the optional checker.
++When a selection/version changes, update the binding and tooling deliberately against that revision rather than silently change adopted semantics. Preserve checksum verification, local references and the example's proof limits. Offline documentation meaning is independent of the Python development dependencies needed to execute the optional checker.
+ 
+ ## Constraints
+ 
+--- old/docs/Authoritative/Canon/Adoption/decisions-and-deviations.md
++++ current/docs/Authoritative/Canon/Adoption/decisions-and-deviations.md
+@@ -30,7 +30,7 @@
+ 
+ ## Scope
+ 
+-Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. Candidate profile and release choices remain proposals.
++Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. The approved selection/version policy governs core activation and compatibility; release assignment and publication remain separately scoped.
+ 
+ ## Binding Decisions
+ 
+--- old/docs/Authoritative/Canon/Adoption/profiles-and-obligations.md
++++ current/docs/Authoritative/Canon/Adoption/profiles-and-obligations.md
+@@ -30,13 +30,13 @@
+ 
+ ## Scope
+ 
+-Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. Candidate profile and release choices remain proposals.
++Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. The approved selection/version policy governs core activation and compatibility; release assignment and publication remain separately scoped.
+ 
+ ## Binding Decisions
+ 
+ ### Requirement ownership
+ 
+-The approved [core decision](../../Identity/core-profile-obligations.md) owns ten universal obligations and seven conditional modeling concerns. The [candidate mapping](../../../../profiles/core.md) assigns proposed lookup handles to exactly those rows and concerns. It adds no guarantee. Until the profile bundle is approved, its JSON has `lifecycle: candidate` and `collection_version: null`.
++The approved [core decision](../../Identity/core-profile-obligations.md) owns ten universal obligations and seven conditional modeling concerns. The [active profile mapping](../../../../profiles/core.md) assigns stable lookup handles to exactly those rows and concerns. It adds no guarantee. The approved [selection/version policy](../../Identity/initial-profile-and-version-policy.md) establishes `lifecycle: active`; `collection_version: null` still records that no collection release number is assigned.
+ 
+ A profile selects requirements and their applicability; it is not every document in the catalog. Resolve each handle to its owning active authoritative document, section and exact statement. Supporting reading explains application. Examples, aids, reviews, exploratory material and plans cannot become requirements merely by appearing in related links or a reading list.
+ 
+@@ -44,7 +44,7 @@
+ 
+ For each conditional concern, record whether it exists in the covered scope and why. If applicable, explain its semantics and relevant evidence at the project owner. A relationship can be a record or association when that is enough. Roles need no prescribed inheritance tree; a value need not become an entity.
+ 
+-Choose supplements because their technology or concern applies. Record the chosen revision, purpose and project-specific rules. Selecting Python or a database does not implicitly adopt unrelated frontend/provider mechanisms or draft stronger guarantees. If selected guidance introduces a new obligation, its actual approval and applicability must be explicit.
++Choose supplements because their technology or concern applies. Record the chosen revision, purpose and project-specific rules. Selecting Python or a database does not implicitly adopt unrelated frontend/provider mechanisms or unselected stronger guarantees. If selected guidance introduces a new obligation, its actual approval and applicability must be explicit.
+ 
+ ### Closure
+ 
+--- old/docs/Authoritative/Canon/Adoption/version-and-compatibility.md
++++ current/docs/Authoritative/Canon/Adoption/version-and-compatibility.md
+@@ -30,7 +30,7 @@
+ 
+ ## Scope
+ 
+-Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. Candidate profile and release choices remain proposals.
++Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. The approved selection/version policy governs core activation and compatibility; release assignment and publication remain separately scoped.
+ 
+ ## Binding Decisions
+ 
+@@ -38,7 +38,7 @@
+ 
+ An adoption binds immutable content. A later upstream branch, tag or release does not change that binding automatically. Capture the source commit and local snapshot/digest where appropriate. Release label, collection version, native ontology template versions and supporting schema versions are distinct facts; none can substitute for another.
+ 
+-This collection has no assigned first release label yet. Proposed numbering and compatibility classifications require the reserved Owner decision. An unassigned or candidate value is not a published release, even if its local files validate.
++This collection has no assigned first release label yet. The [approved selection/version policy](../../Identity/initial-profile-and-version-policy.md) establishes semantic major.minor.patch classification by actual effect. Major changes can invalidate previously conforming covered behavior; minor additions must be compatible and explicitly opt-in; patches preserve meaning. The proposed first label is 1.0.0, still unassigned until a separately authorized release task. An unassigned or draft value is not a published release, even if its local files validate.
+ 
+ ### Assess before switching
+ 
+--- old/docs/Authoritative/Canon/Architecture/LocalContracts/README.md
++++ current/docs/Authoritative/Canon/Architecture/LocalContracts/README.md
+@@ -51,7 +51,7 @@
+ | Author a contract | [Contract semantics](local-contracts.md), [authoring aid](../../../../../templates/local-contract.md), project ontology binding. | Supply real responsibilities, boundaries, public surfaces, gaps, and checks. |
+ | Interpret checks or a freshness stamp | [Verification and trust](verification-and-trust.md). | Know what ran, on which inputs, and what remains unproved. |
+ | Adopt or automate the mechanism | [Adoption and automation](adoption-and-automation.md). | Choose proportionate coverage and compatible validation with explicit execution/write authority. |
+-| See a small real ownership tree | [Subtree walkthrough](../../../../../examples/local-contract-subtree.md). | Follow this repository's root/docs/tools contracts and runnable local checks. |
++| See a small governed ownership tree | [Subtree walkthrough](../../../../../examples/local-contract-subtree.md). | Follow a self-contained counting example's parent coverage and optional adapter refinement; commands remain illustrative until run. |
+ | Repair drift without weakening a rule | [Reconciliation cases](../../../../../examples/local-contract-reconciliation.md), [cross-boundary change](../../../../../examples/multi-boundary-change.md). | Preserve invariants and reconcile every affected assumption. |
+ 
+ ### A short working loop
+--- old/docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md
++++ current/docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md
+@@ -68,7 +68,7 @@
+ 
+ ### Validate a small adoption honestly
+ 
+-Try a normal in-scope edit, a missing-contract/structure case, a stale or misleading command, a cross-owner change, and a requested invariant departure as relevant. Distinguish checker observations, a reasoned walkthrough, a real agent trial, independent review, and production enforcement. The [subtree walkthrough](../../../../../examples/local-contract-subtree.md) uses this repository's present tooling and states what it cannot prove.
++Try a normal in-scope edit, a missing-contract/structure case, a stale or misleading command, a cross-owner change, and a requested invariant departure as relevant. Distinguish checker observations, a reasoned walkthrough, a real agent trial, independent review, and production enforcement. The [subtree walkthrough](../../../../../examples/local-contract-subtree.md) supplies an illustrative ownership design, with its runnable consumer pilot linked separately and proof limits stated.
+ 
+ ## Constraints
+ 
+--- old/docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md
++++ current/docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md
+@@ -74,4 +74,4 @@
+ 
+ - [Task routes](README.md)
+ - [Reconciliation](reconciliation-and-authority.md)
+-- [Actual subtree example](../../../../../examples/local-contract-subtree.md)
++- [Illustrative subtree example](../../../../../examples/local-contract-subtree.md)
+--- old/docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md
++++ current/docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md
+@@ -67,7 +67,7 @@
+ 
+ After a material post-check change, determine which evidence is invalidated and rerun the affected checks. Report known failure, unavailable prerequisite, omitted check, and unresolved result distinctly. Repair the implementation/check or route a genuine governing change; deleting a required check or weakening a rule just to obtain green output is a change in meaning.
+ 
+-The [small-subtree example](../../../../../examples/local-contract-subtree.md) gives actual commands for this repository. The [reconciliation cases](../../../../../examples/local-contract-reconciliation.md) show why structural acceptance can coexist with misleading verification text.
++The [small-subtree example](../../../../../examples/local-contract-subtree.md) describes illustrative counting-tool commands and their limits; its linked consumer pilot supplies the runnable smaller fixture. The [reconciliation cases](../../../../../examples/local-contract-reconciliation.md) show why structural acceptance can coexist with misleading verification text.
+ 
+ ## Constraints
+ 
+--- old/docs/README.md
++++ current/docs/README.md
+@@ -47,7 +47,7 @@
+ 
+ ## Scope
+ 
+-The current buildout. Approved decisions, ontology, and core explanations are available. Domain-modeling, state/persistence, and identity/authority explanations with worked cases are available. Scoped contributor/repository authority owners, focused local-contract guidance, and portable agentic-development models, catalogs, protocols, workflow patterns, aids, and worked cases are supplied. Grounded discovery/planning, architecture assessment, task intake, dependency/cohesion review, and assembled handoff guidance are also supplied. Verification/CI, repository/provider, and selected language/technology supplements are supplied, including locally validated evidence examples and a runnable Python/ORM fixture. Adoption/profile mapping, binding/deviation/upgrade aids and research-free diagnostic snapshot tools are present; normative profile/version approval and independent readiness work remain. This is not yet the complete initial release.
++The current buildout. Approved decisions, ontology, and core explanations are available. Domain-modeling, state/persistence, and identity/authority explanations with worked cases are available. Scoped contributor/repository authority owners, focused local-contract guidance, and portable agentic-development models, catalogs, protocols, workflow patterns, aids, and worked cases are supplied. Grounded discovery/planning, architecture assessment, task intake, dependency/cohesion review, and assembled handoff guidance are also supplied. Verification/CI, repository/provider, and selected language/technology supplements are supplied, including locally validated evidence examples and a runnable Python/ORM fixture. Adoption/profile mapping, binding/deviation/upgrade aids and research-free diagnostic snapshot tools are present; the core selection/version policy is approved and independent readiness evidence is being integrated. This is not yet the complete initial release.
+ 
+ ## Binding Decisions
+ 
+@@ -66,7 +66,7 @@
+ | Verify or review a change | [Verification routes](Authoritative/Canon/Verification/README.md), relevant contract, [CI routes](Authoritative/Canon/CI/README.md) for selected profiles. | Meaningful checks, inspected evidence, actual independence and honest freshness/gaps. |
+ | Perform a repository operation | [Operation routes](Authoritative/Canon/RepoManagement/README.md), actual project binding and authorization. | Identify operation/target/principal, relevant conditions and actual result. |
+ | Apply a selected technology | [Supplement routes](Authoritative/Canon/Supplements/README.md), actual stack/project contract. | Use bounded mechanisms and tested example scope without redefining the core. |
+-| Establish adoption scope or upgrade | [Adoption routes](Authoritative/Canon/Adoption/README.md), applicable guide and aid. | Immutable binding, requirement resolution, choices, applicability, honest gaps and deliberate upgrades. Published profile approval is pending. |
++| Establish adoption scope or upgrade | [Adoption routes](Authoritative/Canon/Adoption/README.md), applicable guide and aid. | Immutable binding, requirement resolution, choices, applicability, honest gaps and deliberate upgrades. Active profile and approved compatibility policy; collection release remains unassigned. |
+ | Change a component/capability | Its local contract, [boundaries](Authoritative/Canon/Architecture/boundaries-and-composition.md), [evolution](Authoritative/Canon/Architecture/evolution-and-reviewability.md). | Find ownership, preserve dependencies, and choose meaningful checks. |
+ | Create/reconcile a contract | [Contract task routes](Authoritative/Canon/Architecture/LocalContracts/README.md), applicable guide/aid, nearest binding. | Discover coherent scope; reconcile current truth; preserve rules; verify actual inputs and limits. |
+ | Make a cross-boundary change | [Change walkthrough](../examples/multi-boundary-change.md), affected project owners and contracts. | Reconcile the assembled behavior and evidence without importing an example's model wholesale. |
+--- old/profiles/README.md
++++ current/profiles/README.md
+@@ -29,19 +29,19 @@
+ 
+ ## Scope
+ 
+-The core mapping is a reviewable candidate under an already approved obligation owner. No published profile or assigned collection version exists.
++The core mapping is approved and active under its existing obligation owner. The collection has no assigned release version.
+ 
+ ## Binding Decisions
+ 
+-[Core candidate](core.md) explains [core.json](core.json), native format `craig-architecture-profile-v1`. The document owns this local lookup format; the approved [core decision](../docs/Authoritative/Identity/core-profile-obligations.md) owns requirement meaning.
++[Core profile](core.md) explains [core.json](core.json), native format `craig-architecture-profile-v1`. The [selection/version policy](../docs/Authoritative/Identity/initial-profile-and-version-policy.md) owns active selection and compatibility. This document owns the local lookup format; the approved [core decision](../docs/Authoritative/Identity/core-profile-obligations.md) owns requirement meaning.
+ 
+-Fields are `artifact_schema`, `id`, `lifecycle`, `collection_version`, `owner` (document ID/path), `requirements` and `supporting_reading`. Each requirement has a unique proposed `id`, `kind` (universal/conditional), exact `name`/`statement`, and an `owner` with document ID/path/fragment. Conditional statements include their concern label. Handles are candidate stable lookup names, not ontology metadata axes. Supporting IDs resolve to active authoritative explanations and do not introduce obligations. No transitive requirement inheritance is implied by related links.
++Fields are `artifact_schema`, `id`, `lifecycle`, `collection_version`, `owner` (document ID/path), `requirements` and `supporting_reading`. Each requirement has a unique stable `id`, `kind` (universal/conditional), exact `name`/`statement`, and an `owner` with document ID/path/fragment. Conditional statements include their concern label. Handles are stable lookup names, not ontology metadata axes. Supporting IDs resolve to active authoritative explanations and do not introduce obligations. No transitive requirement inheritance is implied by related links. `candidate` identifies a draft selection; `active` requires the local approved selection-policy owner.
+ 
+-The checker compares all ten rows and seven concerns to the actual approved owner in order, checks unique IDs and canonical ownership, and rejects a changed lifecycle/version until tooling is deliberately updated for an approved profile. It does not infer approval. Additional profiles and stronger guarantee selections are absent rather than implicitly adopted.
++The checker compares all ten rows and seven concerns to the actual approved owner in order, checks unique IDs and canonical ownership, and checks candidate or approved-active lifecycle against its actual owning decision. Unassigned release versions remain rejected. It does not infer approval. Additional shared guarantees remain unselected under the approved initial scope.
+ 
+ ## Constraints
+ 
+-Candidate lifecycle and null collection version are intentional. Full revision pinning belongs in the consuming binding, avoiding a circular self-commit field.
++Active profile lifecycle and null collection version are distinct: approval is recorded while shipment remains unassigned. Full revision pinning belongs in the consuming binding, avoiding a circular self-commit field.
+ 
+ ## Non-Goals
+ 
+@@ -49,5 +49,7 @@
+ 
+ ## Related Artifacts
+ 
+-- [Core candidate](core.md)
++- [Approved selection/version policy](../docs/Authoritative/Identity/initial-profile-and-version-policy.md)
++
++- [Core profile](core.md)
+ - [Resolution](../docs/Authoritative/Canon/Adoption/catalog-and-resolution.md)
+--- old/profiles/core.json
++++ current/profiles/core.json
+@@ -1,7 +1,7 @@
+ {
+   "artifact_schema": "craig-architecture-profile-v1",
+   "id": "core",
+-  "lifecycle": "candidate",
++  "lifecycle": "active",
+   "collection_version": null,
+   "owner": {
+     "id": "craig-architecture-core-profile-obligations",
+--- old/profiles/core.md
++++ current/profiles/core.md
+@@ -1,56 +1,57 @@
+ ---
+ id: craig-architecture-profiles-core
+-title: Core Profile Candidate
+-summary: Map the approved ten universal and seven conditional obligations without
+-  adding stronger guarantees.
+-doc_class: planning
++title: Core Profile
++summary: Select the approved ten universal obligations and seven conditional concerns
++  without additional shared guarantees.
++doc_class: authoritative
+ template_refs:
+   metadata: base_metadata@1.0.0
+-  content: planning_content@1.0.0
+-status: draft
++  content: authoritative_content@1.0.0
++status: active
+ created: '2026-12-02'
+ last_reviewed: '2026-12-02'
+ owners:
+ - craig-holland
+ tags:
+-- adoption
+-- candidate
++- initial-release
++- readiness
+ related:
++- core.json
+ - README.md
+ - ../docs/Authoritative/Identity/core-profile-obligations.md
++- ../docs/Authoritative/Identity/initial-profile-and-version-policy.md
+ supersedes: []
+ ---
+ 
+-# Core Profile Candidate
++# Core Profile
+ 
+-## Objective
++## Purpose
+ 
+-Prepare an inspectable core profile for reserved review, not activate it.
++Provide the active core selection and stable requirement lookup.
+ 
+-## Inputs
++## Scope
+ 
+-The approved [core owner](../docs/Authoritative/Identity/core-profile-obligations.md) and [approval policy](../docs/Authoritative/Identity/approval-and-deviation-policy.md) govern. [core.json](core.json) is native candidate lookup data.
++The [approved selection/version policy](../docs/Authoritative/Identity/initial-profile-and-version-policy.md) and [core obligation owner](../docs/Authoritative/Identity/core-profile-obligations.md) govern. The profile is active; the collection has no assigned release number.
+ 
+-## Proposed Work
++## Binding Decisions
+ 
+-The proposed handles U01–U10 map one-to-one to the approved universal rows; C01–C07 map one-to-one to the conditional concerns. The JSON carries exact text and owner section pointers. [Profile directory](README.md) defines the format. No separate state, authority, automation, assurance or stack candidate is included.
++[core.json](core.json) maps U01–U10 one-to-one to the ten universal rows and C01–C07 one-to-one to the seven conditional concerns at their approved owner. Exact statements, applicability kinds and owning section pointers are checked. The [profile directory](README.md) defines the native lookup format.
+ 
+-Universal obligations cannot be marked inapplicable. Conditional concerns need an actual scope rationale. Supporting reading and related links explain application without expanding the requirement set.
++Account for every universal obligation. Explain each conditional concern when present or give a scope-specific inapplicability reason. Supporting reading, examples, aids and catalog membership do not expand this selection. Technology, domain representation and local stronger rules remain applicable project choices under their governance.
+ 
+-## Sequencing
++Pin the full source commit and supplied profile content. Collection version is currently null/unreleased; do not invent a published release or automatically claim conformance. The separately approved compatibility policy governs deliberate evolution; native templates and schemas retain their own versions.
+ 
+-Review this mapping with the version/compatibility proposal. Preserve candidate lifecycle and null collection version until the reserved approval is recorded against an identifiable revision. Later publishing remains separately authorized.
++## Constraints
+ 
+-## Risks And Unknowns
++The existing core decision remains the requirements owner. No stronger state, authority, automation, assurance, provider or stack guarantee is selected by association. Actual unmet obligations remain gaps.
+ 
+-Stable handle semantics, profile activation and first release/version semantics are reserved decisions. This mapping is not a conformance certificate or published release.
++## Non-Goals
+ 
+-## Exit Criteria
+-
+-All seventeen statements resolve exactly to their active canonical owner; checked local closure and actual evidence accompany the candidate. Approval is explicit and never inferred from validation.
++No required language, uniform model/inheritance tree, runtime, role roster or CI packet. Approval of this profile does not publish a collection release.
+ 
+ ## Related Artifacts
+ 
++- [Native mapping](core.json)
+ - [Profile directory](README.md)
+ - [Core owner](../docs/Authoritative/Identity/core-profile-obligations.md)
+-- [Adoption routes](../docs/Authoritative/Canon/Adoption/README.md)
++- [Selection/version policy](../docs/Authoritative/Identity/initial-profile-and-version-policy.md)
+--- old/snapshot-manifest.json
++++ current/snapshot-manifest.json
+@@ -1,62 +1,62 @@
+ {
+   "artifact_schema": "craig-architecture-diagnostic-snapshot-v1",
+-  "source_commit": "a15f1f923c28b2f1d4d67a4d78fa9633b66673b5",
++  "source_commit": "38b4d6f555ea1df6eca313af0f7f52a126de3f2c",
+   "collection_version": null,
+   "is_release": false,
+   "files": [
+     {
+       "path": "README.md",
+       "origin": "source",
+-      "bytes": 7811,
+-      "sha256": "21a467260287066af5972f62e81d6aca12cc6088210ec05311039dc1bce762ce"
++      "bytes": 7971,
++      "sha256": "9439dafa1016ae993a3c81137b002cd55d7b2e6ef48dec2a306ca6369a4b3ee5"
+     },
+     {
+       "path": "catalog.json",
+       "origin": "derived-catalog",
+-      "bytes": 84776,
+-      "sha256": "7174571ce0d919fd4ac5ee100a9c90c4614d765ed78c14bd18d882d347e7f881"
++      "bytes": 86469,
++      "sha256": "b296caac358e36ddab033971bff8240a64e114152f16da7d2ce9f765dd89a7d4"
+     },
+     {
+       "path": "docs/Authoritative/Canon/Adoption/README.md",
+       "origin": "source",
+-      "bytes": 3005,
+-      "sha256": "71e0df492fab23a87530c037aa7f26ba0c428ff5cbe9e4abd45085814e60c168"
++      "bytes": 3091,
++      "sha256": "66ba3cb65404a41900df0eb1d58639c784114cce988484cec0bd495fa382a213"
+     },
+     {
+       "path": "docs/Authoritative/Canon/Adoption/binding-and-scope.md",
+       "origin": "source",
+-      "bytes": 3045,
+-      "sha256": "56a88c7485c345147a6be576d1de5afb3b354a5e2cbe9549be26bf35444ab2ab"
++      "bytes": 3417,
++      "sha256": "f209c92c248ae1e47361c4151f939cabb85e55a77ebf39c545e7beca5217fc15"
+     },
+     {
+       "path": "docs/Authoritative/Canon/Adoption/catalog-and-resolution.md",
+       "origin": "source",
+-      "bytes": 3371,
+-      "sha256": "e5ea416a5314ba6682c1560feca835e29ed67c74614cc633fac16d70c9b85fdb"
++      "bytes": 3584,
++      "sha256": "0f08658533258f02d2d8f45ff5938544b407e94b13a3ff679a895bfee395c12b"
+     },
+     {
+       "path": "docs/Authoritative/Canon/Adoption/consumer-snapshots.md",
+       "origin": "source",
+-      "bytes": 4379,
+-      "sha256": "84d8e9318775f1368d78f386e14bab795fecf5d19736e53638f397940ffbd871"
++      "bytes": 4469,
++      "sha256": "bb47b230216f51411b378fc3370fa30dadde492e7333d3d5a3406f3d625ff7f8"
+     },
+     {
+       "path": "docs/Authoritative/Canon/Adoption/decisions-and-deviations.md",
+       "origin": "source",
+-      "bytes": 3037,
+-      "sha256": "03fdd1d82d2c26c1121f8c17be04775564f11770cd410b52d53fbbc16caac7b4"
++      "bytes": 3123,
++      "sha256": "809c8c48c59920b430b65467b80c1871ea16112f7156b7c9be33d1482e802a72"
+     },
+     {
+       "path": "docs/Authoritative/Canon/Adoption/profiles-and-obligations.md",
+       "origin": "source",
+-      "bytes": 3355,
+-      "sha256": "20844cba65dea6645e90a7b74f60de64e12d1e97933735906c98d198d3fe6520"
++      "bytes": 3558,
++      "sha256": "49e8af0afa184f9768b4e98f1269d2c5b66fece0ec5beaf076a8bb62dcfcaaab"
+     },
+     {
+       "path": "docs/Authoritative/Canon/Adoption/version-and-compatibility.md",
+       "origin": "source",
+-      "bytes": 3396,
+-      "sha256": "4b671c2ca63e40cbbb99e6c93ce6d9f0459316dcdea5fd267de6ede7c9d538c0"
++      "bytes": 3803,
++      "sha256": "3fd805d4bb9c7a6a8d02675952cfd067bba885a82ae4aff7926e915f4ab0ef3f"
+     },
+     {
+       "path": "docs/Authoritative/Canon/AgenticDevelopment/README.md",
+@@ -133,14 +133,14 @@
+     {
+       "path": "docs/Authoritative/Canon/Architecture/LocalContracts/README.md",
+       "origin": "source",
+-      "bytes": 4363,
+-      "sha256": "98da121689867f868146fe306f8dc7c5dc1cf1e725f41e013d47d48d41ef8aad"
++      "bytes": 4421,
++      "sha256": "b55253e38f7848fa697bc242414b6477550bde6fb902a53280c5601e67471b99"
+     },
+     {
+       "path": "docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md",
+       "origin": "source",
+-      "bytes": 5769,
+-      "sha256": "f49720de0f18a7c1763ea4b17537f20de805f739fcd25008ce4c50df1c12b661"
++      "bytes": 5816,
++      "sha256": "c62660b24dd2e15cc41b6bc8d0f0fcbbc06de4c2e415aeb910e3b94f47e208e8"
+     },
+     {
+       "path": "docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md",
+@@ -157,14 +157,14 @@
+     {
+       "path": "docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md",
+       "origin": "source",
+-      "bytes": 4547,
+-      "sha256": "21ddaf00eb1d1c9c03e0f6c48646abf3773bb813bea21aa79ced8c3b073fcbb6"
++      "bytes": 4553,
++      "sha256": "aef921bafd66d02866201505a82da22dd69b4b2d10e358fc73f11b66dd023633"
+     },
+     {
+       "path": "docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md",
+       "origin": "source",
+-      "bytes": 5550,
+-      "sha256": "fb3192fe846b3c83bb6cda1f94ff55030226d140463505c720babc936aa4c393"
++      "bytes": 5636,
++      "sha256": "9fec74146b91c3209cafd945ca0d0c8e6d52d60125b09b9b8681491d64f165f0"
+     },
+     {
+       "path": "docs/Authoritative/Canon/Architecture/README.md",
+@@ -605,6 +605,12 @@
+       "sha256": "c41dd92f7e2716826e7b5a6001a3aa81bd467f0c7f7538582669ea3be76d8e08"
+     },
+     {
++      "path": "docs/Authoritative/Identity/initial-profile-and-version-policy.md",
++      "origin": "source",
++      "bytes": 5967,
++      "sha256": "211ccc5bf6aba8cd6e4cfef7f7790e383d0297ef8572d529a6b2d57846f40656"
++    },
++    {
+       "path": "docs/Authoritative/Identity/initial-release-scope.md",
+       "origin": "source",
+       "bytes": 7294,
+@@ -613,8 +619,8 @@
+     {
+       "path": "docs/README.md",
+       "origin": "source",
+-      "bytes": 8915,
+-      "sha256": "80ebc61747bfc3e49792b390f5254a27f3e909894da98aa65de53f0a41cb685d"
++      "bytes": 8993,
++      "sha256": "4eaf19047b44be46d389651a40975755998cceec2f626b393ed9ce7708049ccd"
+     },
+     {
+       "path": "examples/authority-change-during-work.md",
+@@ -629,6 +635,12 @@
+       "sha256": "6fc3212505a56581de825095bd58b72a7202fcc09825561c2025a505fe7e1824"
+     },
+     {
++      "path": "examples/compact-adoption-record.md",
++      "origin": "source",
++      "bytes": 4423,
++      "sha256": "1253127da80eb037ed264082289510a0ef7d3ccef69828064152323d88be15c3"
++    },
++    {
+       "path": "examples/component-contract-map.md",
+       "origin": "source",
+       "bytes": 8255,
+@@ -817,20 +829,20 @@
+     {
+       "path": "profiles/README.md",
+       "origin": "source",
+-      "bytes": 2416,
+-      "sha256": "09f0c63ef16be527262f896c4f73fac0e05f733ceef08e1fc888ae3c24db4820"
++      "bytes": 2802,
++      "sha256": "f9a378b4317d5a2bd0eb0828182a7dec19a1368d3a3eb8da19885fd738c7a619"
+     },
+     {
+       "path": "profiles/core.json",
+       "origin": "source",
+-      "bytes": 8868,
+-      "sha256": "3b0b0a43b896bad2fec97c3f627c039491ddf944beb61bcf224f17613fc8cbab"
++      "bytes": 8865,
++      "sha256": "ff15a5feec912caebbb932c878ac96779f2b3674623371de4e8e47ec8bd880b1"
+     },
+     {
+       "path": "profiles/core.md",
+       "origin": "source",
+-      "bytes": 2279,
+-      "sha256": "a87caa273979c211e0397a9b8e89c04b8b14a6ffde3e0d97b6d7fbed2618c296"
++      "bytes": 2618,
++      "sha256": "c75a14d99b1670cecf772c6fa1bbf10f75564dc7f2cfe5840a8fabcb04e8bdd6"
+     },
+     {
+       "path": "templates/accountability-evidence.md",
+@@ -913,8 +925,8 @@
+     {
+       "path": "templates/project-binding.md",
+       "origin": "source",
+-      "bytes": 2028,
+-      "sha256": "1ae29f5f48fc76ee4931eb5e66e210b0797aa43ccfa237977256b4e3035732ab"
++      "bytes": 2105,
++      "sha256": "87fc63534f4db7e26f95af758dedba7be755d8304d6af772d63c0d44cbc3d1db"
+     },
+     {
+       "path": "templates/repository-operation-binding.md",
+@@ -955,14 +967,14 @@
+     {
+       "path": "tools/README.md",
+       "origin": "source",
+-      "bytes": 6978,
+-      "sha256": "54dc27bef058c1293628aac9f06b6f3e280df39b1d78ef62155ff8b8a3d0d63e"
++      "bytes": 6977,
++      "sha256": "76bf176750d9ad6e45814275caef33a19100ef23282e190a68e90d803b448be4"
+     },
+     {
+       "path": "tools/adoption.py",
+       "origin": "source",
+-      "bytes": 21967,
+-      "sha256": "c9014a8439625909f6890d5d232bea44e0eda271d441adb4fc17f8f145740df3"
++      "bytes": 22805,
++      "sha256": "c4124efa06d265aa0eaac6a4d01abf2cda39daeaf4ea5861d9a241abef791947"
+     },
+     {
+       "path": "tools/check_examples.py",
+@@ -997,8 +1009,8 @@
+     {
+       "path": "tools/test_adoption.py",
+       "origin": "source",
+-      "bytes": 8544,
+-      "sha256": "5604eb14117c734d46b2c0c391e6f5a52206a47971e82cf08f82173c3e7514ce"
++      "bytes": 9130,
++      "sha256": "b2cfe778967281a1f2c3ccdf4da3c15fefc91b29d333f581e06291597843282b"
+     },
+     {
+       "path": "tools/test_docs.py",
+--- old/templates/project-binding.md
++++ current/templates/project-binding.md
+@@ -48,5 +48,7 @@
+ 
+ ## Related Artifacts
+ 
++- [Compact counting-project record](../examples/compact-adoption-record.md)
++
+ - [Adoption routes](../docs/Authoritative/Canon/Adoption/README.md)
+ - [Approval policy](../docs/Authoritative/Identity/approval-and-deviation-policy.md)
+--- old/tools/README.md
++++ current/tools/README.md
+@@ -103,7 +103,7 @@
+ python tools/adoption.py verify --snapshot SNAPSHOT_DIRECTORY
+ ```
+ 
+-`check` reads the candidate profile and its exact canonical owners. `export` reads a committed local Git tree without fetching, validates a closed guide selection, creates a small illustrative project under a new directory and writes `spec/snapshot-manifest.json` with per-file hashes. It refuses an existing destination. It does not publish, tag or execute example commands. `verify` checks exact file inventory/hashes, source pin, derived catalog, candidate mapping, project binding and local document closure; no Git history or authoring evidence is needed at the destination. Run the generated project tests separately as explained in its README. `check` also accepts `--root PATH`.
++`check` reads the selected core profile and its exact canonical owners. `export` reads a committed local Git tree without fetching, validates a closed guide selection, creates a small illustrative project under a new directory and writes `spec/snapshot-manifest.json` with per-file hashes. It refuses an existing destination. It does not publish, tag or execute example commands. `verify` checks exact file inventory/hashes, source pin, derived catalog, core mapping, project binding and local document closure; no Git history or authoring evidence is needed at the destination. Run the generated project tests separately as explained in its README. `check` also accepts `--root PATH`.
+ 
+ These native diagnostic formats are governed by [consumer snapshots](../docs/Authoritative/Canon/Adoption/consumer-snapshots.md) and [profiles](../profiles/README.md). The source-ledger command `python tools/docs.py sources` remains available only for maintainer authoring records and is excluded from normal consumer checks.
+ 
+--- old/tools/adoption.py
++++ current/tools/adoption.py
+@@ -18,6 +18,8 @@
+ OWNER = "docs/Authoritative/Identity/core-profile-obligations.md"
+ OWNER_ID = "craig-architecture-core-profile-obligations"
+ CATALOG_OWNER = "docs/Authoritative/Canon/Adoption/catalog-and-resolution.md"
++PROFILE_POLICY = "docs/Authoritative/Identity/initial-profile-and-version-policy.md"
++PROFILE_POLICY_ID = "craig-architecture-docs-authoritative-identity-initial-profile-and-version-policy"
+ SHA = re.compile(r"[0-9a-f]{40}")
+ 
+ 
+@@ -61,8 +63,13 @@
+     root = root.resolve()
+     profile = load_json(root / "profiles/core.json")
+     require(profile.get("artifact_schema") == "craig-architecture-profile-v1", "unsupported profile format")
+-    require(profile.get("id") == "core" and profile.get("lifecycle") == "candidate"
+-            and profile.get("collection_version") is None, "unapproved profile activation/version")
++    require(profile.get("id") == "core" and profile.get("lifecycle") in ("candidate", "active")
++            and profile.get("collection_version") is None, "unsupported lifecycle or unassigned collection version")
++    if profile["lifecycle"] == "active":
++        require((root / PROFILE_POLICY).is_file(), "active profile lacks approved selection-policy owner")
++        decision = read_document(root / PROFILE_POLICY)
++        require(decision.meta.get("id") == PROFILE_POLICY_ID and decision.meta.get("doc_class") == "authoritative"
++                and decision.meta.get("status") == "active", "active profile requires an active authoritative selection-policy owner")
+     expected_owner = {"id": OWNER_ID, "path": OWNER}
+     require(profile.get("owner") == expected_owner, "wrong profile requirement owner")
+     owner = read_document(root / OWNER)
+@@ -98,7 +105,7 @@
+     """Explicit consumer surface; never an entire authoring checkout."""
+     if name in ("README.md", "docs/README.md", "tools/README.md", "tools/requirements.txt"):
+         return True
+-    if name in (OWNER, "docs/Authoritative/Identity/initial-release-scope.md",
++    if name in (OWNER, PROFILE_POLICY, "docs/Authoritative/Identity/initial-release-scope.md",
+                 "docs/Authoritative/Identity/approval-and-deviation-policy.md"):
+         return True
+     if name.startswith(("docs/Authoritative/Canon/", "templates/", "examples/", "profiles/")):
+@@ -129,8 +136,8 @@
+             and binding.get("is_example") is True, "not an example binding")
+     require(binding.get("source_commit") == revision and SHA.fullmatch(revision or ""), "binding does not match immutable snapshot")
+     require(binding.get("collection_version") is None and binding.get("profile") == "core"
+-            and binding.get("profile_lifecycle") == "candidate" and binding.get("conformance") == "not_claimed",
+-            "candidate binding cannot claim approved conformance")
++            and binding.get("profile_lifecycle") == profile["lifecycle"] and binding.get("conformance") == "not_claimed",
++            "unreleased example binding cannot claim conformance or a different profile lifecycle")
+     require(binding.get("scope") == ["src/", "tests/", "README.md", "__ai__.md", "binding.example.json", "spec/"], "example scope changed")
+     records = binding.get("obligations")
+     require(isinstance(records, list) and all(isinstance(x, dict) for x in records)
+@@ -207,7 +214,7 @@
+                 with self.assertRaises(TypeError): total_count([value])
+ ''', encoding="utf-8", newline="\n")
+     reasons = [
+-        "Pilot pins a real source commit; published collection/profile approval is absent. No conformance claim.",
++        "Pilot pins a real source commit and the selected profile lifecycle; no collection release version is assigned. No conformance claim.",
+         "README and parent contract use the supplied native ontology; inspect project metadata.",
+         "Count quantities are values. src/counts.py owns nonnegative integer meaning; no stored state.",
+         "The pure function has no outer imports; inspect source before any dependency claim.",
+@@ -227,7 +234,7 @@
+     ]
+     binding = dict(artifact_schema="craig-architecture-binding-example-v1", is_example=True,
+                    source_repository="https://github.com/craigholland/craig_architecture", source_commit=revision,
+-                   collection_version=None, profile="core", profile_lifecycle="candidate", conformance="not_claimed",
++                   collection_version=None, profile="core", profile_lifecycle=profile["lifecycle"], conformance="not_claimed",
+                    scope=["src/", "tests/", "README.md", "__ai__.md", "binding.example.json", "spec/"],
+                    exclusions=["production application behavior", "provider configuration", "published conformance"],
+                    accountable_owner="example-project-owner (illustrative; actual assignment required)",
+@@ -236,10 +243,10 @@
+     (project / "binding.example.json").write_text(json.dumps(binding, indent=2) + "\n", encoding="utf-8", newline="\n")
+     readme = dict(Purpose="Count nonnegative integer quantities through a pure function.",
+                   Scope="Illustrative adoption pilot, covered paths in [binding](binding.example.json). The real pinned guide is in [spec](spec/README.md). No conformance is claimed.",
+-                  **{"Binding Decisions": f"The source commit is `{revision}`. No collection version is assigned; the core mapping is a candidate. Read [adoption routes](spec/docs/Authoritative/Canon/Adoption/README.md) and the [parent contract](__ai__.md).\n\nFrom this project root run `python -m unittest discover -s tests`. To check the snapshot run `python spec/tools/adoption.py verify --snapshot spec` with the pinned checker dependencies installed as described in [tool usage](spec/tools/README.md). These are instructions, not evidence of execution.",
++                  **{"Binding Decisions": f"The source commit is `{revision}`. No collection version is assigned; the core mapping lifecycle is `{profile['lifecycle']}`. Read [adoption routes](spec/docs/Authoritative/Canon/Adoption/README.md) and the [parent contract](__ai__.md).\n\nFrom this project root run `python -m unittest discover -s tests`. To check the snapshot run `python spec/tools/adoption.py verify --snapshot spec` with the pinned checker dependencies installed as described in [tool usage](spec/tools/README.md). These are instructions, not evidence of execution.",
+                      "Constraints": "The project owner is illustrative. The binding records all obligations and conditional reasons; plans and gaps are not verified satisfaction.",
+                      "Non-Goals": "No service, database, messaging, role hierarchy, framework, release or independent agent trial.",
+-                     "Related Artifacts": "- [Core candidate](spec/profiles/core.md)\n- [Local closure](spec/docs/Authoritative/Canon/Adoption/catalog-and-resolution.md)"})
++                     "Related Artifacts": "- [Core profile](spec/profiles/core.md)\n- [Local closure](spec/docs/Authoritative/Canon/Adoption/catalog-and-resolution.md)"})
+     contract = dict(Purpose="Own count semantics and the small source/test subtree.", Scope="src/, tests/ and project-level binding/navigation. spec/ is a separate immutable guide snapshot; generated caches are excluded.",
+                     **{"Binding Decisions": """### Architectural Rules
+ 
+@@ -259,7 +266,7 @@
+ 
+ ### Known Gaps / Future-State Notes
+ 
+-No published profile/version, real project-owner assignment, independent review or production conformance is established.
++No published collection version, real project-owner assignment, independent review or production conformance is established. Profile lifecycle is explicit in the binding.
+ 
+ ### Cross-Folder Contracts
+ 
+--- old/tools/test_adoption.py
++++ current/tools/test_adoption.py
+@@ -8,7 +8,7 @@
+ import unittest
+ 
+ from adoption import (AdoptionError, check_binding, check_profile, export, inventory,
+-                      make_project, selected, verify)
++                      make_project, selected, verify, PROFILE_POLICY)
+ from doclib import IGNORED, catalog_text, validate
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+@@ -75,9 +75,20 @@
+         with self.assertRaisesRegex(AdoptionError, "exact core mapping"):
+             check_profile(self.spec)
+ 
+-    def test_implicit_profile_activation_rejected(self):
++    def test_unassigned_collection_version_rejected(self):
+         self.change_profile(lambda p: p.update(lifecycle="active", collection_version="1.0.0"))
+-        with self.assertRaisesRegex(AdoptionError, "unapproved"):
++        with self.assertRaisesRegex(AdoptionError, "unassigned"):
++            check_profile(self.spec)
++
++    def test_active_profile_requires_selection_owner(self):
++        (self.spec / PROFILE_POLICY).unlink()
++        with self.assertRaisesRegex(AdoptionError, "lacks approved"):
++            check_profile(self.spec)
++
++    def test_plan_cannot_authorize_active_profile(self):
++        path = self.spec / PROFILE_POLICY
++        path.write_text(path.read_text(encoding="utf-8").replace("doc_class: authoritative", "doc_class: planning", 1), encoding="utf-8")
++        with self.assertRaisesRegex(AdoptionError, "authoritative selection"):
+             check_profile(self.spec)
+ 
+     def test_universal_cannot_be_inapplicable(self):

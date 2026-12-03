@@ -1,0 +1,31 @@
+{
+  "template_source": "C:\\Users\\craig\\AppData\\Local\\Temp\\craig-wp13-approved-38b4d6f\\spec\\docs\\Authoritative\\Canon\\Ontology",
+  "temporary_validation_only": true,
+  "copied_native_template_count": 2,
+  "deliverable_scratch_excluded": true,
+  "errors": [],
+  "documents": {
+    "review.md": {
+      "id": "craig-wp13-independent-final-technical-review",
+      "doc_class": "reviews",
+      "sha256": "ae813370b9e48d815ce005a536493ec92833adac2b7760ff445fb8e4006837ab",
+      "h2": [
+        "Context",
+        "Content",
+        "Notes Or Findings",
+        "Related Artifacts"
+      ]
+    },
+    "supplement.md": {
+      "id": "craig-wp13-independent-final-review-supplement",
+      "doc_class": "reviews",
+      "sha256": "4c46925d8a9cea4ae10945b39305419715ddaa384e8f53c6ad46c14be4c6a89b",
+      "h2": [
+        "Context",
+        "Content",
+        "Notes Or Findings",
+        "Related Artifacts"
+      ]
+    }
+  }
+}

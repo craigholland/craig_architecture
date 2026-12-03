@@ -86,7 +86,7 @@ Authoritative explanations use local requirements, rationale, and supporting exa
 
 ### Known Gaps / Future-State Notes
 
-The integrated breadth and all bounded source authoring treatments are complete; the core selection/version policy is approved. Independent review and six scenario observations are being integrated. Formal shipment and production/runtime certification remain outside this documentation pass.
+The integrated breadth and all bounded source authoring treatments are complete; the core selection/version policy is approved. Independent reviews and all six scenario types with later-policy repeats are recorded. Formal shipment and production/runtime certification remain outside this documentation pass.
 
 ### Cross-Folder Contracts
 
@@ -107,7 +107,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-Use the [adoption assessment](Reviews/adoption-source-reconciliation.md) and [committed consumer observations](Reviews/adoption-observations.json) for this increment's checked subject and limitations. Older assessments keep their own scope. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
+The [integrated readiness assessment](Reviews/wp13-readiness-assessment.md) records approved core/compatibility selection, completed bounded source treatment, actual author/root/independent checks, six scenario types and fresh approved-policy repeats. Older assessments retain their exact subjects. Check passes are structural/behavioral evidence within stated scope; same-host model reviews, logical context confinement and selected fixture execution do not establish production certification or publication authority.
 
 ## Constraints
 

@@ -98,4 +98,3 @@ The checker machine-read scope exceeds the manual review scope. file-reads.json 
 - integrity-comparison.json — before/after inventory comparison
 - baseline-files.json — initial per-file byte counts and hashes
 - pilot-tests.json, documentation-check.json, illustrative-evidence-check.json, candidate-profile-check.json, snapshot-verify.json — observed commands/results
-
