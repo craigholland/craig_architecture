@@ -57,6 +57,18 @@ The [DACE umbrella #2](https://github.com/craigholland/craig_architecture/issues
 | DACE-C02 | [#9](https://github.com/craigholland/craig_architecture/issues/9) | gated backlog; not dispatched | #7 |
 | DACE-C03 | [#10](https://github.com/craigholland/craig_architecture/issues/10) | gated backlog; not dispatched | #7 |
 
+### Review annotations (proposed)
+
+| Existing issues | Refinement for the assigned work |
+| --- | --- |
+| [#11](https://github.com/craigholland/craig_architecture/issues/11), [#15](https://github.com/craigholland/craig_architecture/issues/15) | In the philosophy-first introduction, show one annotated and explicitly optional application tree. Link to it from the task route; do not duplicate its explanation. Use a booking change to see whether a fresh reader can place the domain rule, service-owned storage contract and database implementation, identify a forbidden dependency, and choose a meaningful check. The example is not a required layout. |
+| [#7](https://github.com/craigholland/craig_architecture/issues/7), [#17](https://github.com/craigholland/craig_architecture/issues/17) | Record the exact guide and project-fixture revisions for each trial. Hold the fixture revision fixed for any comparison that attributes results to documentation alone. Where a corrected fixture is needed, report that run as a combined documentation-and-fixture result rather than crediting the difference to the docs. |
+| [#12](https://github.com/craigholland/craig_architecture/issues/12), [#13](https://github.com/craigholland/craig_architecture/issues/13) | At the [storage contract guidance](../Authoritative/Canon/Persistence/storage-contracts.md#define-what-the-consumer-needs), clarify whether the shared-transaction responsibility split is core, a recommended default, or part of the [explicitly selected transaction standard](../Authoritative/Canon/Persistence/transactions-and-concurrency.md#transaction-ownership-and-resource-lifetime-standard). Use the governing decision to resolve the ambiguity; this note does not choose an interpretation or change a requirement. |
+
+**Tracker follow-up ([#2](https://github.com/craigholland/craig_architecture/issues/2), [#4](https://github.com/craigholland/craig_architecture/issues/4)):** [PR #19](https://github.com/craigholland/craig_architecture/pull/19) merged the preparation into `main` at `d3b35c5ae08ba291e064c56b957e67be12c685df`. Refresh the issue-body publication notes without rewriting the registration snapshot or treating the merge as a G2 decision. Keep the existing-path proposal in #4; any later physical move remains a separate compatibility decision.
+
+These annotations record review suggestions only. They do not dispatch a workstream, change a dependency, or grant approval to implement or run trials.
+
 ## Sequencing
 
 All 16 children are attached through GitHub's native sub-issue hierarchy. Each recorded hard dependency was added and read back; the graph is acyclic. DACE-01 is closed as completed because Craig accepted its baseline. DACE-02 is open/active for information-architecture comparison and a G2 proposal. All other children remain gated backlog, including corrective implementation and fresh agent trials. An empty or closed blocker list does not satisfy Owner approval gates or dispatch an engineer.
