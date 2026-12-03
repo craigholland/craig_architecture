@@ -40,6 +40,8 @@ Use when persisted data, constraints, serialization, or schema changes. This exp
 
 Identify the owning model, stored meaning before/after, affected readers/writers, and public contract consequences. Consider identity mapping, foreign references, null/unknown meaning, units/precision, defaults, uniqueness, ordering, time representation, and relevant indexes or constraints. Structural similarity does not prove that a rename, cast, or default preserves meaning.
 
+For a rename under the selected [Record Identity Standard](record-identity-standard.md#technical-requirements-in-the-selected-scope), check the same existing UUIDs and foreign references before and after; do not recreate the records through the new-identity path. The [disposable request/note example](../../../../examples/python/README.md#owned-surfaces-and-claims) shows the retention check for one business-reference column rename, not proof for another stack or migration.
+
 Where a stack uses model metadata or schema declarations, identify the canonical discovery surface used by its tooling and the intended completeness check. Keep tool setup and external resource construction explicit. Shared declarations, registries, deterministic constraint naming, and generated migrations can be useful stack-specific choices; they are not universal architecture requirements.
 
 ### Follow the bound migration mechanism

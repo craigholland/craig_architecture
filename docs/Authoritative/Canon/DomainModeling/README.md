@@ -37,7 +37,7 @@ Help a project explain its own concepts and behavior with the smallest model tha
 
 ## Scope
 
-Language-agnostic explanations of the approved [core obligations](../../Identity/core-profile-obligations.md). That decision owns minimum requirements. The patterns below are choices for satisfying those obligations; naming a pattern does not make it compulsory. Example policies apply within their examples.
+Use these language-independent routes when a change alters what a concept means, who can participate, what must remain true, or which past fact a decision depends on. The approved [core obligations](../../Identity/core-profile-obligations.md) own the minimum requirements; the patterns here are choices, and example policies apply only within their examples.
 
 ## Binding Decisions
 
@@ -52,9 +52,9 @@ Language-agnostic explanations of the approved [core obligations](../../Identity
 | Past facts or later corrections change an answer | [Temporal meaning](temporal-meaning.md), [history example](../../../../examples/domain-identity-and-history.md). | Effective periods, correction, preservation, and query meaning. |
 | Several changes must succeed together | [Invariants and aggregates](invariants-and-aggregates.md). | A consistency boundary and observable failure/conflict behavior. |
 | Decide where a rule, factory, or store contract belongs | [Behavior and construction](behavior-and-construction.md). | Domain decisions separated from coordination and external mechanics. |
-| Accepted work has variants, assignments, outputs, or events | [Work and events](work-and-events.md), [work example](../../../../examples/domain-work-lifecycle.md). | Distinct identities, lifecycles, and effect meanings. |
+| Accepted work has variants, assignments, outputs, or events | [Work and events](work-and-events.md), [work example](../../../../examples/domain-work-lifecycle.md). | Decide whether a request became accepted work, an output needs its own lifecycle, or an event records a fact rather than delivery. |
 
-For a small change, read the relevant row and the project's owning contract. Use the [model-decision aid](../../../../templates/domain-model-decision.md) only for consequential choices not already explained by an owner. A short section in an existing binding can suffice.
+For a small change, pick the row that explains the difference between an accepted operation and a rejected one. Read the project's owning contract. Use the [model-decision aid](../../../../templates/domain-model-decision.md) only for consequential choices not already explained by an owner. A short section in an existing binding can suffice.
 
 ### A practical modeling pass
 

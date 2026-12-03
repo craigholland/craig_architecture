@@ -33,7 +33,7 @@ supersedes: []
 
 ## Purpose
 
-Help a reader find the guidance needed to make a concrete architectural change.
+Find the rule owner and the smallest boundary that makes a change safe to build, substitute, and verify.
 
 ## Scope
 
@@ -56,11 +56,11 @@ Language-agnostic architecture guidance explaining the approved [core obligation
 | Decide identity, contextual permission, or accountability | [Authority routes](../IdentityAndAuthority/README.md) | Find actor, operation/target, evidence, governing owner, and proof limits. |
 | Reconcile nearby guidance | [Local-contract routes](LocalContracts/README.md) | Find scope, reconcile rules/facts, and interpret actual verification without boilerplate. |
 
-For a concrete starting point, use the [component-map aid](../../../../templates/component-contract-map.md), [worked component map](../../../../examples/component-contract-map.md), and [change walkthrough](../../../../examples/multi-boundary-change.md).
+For a small change that adds storage, read [the reservation seam](boundaries-and-composition.md#an-illustrative-boundary) first: who owns the interval rule, what the application needs from storage, and which code depends on which contract. If the change also needs an exclusive booking guarantee, follow the [worked booking map](../../../../examples/component-contract-map.md) for the revision and failure boundary. Use the [map aid](../../../../templates/component-contract-map.md) or [multi-boundary walkthrough](../../../../examples/multi-boundary-change.md) when several owners must change.
 
 ### Apply only the relevant detail
 
-Read the core and the guide relevant to the decision, then the affected project's contracts and implementation. A small change can have a short route. A cross-component change needs the owners and consumers it actually affects. An index is navigation; it does not make every linked detail a universal requirement.
+Start with the relevant row and the affected project's contracts and code. For work under a core binding, resolve applicable obligations with their existing owner; a short route does not waive them. Read across components when the operation crosses owners or depends on their guarantees, not just because the index links to them.
 
 ### Keep disciplines distinct
 

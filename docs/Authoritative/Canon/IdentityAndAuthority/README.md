@@ -34,7 +34,7 @@ Help a project explain who acts, in what capacity, over which resources, under w
 
 ## Scope
 
-Language-agnostic explanations of the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). Those decisions own minimum requirements and standards approval. These guides explain applicable semantics and choices; no common identity hierarchy or authorization engine is required.
+Use these language-independent routes when an operation might be allowed for one actor, capacity, target or evidence state and refused for another. The approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md) retain requirement and approval ownership. An identity hierarchy or policy engine is not required.
 
 ## Binding Decisions
 
@@ -55,6 +55,8 @@ Use the [authority-decision aid](../../../../templates/authority-decision.md) fo
 ### Start with one allowed and one rejected operation
 
 Identify the actor and trusted evidence boundary. Distinguish requested acting context from accepted capacity. Name the resource/operation and policy owner. State relevant freshness, relationship, delegation, failure, and attribution semantics. Verify the actual enforcement path and reconcile affected contracts.
+
+In the [private-report example](../../../../examples/contextual-resource-access.md#expected-alternative-cases), the same authenticated actor can be allowed to read one report as a maintainer and denied a report in another organization. Stale evidence can instead leave that example's decision unresolved. Start at the link for what changed: [target scope](resource-scope-and-relationships.md#bind-meaning-to-a-target), [evidence freshness](evidence-freshness-and-revocation.md#choose-the-decision-boundary), or [accountability](attribution-and-accountability.md#record-the-distinctions-the-claim-needs). The example's local freshness limit is not a shared policy.
 
 The core already requires explicit consequential authority, bounded work, understandable behavior, relevant participation/history semantics, and meaningful verification. Further shared requirements about universal fail-closed behavior, live revalidation, audit durability, or one delegation representation need their own approval; example policies do not adopt them globally.
 
