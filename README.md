@@ -46,19 +46,35 @@ supersedes: []
 
 ## Purpose
 
-Craig Architecture is a top-level, authoritative guide to architectural philosophy, implementation practice, and supporting engineering standards under Craig Holland's authority. This repository defines the guide completely and independently of any other repository or publication.
+**Build dirty in a clean way.** Start with the simplest design that keeps important rules, responsibilities, and dependencies clear. Learn by building; add structure when a real change shows you need it. The goal is software that people and AI collaborators can understand and change safely, not a perfect folder tree on day one.
 
-An explicit aim is for AI agents to understand Craig Architecture easily and comprehensively and to find it reasonably easy to adhere to. Comprehension and practical adherence are design objectives for the documentation, navigation, procedures, examples, and supporting checks.
+Give each rule an obvious owner. Keep the rules of the problem independent of screens, databases, and providers. Let application code coordinate the work, and supply external capabilities through boundaries the application understands. Calls can go out to a database while source dependencies still point inward.
 
 ## Scope
 
-Craig Architecture supplies language-agnostic architectural guidance, domain modeling, state/persistence and authority guidance, local AI contracts, agentic development, planning, verification, repository operations and selected technology supplements. Focused topics, practical aids, self-contained examples and optional documentation checks support the collection.
-
-Adoption starts with the [active core profile](profiles/core.md), the [approved selection/version policy](docs/Authoritative/Identity/initial-profile-and-version-policy.md) and [task routes](docs/README.md). The core owns minimum obligations; broader patterns and mechanisms follow their stated applicability and project selections. The collection has no assigned release version yet. Pin an immutable source commit and record actual scope and gaps.
-
-The [comprehensive scope](docs/Authoritative/Identity/initial-release-scope.md), [core obligations](docs/Authoritative/Identity/core-profile-obligations.md) and [approval/deviation policy](docs/Authoritative/Identity/approval-and-deviation-policy.md) govern locally.
+Craig Architecture is a self-contained, language-independent guide. Start with the [architectural principles](docs/Authoritative/Canon/Architecture/principles.md) for the philosophy, or pick the [task route](docs/README.md) closest to what you need to change.
 
 ## Binding Decisions
+
+### One possible arrangement
+
+For a booking app, one way to make the seam visible is:
+
+```text
+backend/
+  domain/    Owns booking rules, such as rejecting an end before the start.
+  services/  Coordinates booking and defines the storage capability it needs.
+  database/  Implements that capability with the chosen storage technology.
+```
+
+The database adapter depends on the service's storage contract; the service does not import the database adapter. Try the booking rule without a database, then check the adapter against the storage contract. A small app can keep these responsibilities in fewer files. This is an illustration, not a required layout or a claim about transaction guarantees. See [boundaries and composition](docs/Authoritative/Canon/Architecture/boundaries-and-composition.md) for the mechanics.
+
+### Use a practice or adopt the core
+
+- **Use one practice.** For example, start with [local contracts](docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md) to show who owns a code area, what it can depend on, and how to check it. Follow the practice's actual prerequisites and your project's applicable rules. Using it alone does not claim core conformance.
+- **Formally adopt the core.** Start with the [active core profile](profiles/core.md) and [selection and version policy](docs/Authoritative/Identity/initial-profile-and-version-policy.md). Record the full immutable guide commit, accountable owner, scope, applicability, and known gaps. The collection has no assigned release version. The [adoption route](docs/Authoritative/Canon/Adoption/README.md) explains the binding and how to make a supported claim.
+
+### Authority and documentation
 
 - Craig Holland retains final architectural authority. Research findings, discussion drafts, and proposed topology are inputs to that authority; they do not adopt architectural standards.
 - All documentation follows the local [documentation ontology](docs/Authoritative/Canon/Ontology/Documentation-Ontology.md) and [versioned metadata/content templates](docs/Authoritative/Canon/Ontology/README.md).
@@ -81,26 +97,9 @@ This buildout creates an independent documentation guide. It does not require a 
 
 ## Related Artifacts
 
-- [Adoption routes](docs/Authoritative/Canon/Adoption/README.md)
-
-- [Approved initial release scope](docs/Authoritative/Identity/initial-release-scope.md)
-- [Approved core-profile obligations](docs/Authoritative/Identity/core-profile-obligations.md)
-- [Approved approval and deviation policy](docs/Authoritative/Identity/approval-and-deviation-policy.md)
-- [Task reading routes](docs/README.md)
-- [Architecture guidance](docs/Authoritative/Canon/Architecture/README.md)
-- [Domain-modeling guidance](docs/Authoritative/Canon/DomainModeling/README.md)
-- [State, persistence, and consistency](docs/Authoritative/Canon/Persistence/README.md)
-- [Identity, contextual authority, and accountability](docs/Authoritative/Canon/IdentityAndAuthority/README.md)
-- [Local AI-contract guidance](docs/Authoritative/Canon/Architecture/LocalContracts/README.md)
-- [Agentic-development guidance](docs/Authoritative/Canon/AgenticDevelopment/README.md)
-- [Grounded planning and handoff](docs/Authoritative/Canon/Planning/README.md)
-- [Language and technology supplements](docs/Authoritative/Canon/Supplements/README.md)
-- [Repository operations](docs/Authoritative/Canon/RepoManagement/README.md)
-- [CI and evidence](docs/Authoritative/Canon/CI/README.md)
-- [Verification and review](docs/Authoritative/Canon/Verification/README.md)
-- [Documentation ontology](docs/Authoritative/Canon/Ontology/Documentation-Ontology.md)
-- [Ontology templates and composition](docs/Authoritative/Canon/Ontology/README.md)
-- [Base metadata template](docs/Authoritative/Canon/Ontology/base_metadata.md)
-- [Authoritative content template](docs/Authoritative/Canon/Ontology/authoritative_content.md)
-- [Planning content template](docs/Authoritative/Canon/Ontology/planning_content.md)
-- [General content template](docs/Authoritative/Canon/Ontology/general_content.md)
+- [Architecture topics](docs/Authoritative/Canon/Architecture/README.md)
+- [All task routes](docs/README.md)
+- [Core obligations](docs/Authoritative/Identity/core-profile-obligations.md)
+- [Adoption guidance](docs/Authoritative/Canon/Adoption/README.md)
+- [Approved scope](docs/Authoritative/Identity/initial-release-scope.md) and [approval and deviation policy](docs/Authoritative/Identity/approval-and-deviation-policy.md)
+- [Documentation ontology and templates](docs/Authoritative/Canon/Ontology/README.md)
