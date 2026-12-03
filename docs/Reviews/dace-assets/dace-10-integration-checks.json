@@ -41,7 +41,8 @@
     "original_changed_markdown_ids_and_classes_checked": 43,
     "metadata_only_date_updates": 29,
     "consumer_pages_reviewed_from_prs_26_to_30": 38,
-    "catalog_blob": "4da745851b4d49664869b3617d2ee5103bbe7991"
+    "catalog_blob": "4da745851b4d49664869b3617d2ee5103bbe7991",
+    "c03_metadata_only_date_updates": 2
   },
   "checks": [
     {
@@ -149,6 +150,34 @@
   ],
   "limits": [
     "Author checks only; no final actors, new comparative data, production/hosted/provider execution, release or conformance claim.",
-    "The later commit adds only this evidence and its review report; the behavioral subject is not the later evidence commit."
-  ]
+    "The initial evidence-only commit excluded review files from the consumer export. The later C03 review-date correction changes exactly two exported digests; behavioral checks are still tied to checked_subject."
+  ],
+  "c03_structural_recheck": {
+    "prior_evidence_head": "369b12a67005230fb1895bf97a8a8d9b64cbd193",
+    "prior_behavior_subject": "78350d7f863f2280e5b87b4e5b07fb2d2c90f07a",
+    "review_date_before": "2026-12-02",
+    "review_date_after": "2026-12-03",
+    "manifest_entries": 187,
+    "unchanged_entries": 185,
+    "changed_digests": {
+      "examples/compact-adoption-record.md": {
+        "before_sha256": "3f5c00511d43d47a5bfe5545acbb40f4c9d6b6359c6d1d73959216fd4128bde7",
+        "after_sha256": "17f892d12c6ce83ff187497cf1ef2dbeca6f5be7c055c229f32608ac880da43d"
+      },
+      "templates/project-binding.md": {
+        "before_sha256": "759a64643894164963a9d4ed3e9632d25988383e7ff5d4d3f2cf513bc99c0bff",
+        "after_sha256": "5e6036f4eede61dc5dedfcc9b97ca8fe036c3a730a280bf8d83a28f1e9731d13"
+      }
+    },
+    "checks": [
+      "tools/docs.py check",
+      "tools/docs.py catalog --check",
+      "tools/docs.py sources",
+      "tools/check_examples.py",
+      "tools/adoption.py check",
+      "git diff --check",
+      "committed consumer export and verify"
+    ],
+    "behavior_rerun": false
+  }
 }
