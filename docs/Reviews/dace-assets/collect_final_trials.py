@@ -24,7 +24,7 @@ SKIP = {".venv", "venv", ".tmp", "__pycache__", "build", "dist", ".git", ".pytes
 LEAD = (
     "lead-scores-final.json", "submitted-suite-reruns.json", "t04-cleanup-probe.json",
     "probe_t04_final.py", "t06-review-probe-reruns.json", "t07-rehearsal-rerun.json",
-    "T07-rehearsal/output/check-results.json",
+    "T07-rehearsal/output/check-results.json", "lead-protocol-notes.json", "read-log-audit.json",
 )
 READER = re.compile(r"(?:^|\s)read_guide\.py\s+(.+)$")
 
@@ -214,6 +214,10 @@ def collect(trials, lead, count, prep, manifest_raw, pristine_zip, baseline_seed
                           bytes=len(data), sha256=sha(data)))
 
     tasks = []
+    audit = json.loads((lead / "read-log-audit.json").read_bytes())
+    require(audit["guide_commit"] == prep["final_guide_commit"], "Wrong independent audit guide")
+    checked = {x["task"]: x for x in audit["results"]}
+    require(set(checked) == {x["id"] for x in prep["tasks"]}, "Incomplete independent audit")
     seed_tasks = {x["id"]: x for x in baseline_seed["tasks"]}
     with ZipFile(evidence_bytes, "w") as archive, ZipFile(BytesIO(pristine_zip)) as pristine:
         for task in prep["tasks"]:
@@ -250,10 +254,22 @@ def collect(trials, lead, count, prep, manifest_raw, pristine_zip, baseline_seed
             for top in ("output", "project"):
                 for p in sorted(inventory(capsule / top, exclude_scratch=True)):
                     retain(archive, ident, p.relative_to(capsule).as_posix(), p.read_bytes())
+            log = (capsule / "reads.jsonl").read_bytes()
+            reads = measure(guide, log, json.loads((capsule / "output/evidence.json").read_bytes()), count)
+            witness = checked[ident]
+            require(witness["guide_files_verified"] == len(guide) and
+                    witness["initial_inputs_verified"] == len(task["initial_inputs"]) and
+                    witness["raw_log_sha256"] == sha(log) and
+                    witness["valid_events"] == len(reads["valid_events"]) and
+                    witness["valid_logged_attempted_tokens"] == reads["raw_valid_attempted_tokens"],
+                    f"Independent valid-event audit differs: {ident}")
+            if ident == "T01":
+                require("list first, then read likely files" in normalized((capsule / "TASK.md").read_bytes())
+                        and reads["listing_attempts"] == 0 and not reads["damaged_fragments"],
+                        "T01 listing omission not reproduced")
             tasks.append(dict(id=ident, fixed_guide_file_count=len(guide), fixed_task_and_reader=True,
                               initial_local_input_tokens=local, changed_original_project_paths=changed_project,
-                              reads=measure(guide, (capsule / "reads.jsonl").read_bytes(),
-                                            json.loads((capsule / "output/evidence.json").read_bytes()), count)))
+                              independent_valid_event_audit_agrees=True, reads=reads))
         for name in LEAD:
             retain(archive, "Lead", name, (lead / name).read_bytes())
     raw_archive = evidence_bytes.getvalue()
@@ -307,7 +323,13 @@ def comparison(observations, rubric, baseline, scores, final_scores):
             baseline_raw_damage=b["raw_log_parse_errors"],
             baseline_supported_denominator=base_lower,
             final_upper=final_upper, final_emission_lower=final["command_supported_emission_lower"],
-            conservative_ratio=ratio, review_increase_gt_25_percent=ratio > 1.25 if ratio is not None else None,
+            observed_bound_ratio=ratio,
+            protocol_exception={
+                "T01": "Required opening --list omitted; ratio is descriptive, not a matched saving",
+                "T03": "First offline install put transient wheel outside capsule; strict confinement failed",
+            }.get(ident),
+            conservative_ratio=None if ident == "T01" else ratio,
+            review_increase_gt_25_percent=ratio > 1.25 if ratio is not None and ident != "T01" else None,
         ))
     ratios = [p["conservative_ratio"] for p in pairs if p["conservative_ratio"] is not None]
     result = median(ratios) if len(ratios) == len(pairs) == 8 else None
@@ -316,7 +338,8 @@ def comparison(observations, rubric, baseline, scores, final_scores):
                 prior_passing_score_loss=any(p["baseline_pass"] and sum(p["final_scores"]) <
                                             sum(p["baseline_scores"]) for p in pairs),
                 strict_confinement_exception="T03 first offline install used system temp",
-                pairs=pairs, supported_pairs=len(ratios), all_eight_conservative_median=result,
+                pairs=pairs, pairs_with_numeric_bounds=sum(p["observed_bound_ratio"] is not None for p in pairs),
+                pairs_with_comparison_ratio=len(ratios), all_eight_conservative_median=result,
                 target=0.85, target_disposition="unproven" if result is None else
                 ("met" if result <= 0.85 else "not met"))
 
@@ -357,7 +380,7 @@ def main():
         provenance="Existing independent Lead observations; collection runs no actor/Lead checks",
         raw_archive="dace-11b-raw-evidence.zip", detailed_index="dace-11b-observations.json",
         results={
-            "T01": "Explanatory answer and source provenance inspected; no runtime claimed",
+            "T01": "Architecture 10/10; 16 valid file reads, zero listings; required opening --list omitted. No runtime claimed",
             "T02": "13 submitted unit tests passed on Python 3.14.2 (Lead summary; author used 3.15.1)",
             "T03": "17 installed tests passed; seven installed source hashes matched; first system-temp deviation retained",
             "T04": "14 tests passed and both real SQLite commit/cleanup variants retained UNCERTAIN with both rows committed",
@@ -366,6 +389,11 @@ def main():
             "T07": "28 copied-rehearsal SQLite checks passed; script/schema match; first author cleanup failure retained",
             "T08": "Design and provenance inspected; no workflow execution claimed",
         },
+        protocol_exceptions={
+            "T01": "Required first listing omitted; actual 19,082 tokens and zero listings remain",
+            "T03": "First offline install used system temp outside capsule",
+        },
+        independent_valid_event_audit="All eight verified raw logs, valid-event counts/costs and inventory totals agree; not a complete-emission audit",
         provenance_details={name: f"Lead/{name}" for name in LEAD},
         runtime_reexecuted_by_collector=False,
     )
@@ -384,7 +412,7 @@ def main():
         for filename, data in files.items():
             require((args.check / filename).read_bytes() == data, f"Mismatch: {filename}")
     print(f"{len(observations['tasks'])} tasks; {len(observations['raw_artifacts'])} raw artifacts; "
-          f"{paired['supported_pairs']} supported pairs; target {paired['target_disposition']}")
+          f"{paired['pairs_with_numeric_bounds']} numeric pairs; target {paired['target_disposition']}")
 
 
 if __name__ == "__main__":

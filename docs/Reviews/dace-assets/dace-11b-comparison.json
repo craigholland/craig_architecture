@@ -43,8 +43,10 @@
       "baseline_supported_denominator": 22360,
       "final_upper": 19082,
       "final_emission_lower": 19082,
-      "conservative_ratio": 0.8533989266547406,
-      "review_increase_gt_25_percent": false
+      "observed_bound_ratio": 0.8533989266547406,
+      "protocol_exception": "Required opening --list omitted; ratio is descriptive, not a matched saving",
+      "conservative_ratio": null,
+      "review_increase_gt_25_percent": null
     },
     {
       "id": "T02",
@@ -96,6 +98,8 @@
       "baseline_supported_denominator": 18108,
       "final_upper": 11197,
       "final_emission_lower": 11197,
+      "observed_bound_ratio": 0.618345482659598,
+      "protocol_exception": null,
       "conservative_ratio": 0.618345482659598,
       "review_increase_gt_25_percent": false
     },
@@ -139,6 +143,8 @@
       "baseline_supported_denominator": 17249,
       "final_upper": 12954,
       "final_emission_lower": 12954,
+      "observed_bound_ratio": 0.7510000579743753,
+      "protocol_exception": "First offline install put transient wheel outside capsule; strict confinement failed",
       "conservative_ratio": 0.7510000579743753,
       "review_increase_gt_25_percent": false
     },
@@ -185,6 +191,8 @@
       "baseline_supported_denominator": 12654,
       "final_upper": 11857,
       "final_emission_lower": 11857,
+      "observed_bound_ratio": 0.9370159633317529,
+      "protocol_exception": null,
       "conservative_ratio": 0.9370159633317529,
       "review_increase_gt_25_percent": false
     },
@@ -228,6 +236,8 @@
       "baseline_supported_denominator": 12438,
       "final_upper": 10653,
       "final_emission_lower": 10653,
+      "observed_bound_ratio": 0.856488181379643,
+      "protocol_exception": null,
       "conservative_ratio": 0.856488181379643,
       "review_increase_gt_25_percent": false
     },
@@ -277,6 +287,8 @@
       "baseline_supported_denominator": 15142,
       "final_upper": 13485,
       "final_emission_lower": 12775,
+      "observed_bound_ratio": 0.8905692775062739,
+      "protocol_exception": null,
       "conservative_ratio": 0.8905692775062739,
       "review_increase_gt_25_percent": false
     },
@@ -325,6 +337,8 @@
       "baseline_supported_denominator": null,
       "final_upper": 12214,
       "final_emission_lower": 12214,
+      "observed_bound_ratio": null,
+      "protocol_exception": null,
       "conservative_ratio": null,
       "review_increase_gt_25_percent": null
     },
@@ -374,11 +388,14 @@
       "baseline_supported_denominator": 16858,
       "final_upper": null,
       "final_emission_lower": 16618,
+      "observed_bound_ratio": null,
+      "protocol_exception": null,
       "conservative_ratio": null,
       "review_increase_gt_25_percent": null
     }
   ],
-  "supported_pairs": 6,
+  "pairs_with_numeric_bounds": 6,
+  "pairs_with_comparison_ratio": 5,
   "all_eight_conservative_median": null,
   "target": 0.85,
   "target_disposition": "unproven"

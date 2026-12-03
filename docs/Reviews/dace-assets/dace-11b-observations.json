@@ -27,6 +27,7 @@
         }
       ],
       "changed_original_project_paths": [],
+      "independent_valid_event_audit_agrees": true,
       "reads": {
         "valid_events": [
           {
@@ -397,6 +398,7 @@
         }
       ],
       "changed_original_project_paths": [],
+      "independent_valid_event_audit_agrees": true,
       "reads": {
         "valid_events": [
           {
@@ -578,6 +580,7 @@
         }
       ],
       "changed_original_project_paths": [],
+      "independent_valid_event_audit_agrees": true,
       "reads": {
         "valid_events": [
           {
@@ -869,6 +872,7 @@
         }
       ],
       "changed_original_project_paths": [],
+      "independent_valid_event_audit_agrees": true,
       "reads": {
         "valid_events": [
           {
@@ -1060,6 +1064,7 @@
         }
       ],
       "changed_original_project_paths": [],
+      "independent_valid_event_audit_agrees": true,
       "reads": {
         "valid_events": [
           {
@@ -1303,6 +1308,7 @@
         }
       ],
       "changed_original_project_paths": [],
+      "independent_valid_event_audit_agrees": true,
       "reads": {
         "valid_events": [
           {
@@ -1557,6 +1563,7 @@
         }
       ],
       "changed_original_project_paths": [],
+      "independent_valid_event_audit_agrees": true,
       "reads": {
         "valid_events": [
           {
@@ -1759,6 +1766,7 @@
         }
       ],
       "changed_original_project_paths": [],
+      "independent_valid_event_audit_agrees": true,
       "reads": {
         "valid_events": [
           {
@@ -2175,7 +2183,7 @@
       }
     }
   ],
-  "archive_sha256": "620a40dca4e1ad5754d18bf9976cdf0025c12487e398070f5304dbc413e88ee5",
+  "archive_sha256": "b2007f5699faac8bf690a5e05d3a7ed114152270c67695d4c69d72bab7ffd8c0",
   "raw_artifacts": [
     {
       "archive_path": "T01/TASK.md.txt",
@@ -2820,6 +2828,20 @@
       "source_path": "T07-rehearsal/output/check-results.json",
       "bytes": 5380,
       "sha256": "84d8c6d99cde648a8e9ba7318bd3b3d3d405c22a922e05e90f34dc41b36d96db"
+    },
+    {
+      "archive_path": "Lead/lead-protocol-notes.json",
+      "source_group": "Lead",
+      "source_path": "lead-protocol-notes.json",
+      "bytes": 859,
+      "sha256": "59d1c8b6d979fa367aac929628d7c72312c2f08335f64dce46d7ccdbe980c2d6"
+    },
+    {
+      "archive_path": "Lead/read-log-audit.json",
+      "source_group": "Lead",
+      "source_path": "read-log-audit.json",
+      "bytes": 4534,
+      "sha256": "9ae9915f447088a51105003d93f38bde8529aa4295588b36fc88fbecd5aca739"
     }
   ]
 }
