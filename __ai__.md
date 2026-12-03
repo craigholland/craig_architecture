@@ -27,6 +27,7 @@ related:
 - docs/Reviews/agentic-development-source-reconciliation.md
 - docs/Reviews/planning-source-reconciliation.md
 - docs/Reviews/assurance-source-reconciliation.md
+- docs/Reviews/adoption-source-reconciliation.md
 supersedes: []
 ---
 
@@ -38,7 +39,7 @@ Govern a self-contained architecture guide and its documentation buildout.
 
 ## Scope
 
-All tracked repository files, excluding generated `.venv/**`, `.git/**`, and Python caches. The documentation and tools contracts refine their subtrees. The root also covers `templates/**`, `examples/**`, and the generated catalog.
+All tracked repository files, excluding generated `.venv/**`, `.git/**`, and Python caches. The documentation and tools contracts refine their subtrees. The root also covers `templates/**`, `examples/**`, `profiles/**`, and the generated catalog.
 
 ## Binding Decisions
 
@@ -52,7 +53,7 @@ Reader guidance may depend on local canon, approved decisions, and self-containe
 
 ### Public API / Key Exports
 
-`AGENTS.md` routes contributors. `docs/README.md` routes readers. `catalog.json` is derived lookup. `tools/docs.py` supplies check/catalog/source operations, not architectural approval.
+`AGENTS.md` routes contributors. `docs/README.md` routes readers. `profiles/core.json` is candidate lookup of the existing approved obligations; `catalog.json` is derived lookup. `tools/docs.py` supplies check/catalog/source operations, not architectural approval.
 
 ### File Index
 
@@ -61,7 +62,8 @@ Reader guidance may depend on local canon, approved decisions, and self-containe
 - `docs/Authoritative/Canon/`: local ontology and focused architecture guidance within the approved core.
 - `docs/Planning/`: execution intent and source coverage.
 - `tools/`: checker implementation and regressions.
-- `templates/`: contextual authoring aids.
+- `templates/`: contextual authoring aids, including adoption/deviation/upgrade records.
+- `profiles/`: candidate core mapping and native lookup format.
 - `examples/`: self-contained architecture, domain, state, authority, approval, local-contract, agentic-development, grounded planning, operation and verification cases. It also owns self-contained evidence schemas/packets and the optional installed Python/ORM fixture, with explicit proof limits.
 
 ### Known Gaps / Future-State Notes
@@ -80,6 +82,7 @@ Run from the repository root after the environment setup in the tool instruction
 python tools/docs.py check
 python tools/docs.py sources
 python tools/check_examples.py
+python tools/adoption.py check
 python -m unittest discover -s tools -p "test_*.py"
 ```
 
@@ -87,7 +90,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-The [assurance/supplement assessment](docs/Reviews/assurance-source-reconciliation.md) records WP09–WP11 source qualifications, local schema/consistency and Python/ORM execution, scope review, actual checks and primary inputs. Earlier assessments retain their own checked scope and controlled-copy observations. These records are not CI execution, independent review, or agent adherence trials.
+The [adoption assessment](docs/Reviews/adoption-source-reconciliation.md) records candidate/profile source qualifications, consumer closure and tool checks. The assurance/supplement assessment retains WP09–WP11 fixture/evidence scope. Earlier assessments retain their own checked scope and controlled-copy observations. These records are not CI execution, independent review, or agent adherence trials.
 
 ## Constraints
 

@@ -35,7 +35,7 @@ Help a contributor choose a proportionate response when implementation, local gu
 
 ## Scope
 
-Reasoned cases based on this repository's real [tool contract](../tools/__ai__.md), plus the illustrative [booking change](multi-boundary-change.md). Proposed edits below are hypothetical and are not permissions to change policy. The examples distinguish expected checker behavior from approval or runtime proof.
+Reasoned cases using the self-contained [governed subtree](local-contract-subtree.md), the [tool usage contract](../tools/README.md), and the illustrative [booking change](multi-boundary-change.md). Proposed edits below are hypothetical and are not permissions to change policy. The examples distinguish expected checker behavior from approval or runtime proof.
 
 ## Binding Decisions
 
@@ -86,4 +86,4 @@ No real provider client is installed, broken contract adopted, automated command
 - [Reconciliation guidance](../docs/Authoritative/Canon/Architecture/LocalContracts/reconciliation-and-authority.md)
 - [Verification trust](../docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md)
 - [Reconciliation aid](../templates/contract-reconciliation.md)
-- [Actual subtree](local-contract-subtree.md)
+- [Illustrative subtree](local-contract-subtree.md)

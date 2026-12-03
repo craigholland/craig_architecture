@@ -64,11 +64,11 @@ The root contract covers tracked project files except generated environments/cac
 
 The [tool instructions](../../../tools/README.md) give setup and commands. Use Python 3.10 or newer with the pinned development requirements in `tools/requirements.txt`. The ignored `.venv` is documentation tooling, not a consumer runtime framework.
 
-Run document checks, source-ledger checks, illustrative packet/schema checks, and checker regression tests. Document checks include catalog freshness. Regenerate the catalog after indexed metadata changes. No checker executes Markdown instructions.
+Run document checks, source-ledger checks, illustrative packet/schema checks, adoption checks, and checker regression tests. Document checks include catalog freshness. Regenerate the catalog after indexed metadata changes. No checker executes Markdown instructions.
 
 ### Native artifacts
 
-`catalog.json` uses `craig-architecture-catalog-v1`: a purpose/governing-document declaration, `documents` sorted by ID, and `templates` sorted by ID/version. Document entries derive ID, title, summary, class, status, tags, template references, and repository-relative path from active authoritative documents. Template entries derive ID, version, kind, and path. Scoped repository instructions retain their narrow scope. Planning, research, reviews, and release history are excluded from this view. It is navigation, not an adoption profile.
+The [consumer catalog contract](../Canon/Adoption/catalog-and-resolution.md) owns `craig-architecture-catalog-v1`; metadata/native headers remain the one source of truth. The [profile directory](../../../profiles/README.md) and [snapshot guide](../Canon/Adoption/consumer-snapshots.md) govern the new candidate/diagnostic formats. These do not add ontology axes, activate a profile or assign a release. The explicit exporter writes only a new chosen diagnostic directory; normal check/verify operations remain read-only.
 
 The source-disposition ledger uses its declared format and allowed dispositions. `destinations` and `review_evidence` are repository-root-relative paths. Completed dispositions require rationale and supporting assessment. Incorporation, revision, split, supersession, and example dispositions identify actual destinations. These coverage records are separate from consumer navigation. Ledger checks inspect structure and local references; upstream identity verification is recorded separately.
 

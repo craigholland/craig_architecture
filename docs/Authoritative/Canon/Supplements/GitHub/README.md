@@ -18,7 +18,7 @@ tags:
 related:
 - ../../RepoManagement/README.md
 - ../../RepoManagement/audit-and-delivery.md
-- ../../../Identity/repository-operations.md
+- ../../../../../examples/repository-operation-handoff.md
 supersedes: []
 ---
 
@@ -56,4 +56,4 @@ No universal role roster, evidence format, runtime, provider, branch ladder, lan
 
 - [Portable routes](../../RepoManagement/README.md)
 - [Audit](../../RepoManagement/audit-and-delivery.md)
-- [Local operation binding](../../../Identity/repository-operations.md)
+- [Worked operation case](../../../../../examples/repository-operation-handoff.md)

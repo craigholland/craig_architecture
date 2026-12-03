@@ -23,6 +23,7 @@ related:
 - ../docs/Reviews/agentic-development-source-reconciliation.md
 - ../docs/Reviews/planning-source-reconciliation.md
 - ../docs/Reviews/assurance-source-reconciliation.md
+- ../docs/Reviews/adoption-source-reconciliation.md
 supersedes: []
 ---
 
@@ -40,7 +41,7 @@ Validate document contracts and materialize navigation without executing documen
 
 ### Architectural Rules
 
-Use safe parsing. Report malformed data and broken references with nonzero status. Keep checking read-only; only the catalog generation command writes its declared output. Do not fetch source repositories or execute embedded commands. Keep author checks distinct from approval.
+Use safe parsing. Report malformed data and broken references with nonzero status. Keep checking read-only; catalog generation writes its declared output and explicit diagnostic export writes a new chosen directory. Read-only check/verify operations never write adopted content. Do not fetch source repositories or execute embedded commands. Keep author checks distinct from approval.
 
 ### Allowed Dependencies
 
@@ -48,7 +49,7 @@ Python standard library plus pinned PyYAML and jsonschema development dependenci
 
 ### Public API / Key Exports
 
-`python tools/docs.py check` checks Markdown and catalog. `catalog` regenerates navigation; `catalog --check` checks freshness. `sources` checks whole-source dispositions, source-set pin agreement, and optional package coverage without contacting source repositories. `check_examples.py --root PATH` validates the fixed illustrative packet/schema set and consistency only. `--root PATH` selects a snapshot. Library functions are internal CLI/test support, not a published consumer API.
+`python tools/docs.py check` checks Markdown and catalog. `catalog` regenerates navigation; `catalog --check` checks freshness. `sources` checks whole-source dispositions, source-set pin agreement, and optional package coverage without contacting source repositories. `check_examples.py --root PATH` validates the fixed illustrative packet/schema set and consistency only. `adoption.py check` validates the exact candidate core mapping and local closure. `export --revision FULL_40_HEX_COMMIT --output NEW_DIRECTORY` reads local Git objects without fetch, validates a closed consumer selection and writes a diagnostic example/snapshot. It refuses existing output. `verify --snapshot PATH` checks local inventory/integrity, binding and closure without Git/source research. `--root PATH` selects a snapshot for applicable checks. Library functions are internal CLI/test support, not a published consumer API.
 
 ### File Index
 
@@ -59,6 +60,7 @@ Python standard library plus pinned PyYAML and jsonschema development dependenci
 - `test_source_ledger.py`: regressions for partial coverage, evidence, pin agreement, and false completion.
 - `check_examples.py`: read-only local example JSON Schema and cross-record consistency validation; no packet command execution or reference fetching.
 - `test_examples.py`: regressions for misleading result/freshness/digest claims and example markers.
+- `adoption.py` and `test_adoption.py`: candidate ownership/resolution, immutable consumer export/integrity and meaningful false-claim/dependency regressions.
 - `requirements.txt`: pinned YAML and JSON Schema tooling dependencies.
 - `README.md`: prerequisites, commands, and proof limits.
 
@@ -68,7 +70,7 @@ The checker supports documented Markdown forms rather than a complete renderer. 
 
 ### Cross-Folder Contracts
 
-The ontology owns class/template meaning. The repository authoring binding owns supported implementation formats. The catalog derives from metadata; the checker cannot silently add authority fields or promote draft proposals.
+The ontology owns class/template meaning. The repository authoring binding owns maintainer formats; the consumer catalog/profile/snapshot guides own their local native formats. The catalog derives from metadata; the checker cannot silently add authority fields or promote draft proposals.
 
 ### Verification Contract
 
@@ -78,6 +80,7 @@ Run from the repository root after the environment setup in the tool instruction
 python tools/docs.py check
 python tools/docs.py sources
 python tools/check_examples.py
+python tools/adoption.py check
 python -m unittest discover -s tools -p "test_*.py"
 ```
 
@@ -85,7 +88,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-The [assurance/supplement assessment](../docs/Reviews/assurance-source-reconciliation.md) records the new packet/schema checker, meaningful negative regressions and assembled snapshot checks. Earlier assessments retain their own scope. The checker does not prove planning completeness, arbitrary agent workflow semantics, materialization alignment, or live agent adherence.
+The [adoption assessment](../docs/Reviews/adoption-source-reconciliation.md) records new candidate mapping/export/integrity regressions and consumer closure. The assurance/supplement assessment retains its packet/schema and fixture scope. Earlier assessments retain their own scope. The checker does not prove planning completeness, arbitrary agent workflow semantics, materialization alignment, or live agent adherence.
 
 ## Constraints
 

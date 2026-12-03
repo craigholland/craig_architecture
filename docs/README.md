@@ -22,7 +22,6 @@ related:
 - Authoritative/Identity/core-profile-obligations.md
 - Authoritative/Canon/Ontology/Documentation-Ontology.md
 - ../tools/README.md
-- Planning/buildout-status.md
 - Authoritative/Canon/Architecture/README.md
 - ../examples/component-contract-map.md
 - Authoritative/Canon/DomainModeling/README.md
@@ -36,6 +35,7 @@ related:
 - Authoritative/Canon/CI/README.md
 - Authoritative/Canon/RepoManagement/README.md
 - Authoritative/Canon/Supplements/README.md
+- Authoritative/Canon/Adoption/README.md
 supersedes: []
 ---
 
@@ -47,7 +47,7 @@ Help readers find applicable requirements and a next action without reading the 
 
 ## Scope
 
-The current buildout. Approved decisions, ontology, and core explanations are available. Domain-modeling, state/persistence, and identity/authority explanations with worked cases are available. Scoped contributor/repository authority owners, focused local-contract guidance, and portable agentic-development models, catalogs, protocols, workflow patterns, aids, and worked cases are supplied. Grounded discovery/planning, architecture assessment, task intake, dependency/cohesion review, and assembled handoff guidance are also supplied. Verification/CI, repository/provider, and selected language/technology supplements are supplied, including locally validated evidence examples and a runnable Python/ORM fixture. Profile/adoption integration and independent readiness work continue under the plan. This is not yet the complete initial release.
+The current buildout. Approved decisions, ontology, and core explanations are available. Domain-modeling, state/persistence, and identity/authority explanations with worked cases are available. Scoped contributor/repository authority owners, focused local-contract guidance, and portable agentic-development models, catalogs, protocols, workflow patterns, aids, and worked cases are supplied. Grounded discovery/planning, architecture assessment, task intake, dependency/cohesion review, and assembled handoff guidance are also supplied. Verification/CI, repository/provider, and selected language/technology supplements are supplied, including locally validated evidence examples and a runnable Python/ORM fixture. Adoption/profile mapping, binding/deviation/upgrade aids and research-free diagnostic snapshot tools are present; normative profile/version approval and independent readiness work remain. This is not yet the complete initial release.
 
 ## Binding Decisions
 
@@ -66,13 +66,11 @@ The current buildout. Approved decisions, ontology, and core explanations are av
 | Verify or review a change | [Verification routes](Authoritative/Canon/Verification/README.md), relevant contract, [CI routes](Authoritative/Canon/CI/README.md) for selected profiles. | Meaningful checks, inspected evidence, actual independence and honest freshness/gaps. |
 | Perform a repository operation | [Operation routes](Authoritative/Canon/RepoManagement/README.md), actual project binding and authorization. | Identify operation/target/principal, relevant conditions and actual result. |
 | Apply a selected technology | [Supplement routes](Authoritative/Canon/Supplements/README.md), actual stack/project contract. | Use bounded mechanisms and tested example scope without redefining the core. |
-| Establish adoption scope | [Core obligations](Authoritative/Identity/core-profile-obligations.md), [approval policy](Authoritative/Identity/approval-and-deviation-policy.md), applicable architecture guidance. | Identify obligations, choices, and honest gaps. A published profile is pending. |
+| Establish adoption scope or upgrade | [Adoption routes](Authoritative/Canon/Adoption/README.md), applicable guide and aid. | Immutable binding, requirement resolution, choices, applicability, honest gaps and deliberate upgrades. Published profile approval is pending. |
 | Change a component/capability | Its local contract, [boundaries](Authoritative/Canon/Architecture/boundaries-and-composition.md), [evolution](Authoritative/Canon/Architecture/evolution-and-reviewability.md). | Find ownership, preserve dependencies, and choose meaningful checks. |
 | Create/reconcile a contract | [Contract task routes](Authoritative/Canon/Architecture/LocalContracts/README.md), applicable guide/aid, nearest binding. | Discover coherent scope; reconcile current truth; preserve rules; verify actual inputs and limits. |
 | Make a cross-boundary change | [Change walkthrough](../examples/multi-boundary-change.md), affected project owners and contracts. | Reconcile the assembled behavior and evidence without importing an example's model wholesale. |
 | Interpret/author a document | [Ontology](Authoritative/Canon/Ontology/Documentation-Ontology.md), [composition](Authoritative/Canon/Ontology/README.md), topic owner. | Choose class, template, and safe-use boundary. |
-| Work in this repository | [Contributor entry](../AGENTS.md), [root contract](../__ai__.md), [repository authoring](Authoritative/Identity/repository-authoring.md), child contract. | Make and verify a scoped change. |
-| Continue buildout | [Approved plan](Planning/initial-release-buildout.md), [work status](Planning/buildout-status.md). | Select available work and its approval boundary. Maintainer route only. |
 
 ### Interpret class before acting
 
@@ -90,7 +88,7 @@ Lifecycle is separate from class. An active study remains non-binding. Same-clas
 
 Use [catalog.json](../catalog.json) to look up active authoritative documents and templates by ID, title, summary, tags, and path. This is generated navigation, not a profile or additional authority. Repository instructions retain their narrow scopes.
 
-Maintainer source comparisons and research are outside adopter routes. Required architectural explanations and examples are defined locally. Research reconciliation uses the plan's input routes; those inputs supply no inherited authority.
+Maintainer source comparisons and research are outside adopter routes. Required architectural explanations and examples are defined locally. Maintainer evidence supplies no inherited authority.
 
 ## Constraints
 
@@ -106,7 +104,6 @@ This navigation does not prescribe a project layout, activate proposals, or make
 - [Core obligations](Authoritative/Identity/core-profile-obligations.md)
 - [Ontology](Authoritative/Canon/Ontology/Documentation-Ontology.md)
 - [Checks](../tools/README.md)
-- [Work status](Planning/buildout-status.md)
 - [Architecture navigation](Authoritative/Canon/Architecture/README.md)
 - [Domain-modeling navigation](Authoritative/Canon/DomainModeling/README.md)
 - [State/persistence navigation](Authoritative/Canon/Persistence/README.md)

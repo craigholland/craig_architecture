@@ -18,13 +18,11 @@ tags:
 - setup
 - project-binding
 related:
-- __ai__.md
-- ../docs/Authoritative/Identity/repository-authoring.md
-- ../__ai__.md
 - ../docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md
 - ../examples/local-contract-reconciliation.md
 - ../examples/verification-packet.md
 - ../examples/python/README.md
+- ../docs/Authoritative/Canon/Adoption/README.md
 supersedes: []
 ---
 
@@ -56,12 +54,14 @@ python -m pip install -r tools/requirements.txt
 
 The parser and schema library are development dependencies. The guide's meanings and rules are defined locally.
 
+Diagnostic export and two regression fixtures also require the Git CLI. They use local object databases or new temporary fixture repositories; no remote is fetched. Read-only document/profile/snapshot checks need no Git history.
+
 ### Normal verification
 
 ```text
 python tools/docs.py check
-python tools/docs.py sources
 python tools/check_examples.py
+python tools/adoption.py check
 python -m unittest discover -s tools -p "test_*.py"
 ```
 
@@ -95,11 +95,23 @@ Discovery prunes `.git`, `.venv`, `__pycache__`, `node_modules`, and `.pytest_ca
 
 The optional [Python/ORM fixture](../examples/python/README.md) has its own explicit editable install and locally exercised test/migration commands. It is separate from normal documentation validation and is not a required consumer stack.
 
+### Adoption diagnostics
+
+```text
+python tools/adoption.py check
+python tools/adoption.py export --revision FULL_40_HEX_COMMIT --output NEW_DIRECTORY
+python tools/adoption.py verify --snapshot SNAPSHOT_DIRECTORY
+```
+
+`check` reads the candidate profile and its exact canonical owners. `export` reads a committed local Git tree without fetching, validates a closed guide selection, creates a small illustrative project under a new directory and writes `spec/snapshot-manifest.json` with per-file hashes. It refuses an existing destination. It does not publish, tag or execute example commands. `verify` checks exact file inventory/hashes, source pin, derived catalog, candidate mapping, project binding and local document closure; no Git history or authoring evidence is needed at the destination. Run the generated project tests separately as explained in its README. `check` also accepts `--root PATH`.
+
+These native diagnostic formats are governed by [consumer snapshots](../docs/Authoritative/Canon/Adoption/consumer-snapshots.md) and [profiles](../profiles/README.md). The source-ledger command `python tools/docs.py sources` remains available only for maintainer authoring records and is excluded from normal consumer checks.
+
 ## Constraints
 
-These checks do not contact sources, fetch Git history, execute Markdown commands, evaluate contract scope globs, validate every Markdown extension, prove domain semantics, or provide independent review. Non-authoritative external URLs and paths are optional provenance; their availability is not checked. Internal research links are checked. See [repository authoring](../docs/Authoritative/Identity/repository-authoring.md) for the supported surface.
+These checks do not contact sources, fetch Git history, execute Markdown commands, evaluate contract scope globs, validate every Markdown extension, prove domain semantics, or provide independent review. Non-authoritative external URLs and paths are optional provenance; their availability is not checked. Internal research links are checked. The local ontology defines document meaning; this checker supports the Markdown forms described above.
 
-A structurally valid verification block is not automatically runnable or executed. The [contract trust guide](../docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md) and [reconciliation cases](../examples/local-contract-reconciliation.md) explain the distinction. This CLI has no automatic affected-check executor or verification timestamp writer; its only declared write remains catalog generation. Agentic workflow definitions and runtime mapping aids are guide content: the CLI does not validate arbitrary workflow schemas, compare generated runtime output, or run agent workflows.
+A structurally valid verification block is not automatically runnable or executed. The [contract trust guide](../docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md) and [reconciliation cases](../examples/local-contract-reconciliation.md) explain the distinction. This CLI has no automatic affected-check executor or verification timestamp writer; `docs.py` writes only during catalog generation. Agentic workflow definitions and runtime mapping aids are guide content: the CLI does not validate arbitrary workflow schemas, compare generated runtime output, or run agent workflows.
 
 ## Non-Goals
 
@@ -107,6 +119,6 @@ These scripts do not publish, tag, merge, grant approval, or install an applicat
 
 ## Related Artifacts
 
-- [Tool contract](__ai__.md)
-- [Repository authoring](../docs/Authoritative/Identity/repository-authoring.md)
-- [Root contract](../__ai__.md)
+- [Adoption and snapshot guidance](../docs/Authoritative/Canon/Adoption/README.md)
+- [Profile format](../profiles/README.md)
+- [Verification trust](../docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md)

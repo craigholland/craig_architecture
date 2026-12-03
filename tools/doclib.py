@@ -161,7 +161,7 @@ def catalog(documents: list[Document], root: Path) -> dict:
             templates.append({"id": m.get("template_id"), "version": m.get("template_version"), "kind": m.get("template_kind"), "path": path})
         elif m.get("doc_class") == "authoritative" and m.get("status") == "active":
             rows.append({k: m.get(k) for k in ("id", "title", "summary", "doc_class", "status", "tags", "template_refs")} | {"path": path})
-    return {"artifact_schema": "craig-architecture-catalog-v1", "governing_document": "docs/Authoritative/Identity/repository-authoring.md", "purpose": "Navigation to active authoritative documents and local templates; scope and approval still govern. This catalog is not an adoption profile.", "documents": sorted(rows, key=lambda r: r["id"]), "templates": sorted(templates, key=lambda r: (r["id"], r["version"]))}
+    return {"artifact_schema": "craig-architecture-catalog-v1", "governing_document": "docs/Authoritative/Canon/Adoption/catalog-and-resolution.md", "purpose": "Navigation to active authoritative documents and local templates; scope and approval still govern. This catalog is not an adoption profile.", "documents": sorted(rows, key=lambda r: r["id"]), "templates": sorted(templates, key=lambda r: (r["id"], r["version"]))}
 
 
 def catalog_text(documents: list[Document], root: Path) -> str:

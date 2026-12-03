@@ -1,6 +1,6 @@
 {
   "artifact_schema": "craig-architecture-catalog-v1",
-  "governing_document": "docs/Authoritative/Identity/repository-authoring.md",
+  "governing_document": "docs/Authoritative/Canon/Adoption/catalog-and-resolution.md",
   "purpose": "Navigation to active authoritative documents and local templates; scope and approval still govern. This catalog is not an adoption profile.",
   "documents": [
     {
@@ -401,6 +401,118 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "docs/Authoritative/Canon/Architecture/design-principles.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-adoption-binding-and-scope",
+      "title": "Binding and Adoption Scope",
+      "summary": "Make adoption inspectable without creating a large parallel specification.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "adoption",
+        "navigation"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Adoption/binding-and-scope.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-adoption-catalog-and-resolution",
+      "title": "Catalog and Local Resolution",
+      "summary": "Define derived navigation and resolve a complete local reading set.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "adoption",
+        "navigation"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Adoption/catalog-and-resolution.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-adoption-consumer-snapshots",
+      "title": "Research-Free Consumer Snapshots",
+      "summary": "Exercise local closure and an example binding against a real committed snapshot.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "adoption",
+        "navigation"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Adoption/consumer-snapshots.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-adoption-decisions-and-deviations",
+      "title": "Local Decisions, Deviations, and Gaps",
+      "summary": "Route downstream decisions to the correct authority with proportionate records.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "adoption",
+        "navigation"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Adoption/decisions-and-deviations.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-adoption-profiles-and-obligations",
+      "title": "Profiles and Obligation Resolution",
+      "summary": "Separate collection breadth, adopted obligations, and optional guidance.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "adoption",
+        "navigation"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Adoption/profiles-and-obligations.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-adoption-readme",
+      "title": "Adoption Routes",
+      "summary": "Choose a small reading route that resolves an adoption task completely.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "adoption",
+        "navigation"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Adoption/README.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-adoption-version-and-compatibility",
+      "title": "Version Binding and Upgrade Assessment",
+      "summary": "Keep obligations stable across upstream evolution and assess upgrades deliberately.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "adoption",
+        "navigation"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Adoption/version-and-compatibility.md"
     },
     {
       "id": "craig-architecture-docs-authoritative-canon-agenticdevelopment-bindings-and-materialization",
@@ -1441,6 +1553,22 @@
       "path": "examples/grounded-capability-change.md"
     },
     {
+      "id": "craig-architecture-examples-local-contract-subtree",
+      "title": "A Small Governed Subtree",
+      "summary": "Show coherent parent coverage and useful child refinement in a neutral project.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "adoption",
+        "navigation"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/local-contract-subtree.md"
+    },
+    {
       "id": "craig-architecture-examples-python-readme",
       "title": "Runnable Python and ORM Fixture",
       "summary": "Provides a small installed-package example and an isolated generated-migration demonstration.",
@@ -1659,24 +1787,6 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md"
-    },
-    {
-      "id": "craig-architecture-local-contract-subtree-example",
-      "title": "A Small Governed Subtree",
-      "summary": "Uses the actual repository contract tree to show parent coverage, child refinement, reading routes, and runnable checks.",
-      "doc_class": "authoritative",
-      "status": "active",
-      "tags": [
-        "example",
-        "local-contracts",
-        "scope",
-        "verification"
-      ],
-      "template_refs": {
-        "metadata": "base_metadata@1.0.0",
-        "content": "authoritative_content@1.0.0"
-      },
-      "path": "examples/local-contract-subtree.md"
     },
     {
       "id": "craig-architecture-local-contract-verification-and-trust",
@@ -1902,6 +2012,22 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "docs/Authoritative/Canon/Architecture/principles.md"
+    },
+    {
+      "id": "craig-architecture-profiles-readme",
+      "title": "Profile Directory",
+      "summary": "Resolve adopted obligations independently of broad navigation.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "adoption",
+        "navigation"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "profiles/README.md"
     },
     {
       "id": "craig-architecture-repository",
@@ -2141,6 +2267,38 @@
       "path": "templates/change-intake.md"
     },
     {
+      "id": "craig-architecture-templates-deviation-record",
+      "title": "Downstream Deviation Record Aid",
+      "summary": "Provide a concise optional record without duplicating shared standards.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "adoption",
+        "navigation"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/deviation-record.md"
+    },
+    {
+      "id": "craig-architecture-templates-project-binding",
+      "title": "Project Architecture Binding Aid",
+      "summary": "Provide a concise optional record without duplicating shared standards.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "adoption",
+        "navigation"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/project-binding.md"
+    },
+    {
       "id": "craig-architecture-templates-repository-operation-binding",
       "title": "Repository Operation Binding Aid",
       "summary": "Supports concise inspectable records for the selected scope.",
@@ -2169,6 +2327,22 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "templates/review-record.md"
+    },
+    {
+      "id": "craig-architecture-templates-upgrade-assessment",
+      "title": "Architecture Upgrade Assessment Aid",
+      "summary": "Provide a concise optional record without duplicating shared standards.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "adoption",
+        "navigation"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/upgrade-assessment.md"
     },
     {
       "id": "craig-architecture-templates-verification-profile",

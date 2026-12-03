@@ -18,7 +18,7 @@ tags:
 related:
 - operation-authority.md
 - ../../../../templates/repository-operation-binding.md
-- ../../Identity/repository-operations.md
+- ../../../../examples/repository-operation-handoff.md
 supersedes: []
 ---
 
@@ -45,7 +45,7 @@ Practical explanation under the approved core and actual project assignment. Sel
 
 Portable semantics, provider mechanisms and project selections remain distinct. No role roster or broad credential supplies authority by itself. The [binding aid](../../../../templates/repository-operation-binding.md) and [worked operation case](../../../../examples/repository-operation-handoff.md) make the choices concrete.
 
-This repository's [operational binding](../../Identity/repository-operations.md) records the scoped authoring/local-commit assignment, separately authorized pushes, and unestablished hosted controls. It does not create a release workflow or a new standing right to publish.
+The [worked operation case](../../../../examples/repository-operation-handoff.md) illustrates exact operation/target authorization and evidence without configuring a provider or granting publication.
 
 ## Constraints
 
@@ -59,4 +59,4 @@ No universal role roster, evidence format, runtime, provider, branch ladder, lan
 
 - [Owner](operation-authority.md)
 - [Binding aid](../../../../templates/repository-operation-binding.md)
-- [Local binding](../../Identity/repository-operations.md)
+- [Worked operation case](../../../../examples/repository-operation-handoff.md)

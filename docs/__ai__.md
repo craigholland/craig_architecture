@@ -39,6 +39,7 @@ related:
 - Authoritative/Canon/CI/README.md
 - Authoritative/Canon/RepoManagement/README.md
 - Authoritative/Canon/Supplements/README.md
+- Reviews/adoption-source-reconciliation.md
 supersedes: []
 ---
 
@@ -64,7 +65,7 @@ Authoritative explanations use local requirements, rationale, and supporting exa
 
 ### Public API / Key Exports
 
-`docs/README.md` supplies task routes. The architecture index routes detailed design decisions. The local ontology defines document semantics and templates. Architecture, domain-modeling, persistence, and identity/authority guides explain approved obligations and applicable optional patterns; the Identity core decision still owns minimum requirements. Agentic-development guidance adds portable models, selectable patterns, and practical procedures under the scoped contributor-authority owner. Planning guidance connects objective-specific discovery, architecture assessment, coherent decomposition, worker intake and assembled handoff to these existing owners. Verification/CI, operation and supplement explanations preserve these owners; stronger state, authority, automation and assurance/stack profile guarantees remain planning proposals.
+`docs/README.md` supplies task routes. The architecture index routes detailed design decisions. The local ontology defines document semantics and templates. Architecture, domain-modeling, persistence, and identity/authority guides explain approved obligations and applicable optional patterns; the Identity core decision still owns minimum requirements. Agentic-development guidance adds portable models, selectable patterns, and practical procedures under the scoped contributor-authority owner. Planning guidance connects objective-specific discovery, architecture assessment, coherent decomposition, worker intake and assembled handoff to these existing owners. Verification/CI, operation and supplement explanations preserve these owners; stronger state, authority, automation, assurance/stack and adoption/version candidates remain planning proposals. Adoption guidance resolves the exact core mapping without activating those choices.
 
 ### File Index
 
@@ -78,13 +79,14 @@ Authoritative explanations use local requirements, rationale, and supporting exa
 - `Authoritative/Canon/Verification/` and `Authoritative/Canon/CI/`: scoped proof/review, freshness, profiles, packet and automation-trust guidance.
 - `Authoritative/Canon/RepoManagement/`: existing operation authority owner plus principal, target, audit and delegated-maintenance routes.
 - `Authoritative/Canon/Supplements/`: bounded Python/ORM, frontend/tooling/desktop, GitHub and runtime-projection guidance. This parent contract covers these coherent guide subtrees.
+- `Authoritative/Canon/Adoption/`: pinned scope, profile resolution, deviations/gaps, upgrades, derived navigation and diagnostic consumer closure.
 - `Authoritative/Identity/`: governing decisions and repository-specific authoring.
 - `Planning/buildout-status.md`: current work, gates, and next tasks.
 - `Reviews/assurance-source-reconciliation.md`: current WP09–WP11 coverage, reading/routing limits, native example/schema and local fixture observations, and author evidence. Earlier assessments retain their original scope.
 
 ### Known Gaps / Future-State Notes
 
-Several approved subject areas are not yet authored. Source reconciliation is incomplete. There is no completed release-readiness assessment or independent review.
+The integrated breadth is authored, but profile/version decisions, detailed source dispositions and independent readiness work remain incomplete. No completed release-readiness assessment, independent review or six-scenario agent trial is established.
 
 ### Cross-Folder Contracts
 
@@ -98,13 +100,14 @@ Run from the repository root after the environment setup in the tool instruction
 python tools/docs.py check
 python tools/docs.py sources
 python tools/check_examples.py
+python tools/adoption.py check
 ```
 
 Fix or report failures against their owner. Reconcile this section when the actual checks change.
 
 ### Verification Evidence
 
-Use the [assurance/supplement assessment](Reviews/assurance-source-reconciliation.md) for this increment's checked state and limitations. Older assessments keep their own scope. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
+Use the [adoption assessment](Reviews/adoption-source-reconciliation.md) for this increment's checked state and limitations. Older assessments keep their own scope. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
 
 ## Constraints
 

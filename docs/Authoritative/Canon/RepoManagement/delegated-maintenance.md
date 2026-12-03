@@ -18,7 +18,7 @@ tags:
 related:
 - ../../Identity/approval-and-deviation-policy.md
 - ../AgenticDevelopment/contributor-authority.md
-- ../../Identity/repository-operations.md
+- ../../../../examples/repository-operation-handoff.md
 supersedes: []
 ---
 
@@ -54,4 +54,4 @@ No universal role roster, evidence format, runtime, provider, branch ladder, lan
 
 - [Approval owner](../../Identity/approval-and-deviation-policy.md)
 - [Contributor authority](../AgenticDevelopment/contributor-authority.md)
-- [Operation binding](../../Identity/repository-operations.md)
+- [Worked operation case](../../../../examples/repository-operation-handoff.md)

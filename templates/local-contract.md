@@ -19,7 +19,6 @@ tags:
 related:
 - ../docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md
 - ../docs/Authoritative/Canon/Ontology/README.md
-- ../__ai__.md
 - ../docs/Authoritative/Canon/Architecture/LocalContracts/README.md
 - contract-reconciliation.md
 supersedes: []
@@ -140,4 +139,3 @@ No boilerplate contract per directory, invented check command, or automatic appr
 - [Contract task routes](../docs/Authoritative/Canon/Architecture/LocalContracts/README.md)
 - [Reconciliation aid](contract-reconciliation.md)
 - [Metadata and content templates](../docs/Authoritative/Canon/Ontology/README.md)
-- [Repository-specific layout example](../__ai__.md)

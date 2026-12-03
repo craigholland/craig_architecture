@@ -21,7 +21,6 @@ related:
 - ../../../Identity/core-profile-obligations.md
 - ../../../Identity/approval-and-deviation-policy.md
 - ../../../../../templates/local-contract.md
-- ../../../Identity/repository-authoring.md
 - ../../../../../examples/multi-boundary-change.md
 - README.md
 supersedes: []
@@ -35,7 +34,7 @@ Make the guidance needed for a change discoverable near the owned code or artifa
 
 ## Scope
 
-Application guidance for maintained local contracts in the approved [core obligations](../../../Identity/core-profile-obligations.md) and [approval policy](../../../Identity/approval-and-deviation-policy.md). Those decisions own the requirements. The authoring aid and repository binding illustrate working shapes. Use the [focused decision routes](README.md) for scope, reconciliation, evidence, and automation detail.
+Application guidance for maintained local contracts in the approved [core obligations](../../../Identity/core-profile-obligations.md) and [approval policy](../../../Identity/approval-and-deviation-policy.md). Those decisions own the requirements. The authoring aid and self-contained examples illustrate working shapes. Use the [focused decision routes](README.md) for scope, reconciliation, evidence, and automation detail.
 
 ## Binding Decisions
 
@@ -85,5 +84,4 @@ No contract in every directory, mandatory CI provider, identical section names a
 - [Core obligations](../../../Identity/core-profile-obligations.md)
 - [Approval policy](../../../Identity/approval-and-deviation-policy.md)
 - [Authoring aid](../../../../../templates/local-contract.md)
-- [Repository layout binding](../../../Identity/repository-authoring.md)
 - [Change walkthrough](../../../../../examples/multi-boundary-change.md)

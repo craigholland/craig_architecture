@@ -39,6 +39,7 @@ related:
 - ../Authoritative/Canon/Planning/README.md
 - ../Reviews/assurance-source-reconciliation.md
 - assurance-and-stack-candidates.md
+- ../Reviews/adoption-source-reconciliation.md
 supersedes: []
 ---
 
@@ -65,7 +66,7 @@ Craig approved the approach and authorized execution on 2026-12-02. The [buildou
 | WP04 | Eight state/persistence guides, two aids, and two worked cases implemented at approved-core scope. Seven more whole-source dispositions close. Four stronger candidate decisions are concrete and remain draft. | Independent/integrated review and candidate dispositions remain. Five WP04 source portions stay pending; mixed authority/technology work and uninspected large product paths remain explicit. |
 | WP05 | Eight identity/authority guides, scoped contributor/repository owner guides, two aids, and three worked cases implemented under approved-core meaning. Four authority candidates now make P3 choices concrete. Twenty-two more whole-source records close. | Relevant independent security/architectural review and candidate decisions remain; provider/workflow/technology sources retain their pending scopes and reading limits. |
 | WP06 | Existing semantics integrated with five focused route/guidance pages, a reconciliation aid, two new worked examples, and the expanded cross-boundary case. All 29 selected local-contract portions reconciled; four more whole-source records close. Actual repository scope review and controlled-copy checker observations support the increment. | Independent integrated review and agent adherence trials remain WP13. Mixed planning/CI/provider/recovery prescriptions retain their own package/approval gates; no hosted runner or metadata bot installed. |
-| WP12 | Initial metadata-derived catalog and reading routes implemented. | Published profile semantics, binding/deviation templates, compatibility/upgrades, and standalone consumer example. |
+| WP12 | Seven adoption guides, three concise aids, exact 10+7 candidate mapping, independently derived consumer catalog, immutable committed-snapshot exporter and illustrative counting-project binding are implemented. Sixteen added regressions check ownership, false claims, integrity and omitted dependencies. All 218 selected source portions retain pending decisions/reading limits with explicit candidate destinations. | AD1–AD3 require reserved profile/version approval; source decisions/remaining detailed bodies, actual independent review and readiness trials remain pending. Diagnostic snapshot verification does not establish a release. |
 | WP07 | Eleven new guides supply routes/vocabulary, composition, roles/skills, protocols/workflow patterns, delegation, capacity, materialization, and drift/validation under the existing authority owner. Three aids and three complete illustrative cases support direct and delegated work. Three stronger automation candidates remain draft. | Detailed skill, recipe, binding/runtime, evidence, and mixed contract-description bodies retain routed package work and inspection limits. Independent integrated review/adherence trials remain WP13; no runtime or roster installed. |
 | WP08 | Eight planning guides, three optional aids, and a complete illustrative capability change connect grounded discovery, architecture assessment, proportionate work, worker intake and assembled handoff to existing owners. The checker now distinguishes class-bearing regions from nested topics, with two added regressions. All 87 selected planning portions are covered or routed with reading limits. | Detailed QA/CI/finalization, repository/provider and runtime/profile bodies retain their packages. Exact machine planning schemas remain under the existing draft AG1 choice. Independent integrated review and adherence trials remain WP13. |
 | WP09 | Six verification and four CI guides, three shared aids, explicit example packet/finalization schemas, a read-only validator and twelve added meaningful regressions. Coverage is 66 portions covered and 58 routed. | Formal profile/schema/gate adoption remains V1/AG1; detailed project-source qualifications remain explicit. Independent review and adherence remain WP13. |
@@ -77,7 +78,7 @@ The source ledger records authoring coverage, not approval. Core explanations id
 
 ### Next bounded work
 
-1. Continue adoption/profile/version integration (WP12), using the authored discipline guidance, explicit candidate choices and qualified source coverage. Prepare concrete profile/binding/deviation/upgrade routes and standalone consumer closure.
+1. Review the concrete [adoption/version candidates](adoption-and-versioning-candidates.md) and integrated candidate inventory under their actual reserved gates; complete source qualifications without treating draft integration as approval.
 2. Continue final source dispositions across the pending packages, preserving per-package coverage for mixed material.
 3. Review/dispose the concrete [state](state-guarantee-candidates.md) and [authority](authority-guarantee-candidates.md) candidates under their actual authority gates. Keep candidate-dependent source portions pending until their applicable decision.
 4. Keep [agentic automation candidates](agentic-guarantee-candidates.md) and [assurance/provider/stack candidates](assurance-and-stack-candidates.md) draft pending scoped Owner disposition; prepare WP13 independent observations without claiming an unappointed reviewer or trial.
@@ -92,9 +93,12 @@ The initial release is incomplete. Independent reviewer capacity, agent trials, 
 
 ## Exit Criteria
 
-For this increment, actual commands, meaningful regressions, local reference closure, current contracts, and the [assurance/supplement assessment](../Reviews/assurance-source-reconciliation.md) must be consistent. Earlier assessments retain their original checked scope. The comprehensive release exits only under the approved plan's full criteria.
+For this increment, actual commands, meaningful regressions, local reference closure, current contracts, and the [adoption assessment](../Reviews/adoption-source-reconciliation.md) must be consistent. Earlier assessments retain their original checked scope. The comprehensive release exits only under the approved plan's full criteria.
 
 ## Related Artifacts
+
+- [Adoption assessment](../Reviews/adoption-source-reconciliation.md)
+- [AD candidates](adoption-and-versioning-candidates.md)
 
 - [Approved plan](initial-release-buildout.md)
 - [Author assessment](../Reviews/foundation-assessment.md)

@@ -24,12 +24,9 @@ related:
 - docs/Authoritative/Identity/initial-release-scope.md
 - docs/Authoritative/Identity/core-profile-obligations.md
 - docs/Authoritative/Identity/approval-and-deviation-policy.md
-- docs/Planning/initial-release-buildout.md
 - docs/Authoritative/Canon/Ontology/Documentation-Ontology.md
 - docs/Authoritative/Canon/Ontology/README.md
 - docs/README.md
-- AGENTS.md
-- __ai__.md
 - docs/Authoritative/Canon/Architecture/README.md
 - docs/Authoritative/Canon/DomainModeling/README.md
 - docs/Authoritative/Canon/Persistence/README.md
@@ -41,6 +38,7 @@ related:
 - docs/Authoritative/Canon/CI/README.md
 - docs/Authoritative/Canon/RepoManagement/README.md
 - docs/Authoritative/Canon/Supplements/README.md
+- docs/Authoritative/Canon/Adoption/README.md
 supersedes: []
 ---
 
@@ -56,9 +54,9 @@ An explicit aim is for AI agents to understand Craig Architecture easily and com
 
 The intended documentation separates language-agnostic architectural canon, language-specific supplements, project-specific bindings, and local subsystem contracts. Neighboring engineering disciplines retain their own responsibilities.
 
-The repository is building its first release. Local ontology, approved decisions, focused architecture, domain-modeling, state/persistence, and identity/authority guidance, practical local-contract routes, portable agentic-development models and catalogs, grounded planning and task-intake guidance, verification/CI and repository-operation guidance, selected language/technology supplements, worked examples, task routes, local contracts, and documentation tooling are present. Adoption/profile integration and release-readiness work continue under the approved plan. This is not yet the comprehensive initial release.
+The repository is building its first release. Local ontology, approved decisions, focused architecture, domain-modeling, state/persistence, and identity/authority guidance, practical local-contract routes, portable agentic-development models and catalogs, grounded planning and task-intake guidance, verification/CI and repository-operation guidance, selected language/technology supplements, worked examples, task routes, local contracts, and documentation tooling are present. Adoption routes, a candidate core mapping, binding/deviation/upgrade aids, and diagnostic consumer snapshot tools are supplied. Profile/version approval and release-readiness work remain. This is not yet the comprehensive initial release.
 
-Craig has approved the [comprehensive initial release scope](docs/Authoritative/Identity/initial-release-scope.md), [minimum core-profile obligations](docs/Authoritative/Identity/core-profile-obligations.md), [approval/deviation policy](docs/Authoritative/Identity/approval-and-deviation-policy.md), and [buildout plan](docs/Planning/initial-release-buildout.md), and authorized execution. Start with [task reading routes](docs/README.md); contributors also use [AGENTS.md](AGENTS.md) and the [root contract](__ai__.md). Approval of execution does not authorize publication or adopt unseen normative prescriptions.
+Craig has approved the [comprehensive initial release scope](docs/Authoritative/Identity/initial-release-scope.md), [minimum core-profile obligations](docs/Authoritative/Identity/core-profile-obligations.md), and [approval/deviation policy](docs/Authoritative/Identity/approval-and-deviation-policy.md). Start with [task reading routes](docs/README.md) or [adoption](docs/Authoritative/Canon/Adoption/README.md). Candidate mapping and version proposals do not establish a published profile or release.
 
 ## Binding Decisions
 
@@ -83,6 +81,8 @@ This buildout creates an independent documentation guide. It does not require a 
 
 ## Related Artifacts
 
+- [Adoption routes](docs/Authoritative/Canon/Adoption/README.md)
+
 - [Approved initial release scope](docs/Authoritative/Identity/initial-release-scope.md)
 - [Approved core-profile obligations](docs/Authoritative/Identity/core-profile-obligations.md)
 - [Approved approval and deviation policy](docs/Authoritative/Identity/approval-and-deviation-policy.md)
@@ -98,10 +98,6 @@ This buildout creates an independent documentation guide. It does not require a 
 - [Repository operations](docs/Authoritative/Canon/RepoManagement/README.md)
 - [CI and evidence](docs/Authoritative/Canon/CI/README.md)
 - [Verification and review](docs/Authoritative/Canon/Verification/README.md)
-- [Contributor entry](AGENTS.md)
-- [Root local contract](__ai__.md)
-- [Approved initial release buildout plan](docs/Planning/initial-release-buildout.md)
-- [Current work status](docs/Planning/buildout-status.md)
 - [Documentation ontology](docs/Authoritative/Canon/Ontology/Documentation-Ontology.md)
 - [Ontology templates and composition](docs/Authoritative/Canon/Ontology/README.md)
 - [Base metadata template](docs/Authoritative/Canon/Ontology/base_metadata.md)

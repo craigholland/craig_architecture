@@ -1,0 +1,203 @@
+{
+  "artifact_schema": "craig-architecture-profile-v1",
+  "id": "core",
+  "lifecycle": "candidate",
+  "collection_version": null,
+  "owner": {
+    "id": "craig-architecture-core-profile-obligations",
+    "path": "docs/Authoritative/Identity/core-profile-obligations.md"
+  },
+  "requirements": [
+    {
+      "id": "U01",
+      "kind": "universal",
+      "name": "Traceable adoption",
+      "statement": "Identify the specification version and immutable commit, project scope covered, accountable ownership, and project-specific bindings.",
+      "owner": {
+        "id": "craig-architecture-core-profile-obligations",
+        "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+        "fragment": "minimum-obligations"
+      }
+    },
+    {
+      "id": "U02",
+      "kind": "universal",
+      "name": "Documentation ontology",
+      "statement": "Follow the adopted ontology, metadata, and content templates. Distinguish binding requirements, plans, assessments, exploration, and release history.",
+      "owner": {
+        "id": "craig-architecture-core-profile-obligations",
+        "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+        "fragment": "minimum-obligations"
+      }
+    },
+    {
+      "id": "U03",
+      "kind": "universal",
+      "name": "Clear domain ownership",
+      "statement": "Define important concepts in project vocabulary. Identify owners of rules, authoritative state, and public contracts. Reuse or deliberately revise existing owners before introducing competing implementations.",
+      "owner": {
+        "id": "craig-architecture-core-profile-obligations",
+        "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+        "fragment": "minimum-obligations"
+      }
+    },
+    {
+      "id": "U04",
+      "kind": "universal",
+      "name": "Inward dependency direction",
+      "statement": "Inner reasoning remains independent of outer implementation details, including during exploration. Provisional responsibility placement preserves this invariant.",
+      "owner": {
+        "id": "craig-architecture-core-profile-obligations",
+        "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+        "fragment": "minimum-obligations"
+      }
+    },
+    {
+      "id": "U05",
+      "kind": "universal",
+      "name": "Explicit external capabilities",
+      "statement": "Express required external capabilities through inward-owned contracts, translate external representations at boundaries, and select implementations through explicit outer composition. Abstractions have meaningful consumers.",
+      "owner": {
+        "id": "craig-architecture-core-profile-obligations",
+        "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+        "fragment": "minimum-obligations"
+      }
+    },
+    {
+      "id": "U06",
+      "kind": "universal",
+      "name": "Understandable behavior",
+      "statement": "Make important invariants, allowed transitions, failures, and external influences explicit. Supply time, randomness, and external observations through defined boundaries when they affect domain outcomes.",
+      "owner": {
+        "id": "craig-architecture-core-profile-obligations",
+        "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+        "fragment": "minimum-obligations"
+      }
+    },
+    {
+      "id": "U07",
+      "kind": "universal",
+      "name": "Maintained local contracts",
+      "statement": "Cover owned source areas with discoverable `__ai__.md` contracts. Keep responsibilities, dependencies, public surfaces, cross-folder assumptions, known gaps, and verification current. A parent contract may cover a coherent subtree.",
+      "owner": {
+        "id": "craig-architecture-core-profile-obligations",
+        "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+        "fragment": "minimum-obligations"
+      }
+    },
+    {
+      "id": "U08",
+      "kind": "universal",
+      "name": "Explicit authority and bounded work",
+      "statement": "Identify who may make consequential decisions and perform operations. Work has understandable scope, acceptance criteria, and handoff expectations. Agent capability and passing checks do not grant authority.",
+      "owner": {
+        "id": "craig-architecture-core-profile-obligations",
+        "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+        "fragment": "minimum-obligations"
+      }
+    },
+    {
+      "id": "U09",
+      "kind": "universal",
+      "name": "Meaningful verification and review",
+      "statement": "Define runnable checks appropriate to affected behavior and boundaries. Before handoff, assess the assembled change, record what ran against which state, and identify failures, omissions, and remaining risks. Distinguish author verification from independent review.",
+      "owner": {
+        "id": "craig-architecture-core-profile-obligations",
+        "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+        "fragment": "minimum-obligations"
+      }
+    },
+    {
+      "id": "U10",
+      "kind": "universal",
+      "name": "Deliberate evolution",
+      "statement": "Keep exploratory structures easy to change. As concepts stabilize, clarify ownership, strengthen contracts/tests, and move stable reasoning to its intended home. Keep code and documentation cohesive and reviewable.",
+      "owner": {
+        "id": "craig-architecture-core-profile-obligations",
+        "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+        "fragment": "minimum-obligations"
+      }
+    },
+    {
+      "id": "C01",
+      "kind": "conditional",
+      "name": "Enduring identity",
+      "statement": "Enduring identity: explain continuity as characteristics change.",
+      "owner": {
+        "id": "craig-architecture-core-profile-obligations",
+        "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+        "fragment": "conditional-modeling-obligations"
+      }
+    },
+    {
+      "id": "C02",
+      "kind": "conditional",
+      "name": "Roles and participation",
+      "statement": "Roles and participation: distinguish the participant from its capacity when that distinction affects behavior or authority.",
+      "owner": {
+        "id": "craig-architecture-core-profile-obligations",
+        "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+        "fragment": "conditional-modeling-obligations"
+      }
+    },
+    {
+      "id": "C03",
+      "kind": "conditional",
+      "name": "Meaningful relationships",
+      "statement": "Meaningful relationships: represent their attributes, constraints, or lifecycle when business behavior depends on them.",
+      "owner": {
+        "id": "craig-architecture-core-profile-obligations",
+        "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+        "fragment": "conditional-modeling-obligations"
+      }
+    },
+    {
+      "id": "C04",
+      "kind": "conditional",
+      "name": "Consequential history",
+      "statement": "Consequential history: define effective periods, replacement, correction, and preservation requirements.",
+      "owner": {
+        "id": "craig-architecture-core-profile-obligations",
+        "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+        "fragment": "conditional-modeling-obligations"
+      }
+    },
+    {
+      "id": "C05",
+      "kind": "conditional",
+      "name": "Coordinated state changes",
+      "statement": "Coordinated state changes: identify consistency boundaries and required guarantees across related changes.",
+      "owner": {
+        "id": "craig-architecture-core-profile-obligations",
+        "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+        "fragment": "conditional-modeling-obligations"
+      }
+    },
+    {
+      "id": "C06",
+      "kind": "conditional",
+      "name": "Derived representations",
+      "statement": "Derived representations: identify authoritative sources and refresh, reconciliation, or recovery expectations.",
+      "owner": {
+        "id": "craig-architecture-core-profile-obligations",
+        "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+        "fragment": "conditional-modeling-obligations"
+      }
+    },
+    {
+      "id": "C07",
+      "kind": "conditional",
+      "name": "Reliable publication",
+      "statement": "Reliable publication: define the relationship between committed state and outgoing communication, including relevant failure and duplicate-effect handling.",
+      "owner": {
+        "id": "craig-architecture-core-profile-obligations",
+        "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+        "fragment": "conditional-modeling-obligations"
+      }
+    }
+  ],
+  "supporting_reading": [
+    "craig-architecture-docs-authoritative-canon-adoption-readme",
+    "documentation-ontology"
+  ]
+}

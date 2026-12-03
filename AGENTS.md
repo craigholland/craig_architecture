@@ -51,6 +51,8 @@ This entry point does not duplicate the canon or grant delegation, merge, or pub
 
 ## Related Artifacts
 
+- [Maintainer routes](docs/Planning/maintainer-entry.md)
+
 - [Root contract](__ai__.md)
 - [Task routes](docs/README.md)
 - [Checks](tools/README.md)

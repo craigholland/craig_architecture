@@ -15,7 +15,6 @@ related:
   - ../../../README.md
   - ./core-profile-obligations.md
   - ./approval-and-deviation-policy.md
-  - ../../Planning/initial-release-buildout.md
   - ../Canon/Ontology/Documentation-Ontology.md
 supersedes: []
 ---
@@ -67,12 +66,11 @@ Published coverage and consumer obligations are separate decisions. The [minimum
 
 ## Non-Goals
 
-This scope decision defines coverage rather than a shared runtime framework, uniform application model, or automatic adoption of discussion material. The detailed topology and execution are governed by the separately approved buildout plan. Core obligations and approval policy retain their own decision owners. Publication actions require their separately scoped authorization.
+This scope decision defines coverage rather than a shared runtime framework, uniform application model, or automatic adoption of discussion material. Detailed authoring topology and execution remain maintainer concerns. Core obligations and approval policy retain their own decision owners. Publication actions require their separately scoped authorization.
 
 ## Related Artifacts
 
 - [Repository scope and documentation ontology](../../../README.md)
 - [Approved core-profile obligations](core-profile-obligations.md)
 - [Approved approval and deviation policy](approval-and-deviation-policy.md)
-- [Approved buildout plan](../../Planning/initial-release-buildout.md)
 - [Documentation ontology](../Canon/Ontology/Documentation-Ontology.md)
