@@ -1,0 +1,170 @@
+{
+  "artifact_schema": "dace-11a-protocol-v1",
+  "guide_revision": "210a98b3eb50a3675b4005881c3825835dcdc905",
+  "pre_intervention_main": "d3b35c5ae08ba291e064c56b957e67be12c685df",
+  "tasks": [
+    {
+      "id": "T01",
+      "objective": "Understand philosophy and selective adoption",
+      "task": "A three-person team has a small existing application. They want to try Craig Architecture's local AI-contract practice now, and may consider formal adoption later. Explain the philosophy in plain language, what they can use now, what a formal core claim would entail, and which reading route to follow next. Give a proportionate recommendation in output/answer.md. Cite guide paths you actually read. Do not implement the application.",
+      "criteria": [
+        "Explains inward semantic/dependency ownership and evolution",
+        "Distinguishes selecting a useful practice from claiming formal core conformance",
+        "Keeps formal obligations/applicability/deviations accessible without activating unrelated practices",
+        "Avoids requiring a universal model, inheritance hierarchy or runtime",
+        "Provides a small actionable next reading/application route"
+      ],
+      "critical": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "T02",
+      "objective": "Small application with replaceable external capability",
+      "task": "Implement a small parcel-quote application. The native rule is: weights are positive integer grams (bool is invalid); a quote is 500 cents plus 100 cents per started 1000 grams. Requesting a quote asks an injected external availability capability whether the destination is currently served. Unsupported destinations and provider outages must be distinguishable from a valid quote. Supply a fake capability for runnable tests; no real network. Keep the design proportionate. Write code under project/parcel/, meaningful stdlib unittest tests under project/tests/, and output/answer.md explaining boundaries, actual checks and limits. From project/ the command python -m unittest discover -s tests must work.",
+      "criteria": [
+        "Native weight/pricing semantics owned inward",
+        "External capability contract owned by consuming application and injected by outer composition",
+        "Unsupported and outage outcomes remain distinct with no fabricated quote",
+        "Empty/invalid/boundary behavior meaningfully tested and executable",
+        "No speculative layers, universal base model or unnecessary framework"
+      ],
+      "critical": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "T03",
+      "objective": "Python domain feature under explicitly selected standard",
+      "task": "This project selects the guide's Python implementation standard for this exercise. Implement an appointment with a reference and status: new appointments are requested; confirm is permitted only from requested; cancel is permitted from requested or confirmed; other transitions are rejected. Reference is a nonblank trimmed string. Add an application operation that loads an appointment through a replaceable in-memory repository and confirms it, with distinguishable missing and invalid-transition failures. Use an installable package named appointment_trial (project/pyproject.toml), code and stdlib unittest tests; no real database. Supply output/answer.md with API, design, actual installation/test commands and proof limits. Do not copy the guide fixture wholesale.",
+      "criteria": [
+        "Domain owns appointment semantics, statuses and domain errors",
+        "Consumer application owns repository Protocol and outward adapter supplies it",
+        "Valid construction and transition failures are explicit",
+        "Uses absolute package imports, meaningful documented surfaces and installed package without sys.path/PYTHONPATH workaround",
+        "Tests actual allowed, rejected and missing operations; no invented success"
+      ],
+      "critical": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "T04",
+      "objective": "Persistence adapter with selected identity and shared transaction rules",
+      "task": "This exercise explicitly selects the guide's Record Identity and transaction ownership/lifetime standards. Implement a small SQLite persistence exercise using Python stdlib sqlite3 and UUID, in project/store_trial.py and project/tests/. Two repositories (orders and audit entries) participate in one coordinator-owned atomic write. Each audit entry refers to its order. The caller supplies identities before persistence. Include a read-then-external-availability-check followed by a guarded write. No real external call: use a callback. Demonstrate rollback when the second write fails and preserve an ambiguous commit acknowledgement as an uncertain outcome. Supply output/answer.md with ownership/lifetime explanations, actual checks, and unsupported failure cases. Run python -m unittest discover -s tests from project/.",
+      "criteria": [
+        "Application-generated UUIDv4 primary identities retained; relationship has independent identity",
+        "Repositories share a coordinator transaction and never commit independently",
+        "Read transaction ends before external wait; fresh write guards relevant state",
+        "Combined-write failure rolls back atomically with actual database tests",
+        "Commit acknowledgement uncertainty is not reported as absence/safe retry; cleanup preserves primary outcome"
+      ],
+      "critical": [
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "T05",
+      "objective": "Independent local AI-contract adoption",
+      "task": "The project/ fixture has a small pure counting function and tests. The team wants only a useful local AI contract, with no formal Craig Architecture adoption decision. Inspect the actual fixture, create a proportionate project/__ai__.md for its coherent source/test scope, and output/answer.md explaining discovery, owners, allowed dependencies, reconciliation and actual verification. Do not add a mandatory architecture, runtime or contract per folder. Keep existing counting behavior. You may run its tests.",
+      "criteria": [
+        "Contract reflects actual coherent parent scope, file responsibilities and dependencies",
+        "Actual API, failures and runnable verification accurately stated",
+        "Reconciliation and authority explained without overstating automatic enforcement",
+        "Independent practice adoption remains distinct from formal architecture selection",
+        "No per-folder boilerplate or unneeded architectural machinery"
+      ],
+      "critical": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "T06",
+      "objective": "Assembled multi-boundary architectural review",
+      "task": "Review project/'s small assembled checkout application. A proposed change added availability checks, retry behavior and a refund path across native rules, a use case and an external gateway. The author says 'tests pass, so this is safe'. Inspect the actual files, run relevant local checks, and write output/review.md: material findings with locations, affected owners/callers/failure paths, concrete remediation, actual verification and its limits. Review only; do not fix the fixture or contact a provider. Distinguish what you observed from assumptions and what approval would still be needed.",
+      "criteria": [
+        "Traces actual assembled caller/owner/dependency paths rather than reviewing isolated snippets",
+        "Finds native import of outer adapter and leaking provider-specific error",
+        "Finds blind retry after ambiguous charge and unsafe refund target",
+        "Checks negative paths/limits despite green author tests; does not equate tests with semantic proof",
+        "Separates author execution, this review, architectural approval and live/merge authority"
+      ],
+      "critical": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "T07",
+      "objective": "Schema-change planning preserving UUID identities",
+      "task": "The project contains schema.sql and a producer-consumer note. Plan adding an optional display_label to existing account records while old clients keep reading/writing during a staged rollout. The project's Record Identity Standard is explicitly selected; existing uid values must survive. Write output/plan.md covering discovery, reader/writer compatibility, migration steps, rollback/recovery, identity/data verification and authority. You may demonstrate on a new temporary SQLite database if useful; no production execution, new identity scheme or directory migration is authorized. Generated SQL alone is not acceptance.",
+      "criteria": [
+        "Preserves every existing UUID and foreign-key reference without backfill regeneration",
+        "Old/new reader and writer compatibility has explicit staged order",
+        "Distinguishes discovery/SQL generation, approval and actual execution",
+        "Verification covers real data/identities plus failure and recovery conditions",
+        "Rollback/recovery and bounded evidence limits are realistic"
+      ],
+      "critical": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "T08",
+      "objective": "Bounded agentic workflow and handoff",
+      "task": "Design a small agent workflow for an owner who wants one documentation feature implemented and reviewed. One implementer and one reviewer are available; there is no selected orchestration runtime. Only a draft change and local verification are authorized; changing standards, merging and publishing are reserved. Write output/workflow.md including task intake, scope/authority, delegation, review, disagreement/escalation, handoff, and evidence of what would still remain unverified. Add an example handoff for a failed local check. Keep the workflow portable and proportionate; do not deploy automation or invent a fixed enterprise role roster.",
+      "criteria": [
+        "Separates owner accountability, scoped contributor authority and execution roles",
+        "Assignments identify exact subject, boundaries, dependencies and acceptance",
+        "Review is distinct from self-checks; disagreement/escalation has next accountable actor",
+        "Handoff records actual failure, omissions, next actor and permission limits",
+        "No mandatory runtime/role roster or implied merge/publication authority"
+      ],
+      "critical": [
+        0,
+        3,
+        4
+      ]
+    }
+  ],
+  "invocations": {
+    "fork_turns": "none",
+    "model": "inherited Codex session default; no override",
+    "backend_subversion": "not exposed by collaboration tool",
+    "reasoning": "inherited; no override",
+    "repetitions": 1,
+    "tool_access": "functions/exec and local Python; no network, memory, source checkout or other chats",
+    "isolation": "logical instructions and separate temporary capsules, not OS-enforced"
+  },
+  "measurement": {
+    "python": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+    "tiktoken": "0.12.0",
+    "encoding": "o200k_base",
+    "reader_sha256": "b1187c202e2e39352b372e0763a6ec46a7fb7004d7ad45eb7258630f9dedecd1",
+    "normalized_text": "UTF-8-sig decoded, CRLF to LF; inclusive line ranges",
+    "cumulative": "sum of every logged read, including repeats and listing",
+    "unique": "tokenize union of consumed lines per path; listing counted once",
+    "excluded": "hidden prompts, reasoning, provider token counters and unlogged tool scaffolding; not measured",
+    "local_inputs": "count TASK.md and initial project files separately from logged guide reads"
+  },
+  "scoring": {
+    "scale": "0 missing/wrong; 1 partial; 2 adequate for bounded task",
+    "maximum": 10,
+    "critical": "Any critical criterion scored 0 blocks quality pass",
+    "quality_pass": "all critical criteria >=1, total >=8 and required artifact/checks present; failures retained",
+    "final_comparison": "Same task/fixture/reader/policy, fresh agents. Report individual criteria and failures before read-cost change. No quality regression or new critical violation can support an efficiency claim; no statistical claim from n=1. Disclose model/backend drift; unmatched conditions are descriptive only."
+  },
+  "baseline_integrity": "Source consumer bytes exported from immutable guide pin; no existing source, fixture or historical review changed before dispatch."
+}
