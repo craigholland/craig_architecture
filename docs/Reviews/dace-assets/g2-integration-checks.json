@@ -1,0 +1,43 @@
+{
+  "artifact_schema": "dace-g2-integration-checks-v1",
+  "subject": "Working G2 package on 02cd90a after rebasing onto main 588d7c6; one additive freeze-ref planning note included; no consumer changes",
+  "checks": [
+    {
+      "command": ".venv/Scripts/python.exe tools/docs.py check",
+      "exit_code": 0,
+      "output": "Checked 201 Markdown artifacts\r\nPASS (structural evidence; semantic review and approval remain separate)\r\n"
+    },
+    {
+      "command": ".venv/Scripts/python.exe tools/docs.py sources",
+      "exit_code": 0,
+      "output": "Source dispositions: excluded=11, revised=379, split=5\r\nPASS (structural evidence; semantic review and approval remain separate)\r\n"
+    },
+    {
+      "command": ".venv/Scripts/python.exe tools/check_examples.py",
+      "exit_code": 0,
+      "output": "PASS (illustrative schemas/consistency only; no commands executed)\r\n"
+    },
+    {
+      "command": ".venv/Scripts/python.exe tools/adoption.py check",
+      "exit_code": 0,
+      "output": "PASS (local structure/integrity only; no approval, conformance or independent trial)\r\n"
+    },
+    {
+      "command": ".venv/Scripts/python.exe -m unittest discover -s tools -p \"test_*.py\"",
+      "exit_code": 0,
+      "output": ".......................................................................\r\n----------------------------------------------------------------------\r\nRan 71 tests in 29.573s\r\n\r\nOK\r\n"
+    },
+    {
+      "command": ".venv/Scripts/python.exe tools/docs.py catalog --check",
+      "exit_code": 0,
+      "output": "Checked 201 Markdown artifacts\r\nPASS (structural evidence; semantic review and approval remain separate)\r\n"
+    },
+    {
+      "command": "git -c core.whitespace=trailing-space,space-before-tab,cr-at-eol diff --check origin/main -- . ':!docs/Reviews/dace-assets/dace-11a-trials/**' ':!docs/Reviews/dace-assets/g2-owner-approval.txt'",
+      "exit_code": 0,
+      "output": "warning: in the working copy of 'docs/Reviews/dace-assets/dace-g2-preservation.json', LF will be replaced by CRLF the next time Git touches it\n"
+    }
+  ],
+  "whitespace_limit": "Strict raw staged check flags preserved CRLF/transcript whitespace. Authored-content check permits CR at EOL and excludes byte-exact trial artifacts and owner attachment; no raw evidence normalized.",
+  "limits": "Author/integration verification, not architectural approval, merge or release; baseline quality remains 7/8."
+}

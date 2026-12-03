@@ -37,6 +37,7 @@ Execute Craig's explicit G2 approval of **Option A: logical reorganization at ex
 - Original guide and fixture pin: `210a98b3eb50a3675b4005881c3825835dcdc905`. No consumer source file changed between that pin and the G2 preparation.
 - [Approved design](dace-02-information-architecture.md), [296-path map](dace-02-path-map.json), [issue structure](dace-execution-plan.md) and [historical registration snapshot](dace-issue-register.md).
 - [Frozen trial protocol](../Reviews/dace-assets/dace-11a-protocol.json) and [initial fixture hashes](../Reviews/dace-assets/dace-11a-fixtures.json), frozen in commit `f86531e`. Protocol SHA-256: `5062889df7c66e2e74e2863673917ea5f573462083278000c1c51101c71cc710`.
+- During execution, Craig merged PR #20 to main `588d7c60d70429e3d11e403100da1e221c585b18`; it adds only issue-register review annotations. The publication branch is rebased onto that main without changing its annotations. Original pre-dispatch commit `f86531e` is retained on `dace/11a-frozen-protocol`; rebasing the publication branch does not retroactively change the freeze subject.
 
 ## Proposed Work
 
