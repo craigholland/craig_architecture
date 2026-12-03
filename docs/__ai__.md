@@ -107,7 +107,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-Use the [adoption assessment](Reviews/adoption-source-reconciliation.md) for this increment's checked state and limitations. Older assessments keep their own scope. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
+Use the [adoption assessment](Reviews/adoption-source-reconciliation.md) and [committed consumer observations](Reviews/adoption-observations.json) for this increment's checked subject and limitations. Older assessments keep their own scope. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
 
 ## Constraints
 

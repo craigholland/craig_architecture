@@ -21,6 +21,7 @@ related:
 - ../Planning/adoption-and-versioning-candidates.md
 - ../Authoritative/Canon/Adoption/README.md
 - ../../profiles/core.md
+- adoption-observations.json
 supersedes: []
 ---
 
@@ -50,9 +51,19 @@ The witness uses native format `craig-architecture-adoption-source-inputs-v1`, g
 
 ### Author checks
 
-The new sixteen regression cases passed against an isolated consumer-only selection. They cover exact text/owner/handle integrity, false activation/conformance, universal applicability, immutable subject matching, extra/altered files, duplicate JSON/manifest rows, path escape, full-commit-only export, refusal to overwrite and failed hidden-dependency export. Actual complete-commit consumer observations are recorded in a follow-up after the implementation commit exists, avoiding a circular invented source pin.
+The new sixteen regression cases passed against a consumer-only selection. They cover exact text/owner/handle integrity, false activation/conformance, universal applicability, immutable subject matching, extra/altered files, duplicate JSON/manifest rows, path escape, full-commit-only export, refusal to overwrite and failed hidden-dependency export.
 
 Using `.venv/Scripts/python.exe`, document checking passed for **173 Markdown artifacts**; source-ledger checking, illustrative packet/schema consistency, candidate mapping and catalog freshness passed. The complete tooling suite passed **69 tests** (16 new). `git diff --check` passed. A separate base-to-candidate audit confirmed exactly 218 changed source rows and preservation of every immutable field, whole-source disposition and other package assessment. Python/ORM fixture implementation was unchanged; its earlier six-test/migration observations were not rerun or expanded here.
+
+### Committed consumer observation
+
+Implementation commit **`72b56e94c2a22c54f698d1d1c38448d6cbcf7352`** is the actual exported subject. A new temporary count pilot contains **169 snapshot files**, including a derived catalog, and **143 guide Markdown artifacts**. All 168 source-origin files were compared byte-for-byte with that commit's Git objects. The embedded snapshot manifest in [observations](adoption-observations.json) supplies each file's size, SHA-256 and origin plus the manifest digest. The consumer has no maintainer plans/reviews/contracts, source ledger, retained study or Git history. Canonical topic `Canon/Planning` remains supplied as guide content.
+
+From the supplied copy, snapshot verification, documentation closure, catalog freshness and illustrative schema/consistency checks all passed. The complete **69-test tooling suite** passed there, and the generated count project passed **three behavioral tests** covering valid/empty sums and rejected negative/noninteger/boolean inputs. Generation itself still records no executed result in the example binding; this assessment supplies actual observations separately. The binding retains candidate lifecycle, null collection version and no conformance claim.
+
+The native observation format `craig-architecture-adoption-observations-v1` is governed here: implementation revision, snapshot file count/byte-copy observation, full native snapshot manifest/digest, command/working-directory/exit/output records, interpreter version and explicit limits. Its subject predates this evidence follow-up, avoiding a circular containing-commit claim. Reproduce with `python tools/adoption.py export --revision 72b56e94c2a22c54f698d1d1c38448d6cbcf7352 --output NEW_DIRECTORY`, then the checks in the generated README/tool usage. No external source is needed.
+
+This was author-run directory/content closure and small behavioral verification. It did not disable the author's operating-system access to other workspace paths, appoint an independent reviewer, or execute the six WP13 agent trials with their required isolation. Hash verification provides internal integrity rather than independent source authentication. The evidence follow-up changes only assessment/status/contract evidence pointers, outside the exported selection; consumer source bytes remain the checked implementation revision.
 
 The [status](../Planning/buildout-status.md) and current contracts identify remaining readiness work. Structural checks and these author observations do not demonstrate independent agent comprehension or all source fidelity.
 
@@ -63,6 +74,7 @@ The approved WP12 review gate reserves normative profile contents and version/co
 ## Related Artifacts
 
 - [Source witness](adoption-source-inputs.json)
+- [Committed consumer observations](adoption-observations.json)
 - [Adoption routes](../Authoritative/Canon/Adoption/README.md)
 - [Core candidate](../../profiles/core.md)
 - [Reserved decisions](../Planning/adoption-and-versioning-candidates.md)

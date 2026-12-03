@@ -88,7 +88,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-The [adoption assessment](../docs/Reviews/adoption-source-reconciliation.md) records new candidate mapping/export/integrity regressions and consumer closure. The assurance/supplement assessment retains its packet/schema and fixture scope. Earlier assessments retain their own scope. The checker does not prove planning completeness, arbitrary agent workflow semantics, materialization alignment, or live agent adherence.
+The [adoption assessment](../docs/Reviews/adoption-source-reconciliation.md) and [committed consumer observations](../docs/Reviews/adoption-observations.json) record candidate mapping/export/integrity regressions and actual source-pinned closure/checks. The assurance/supplement assessment retains its packet/schema and fixture scope. Earlier assessments retain their own scope. The checker does not prove planning completeness, arbitrary agent workflow semantics, materialization alignment, or live agent adherence.
 
 ## Constraints
 

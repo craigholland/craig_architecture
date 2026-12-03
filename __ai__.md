@@ -90,7 +90,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-The [adoption assessment](docs/Reviews/adoption-source-reconciliation.md) records candidate/profile source qualifications, consumer closure and tool checks. The assurance/supplement assessment retains WP09–WP11 fixture/evidence scope. Earlier assessments retain their own checked scope and controlled-copy observations. These records are not CI execution, independent review, or agent adherence trials.
+The [adoption assessment](docs/Reviews/adoption-source-reconciliation.md) and [committed consumer observations](docs/Reviews/adoption-observations.json) record candidate/profile source qualifications, actual source-pinned consumer closure and tool/count checks. The assurance/supplement assessment retains WP09–WP11 fixture/evidence scope. Earlier assessments retain their own checked scope and controlled-copy observations. These records are not CI execution, independent review, or agent adherence trials.
 
 ## Constraints
 
