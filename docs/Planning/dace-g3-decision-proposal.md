@@ -32,21 +32,21 @@ supersedes: []
 
 ## Objective
 
-Make the next reserved decisions concrete before changing consumer instructions. This is a **proposal, not approval or implementation**. G2 already approves logical views and independent practice descriptions; it does not settle every blanket reading instruction, new preferred default or corrective release. The baseline and applicable review evidence determine when each row is ready for Craig. Do not hold unrelated authorized work behind an unnecessarily broad decision bundle.
+Make material G3 decisions concrete. The proposals below do not themselves change requirements or release work. Under the approved G2 direction, bounded explanatory implementation can proceed on assignment; use G3 for changes in normative meaning, applicability or obligation, not as a blanket approval gate for prose.
 
 ## Inputs
 
 - [G2 execution authority](dace-g2-execution.md), approved existing-path design and exclusive workstream owners.
-- Root README Scope currently says: “Adoption starts with the active core profile” (links omitted here). Adoption/README currently says to read the ontology before interpreting a document as binding. LocalContracts/adoption-and-automation currently frames itself as implementation choices for the approved core and directs consumers to adopted ontology/binding conventions.
+- At the reviewed pre-intervention subject `504c5a799099bd6ff293ee232a60400f8faa47cd`, root README Scope said “Adoption starts with the active core profile.” The Adoption bridge said to read the ontology before interpreting a document as binding; the local-contract adoption guide framed its choices under the approved core and adopted conventions.
 - Existing [core obligations](../Authoritative/Identity/core-profile-obligations.md), selected-standard owners, ontology and approval policy remain unchanged.
 - [Preserved R01–R06](../Reviews/post-pass-a-independent-review.md) and [H01–H14 continuity](../Reviews/dace-g2-preservation.md). Discovery is not activation of a recovered rule.
-- [Fresh DACE-11A assessment](../Reviews/dace-11a-baseline-trials.md): eight attempts, seven adequate results and one critical persistence failure. Separate-context design review and the [pre-intervention comparison addendum](dace-comparison-addendum.md) accompany ready subsets. Dot's corrected DACE-07 PR #21 is technically approved after provenance recheck; merge/integration remains pending. Dependent canon/practice consolidation is not ready merely because the introduction is ready.
+- [Fresh DACE-11A assessment](../Reviews/dace-11a-baseline-trials.md): eight attempts, seven adequate outcomes and a critical T04 failure. See the [verified delivery and authority checkpoint](dace-g2-execution.md#verified-delivery-and-authority-checkpoint--2026-12-03) for merged subjects, temporary DACE delegation, and Craig's acceptance of the frozen-baseline [comparison targets](dace-comparison-addendum.md). This does not establish final trial results.
 
 ## Proposed Work
 
 ### G3-A — Consumer entry and formal-adoption boundary
 
-Recommend approving the following exact direction for **DACE-03's root entry only**. Preserve the owning core/ontology/policy statements; change routing/application explanations only within this boundary. DACE-06 coordinates governance review but receives no editing ownership over Adoption/README. DACE-05 retains that bridge/practice path; the separate wording candidate below waits for its DACE-07/C03 dependencies and a single named implementer.
+DACE-03 (#11) releases this direction for the **root entry only** as explanatory implementation of G2. Preserve the actual core, ontology and policy owners. DACE-06 coordinates review; DACE-05 retains ownership of Adoption/README and the practice work under its own assignment and dependencies.
 
 Proposed root introduction:
 
@@ -60,7 +60,7 @@ The final implementation uses direct existing local links. A short entry cannot 
 
 Deferred Adoption/README routing clarification for **DACE-05**, not part of an independent root-only G3-A release:
 
-> To use an individual practice, read its owning explanation, genuine prerequisites and your project's applicable local contracts. Related links provide context; they do not automatically select other practices or expand your scope. Before treating a document as binding, understand its declared class, status, scope and authority using the linked ontology. For formal core adoption, apply the existing core obligations, including the adopted documentation ontology, and record the exact revision, scope and gaps.
+> To use an individual practice, read its owning explanation, genuine prerequisites and your project's applicable local contracts. Related links do not select other practices or expand scope. Read the linked ontology before interpreting a document as binding. For formal core adoption, apply the existing core obligations, including the adopted documentation ontology, and record the exact revision, scope and gaps.
 
 This candidate preserves the ontology-before-binding instruction rather than silently waiving it. The proposed change separates using an idea from interpreting a prescription as an adopted binding rule. A project already bound to an applicable rule cannot shed that obligation by renaming its work “selective adoption.” Independent consumers do not gain permission to claim a selected standard while ignoring its prerequisites or constraints. DACE-05 owns all G3-B/G3-C and this candidate's edits to the bridge in one coordinated PR after its dependencies; no narrow governance edit bypasses them.
 
@@ -80,13 +80,13 @@ DACE-08 may propose essential/conditional/deeper routes for the frozen eight tas
 
 ### G3-D — Bounded corrective implementation release
 
-After baseline attempts and review, recommend explicitly releasing C01/#8, C02/#9 and C03/#10 with the existing issue acceptance conditions:
+The three bounded corrective assignments were released after baseline capture and merged through PRs #23–25. Their accepted work descriptions remain:
 
 - C01 corrects R01–R04 at fixture surfaces only: consistent duplicate-reference behavior; honest uncertain outcome through cleanup; field constraints under actual owners; corrupt persisted status translated into declared failure. Preserve selected UUID/transaction rules. Reproduce first and verify allowed/rejected/repeated/combined failures against disposable actual storage. If satisfying the fix requires changing an existing standard, stop that portion for its owner; do not change meaning to make a test green.
 - C02 fixes R06 at catalog validation and meaningful regressions: malformed/absent/wrong-type native IDs, existing/missing catalog paths, controlled nonzero diagnostics and no output on failed generation. No schema/framework rewrite.
 - C03 adds concise optional aid prompts for selected practice/standard owner IDs or sections, immutable revision, covered scope, prerequisites, evidence/gaps/deviations. It does not impose a universal record format or activate any selection.
 
-Codex reviews bounded implementation PRs. Dot remains the intended implementation engineer after a fresh context/claim is established. Release of corrections is distinct from merge, publication or approval of later content consolidation. Record correction-only effects separately from guide effects; retain the frozen trial projects for matched comparison.
+Codex independently reviews each bounded implementation. Separate corrective effects from guide-reading effects in the matched comparison. Neither these merges nor the root assignment releases a dependent content owner or accepts a new prescription.
 
 ### Deferred decisions — exact source evidence and designs still required
 
@@ -106,11 +106,11 @@ H09–H14 require source-level asset/requirement reconciliation under the existi
 - A friendly introductory sentence can still alter apparent applicability. Preserve exact owner meaning and explicitly distinguish selective practice use from formal conformance.
 - An omnibus G3 approval would obscure incomplete historical recovery or pending consolidation analysis. Stage decisions rather than infer blanket authority.
 - Baseline reading includes discovery overhead and failed reads; literal tokens are not provider totals. Do not claim measured improvement before comparable final trials.
-- Dot's corrected PR #21 is technically approved; actual merge/integration and remaining C03/source-design dependencies are separate. Technical approval alone does not release dependent content implementation.
+- Merged DACE-07 and C03 satisfy those delivery dependencies, not the remaining source-design work or its separate assignments.
 
 ## Exit Criteria
 
-Each ready decision has concrete wording/scope, retained requirement owner, evidence, reviewed consequences, dependencies and Craig's explicit disposition. Deferred decisions remain visibly deferred. No proposal appears in consumer guidance until approved and implemented by its assigned owner. No physical move, core change, ontology change, mandatory optional practice, merge or release follows from this draft.
+Each material decision has concrete wording, owner, consequences, dependencies and explicit disposition from its authority. Explanatory changes preserve that meaning and proceed under actual assignments. Deferred H01/H09–H14 decisions remain unresolved; this record grants no physical move, policy expansion, collection release or deployment.
 
 ## Related Artifacts
 

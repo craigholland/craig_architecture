@@ -33,7 +33,7 @@ Execute Craig's explicit G2 approval of **Option A: logical reorganization at ex
 
 ## Inputs
 
-- PR #19 was merged by Craig; freshly fetched main is `d3b35c5ae08ba291e064c56b957e67be12c685df`. Its tree matches the reviewed preparation/design head `517bd89c786be4d94d1d26f43a8dc0577176c797`.
+- At the original G2 preparation checkpoint, Craig had merged PR #19 and main was `d3b35c5ae08ba291e064c56b957e67be12c685df`. Its tree matched the reviewed preparation/design head `517bd89c786be4d94d1d26f43a8dc0577176c797`.
 - Original guide and fixture pin: `210a98b3eb50a3675b4005881c3825835dcdc905`. No consumer source file changed between that pin and the G2 preparation.
 - [Approved design](dace-02-information-architecture.md), [296-path map](dace-02-path-map.json), [issue structure](dace-execution-plan.md) and [historical registration snapshot](dace-issue-register.md).
 - [Frozen trial protocol](../Reviews/dace-assets/dace-11a-protocol.json) and [initial fixture hashes](../Reviews/dace-assets/dace-11a-fixtures.json), frozen in commit `f86531e`. Protocol SHA-256: `5062889df7c66e2e74e2863673917ea5f573462083278000c1c51101c71cc710`.
@@ -47,10 +47,10 @@ Execute Craig's explicit G2 approval of **Option A: logical reorganization at ex
 | Work | Current release and exclusive ownership |
 | --- | --- |
 | DACE-02 #4 | Complete: Craig approved Option A. Codex records the decision; the comparison remains available with its original simulated alternatives. |
-| DACE-11A #7 | Eight attempts/lead assessment complete: 7/8 adequate, T04 critical failure. Evidence PR #22 awaits review/integration; #7 remains open for that boundary. No actor owns guide content. |
+| DACE-11A #7 | Complete: PR #22 merged all eight attempts and the assessment; 7/8 adequate, with T04's critical failure preserved. No trial actor owns guide content. |
 | DACE-09 #6 | Active throughout: Codex owns additive preservation records, not edits to audited documents. |
-| DACE-07 #5 | Corrected analysis-only PR #21 at `dfa53ba0da7a4bc58bd193214f85f09c27442679` is technically approved after the provenance recheck. Owner-authorized merge/integration remains pending; no canonical content edits are assigned. |
-| Subsequent content/correction/integration | Prepare scoped designs and material G3 choices. No content implementation or C01/C02/C03 correction is released by this record. |
+| DACE-07 #5 | Complete: the corrected analysis-only PR #21 merged at the subject below; no canonical edits. |
+| Corrections and root entry | C01–C03 merged. Dot owns the root README for the bounded DACE-03 assignment (#11); the other consumer paths retain their own workstream owners. |
 
 The existing per-path workstream map remains the coordination baseline. Before a later content PR, its issue names the actual implementer and exact paths. DACE-03 owns the root introduction; DACE-08 owns docs task navigation; DACE-04 owns portable canon; DACE-05 owns practices/discovery; DACE-06 coordinates adopter governance; DACE-10 integrates mechanics. No overlapping authoritative edits or implied approval transfer.
 
@@ -66,7 +66,23 @@ Craig initially clarified that Dot had worked on Lighthouse and Koios but had no
 
 Issue #5 is the durable assignment/reply surface and PR #21 now carries direct review feedback. Dot used the dedicated `dot/dace-07-consolidation-analysis` branch. The assignment requires a fresh project context/dedicated checkout; the exact execution context is not independently observed here. Do not reuse a Lighthouse/Koios working directory or conversational instructions. Identify repository, pinned inputs, task issue, permitted outputs, verification and PR target. Dot replied with a corrected head and Codex verified it in the same PR thread, establishing this bounded review/revision exchange; a comment alone would not prove receipt. No general automatic dispatch, runtime isolation, new credential/account permission or live Lighthouse registration is established by that exchange.
 
-Dot's permitted deliverable is a new review-class consolidation analysis and optional supporting native evidence. It may classify useful versus redundant repetition, recommend concise conventions and map proposed edits to existing owners. It may not edit canon, navigation, templates, profiles, tools, contracts or historical reviews, decide applicability, move files, fix C01–C03, merge or release. Codex reviews the analysis PR before content owners apply accepted recommendations under their gates.
+For the original DACE-07 assignment, Dot owned only a review-class consolidation analysis and supporting native evidence. It classified useful versus redundant repetition and mapped potential edits to later owners. That assignment did not confer later content ownership, corrective scope or merge authority.
+
+### Verified delivery and authority checkpoint — 2026-12-03
+
+| PR | PR head | Merge to main | Bounded result |
+| --- | --- | --- | --- |
+| [#21](https://github.com/craigholland/craig_architecture/pull/21) | `dfa53ba0da7a4bc58bd193214f85f09c27442679` | `a802dd58a72a8ca229bb518a1309d36d1c7529d0` | DACE-07 analysis and corrected baseline hash provenance; no canonical edits. |
+| [#22](https://github.com/craigholland/craig_architecture/pull/22) | `9ce6724752815ac14d3e81e9174f028290f1a812` | `504c5a799099bd6ff293ee232a60400f8faa47cd` | DACE-11A completed: 7/8 adequate; T04's critical failure remains historical evidence. |
+| [#23](https://github.com/craigholland/craig_architecture/pull/23) | `f9660ed637bb13ca39e7bd2cc92d4c3e6d4dbeb6` | `48396254e3227881d7c26288a4b989d9fba35877` | C01 fixture corrections; no fresh trial result. |
+| [#24](https://github.com/craigholland/craig_architecture/pull/24) | `77b3692fb40124abceb6a60b46be1c03f7c910e6` | `45d6d62436bac8ccf6292ed691302e7ff5cd6d19` | C02 native-template catalog validation. |
+| [#25](https://github.com/craigholland/craig_architecture/pull/25) | `e5d93886780ade2beb22dc27ab25870ebaad70e4` | `50300dc4d08aa27d1b08e4e83603b6b456e19634` | C03 optional practice and standard binding prompts. |
+
+Craig accepted retaining the frozen baseline and the [proposed comparison targets](dace-comparison-addendum.md): 8/8 passes under the frozen rubric without regressing prior critical invariants or scores, and a median of the eight conservative paired documented-reading ratios at most 0.85. Missing supported bounds, including the damaged T07 trace, can leave that reading target unproven. Report fixture/tool corrections separately from guide-reading changes. Neither the original T04 result nor any raw trial was revised.
+
+Craig [delegated DACE-only dispatch, technical review/revisions and exact-head merges of passing PRs to Codex](https://github.com/craigholland/craig_architecture/issues/2#issuecomment-7392054022). The merge authority ends when DACE is complete; architectural meaning, physical moves, release/version and deployment authority were not transferred. In-app dispatch and GitHub replies worked for these bounded tasks: see the [C02 claim](https://github.com/craigholland/craig_architecture/issues/9#issuecomment-7392368477), [C02 handoff](https://github.com/craigholland/craig_architecture/issues/9#issuecomment-7392419028) and [DACE-03 claim](https://github.com/craigholland/craig_architecture/issues/11#issuecomment-7392828426). This is not proof of automated dispatch or runtime isolation.
+
+G3 reviews the effect of a change. Explanatory implementation within the approved G2 design proceeds on its bounded assignment without a new blanket approval. A new or changed normative meaning, applicability rule or requirement still needs its governing decision. H01 and H09–H14 remain open on that basis; neither the root dispatch nor this record adopts the whole G3 packet.
 
 ## Sequencing
 
@@ -77,14 +93,14 @@ Dot's permitted deliverable is a new review-class consolidation analysis and opt
 
 ## Risks And Unknowns
 
-- Dot's corrected PR #21 is technically approved; Owner-authorized merge/integration remains pending. A PR and direct revision exchange establish this bounded contribution, not a general runtime/dispatch capability or automatic project isolation. The [additive recheck](../Reviews/dace-07-correction-recheck.md) preserves the earlier finding and current disposition.
+- The [additive recheck](../Reviews/dace-07-correction-recheck.md) retains PR #21's earlier provenance finding. Direct delivery and a passing review do not imply general autonomous dispatch, project isolation or ownership of dependent work.
 - Trial model/backend pinning and OS isolation are limited by the exposed tools. Preserve those limits in comparisons rather than invent capabilities.
-- Current blanket core/ontology reading language needs an explicit G3 treatment so independent adoption is clear without weakening formal adoption requirements.
+- Explain the distinction between independent practice use and formal core adoption without weakening applicable ontology or binding requirements.
 - Static duplicate counts are upper bounds, not a deletion target or evidence of whole-task savings.
 
 ## Exit Criteria
 
-G2 is accurately recorded; all eight fresh baseline attempts and their honest results are preserved in PR #22; prior evidence/source identities are unchanged; analysis ownership and Dot delivery/revision status are explicit. Root-only G3-A, bounded G3-D correction release and the explicit comparison-target agreement are ready for Craig's decisions. Practice/canon implementation retains its analysis, correction and source-design dependencies. This increment does not claim completion of DACE-09, DACE-07 or the initiative.
+DACE-02, DACE-07 and DACE-11A are complete; preserve the original inputs and failed T04 outcome. DACE-09 remains active. Compare final trials under the accepted policy only once the integrated changes are ready; the documented reading target and final quality target have not been demonstrated. Other workstreams retain their actual dependencies and material G3 decisions.
 
 ## Related Artifacts
 
