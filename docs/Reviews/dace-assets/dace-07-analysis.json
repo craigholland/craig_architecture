@@ -3,7 +3,13 @@
   "governing_review": "../dace-07-consolidation-analysis.md",
   "source_revision": "210a98b3eb50a3675b4005881c3825835dcdc905",
   "analysis_base": "588d7c60d70429e3d11e403100da1e221c585b18",
-  "source_baseline_sha256": "dcb1f0576ac65f453ef27a7642784a570b6c1a19db63da14482c10826cd09917",
+  "source_baseline": {
+    "revision": "588d7c60d70429e3d11e403100da1e221c585b18",
+    "path": "docs/Reviews/dace-assets/baseline.json",
+    "git_blob": "807f0358c9f7d0ead1402758cd2b72ba53bd388b",
+    "representation": "Raw committed Git blob bytes; no checkout or newline transformation.",
+    "sha256": "56e8817df9d877496c7cd648ca4d2afa07bde27f4f07bbf493222f1ae990e845"
+  },
   "method": {
     "duplicate_group_order": "One-based order in duplicated_prose.groups_detail in DACE-01 baseline.",
     "source_coordinates": "Body and Git blob lines are one-based; normalization collapses whitespace in the same original text; the hashed UTF-8 text is the baseline normalized group.",
