@@ -74,4 +74,4 @@ No owner file in every directory, mandatory path registry, universal glob syntax
 
 - [Task routes](README.md)
 - [Reconciliation](reconciliation-and-authority.md)
-- [Actual subtree example](../../../../../examples/local-contract-subtree.md)
+- [Illustrative subtree example](../../../../../examples/local-contract-subtree.md)

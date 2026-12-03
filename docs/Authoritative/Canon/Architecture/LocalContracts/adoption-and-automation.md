@@ -68,7 +68,7 @@ If automation writes evidence or metadata, bind the update to completed checks o
 
 ### Validate a small adoption honestly
 
-Try a normal in-scope edit, a missing-contract/structure case, a stale or misleading command, a cross-owner change, and a requested invariant departure as relevant. Distinguish checker observations, a reasoned walkthrough, a real agent trial, independent review, and production enforcement. The [subtree walkthrough](../../../../../examples/local-contract-subtree.md) uses this repository's present tooling and states what it cannot prove.
+Try a normal in-scope edit, a missing-contract/structure case, a stale or misleading command, a cross-owner change, and a requested invariant departure as relevant. Distinguish checker observations, a reasoned walkthrough, a real agent trial, independent review, and production enforcement. The [subtree walkthrough](../../../../../examples/local-contract-subtree.md) supplies an illustrative ownership design, with its runnable consumer pilot linked separately and proof limits stated.
 
 ## Constraints
 

@@ -67,7 +67,7 @@ A field such as last reviewed describes its declared review meaning; a last veri
 
 After a material post-check change, determine which evidence is invalidated and rerun the affected checks. Report known failure, unavailable prerequisite, omitted check, and unresolved result distinctly. Repair the implementation/check or route a genuine governing change; deleting a required check or weakening a rule just to obtain green output is a change in meaning.
 
-The [small-subtree example](../../../../../examples/local-contract-subtree.md) gives actual commands for this repository. The [reconciliation cases](../../../../../examples/local-contract-reconciliation.md) show why structural acceptance can coexist with misleading verification text.
+The [small-subtree example](../../../../../examples/local-contract-subtree.md) describes illustrative counting-tool commands and their limits; its linked consumer pilot supplies the runnable smaller fixture. The [reconciliation cases](../../../../../examples/local-contract-reconciliation.md) show why structural acceptance can coexist with misleading verification text.
 
 ## Constraints
 

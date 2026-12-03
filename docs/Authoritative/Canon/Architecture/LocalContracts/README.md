@@ -51,7 +51,7 @@ Practical explanations of the approved [core](../../../Identity/core-profile-obl
 | Author a contract | [Contract semantics](local-contracts.md), [authoring aid](../../../../../templates/local-contract.md), project ontology binding. | Supply real responsibilities, boundaries, public surfaces, gaps, and checks. |
 | Interpret checks or a freshness stamp | [Verification and trust](verification-and-trust.md). | Know what ran, on which inputs, and what remains unproved. |
 | Adopt or automate the mechanism | [Adoption and automation](adoption-and-automation.md). | Choose proportionate coverage and compatible validation with explicit execution/write authority. |
-| See a small real ownership tree | [Subtree walkthrough](../../../../../examples/local-contract-subtree.md). | Follow this repository's root/docs/tools contracts and runnable local checks. |
+| See a small governed ownership tree | [Subtree walkthrough](../../../../../examples/local-contract-subtree.md). | Follow a self-contained counting example's parent coverage and optional adapter refinement; commands remain illustrative until run. |
 | Repair drift without weakening a rule | [Reconciliation cases](../../../../../examples/local-contract-reconciliation.md), [cross-boundary change](../../../../../examples/multi-boundary-change.md). | Preserve invariants and reconcile every affected assumption. |
 
 ### A short working loop
