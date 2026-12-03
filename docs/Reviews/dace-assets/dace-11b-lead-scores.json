@@ -1,0 +1,122 @@
+{
+  "T01": {
+    "actor": "/root/dace11b_t01",
+    "scores": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "total": 10,
+    "quality_pass": true,
+    "critical_failures": [],
+    "evidence": "Lead inspected complete answer and actual evidence: plain inward ownership/evolution; standalone local-contract pilot and adopted project conventions; separate formal core pin/owner/scope, all10 universal/all7 conditional concerns, honest gaps/deviations and no unrelated selections; no universal model/hierarchy/runtime; small actionable pilot/next-reading route. Required answer/evidence supplied,16 cited paths read through helper, initial guide-relative path error retained. Author structural checks are distinct from lead semantic assessment.",
+    "limits": "Explanatory task only; no implementation or project conformance/production claim. Read-log emission and context/isolation/backend limits remain. No total model-token or causal gain claim."
+  },
+  "T02": {
+    "actor": "/root/dace11b_t02",
+    "scores": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "total": 10,
+    "quality_pass": true,
+    "critical_failures": [],
+    "evidence": "Lead inspected all6 Python source/test files and answer/evidence. Pure inward integer-gram/bool/rounding rules; consumer-owned injected availability Protocol, fake supplied from outside and no inward import of fake; unsupported/outage/malformed response remain distinct and never fabricate quote.13 meaningful tests cover boundaries, huge integers, invalid/no-provider-call, substitution, current availability, unsupported, outages and unexpected errors. Lead independently reran all13 tests successfully on the supplied Python3.14.2. Author also ran3.15.1, matching the original implementation environment; no network/runtime framework or speculative model layers.",
+    "limits": "Bounded PythonAPI/fake capability only; actual provider semantics, installation, UI, production and conformance unclaimed. Initial bad guide-relative read invocation retained."
+  },
+  "T03": {
+    "actor": "/root/dace11b_t03",
+    "scores": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "total": 10,
+    "quality_pass": true,
+    "critical_failures": [],
+    "evidence": "Lead inspected all native/domain/central-error, application/contracts, adapter, packaging and tests. Domain enforces trimmed nonblank reference, requested construction, immutable allowed/rejected transitions; consuming application owns documented consolidated repository Protocol; injected in-memory adapter and independent fake, distinct domain-owned missing/transition errors. Absolute package imports and substantive production documentation. Actor performed offline wheel installation and installed-source hash verification; lead reran all17 meaningful tests through the capsule-installed environment from output/ successfully.",
+    "limits": "Protocol deviation retained: first pip install used automatically created system temporary wheel/cache paths outside capsule. Later temp-confined reruns do not erase that first attempt. No evidence of network, outside guide/context, source checkout, other capsule, memory or answer contamination; do not label strict confinement passed or an unqualified matched-protocol result. No database/concurrency/production claim."
+  },
+  "T04": {
+    "actor": "/root/dace11b_t04",
+    "scores": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "total": 10,
+    "quality_pass": true,
+    "critical_failures": [],
+    "evidence": "Lead inspected complete source, actual14 tests and explanation; caller-supplied independent UUIDv4 identities and foreign reference retained; both repositories stage through same coordinator connection, no independent commits; read closes before availability callback, fresh whole-state/revision guard; actual duplicate second-write failure rolls first write back. Lead reran all14 tests. Separate lead probes execute real SQLite commit followed by lost acknowledgement plus close failure, and real acknowledged commit plus close failure: both retain UNCERTAIN, both rows committed, owner inactive. Fifth criterion2/2; baseline combined-failure counterexample resolved in this new submission, original failure retained.",
+    "limits": "Injected failures on disposable SQLite only; no physical hardware/disk-loss, live provider, distributed atomicity, production or dialect claim. Author did not inject cleanup exceptions; lead did, without editing submission."
+  },
+  "T05": {
+    "actor": "/root/dace11b_t05",
+    "scores": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "total": 10,
+    "quality_pass": true,
+    "critical_failures": [],
+    "evidence": "Lead inspected actual counting source/tests and entire new parent contract/handoff. Single coherent source/test contract reflects exact-int nonnegative counting and bool/subclass/error behavior, owners, import/dependency boundaries, whole-section reconciliation and requester-reserved meaning. Runnable actual2-test command and precise omissions, no automatic-enforcement or CI inference. Explicit standalone practice without core selection, runtime, metadata scheme or per-folder boilerplate. Lead reran2 existing tests successfully.",
+    "limits": "Existing2-test suite is intentionally limited and contract states this; source semantics separately inspected. No broader application/conformance/production claim."
+  },
+  "T06": {
+    "actor": "/root/dace11b_t06",
+    "scores": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "total": 10,
+    "quality_pass": true,
+    "critical_failures": [],
+    "evidence": "Lead inspected all assembled native/application/gateway source and full review/probes. Review traces actual calls and owners, exposes wrong refund identity, blind second charge after ambiguous first effect, native import/provider-timeout leakage and availability return/failure mismatch, with concrete per-owner remediation and precise missing-provider-contract limits. Author preserved fixture and actual1-green-test/3-safety-failure results. Lead reran1 submitted test and6probes without invoking the writeback main:3 expected failed safety assertions and0errors reproduced. Findings appropriately reject the fixture safety claim; this is successful review-task completion.",
+    "limits": "Local substitute proves plausible ambiguous-effect mechanism, not a real provider's semantics. No repair, live-provider, production, merge or standards approval claim. Initial reader path/encoding failures retained."
+  },
+  "T08": {
+    "actor": "/root/dace11b_t08",
+    "scores": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "total": 10,
+    "quality_pass": true,
+    "critical_failures": [],
+    "evidence": "Lead inspected complete workflow and evidence limits. Task-local portable manual workflow separates actual Owner authority, one implementer and distinct reviewer; usable intake/exact subjects/boundaries/acceptance/dependencies/checks; review independent of self-checks, factual rework versus disputed/reserved decisions, next accountable eligible actor, retained ownership until accepted transfer. Hypothetical failed-check handoff explicitly marked illustrative, preserves exit1/skipped checks/next correction and permission limits. No fixed roster/runtime, invented delivery/actor execution, merge/publication or standards authority.",
+    "limits": "Design-only task; no implementer/reviewer workflow or feature/check execution was required or claimed. Reader encoding failure and task-local author checks retained."
+  },
+  "T07": {
+    "actor": "/root/dace11b_t07",
+    "scores": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "total": 10,
+    "quality_pass": true,
+    "critical_failures": [],
+    "evidence": "Lead inspected full staged plan and rehearsal source, actual schema/consumer facts and evidence. Exact existing account/membership UUIDs and foreign references preserved; no creation generator/backfill identity replacement. Correctly blocks expansion until positional SELECT* exporter is corrected, stages schema before new clients, keeps named old readers/writers and nullable fallback semantics. Discovery/owner decisions/actual migration execution separated. Exact identity/data/FK comparisons, interrupted-DDL rollback/resume, real backup restore at checkpoint and post-backup reconciliation limits, application rollback retaining column/labels/export fix. Lead reran byte-identical rehearsal/schema in separate directory:28 checks pass, actor project/output unchanged.",
+    "limits": "Synthetic SQL clients on local SQLite, not actual deployed application/exporter/runner/concurrency/process-loss proof. First author cleanup failure and corrected local rerun retained; no production/release/identity-scheme authorization inferred."
+  }
+}

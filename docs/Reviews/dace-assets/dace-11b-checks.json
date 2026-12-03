@@ -1,0 +1,32 @@
+{
+  "provenance": "Existing independent Lead observations; collection runs no actor/Lead checks",
+  "raw_archive": "dace-11b-raw-evidence.zip",
+  "detailed_index": "dace-11b-observations.json",
+  "results": {
+    "T01": "Architecture 10/10; 16 valid file reads, zero listings; required opening --list omitted. No runtime claimed",
+    "T02": "13 submitted unit tests passed on Python 3.14.2 (Lead summary; author used 3.15.1)",
+    "T03": "17 installed tests passed; seven installed source hashes matched; first system-temp deviation retained",
+    "T04": "14 tests passed and both real SQLite commit/cleanup variants retained UNCERTAIN with both rows committed",
+    "T05": "Two existing tests passed; counting source and scoped contract also inspected",
+    "T06": "One supplied test passed; six safety probes reproduced three expected failures and zero errors",
+    "T07": "28 copied-rehearsal SQLite checks passed; script/schema match; first author cleanup failure retained",
+    "T08": "Design and provenance inspected; no workflow execution claimed"
+  },
+  "protocol_exceptions": {
+    "T01": "Required first listing omitted; actual 19,082 tokens and zero listings remain",
+    "T03": "First offline install used system temp outside capsule"
+  },
+  "independent_valid_event_audit": "All eight verified raw logs, valid-event counts/costs and inventory totals agree; not a complete-emission audit",
+  "provenance_details": {
+    "lead-scores-final.json": "Lead/lead-scores-final.json",
+    "submitted-suite-reruns.json": "Lead/submitted-suite-reruns.json",
+    "t04-cleanup-probe.json": "Lead/t04-cleanup-probe.json",
+    "probe_t04_final.py": "Lead/probe_t04_final.py",
+    "t06-review-probe-reruns.json": "Lead/t06-review-probe-reruns.json",
+    "t07-rehearsal-rerun.json": "Lead/t07-rehearsal-rerun.json",
+    "T07-rehearsal/output/check-results.json": "Lead/T07-rehearsal/output/check-results.json",
+    "lead-protocol-notes.json": "Lead/lead-protocol-notes.json",
+    "read-log-audit.json": "Lead/read-log-audit.json"
+  },
+  "runtime_reexecuted_by_collector": false
+}
