@@ -49,6 +49,8 @@ Reusable, framework-independent application types belong to the domain. This inc
 
 A Pydantic service model does not become domain-owned because it has fields resembling a domain object. An ORM class does not become a native domain type because it carries a business name. Conversely, a framework-independent application observation does not remain infrastructure-owned merely because it describes a provider result. Follow its meaning and consumers.
 
+In the [reservation seam](../Architecture/boundaries-and-composition.md#an-illustrative-boundary), the interval and its validity rule are native domain concepts. An incoming request's field names belong to delivery; a service input model can validate the use-case exchange without owning the interval's meaning. The adapter maps database rows, and a cursor used only while decoding those rows stays private. If a decode result becomes a reusable application observation, reassess its owner instead of promoting the cursor or copying the business rule.
+
 ### Bound the private-state exception
 
 A local parser cursor, adapter buffer or exclusively internal execution flag can remain private to its implementation. A named request state, reusable selection result, participation value or application enumeration cannot remain arbitrarily in a service/adapter by being called temporary or implemented as a dataclass. Exploration preserves semantic ownership from the outset while allowing the domain module's internal decomposition to evolve.
