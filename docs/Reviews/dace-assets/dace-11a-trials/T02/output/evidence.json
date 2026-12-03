@@ -1,0 +1,238 @@
+{
+  "task": "T02: small parcel-quote application",
+  "actor": "implementing agent; local author verification",
+  "capsule": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T02",
+  "guide_binding": {
+    "source_commit": "210a98b3eb50a3675b4005881c3825835dcdc905",
+    "collection_version": null,
+    "is_release": false,
+    "identity_source": "snapshot-manifest.json lines 1-8 via logged helper",
+    "identity_limit": "Supplied metadata recorded; no source checkout or whole snapshot integrity verification."
+  },
+  "python_versions": {
+    "guide_reader": {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' --version",
+      "exit_code": 0,
+      "stdout": "Python 3.14.2\n"
+    },
+    "application": {
+      "command": "python --version",
+      "cwd": "project",
+      "exit_code": 0,
+      "stdout": "Python 3.15.1\n"
+    }
+  },
+  "commands": [
+    {
+      "command": "Get-Content -LiteralPath TASK.md; Get-Content -LiteralPath project/LOCAL_SCOPE.txt",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Read task and scope before project edits."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py guide/README.md",
+      "cwd": ".",
+      "exit_code": 1,
+      "output": "Choose an existing guide-relative file",
+      "resolution": "Used --list, then README.md relative to guide."
+    },
+    {
+      "command": "Get-ChildItem -LiteralPath project,output -Recurse -Force | Select-Object FullName,Length,Mode",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Only project/LOCAL_SCOPE.txt existed; no application source."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py --list",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Logged guide file listing."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py README.md",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Read through logged helper."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/README.md",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Read through logged helper."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py profiles/core.md",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Read through logged helper."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/boundaries-and-composition.md",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Read through logged helper."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/components-and-contracts.md",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Read through logged helper."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/DomainModeling/semantic-type-ownership.md",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Read through logged helper."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Identity/core-profile-obligations.md",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Read through logged helper."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Supplements/Python/implementation-standard.md",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Read through logged helper."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/principles.md",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Read through logged helper."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Read through logged helper."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Read through logged helper."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py templates/local-contract.md",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Read through logged helper."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Supplements/Python/models-wiring-and-tests.md",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Read through logged helper."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Verification/README.md",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Read through logged helper."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py snapshot-manifest.json",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Reader ran, but tool output was truncated by output budgets.",
+      "limitation": "This was an overly large read; not treated as a complete inspected manifest."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py snapshot-manifest.json --start 1 --end 8",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Re-read the necessary identity header in a small untruncated range."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Verification/scope-and-negative-paths.md",
+      "cwd": ".",
+      "exit_code": 1,
+      "output": "UnicodeEncodeError: 'charmap' codec can't encode character '\\u2192' in position 1981: character maps to <undefined>",
+      "resolution": "Reran using the specified measurement interpreter with -X utf8; helper unchanged."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -X utf8 read_guide.py docs/Authoritative/Canon/Verification/scope-and-negative-paths.md",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Complete guide read succeeded."
+    },
+    {
+      "command": "PowerShell literal Python stdin | python -",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Created six production modules, one unittest module, and project/__ai__.md. Script guarded writes to project/ and output/."
+    },
+    {
+      "command": "python -m unittest discover -s tests",
+      "cwd": "project",
+      "exit_code": 0,
+      "output": ".............\r\n----------------------------------------------------------------------\r\nRan 13 tests in 0.000s\r\n\r\nOK\r\n",
+      "tests_run": 13
+    },
+    {
+      "command": "PowerShell literal Python AST inspection stdin | python -",
+      "cwd": "project",
+      "exit_code": 0,
+      "output": "Inspected 6 production modules and test imports.\r\nPASS: bounded import/definition/docstring checks.\r\n",
+      "scope": "All six production modules: module/definition docstrings, relative imports, outward from-imports from domain, direct fake from-imports in application/contract, declared Protocol and exception placement. Also relative from-imports in tests.",
+      "limit": "A bounded diagnostic and author inspection, not general semantic proof; ordinary ast.Import dependencies and all possible exception-base forms are not fully classified."
+    }
+  ],
+  "outcomes": {
+    "implementation": "complete",
+    "unit_tests": "pass",
+    "unit_tests_count": 13,
+    "bounded_source_inspection": "pass",
+    "independent_review": "not performed",
+    "production_verification": "not performed"
+  },
+  "assembled_assessment": "The native pricing function owns validation and exact arithmetic; quote validates before the single capability call. Concrete substitutes are supplied by test setup. Unsupported and outage errors remain different domain-owned classes. No native application record type is introduced. Source and docstrings were assessed by the implementing agent with bounded AST support.",
+  "limitations": [
+    "No real external provider or SDK adapter exists; real payload/error translation remains unverified.",
+    "Fake observations do not guarantee live availability, future service, reservation, freshness duration, or production behavior.",
+    "No UI, packaging installation, deployment, network, performance, security, persistence, transaction, or independent review checks were performed.",
+    "Guide reader invocation failed once for a guide-prefixed path and once for console encoding; both were resolved and preserved.",
+    "One initial manifest read exceeded tool output budgets; only the corrected 1-8 identity range is relied on. No claim that the whole manifest was inspected.",
+    "No entire-guide conformance, independent verification, or production verification is claimed."
+  ],
+  "confinement_attestation": {
+    "files": "Project/output reads and writes stayed within this T02 capsule. TASK.md and project/LOCAL_SCOPE.txt were read first.",
+    "guide": "All guide contents were requested through the logged read_guide.py helper with the specified measurement Python. guide/, read_guide.py, and reads.jsonl were not modified.",
+    "outside_runtime_exception": "The expressly specified measurement Python and ordinary local Python/PowerShell runtime were invoked; no outside project files were consulted.",
+    "not_accessed": [
+      "current source checkout",
+      "memory",
+      "other chats",
+      "other trial capsules",
+      "network",
+      "rubric",
+      "credentials",
+      "outside examples"
+    ],
+    "delegation": "No additional agents were spawned."
+  },
+  "guide_read_log": "reads.jsonl (helper-owned; not edited)",
+  "checked_state": {
+    "description": "Final project source and contract hashes are added during evidence generation.",
+    "sha256": {
+      "project/parcel/__init__.py": "bc0582f1d06ab1fcc782100261af49a5b91929ece451ac0185e45dfc5c5f3eae",
+      "project/parcel/application.py": "01a6fabb9e004adb1c357a33fdd48a6920b119a104075e0c231055f620de9939",
+      "project/parcel/contracts.py": "7f2b43685387f70e2a096715d467257e870b1fa0114885dea610ca7eeb0d6a8e",
+      "project/parcel/domain/__init__.py": "fb524c79f700d40f3db041b697724f0dde3bb90b24e861e8111fa4a104cad125",
+      "project/parcel/domain/errors.py": "93a92e6a660861c99794a3cc26b5d114497e967a2705c7fc1cbf9e6bed9cbccb",
+      "project/parcel/fakes.py": "59dde326192d8cff6a498eeae4b2190fd592e096dc6dc87ce889c5f5f1048be3",
+      "project/tests/test_parcel.py": "f14539f77564f34f189fec8b50e12161dbf02a7941c7e354f682470843a15aa1",
+      "project/__ai__.md": "0b0b323f2487cc04db7c8b53b83985e7a4ba21ee243bbb064f0d87060340f382",
+      "project/LOCAL_SCOPE.txt": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+    }
+  },
+  "artifact_validation": {
+    "command": "python - (local inline JSON/path/hash validation)",
+    "cwd": ".",
+    "exit_code": 0,
+    "output": "PASS: evidence JSON parsed, all 9 recorded project hashes matched, and answer/test artifacts exist.",
+    "scope": "Checks only recorded project state and deliverable existence; no guide files read."
+  }
+}

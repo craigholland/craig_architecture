@@ -1,0 +1,3321 @@
+{
+  "artifact_schema": "dace-g2-preservation-v1",
+  "governing_document": "../dace-g2-preservation.md",
+  "prior_main": "d3b35c5ae08ba291e064c56b957e67be12c685df",
+  "original_guide": "210a98b3eb50a3675b4005881c3825835dcdc905",
+  "baseline_files": [
+    {
+      "path": ".gitattributes",
+      "original_working_sha256": "2312c7af52b0a928f19a6b8ce62b2528f72db2ef1daf1209c1042d1797e8929a",
+      "current_working_sha256": "2312c7af52b0a928f19a6b8ce62b2528f72db2ef1daf1209c1042d1797e8929a",
+      "unchanged": true,
+      "current_path": ".gitattributes",
+      "movement": "none"
+    },
+    {
+      "path": ".gitignore",
+      "original_working_sha256": "06d649f1566d8e7833e575646456b937023895537a2341599fc8eceb5b329e38",
+      "current_working_sha256": "06d649f1566d8e7833e575646456b937023895537a2341599fc8eceb5b329e38",
+      "unchanged": true,
+      "current_path": ".gitignore",
+      "movement": "none"
+    },
+    {
+      "path": "AGENTS.md",
+      "original_working_sha256": "f9e298767f2cfbf3b10fbf41b66775536a8eeaf62a472a9887f438c75adc93c7",
+      "current_working_sha256": "f9e298767f2cfbf3b10fbf41b66775536a8eeaf62a472a9887f438c75adc93c7",
+      "unchanged": true,
+      "current_path": "AGENTS.md",
+      "movement": "none"
+    },
+    {
+      "path": "README.md",
+      "original_working_sha256": "2595c0b287b77781929546f9a7a40197f2ad8713b46ec341346bde3f22e8d252",
+      "current_working_sha256": "2595c0b287b77781929546f9a7a40197f2ad8713b46ec341346bde3f22e8d252",
+      "unchanged": true,
+      "current_path": "README.md",
+      "movement": "none"
+    },
+    {
+      "path": "__ai__.md",
+      "original_working_sha256": "9bdb9adfdaafd91fb68305a57faaa23d46bb0963f2e4d51c794e2759ccfec363",
+      "current_working_sha256": "9bdb9adfdaafd91fb68305a57faaa23d46bb0963f2e4d51c794e2759ccfec363",
+      "unchanged": true,
+      "current_path": "__ai__.md",
+      "movement": "none"
+    },
+    {
+      "path": "catalog.json",
+      "original_working_sha256": "c0a86b164841b80e9f10743a746875f65a6c461026949340bd615bc3bcc70ddf",
+      "current_working_sha256": "c0a86b164841b80e9f10743a746875f65a6c461026949340bd615bc3bcc70ddf",
+      "unchanged": true,
+      "current_path": "catalog.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Adoption/README.md",
+      "original_working_sha256": "66ba3cb65404a41900df0eb1d58639c784114cce988484cec0bd495fa382a213",
+      "current_working_sha256": "66ba3cb65404a41900df0eb1d58639c784114cce988484cec0bd495fa382a213",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Adoption/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Adoption/binding-and-scope.md",
+      "original_working_sha256": "f209c92c248ae1e47361c4151f939cabb85e55a77ebf39c545e7beca5217fc15",
+      "current_working_sha256": "f209c92c248ae1e47361c4151f939cabb85e55a77ebf39c545e7beca5217fc15",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Adoption/binding-and-scope.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Adoption/catalog-and-resolution.md",
+      "original_working_sha256": "0f08658533258f02d2d8f45ff5938544b407e94b13a3ff679a895bfee395c12b",
+      "current_working_sha256": "0f08658533258f02d2d8f45ff5938544b407e94b13a3ff679a895bfee395c12b",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Adoption/catalog-and-resolution.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Adoption/consumer-snapshots.md",
+      "original_working_sha256": "bb47b230216f51411b378fc3370fa30dadde492e7333d3d5a3406f3d625ff7f8",
+      "current_working_sha256": "bb47b230216f51411b378fc3370fa30dadde492e7333d3d5a3406f3d625ff7f8",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Adoption/consumer-snapshots.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Adoption/decisions-and-deviations.md",
+      "original_working_sha256": "809c8c48c59920b430b65467b80c1871ea16112f7156b7c9be33d1482e802a72",
+      "current_working_sha256": "809c8c48c59920b430b65467b80c1871ea16112f7156b7c9be33d1482e802a72",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Adoption/decisions-and-deviations.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Adoption/profiles-and-obligations.md",
+      "original_working_sha256": "e2643b18fce3b627d089119f1237f947826df2082fe1dbf16af714fad68355e8",
+      "current_working_sha256": "e2643b18fce3b627d089119f1237f947826df2082fe1dbf16af714fad68355e8",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Adoption/profiles-and-obligations.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Adoption/version-and-compatibility.md",
+      "original_working_sha256": "3fd805d4bb9c7a6a8d02675952cfd067bba885a82ae4aff7926e915f4ab0ef3f",
+      "current_working_sha256": "3fd805d4bb9c7a6a8d02675952cfd067bba885a82ae4aff7926e915f4ab0ef3f",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Adoption/version-and-compatibility.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/README.md",
+      "original_working_sha256": "9b7e284e049c7db7b99202accca50a2e2df4c02a84e6880ad2dc2c508de96992",
+      "current_working_sha256": "9b7e284e049c7db7b99202accca50a2e2df4c02a84e6880ad2dc2c508de96992",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/AgenticDevelopment/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/bindings-and-materialization.md",
+      "original_working_sha256": "943e0f4802ca48f1172791ce663a54d3ca8348ff3f8dfc3aa7711faee2d6bbe0",
+      "current_working_sha256": "943e0f4802ca48f1172791ce663a54d3ca8348ff3f8dfc3aa7711faee2d6bbe0",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/AgenticDevelopment/bindings-and-materialization.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/capability-catalog.md",
+      "original_working_sha256": "00d9f644450ff04e6221506b9e9775b617ea4122a065c5888f04b11f69d15be1",
+      "current_working_sha256": "00d9f644450ff04e6221506b9e9775b617ea4122a065c5888f04b11f69d15be1",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/AgenticDevelopment/capability-catalog.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/capacity-and-coordination.md",
+      "original_working_sha256": "3bbd601f8b73ae7e160676ba083477e78b21cfed425194b19f6877ac6bc1a32d",
+      "current_working_sha256": "3bbd601f8b73ae7e160676ba083477e78b21cfed425194b19f6877ac6bc1a32d",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/AgenticDevelopment/capacity-and-coordination.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/composition-and-capabilities.md",
+      "original_working_sha256": "a4393c8075e1a5db41b0c88d1a65e55a130a26807837b24fca9d4f8fc14fe977",
+      "current_working_sha256": "a4393c8075e1a5db41b0c88d1a65e55a130a26807837b24fca9d4f8fc14fe977",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/AgenticDevelopment/composition-and-capabilities.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/contributor-authority.md",
+      "original_working_sha256": "17775fd44aa4dfb831cbebec06a5adc786111fe6943ffcb7df4432254b1a96ca",
+      "current_working_sha256": "17775fd44aa4dfb831cbebec06a5adc786111fe6943ffcb7df4432254b1a96ca",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/AgenticDevelopment/contributor-authority.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/delegation-handoff-and-escalation.md",
+      "original_working_sha256": "1b2c08b6f62e02eb2be66be9993ad3d8504192d1d5681d6b4aa162f0cd776e0a",
+      "current_working_sha256": "1b2c08b6f62e02eb2be66be9993ad3d8504192d1d5681d6b4aa162f0cd776e0a",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/AgenticDevelopment/delegation-handoff-and-escalation.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/glossary.md",
+      "original_working_sha256": "a3f907820891a18e8b1d1bba91ec06453a4b14cdb9e33d99f55aab57d27acdb4",
+      "current_working_sha256": "a3f907820891a18e8b1d1bba91ec06453a4b14cdb9e33d99f55aab57d27acdb4",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/AgenticDevelopment/glossary.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/protocols.md",
+      "original_working_sha256": "e5db504cb34c78a005df212b7b548c6c5569d34c51012818cb4e841015a85fc5",
+      "current_working_sha256": "e5db504cb34c78a005df212b7b548c6c5569d34c51012818cb4e841015a85fc5",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/AgenticDevelopment/protocols.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/role-and-specialist-catalog.md",
+      "original_working_sha256": "a5b5e55bfa3cb9135da68771eafaa668150ac74669bf41cd6977dc12d966f8b6",
+      "current_working_sha256": "a5b5e55bfa3cb9135da68771eafaa668150ac74669bf41cd6977dc12d966f8b6",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/AgenticDevelopment/role-and-specialist-catalog.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/traceability-drift-and-validation.md",
+      "original_working_sha256": "b2910c5c73db40c2e2c7a7ab8a2bddb80d47bf5b012323e643d81793b32d0186",
+      "current_working_sha256": "b2910c5c73db40c2e2c7a7ab8a2bddb80d47bf5b012323e643d81793b32d0186",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/AgenticDevelopment/traceability-drift-and-validation.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/workflows.md",
+      "original_working_sha256": "040df53e78e33c54b9703d0b0bee49a09a6cef789e35812522755d9650421396",
+      "current_working_sha256": "040df53e78e33c54b9703d0b0bee49a09a6cef789e35812522755d9650421396",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/AgenticDevelopment/workflows.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/README.md",
+      "original_working_sha256": "b55253e38f7848fa697bc242414b6477550bde6fb902a53280c5601e67471b99",
+      "current_working_sha256": "b55253e38f7848fa697bc242414b6477550bde6fb902a53280c5601e67471b99",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Architecture/LocalContracts/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md",
+      "original_working_sha256": "c62660b24dd2e15cc41b6bc8d0f0fcbbc06de4c2e415aeb910e3b94f47e208e8",
+      "current_working_sha256": "c62660b24dd2e15cc41b6bc8d0f0fcbbc06de4c2e415aeb910e3b94f47e208e8",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md",
+      "original_working_sha256": "ec02db81bc82b7344e297fda3151a35117d67957f090b55ff763cc0cf9a91ca2",
+      "current_working_sha256": "ec02db81bc82b7344e297fda3151a35117d67957f090b55ff763cc0cf9a91ca2",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/reconciliation-and-authority.md",
+      "original_working_sha256": "4c0b75c387edf45f9f5a1aec9b09d7faf4f5b211cd79f97cc53395ccf3fefbff",
+      "current_working_sha256": "4c0b75c387edf45f9f5a1aec9b09d7faf4f5b211cd79f97cc53395ccf3fefbff",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Architecture/LocalContracts/reconciliation-and-authority.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md",
+      "original_working_sha256": "aef921bafd66d02866201505a82da22dd69b4b2d10e358fc73f11b66dd023633",
+      "current_working_sha256": "aef921bafd66d02866201505a82da22dd69b4b2d10e358fc73f11b66dd023633",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md",
+      "original_working_sha256": "9fec74146b91c3209cafd945ca0d0c8e6d52d60125b09b9b8681491d64f165f0",
+      "current_working_sha256": "9fec74146b91c3209cafd945ca0d0c8e6d52d60125b09b9b8681491d64f165f0",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/README.md",
+      "original_working_sha256": "7198739334ec5e19b7be6c4d5c3254d742b546fa149bdcaac98c26d72bbca2dd",
+      "current_working_sha256": "7198739334ec5e19b7be6c4d5c3254d742b546fa149bdcaac98c26d72bbca2dd",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Architecture/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/behavior-and-state.md",
+      "original_working_sha256": "a1d6e287ba2bad612cc118a729ae04d72d4ba849605d62da7ba824ab04fb02b3",
+      "current_working_sha256": "a1d6e287ba2bad612cc118a729ae04d72d4ba849605d62da7ba824ab04fb02b3",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Architecture/behavior-and-state.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/boundaries-and-composition.md",
+      "original_working_sha256": "b4eade62da8557ae3eb7c273b3b9b3eb259cb8afb1ca0258e60211b29a0d7b9f",
+      "current_working_sha256": "b4eade62da8557ae3eb7c273b3b9b3eb259cb8afb1ca0258e60211b29a0d7b9f",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Architecture/boundaries-and-composition.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/components-and-contracts.md",
+      "original_working_sha256": "f8e2b2763a15d3a347c979d63c432c73c8e0595ba4d096a016debf03bd1bceea",
+      "current_working_sha256": "f8e2b2763a15d3a347c979d63c432c73c8e0595ba4d096a016debf03bd1bceea",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Architecture/components-and-contracts.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/design-principles.md",
+      "original_working_sha256": "ba440f48ca9e44fe5eb0a0e29e7512b0a699416dccd98874f8009d9c112a8528",
+      "current_working_sha256": "ba440f48ca9e44fe5eb0a0e29e7512b0a699416dccd98874f8009d9c112a8528",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Architecture/design-principles.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md",
+      "original_working_sha256": "27eec4009539c88c44b6a22870c567cec55f1bbe44f0a8347899c8ea82278d02",
+      "current_working_sha256": "27eec4009539c88c44b6a22870c567cec55f1bbe44f0a8347899c8ea82278d02",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Architecture/principles.md",
+      "original_working_sha256": "5995fc856ac07d3076d668d4ae31f55ad9506a24b7b9207807e8e3d03f40b61f",
+      "current_working_sha256": "5995fc856ac07d3076d668d4ae31f55ad9506a24b7b9207807e8e3d03f40b61f",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Architecture/principles.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/CI/README.md",
+      "original_working_sha256": "b4c3589a6429f42b7138d083325f4d72963a201ec9af1b17cedffc90e41bd2d3",
+      "current_working_sha256": "b4c3589a6429f42b7138d083325f4d72963a201ec9af1b17cedffc90e41bd2d3",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/CI/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/CI/automation-and-trust.md",
+      "original_working_sha256": "1640e2c80cac22464e736ccf1a6ab4c52a6fc5eb99d202b8145d3886ca95b027",
+      "current_working_sha256": "1640e2c80cac22464e736ccf1a6ab4c52a6fc5eb99d202b8145d3886ca95b027",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/CI/automation-and-trust.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/CI/check-selection-and-execution.md",
+      "original_working_sha256": "4263a361cad913ab9840cea3bce2cfcb7658161515163a5806f81aaa8b54e885",
+      "current_working_sha256": "4263a361cad913ab9840cea3bce2cfcb7658161515163a5806f81aaa8b54e885",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/CI/check-selection-and-execution.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/CI/packets-and-finalization.md",
+      "original_working_sha256": "847f1aa5fd083564778e3469a76112a2f1f7bd08362f073e28ec0f0a9220e729",
+      "current_working_sha256": "847f1aa5fd083564778e3469a76112a2f1f7bd08362f073e28ec0f0a9220e729",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/CI/packets-and-finalization.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/README.md",
+      "original_working_sha256": "423d10cf2f5ccda082a375e80fc5ffc642ec2c98ab4974b93385675768f32854",
+      "current_working_sha256": "423d10cf2f5ccda082a375e80fc5ffc642ec2c98ab4974b93385675768f32854",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/DomainModeling/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/behavior-and-construction.md",
+      "original_working_sha256": "d06b6e1f8dae8606efa633005b6432ff8705cf650a87254a47d95758ee511094",
+      "current_working_sha256": "d06b6e1f8dae8606efa633005b6432ff8705cf650a87254a47d95758ee511094",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/DomainModeling/behavior-and-construction.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/identity-and-values.md",
+      "original_working_sha256": "6eddd57718f26ac45ce5106b98d4d99e4c3aa813537bd20c42bd5ded6c7c109f",
+      "current_working_sha256": "6eddd57718f26ac45ce5106b98d4d99e4c3aa813537bd20c42bd5ded6c7c109f",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/DomainModeling/identity-and-values.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/invariants-and-aggregates.md",
+      "original_working_sha256": "dda33fb19ca2ba05cc46d6acac65214c8c584bb9a8c5dcc02b5eb1e72f88f7f7",
+      "current_working_sha256": "dda33fb19ca2ba05cc46d6acac65214c8c584bb9a8c5dcc02b5eb1e72f88f7f7",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/DomainModeling/invariants-and-aggregates.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/language-and-contexts.md",
+      "original_working_sha256": "a8dd5a7c078a7cbc2980667abe3cbff3756f1169d10d64c8700fe63ea4d025c3",
+      "current_working_sha256": "a8dd5a7c078a7cbc2980667abe3cbff3756f1169d10d64c8700fe63ea4d025c3",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/DomainModeling/language-and-contexts.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/participants-and-relationships.md",
+      "original_working_sha256": "11730af97e51e714fd9036b7380171e70f014b923a57002c0aaa04e5053e94b0",
+      "current_working_sha256": "11730af97e51e714fd9036b7380171e70f014b923a57002c0aaa04e5053e94b0",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/DomainModeling/participants-and-relationships.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/semantic-type-ownership.md",
+      "original_working_sha256": "cb821b179ad8896669862a357f9b778971c22f5a6aaea78448df6a322ffa6aa9",
+      "current_working_sha256": "cb821b179ad8896669862a357f9b778971c22f5a6aaea78448df6a322ffa6aa9",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/DomainModeling/semantic-type-ownership.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/temporal-meaning.md",
+      "original_working_sha256": "a0901eaed6209a01b52d794a4c38540a1e9a475926fae44c266ca02f1f1a9e06",
+      "current_working_sha256": "a0901eaed6209a01b52d794a4c38540a1e9a475926fae44c266ca02f1f1a9e06",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/DomainModeling/temporal-meaning.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/work-and-events.md",
+      "original_working_sha256": "c1461275b2ac2e6fd51979d6e8a1940df8ddaf4af6edffc935b9438f559a3953",
+      "current_working_sha256": "c1461275b2ac2e6fd51979d6e8a1940df8ddaf4af6edffc935b9438f559a3953",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/DomainModeling/work-and-events.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/README.md",
+      "original_working_sha256": "af024547656a7ff10024444f792a062f0224ba2b8adb4a05748ead2a2ebc0ae5",
+      "current_working_sha256": "af024547656a7ff10024444f792a062f0224ba2b8adb4a05748ead2a2ebc0ae5",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/IdentityAndAuthority/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/acting-context-and-policy.md",
+      "original_working_sha256": "798542a879fb0b51a7a6306b8e6ff55d112ec4b073d62c4ec32346abd4717e2b",
+      "current_working_sha256": "798542a879fb0b51a7a6306b8e6ff55d112ec4b073d62c4ec32346abd4717e2b",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/IdentityAndAuthority/acting-context-and-policy.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/attribution-and-accountability.md",
+      "original_working_sha256": "377541b7610aa36ee950e152e8ecd206f36ddc37ecb96796b4be123a1a0729e5",
+      "current_working_sha256": "377541b7610aa36ee950e152e8ecd206f36ddc37ecb96796b4be123a1a0729e5",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/IdentityAndAuthority/attribution-and-accountability.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/authority-boundaries.md",
+      "original_working_sha256": "b5db6aba1be304717d90aca60759b8aee9b47406a076e05615aede0d442c86b0",
+      "current_working_sha256": "b5db6aba1be304717d90aca60759b8aee9b47406a076e05615aede0d442c86b0",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/IdentityAndAuthority/authority-boundaries.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/delegation-and-privileged-operations.md",
+      "original_working_sha256": "64fef234afb3d0268f52e8612e83c9223d40f80ab126acd044cca70fdbc44ae9",
+      "current_working_sha256": "64fef234afb3d0268f52e8612e83c9223d40f80ab126acd044cca70fdbc44ae9",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/IdentityAndAuthority/delegation-and-privileged-operations.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/evidence-freshness-and-revocation.md",
+      "original_working_sha256": "f8c860c6947a1f2252254cfddf54d316ad784bafd5e069878c83fe186179fd17",
+      "current_working_sha256": "f8c860c6947a1f2252254cfddf54d316ad784bafd5e069878c83fe186179fd17",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/IdentityAndAuthority/evidence-freshness-and-revocation.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/identity-and-authentication.md",
+      "original_working_sha256": "c58dce5bd00b17788ee46911bcc3249f993eb6cf1b136f0bc26cba9093c2dcd8",
+      "current_working_sha256": "c58dce5bd00b17788ee46911bcc3249f993eb6cf1b136f0bc26cba9093c2dcd8",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/IdentityAndAuthority/identity-and-authentication.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/IdentityAndAuthority/resource-scope-and-relationships.md",
+      "original_working_sha256": "e37fddb9d98f4148536cf159bcd0a570f64cd91e3c6901d062667ed41874b7a6",
+      "current_working_sha256": "e37fddb9d98f4148536cf159bcd0a570f64cd91e3c6901d062667ed41874b7a6",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/IdentityAndAuthority/resource-scope-and-relationships.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/Documentation-Ontology.md",
+      "original_working_sha256": "41656fd9e88b043bac6387fb6a9e349d4270d7cbf4805cfcac08f9a71547290f",
+      "current_working_sha256": "41656fd9e88b043bac6387fb6a9e349d4270d7cbf4805cfcac08f9a71547290f",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Ontology/Documentation-Ontology.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/README.md",
+      "original_working_sha256": "6f43712dad03409c08d9ba9efc92d3c8da1f30f110b52ca0808481b73e359765",
+      "current_working_sha256": "6f43712dad03409c08d9ba9efc92d3c8da1f30f110b52ca0808481b73e359765",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Ontology/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/authoritative_content.md",
+      "original_working_sha256": "419eb30de80889541b4f55968b70f53e5d03cb92d1891e89d58be7dd286a842e",
+      "current_working_sha256": "419eb30de80889541b4f55968b70f53e5d03cb92d1891e89d58be7dd286a842e",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Ontology/authoritative_content.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/base_metadata.md",
+      "original_working_sha256": "990cfafc5f870b07d719fadf582f9865872e7fb65b0ac537dc7ed0a00691a868",
+      "current_working_sha256": "990cfafc5f870b07d719fadf582f9865872e7fb65b0ac537dc7ed0a00691a868",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Ontology/base_metadata.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/general_content.md",
+      "original_working_sha256": "ba9eb0013b3a28754124ca436fa046b15f65d70fa3d5c03a38972e0cf3b478de",
+      "current_working_sha256": "ba9eb0013b3a28754124ca436fa046b15f65d70fa3d5c03a38972e0cf3b478de",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Ontology/general_content.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Ontology/planning_content.md",
+      "original_working_sha256": "cfe63f0128ddfce0ddd447621664bcab4c6e12d9f251a3bd0bacdd67e34eec01",
+      "current_working_sha256": "cfe63f0128ddfce0ddd447621664bcab4c6e12d9f251a3bd0bacdd67e34eec01",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Ontology/planning_content.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/README.md",
+      "original_working_sha256": "6e5a1daf4f1894ca7c962b66ebc51a56f8182d24c3c957add90d9e0910fe7b2a",
+      "current_working_sha256": "6e5a1daf4f1894ca7c962b66ebc51a56f8182d24c3c957add90d9e0910fe7b2a",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Persistence/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/publication-and-retries.md",
+      "original_working_sha256": "f48e9803178e893938fd3c08c9974d93d0c5f99a572520aabdc7133f4b4ecc74",
+      "current_working_sha256": "f48e9803178e893938fd3c08c9974d93d0c5f99a572520aabdc7133f4b4ecc74",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Persistence/publication-and-retries.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/record-identity-standard.md",
+      "original_working_sha256": "e48a6f2a4d6e3cb80e8940da3edfec613eb2178ff372d1f81505557a605a8a14",
+      "current_working_sha256": "e48a6f2a4d6e3cb80e8940da3edfec613eb2178ff372d1f81505557a605a8a14",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Persistence/record-identity-standard.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/recovery-and-verification.md",
+      "original_working_sha256": "94ea86815d82ba54730f226a6c7d60a17bb1d336b88911631689e9fd7c0b4da2",
+      "current_working_sha256": "94ea86815d82ba54730f226a6c7d60a17bb1d336b88911631689e9fd7c0b4da2",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Persistence/recovery-and-verification.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/schema-evolution.md",
+      "original_working_sha256": "2c5beff1ccf13491dc5a327211c03737457c76774de7a07ae7112738ec782e7d",
+      "current_working_sha256": "2c5beff1ccf13491dc5a327211c03737457c76774de7a07ae7112738ec782e7d",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Persistence/schema-evolution.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/state-ownership-and-projections.md",
+      "original_working_sha256": "4673cd01887f52a7453ab47e5a6b99ce70580936b901f57a848c8af7dcdb334c",
+      "current_working_sha256": "4673cd01887f52a7453ab47e5a6b99ce70580936b901f57a848c8af7dcdb334c",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Persistence/state-ownership-and-projections.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/storage-contracts.md",
+      "original_working_sha256": "a724cdc4041c8e30cfbb670825c3da83eb27862d8032c101c31ccbc502c58c79",
+      "current_working_sha256": "a724cdc4041c8e30cfbb670825c3da83eb27862d8032c101c31ccbc502c58c79",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Persistence/storage-contracts.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/temporal-storage-and-correction.md",
+      "original_working_sha256": "77c9ea15778a8ae0c65b6e52cbf42c71b66f60c14c507fa32cc14f3668279412",
+      "current_working_sha256": "77c9ea15778a8ae0c65b6e52cbf42c71b66f60c14c507fa32cc14f3668279412",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Persistence/temporal-storage-and-correction.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md",
+      "original_working_sha256": "5f270defe2a569121f38994421429133040dbaf889fc8a2ec07b9b209ccd5653",
+      "current_working_sha256": "5f270defe2a569121f38994421429133040dbaf889fc8a2ec07b9b209ccd5653",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Planning/README.md",
+      "original_working_sha256": "14bd1bf540b2d5915a08aeb7de823712bd7d05fc32cfd40693884fd4344ff4a2",
+      "current_working_sha256": "14bd1bf540b2d5915a08aeb7de823712bd7d05fc32cfd40693884fd4344ff4a2",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Planning/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Planning/architecture-assessment.md",
+      "original_working_sha256": "5965b09346289231df400793339b8e758aa7c565210a10e062c9c053fcb8da2d",
+      "current_working_sha256": "5965b09346289231df400793339b8e758aa7c565210a10e062c9c053fcb8da2d",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Planning/architecture-assessment.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md",
+      "original_working_sha256": "404d7747c6944975af9b5ee8cdeda0fed5b5d480561bfd92d214b19dac438d5c",
+      "current_working_sha256": "404d7747c6944975af9b5ee8cdeda0fed5b5d480561bfd92d214b19dac438d5c",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md",
+      "original_working_sha256": "ba31c7c7efd7b2643437943abbefcfc5287fbf8cc26d938490ebceb759aaaf5b",
+      "current_working_sha256": "ba31c7c7efd7b2643437943abbefcfc5287fbf8cc26d938490ebceb759aaaf5b",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+      "original_working_sha256": "98bf53088ffeddb98e87516e034c141b9bda8d5e192265fa90672f1260904ab2",
+      "current_working_sha256": "98bf53088ffeddb98e87516e034c141b9bda8d5e192265fa90672f1260904ab2",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Planning/grounded-discovery.md",
+      "original_working_sha256": "297488ecd23e506e639747e324d7adb7dece585116a1c0b54402629d06983838",
+      "current_working_sha256": "297488ecd23e506e639747e324d7adb7dece585116a1c0b54402629d06983838",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Planning/grounded-discovery.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Planning/intent-and-readiness.md",
+      "original_working_sha256": "0cf38d1ec384a3e87120bfb058d5bda0997704a9aa124e005f5fa8ee8f3b0198",
+      "current_working_sha256": "0cf38d1ec384a3e87120bfb058d5bda0997704a9aa124e005f5fa8ee8f3b0198",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Planning/intent-and-readiness.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md",
+      "original_working_sha256": "78db4437db7c501d0502bb64c0d8e5ef5a5594b9c49580093932ff15f25b5655",
+      "current_working_sha256": "78db4437db7c501d0502bb64c0d8e5ef5a5594b9c49580093932ff15f25b5655",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/RepoManagement/README.md",
+      "original_working_sha256": "50a1378e610239bfee5eba009e457f5c811e234c13908bbe3bcb11378497af1f",
+      "current_working_sha256": "50a1378e610239bfee5eba009e457f5c811e234c13908bbe3bcb11378497af1f",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/RepoManagement/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/RepoManagement/audit-and-delivery.md",
+      "original_working_sha256": "4f313b0bf7ea9a894e3938e16a5740c2fe195e0ff21dbfe46a4ca8a6a910a505",
+      "current_working_sha256": "4f313b0bf7ea9a894e3938e16a5740c2fe195e0ff21dbfe46a4ca8a6a910a505",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/RepoManagement/audit-and-delivery.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/RepoManagement/branches-and-integration.md",
+      "original_working_sha256": "f35416d99e31dd56827a6cece3cbc3ac4b6718db0bb89b6758e46f07f70c7816",
+      "current_working_sha256": "f35416d99e31dd56827a6cece3cbc3ac4b6718db0bb89b6758e46f07f70c7816",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/RepoManagement/branches-and-integration.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/RepoManagement/delegated-maintenance.md",
+      "original_working_sha256": "1548856c19e6137b7d757f63d66241a1bd080e04fd858701668131a766c41203",
+      "current_working_sha256": "1548856c19e6137b7d757f63d66241a1bd080e04fd858701668131a766c41203",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/RepoManagement/delegated-maintenance.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/RepoManagement/operation-authority.md",
+      "original_working_sha256": "2911c4b6c0944c8bf84e2d2c5bbb0d2669fe91e0484c1bad503a3e8c9434ec87",
+      "current_working_sha256": "2911c4b6c0944c8bf84e2d2c5bbb0d2669fe91e0484c1bad503a3e8c9434ec87",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/RepoManagement/operation-authority.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/RepoManagement/principals-and-permissions.md",
+      "original_working_sha256": "f4ac9b4ba33203cf4b69ab885c644d5e5ce7b0317a016a226299c0e2e5fb1355",
+      "current_working_sha256": "f4ac9b4ba33203cf4b69ab885c644d5e5ce7b0317a016a226299c0e2e5fb1355",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/RepoManagement/principals-and-permissions.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/AgentRuntime/README.md",
+      "original_working_sha256": "c6ba02d3b553e0ed533f4b99f853a1dd74537a026a01b37418f4e461ad24b656",
+      "current_working_sha256": "c6ba02d3b553e0ed533f4b99f853a1dd74537a026a01b37418f4e461ad24b656",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Supplements/AgentRuntime/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Frontend/README.md",
+      "original_working_sha256": "9505c0ed3498ffab2ac30a758b4ecc0ae2c703ccf22e7fd073b8f82711e9e6cf",
+      "current_working_sha256": "9505c0ed3498ffab2ac30a758b4ecc0ae2c703ccf22e7fd073b8f82711e9e6cf",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Supplements/Frontend/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Frontend/styling-tooling-and-desktop.md",
+      "original_working_sha256": "91007ca38dfe4fc47633fbf7b7cf7f94e0d60e74b13ba1dd1b4416180cf39eb8",
+      "current_working_sha256": "91007ca38dfe4fc47633fbf7b7cf7f94e0d60e74b13ba1dd1b4416180cf39eb8",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Supplements/Frontend/styling-tooling-and-desktop.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Frontend/typed-ui-and-state.md",
+      "original_working_sha256": "61bec8afb83d2ba0d4ecb3f4b22256ed7b2846c6f7f87160d29a7df4d17ec7ff",
+      "current_working_sha256": "61bec8afb83d2ba0d4ecb3f4b22256ed7b2846c6f7f87160d29a7df4d17ec7ff",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Supplements/Frontend/typed-ui-and-state.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/GitHub/README.md",
+      "original_working_sha256": "5f0605408ce2b634b386c91b9e1237c05756008545190480dd010fc847958476",
+      "current_working_sha256": "5f0605408ce2b634b386c91b9e1237c05756008545190480dd010fc847958476",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Supplements/GitHub/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Python/README.md",
+      "original_working_sha256": "693d1d0c1b16ea95c4c80c5804b0e07b3e83ad991cae9c978c75126cbb455a7a",
+      "current_working_sha256": "693d1d0c1b16ea95c4c80c5804b0e07b3e83ad991cae9c978c75126cbb455a7a",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Supplements/Python/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Python/implementation-standard.md",
+      "original_working_sha256": "e70784da2528bd519682c09f2d5455f9ebd89566046bbd268606bba50bdfdcd2",
+      "current_working_sha256": "e70784da2528bd519682c09f2d5455f9ebd89566046bbd268606bba50bdfdcd2",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Supplements/Python/implementation-standard.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Python/models-wiring-and-tests.md",
+      "original_working_sha256": "803bc9bb141f08213b63491f457ac06293b7fa2c22577d0862ee46c97e71b5ac",
+      "current_working_sha256": "803bc9bb141f08213b63491f457ac06293b7fa2c22577d0862ee46c97e71b5ac",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Supplements/Python/models-wiring-and-tests.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Python/orm-and-migrations.md",
+      "original_working_sha256": "28811bd04c0304472294525006f030a3abeb5f029213cb0816261f6e04881452",
+      "current_working_sha256": "28811bd04c0304472294525006f030a3abeb5f029213cb0816261f6e04881452",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Supplements/Python/orm-and-migrations.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Python/packages-and-contracts.md",
+      "original_working_sha256": "7e388329cfb80035b9ed9a6d7c4d592cce9cc73c4c8bd3ba0c99f6361672572d",
+      "current_working_sha256": "7e388329cfb80035b9ed9a6d7c4d592cce9cc73c4c8bd3ba0c99f6361672572d",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Supplements/Python/packages-and-contracts.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/README.md",
+      "original_working_sha256": "490c3bd88bea6c29d8bf3e861d0beae1dd6ee9d509a9c96d672c6cbdac00f652",
+      "current_working_sha256": "490c3bd88bea6c29d8bf3e861d0beae1dd6ee9d509a9c96d672c6cbdac00f652",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Supplements/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Verification/README.md",
+      "original_working_sha256": "40d53b3dfff56f0a81e4dfbaa56d0c5bab67ebd95e44dc5a7aadfd6725d85d70",
+      "current_working_sha256": "40d53b3dfff56f0a81e4dfbaa56d0c5bab67ebd95e44dc5a7aadfd6725d85d70",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Verification/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Verification/evidence-and-freshness.md",
+      "original_working_sha256": "c876ac7103ea04d7a624fff6d9865662218ce79618dd63fb41e6353c23f472f6",
+      "current_working_sha256": "c876ac7103ea04d7a624fff6d9865662218ce79618dd63fb41e6353c23f472f6",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Verification/evidence-and-freshness.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Verification/gate-and-risk-disposition.md",
+      "original_working_sha256": "b6f3cc61f388251f3fa8d68c0cb03e7748a6e0fde5b8397182b020a1faa5da2e",
+      "current_working_sha256": "b6f3cc61f388251f3fa8d68c0cb03e7748a6e0fde5b8397182b020a1faa5da2e",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Verification/gate-and-risk-disposition.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Verification/independent-review-and-findings.md",
+      "original_working_sha256": "ee3f13d3487a49e0021331c1bcd0fc66efcf5bc36ad2e51025a603f7a53a7cef",
+      "current_working_sha256": "ee3f13d3487a49e0021331c1bcd0fc66efcf5bc36ad2e51025a603f7a53a7cef",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Verification/independent-review-and-findings.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Verification/scope-and-negative-paths.md",
+      "original_working_sha256": "300961c4e25e7a87164736cbfe9e8ca502c5ef96f2b51a4ca0b4505a54071f6e",
+      "current_working_sha256": "300961c4e25e7a87164736cbfe9e8ca502c5ef96f2b51a4ca0b4505a54071f6e",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Verification/scope-and-negative-paths.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Verification/visual-product-review.md",
+      "original_working_sha256": "63c81f027743a40bfa9864b613a2617cae91a04f925021c55580fc0c2d6b7108",
+      "current_working_sha256": "63c81f027743a40bfa9864b613a2617cae91a04f925021c55580fc0c2d6b7108",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Canon/Verification/visual-product-review.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Identity/approval-and-deviation-policy.md",
+      "original_working_sha256": "37b131bccb5a7df7047463e4d47689a1589a2c6607f347991eba9c7712c200da",
+      "current_working_sha256": "37b131bccb5a7df7047463e4d47689a1589a2c6607f347991eba9c7712c200da",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Identity/approval-and-deviation-policy.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+      "original_working_sha256": "c41dd92f7e2716826e7b5a6001a3aa81bd467f0c7f7538582669ea3be76d8e08",
+      "current_working_sha256": "c41dd92f7e2716826e7b5a6001a3aa81bd467f0c7f7538582669ea3be76d8e08",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Identity/core-profile-obligations.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Identity/initial-profile-and-version-policy.md",
+      "original_working_sha256": "211ccc5bf6aba8cd6e4cfef7f7790e383d0297ef8572d529a6b2d57846f40656",
+      "current_working_sha256": "211ccc5bf6aba8cd6e4cfef7f7790e383d0297ef8572d529a6b2d57846f40656",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Identity/initial-profile-and-version-policy.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Identity/initial-release-scope.md",
+      "original_working_sha256": "ee6bf70c20dd0729cf1950304581d92f44d0422999f6cbb1f2e77c5b151308b8",
+      "current_working_sha256": "ee6bf70c20dd0729cf1950304581d92f44d0422999f6cbb1f2e77c5b151308b8",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Identity/initial-release-scope.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Identity/repository-authoring.md",
+      "original_working_sha256": "f547ace77c1948af660d2cf65dac836f26a49188fe45b4c886aed6b8a64f4443",
+      "current_working_sha256": "f547ace77c1948af660d2cf65dac836f26a49188fe45b4c886aed6b8a64f4443",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Identity/repository-authoring.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Authoritative/Identity/repository-operations.md",
+      "original_working_sha256": "efe64871b15912bb9c39867cec38fa5c9339de156197d7cfd407cc7296dd2deb",
+      "current_working_sha256": "efe64871b15912bb9c39867cec38fa5c9339de156197d7cfd407cc7296dd2deb",
+      "unchanged": true,
+      "current_path": "docs/Authoritative/Identity/repository-operations.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Planning/adoption-and-versioning-candidates.md",
+      "original_working_sha256": "84ab7d86f7eab6b7f7eb5955cee7808d1409a97d54d6c88d982c0c3c26ae27ac",
+      "current_working_sha256": "84ab7d86f7eab6b7f7eb5955cee7808d1409a97d54d6c88d982c0c3c26ae27ac",
+      "unchanged": true,
+      "current_path": "docs/Planning/adoption-and-versioning-candidates.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Planning/agentic-guarantee-candidates.md",
+      "original_working_sha256": "47b230c8e356d6fd4c97a22f5783af8207716846cac00bc476543a5fae2ba24d",
+      "current_working_sha256": "47b230c8e356d6fd4c97a22f5783af8207716846cac00bc476543a5fae2ba24d",
+      "unchanged": true,
+      "current_path": "docs/Planning/agentic-guarantee-candidates.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Planning/architecture-decision-proposals.md",
+      "original_working_sha256": "953150d2be3699891931254c679aa94eff21f8ca7ec4d3e4e59ee02bb5fefbd0",
+      "current_working_sha256": "953150d2be3699891931254c679aa94eff21f8ca7ec4d3e4e59ee02bb5fefbd0",
+      "unchanged": true,
+      "current_path": "docs/Planning/architecture-decision-proposals.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Planning/assurance-and-stack-candidates.md",
+      "original_working_sha256": "1c956b61f25233fd4557820c5ba2c59dc8090a88de4f3369060e77d652898d97",
+      "current_working_sha256": "1c956b61f25233fd4557820c5ba2c59dc8090a88de4f3369060e77d652898d97",
+      "unchanged": true,
+      "current_path": "docs/Planning/assurance-and-stack-candidates.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Planning/authority-guarantee-candidates.md",
+      "original_working_sha256": "803b87ee08503e1f7787901f678486d30068bc6f4951450f52822fb19a5c3a42",
+      "current_working_sha256": "803b87ee08503e1f7787901f678486d30068bc6f4951450f52822fb19a5c3a42",
+      "unchanged": true,
+      "current_path": "docs/Planning/authority-guarantee-candidates.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Planning/buildout-status.md",
+      "original_working_sha256": "0e4aade309eb92ff4ffa7764559f6d9689c8d17b29739f7cb0df83c41a479eab",
+      "current_working_sha256": "0e4aade309eb92ff4ffa7764559f6d9689c8d17b29739f7cb0df83c41a479eab",
+      "unchanged": true,
+      "current_path": "docs/Planning/buildout-status.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Planning/initial-release-buildout.md",
+      "original_working_sha256": "249b4489559c3f85e10497100608cbdc9615651c6809a279bb501a117e6a3e1d",
+      "current_working_sha256": "249b4489559c3f85e10497100608cbdc9615651c6809a279bb501a117e6a3e1d",
+      "unchanged": true,
+      "current_path": "docs/Planning/initial-release-buildout.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Planning/initial-release-decision-bundle.md",
+      "original_working_sha256": "9021f413734260a1e8a973e43bd764826b7e66c17e0847d18433aab38f4aa832",
+      "current_working_sha256": "9021f413734260a1e8a973e43bd764826b7e66c17e0847d18433aab38f4aa832",
+      "unchanged": true,
+      "current_path": "docs/Planning/initial-release-decision-bundle.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Planning/initial-release-decision-explanation.md",
+      "original_working_sha256": "4a76447c09834536933b21466b203f8aa31a6e31ab688f7e645257553e5b3a70",
+      "current_working_sha256": "4a76447c09834536933b21466b203f8aa31a6e31ab688f7e645257553e5b3a70",
+      "unchanged": true,
+      "current_path": "docs/Planning/initial-release-decision-explanation.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Planning/initial-release-source-disposition.json",
+      "original_working_sha256": "bff367fdfbeb9930cdb56288cf85d79e06bb5bf77a7ade02281ea7157fae8492",
+      "current_working_sha256": "bff367fdfbeb9930cdb56288cf85d79e06bb5bf77a7ade02281ea7157fae8492",
+      "unchanged": true,
+      "current_path": "docs/Planning/initial-release-source-disposition.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Planning/maintainer-entry.md",
+      "original_working_sha256": "61c7b3d83af74e0d8121210d1d860e189409aecdb4cf96a7bf29072b5a7e7931",
+      "current_working_sha256": "61c7b3d83af74e0d8121210d1d860e189409aecdb4cf96a7bf29072b5a7e7931",
+      "unchanged": true,
+      "current_path": "docs/Planning/maintainer-entry.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Planning/state-guarantee-candidates.md",
+      "original_working_sha256": "979ce800a7284c371c4d46695e6fbc075c8823a66a4a8cdc9f1890ccfb8d2e0f",
+      "current_working_sha256": "979ce800a7284c371c4d46695e6fbc075c8823a66a4a8cdc9f1890ccfb8d2e0f",
+      "unchanged": true,
+      "current_path": "docs/Planning/state-guarantee-candidates.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Planning/wp13-execution.md",
+      "original_working_sha256": "8512ae0e470c295493860f04dfb0709f11f38aa286a90498403127f10840f98a",
+      "current_working_sha256": "8512ae0e470c295493860f04dfb0709f11f38aa286a90498403127f10840f98a",
+      "unchanged": true,
+      "current_path": "docs/Planning/wp13-execution.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/README.md",
+      "original_working_sha256": "32827df57a5f8a28f4334d3ff0bf0f1eff8dd676254d736e7461ee675b24fc60",
+      "current_working_sha256": "32827df57a5f8a28f4334d3ff0bf0f1eff8dd676254d736e7461ee675b24fc60",
+      "unchanged": true,
+      "current_path": "docs/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/adoption-observations.json",
+      "original_working_sha256": "d208045b933d6e34e5ee36903274cf7deb67026cca15c8552aa34fc0c0a65991",
+      "current_working_sha256": "d208045b933d6e34e5ee36903274cf7deb67026cca15c8552aa34fc0c0a65991",
+      "unchanged": true,
+      "current_path": "docs/Reviews/adoption-observations.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/adoption-source-inputs.json",
+      "original_working_sha256": "17d44dfb47df97f45c1129c0a961f354d796b5d634f61a92d0e0aacac0dad5c8",
+      "current_working_sha256": "17d44dfb47df97f45c1129c0a961f354d796b5d634f61a92d0e0aacac0dad5c8",
+      "unchanged": true,
+      "current_path": "docs/Reviews/adoption-source-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/adoption-source-reconciliation.md",
+      "original_working_sha256": "3960d73620212e5b81646f1492e1d0dc4614b41a5f51a3804f26f0fe173af39a",
+      "current_working_sha256": "3960d73620212e5b81646f1492e1d0dc4614b41a5f51a3804f26f0fe173af39a",
+      "unchanged": true,
+      "current_path": "docs/Reviews/adoption-source-reconciliation.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/agentic-development-check-inputs.json",
+      "original_working_sha256": "a55d08babc6afd08cea83de9a13331d7b4f78f2bda036b6a48078748d6c0c811",
+      "current_working_sha256": "a55d08babc6afd08cea83de9a13331d7b4f78f2bda036b6a48078748d6c0c811",
+      "unchanged": true,
+      "current_path": "docs/Reviews/agentic-development-check-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/agentic-development-source-inputs.json",
+      "original_working_sha256": "2e8ba652fb87a91bfe82058a515fe31a1200708ca883321e0dc6764bf3664a0c",
+      "current_working_sha256": "2e8ba652fb87a91bfe82058a515fe31a1200708ca883321e0dc6764bf3664a0c",
+      "unchanged": true,
+      "current_path": "docs/Reviews/agentic-development-source-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/agentic-development-source-observations.json",
+      "original_working_sha256": "bc3042826dd4ed7b7d4a7bda98ce4dc0738715a06eb9d6e2757477d421af4d41",
+      "current_working_sha256": "bc3042826dd4ed7b7d4a7bda98ce4dc0738715a06eb9d6e2757477d421af4d41",
+      "unchanged": true,
+      "current_path": "docs/Reviews/agentic-development-source-observations.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/agentic-development-source-reconciliation.md",
+      "original_working_sha256": "4fa8369ab464ddd5e5830353155dbf527326110722c6b8800eaf67496c247d7a",
+      "current_working_sha256": "4fa8369ab464ddd5e5830353155dbf527326110722c6b8800eaf67496c247d7a",
+      "unchanged": true,
+      "current_path": "docs/Reviews/agentic-development-source-reconciliation.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/architecture-check-inputs.json",
+      "original_working_sha256": "44e206411e6cd3401fde45342d5d63fdb9480655ce265a4e824035e8c2a68861",
+      "current_working_sha256": "44e206411e6cd3401fde45342d5d63fdb9480655ce265a4e824035e8c2a68861",
+      "unchanged": true,
+      "current_path": "docs/Reviews/architecture-check-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/architecture-source-inputs.json",
+      "original_working_sha256": "2f3f6749ab3f2d4b30905d078b89d7a1b3c7ae5a5ce4640a1152d3e81410e78d",
+      "current_working_sha256": "2f3f6749ab3f2d4b30905d078b89d7a1b3c7ae5a5ce4640a1152d3e81410e78d",
+      "unchanged": true,
+      "current_path": "docs/Reviews/architecture-source-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/architecture-source-reconciliation.md",
+      "original_working_sha256": "a8228e545fbff0a9da0d1ce3dc8d8ef007511b879c192ddde658717f0d252b73",
+      "current_working_sha256": "a8228e545fbff0a9da0d1ce3dc8d8ef007511b879c192ddde658717f0d252b73",
+      "unchanged": true,
+      "current_path": "docs/Reviews/architecture-source-reconciliation.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/assurance-check-inputs.json",
+      "original_working_sha256": "b481ca36f476e30ae77ab889fff24898d2f62f196ddf29dac463cbf2037701c1",
+      "current_working_sha256": "b481ca36f476e30ae77ab889fff24898d2f62f196ddf29dac463cbf2037701c1",
+      "unchanged": true,
+      "current_path": "docs/Reviews/assurance-check-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/assurance-observations.json",
+      "original_working_sha256": "26abc0b29e18a2ee8badc7274402ea664865b55562fe297910acee511df02272",
+      "current_working_sha256": "26abc0b29e18a2ee8badc7274402ea664865b55562fe297910acee511df02272",
+      "unchanged": true,
+      "current_path": "docs/Reviews/assurance-observations.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/assurance-source-inputs.json",
+      "original_working_sha256": "c323712e7067e108307e64535ddfc5b4a7f2bc5707b28f97ee8c8e01355a2646",
+      "current_working_sha256": "c323712e7067e108307e64535ddfc5b4a7f2bc5707b28f97ee8c8e01355a2646",
+      "unchanged": true,
+      "current_path": "docs/Reviews/assurance-source-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/assurance-source-reconciliation.md",
+      "original_working_sha256": "996dac49ce9b8a719f1bdc9308f49db014b6bc145f7f96223c95c7efda105bd2",
+      "current_working_sha256": "996dac49ce9b8a719f1bdc9308f49db014b6bc145f7f96223c95c7efda105bd2",
+      "unchanged": true,
+      "current_path": "docs/Reviews/assurance-source-reconciliation.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/domain-modeling-check-inputs.json",
+      "original_working_sha256": "3067337521e84b8d363ffbddada7fdce58e76b22f955b7ea0fe2edcb1d588173",
+      "current_working_sha256": "3067337521e84b8d363ffbddada7fdce58e76b22f955b7ea0fe2edcb1d588173",
+      "unchanged": true,
+      "current_path": "docs/Reviews/domain-modeling-check-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/domain-modeling-source-inputs.json",
+      "original_working_sha256": "3a706925f4061a7a06220950386a99cc07aaa30101796d69ddd5bcce3c5f58e1",
+      "current_working_sha256": "3a706925f4061a7a06220950386a99cc07aaa30101796d69ddd5bcce3c5f58e1",
+      "unchanged": true,
+      "current_path": "docs/Reviews/domain-modeling-source-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/domain-modeling-source-reconciliation.md",
+      "original_working_sha256": "14aac51dc51e15b077e1c1c22b49a52e45eae4a93b0be8f7bec4634b86d4abcf",
+      "current_working_sha256": "14aac51dc51e15b077e1c1c22b49a52e45eae4a93b0be8f7bec4634b86d4abcf",
+      "unchanged": true,
+      "current_path": "docs/Reviews/domain-modeling-source-reconciliation.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/final-source-inputs.json",
+      "original_working_sha256": "ce367bf0477ce4989ac3182eb58834b204facab3cb591aa7a6933f4937748644",
+      "current_working_sha256": "ce367bf0477ce4989ac3182eb58834b204facab3cb591aa7a6933f4937748644",
+      "unchanged": true,
+      "current_path": "docs/Reviews/final-source-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/final-source-reconciliation.md",
+      "original_working_sha256": "1d4bba6b70f125cfd4d9da42b85481ef0a354655403428782a5f3f2475c442d8",
+      "current_working_sha256": "1d4bba6b70f125cfd4d9da42b85481ef0a354655403428782a5f3f2475c442d8",
+      "unchanged": true,
+      "current_path": "docs/Reviews/final-source-reconciliation.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/foundation-assessment.md",
+      "original_working_sha256": "1dc1544eb57b6dc27918f99eae27ab1887a6e45b936d66f4250294aec811d191",
+      "current_working_sha256": "1dc1544eb57b6dc27918f99eae27ab1887a6e45b936d66f4250294aec811d191",
+      "unchanged": true,
+      "current_path": "docs/Reviews/foundation-assessment.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/foundation-check-inputs.json",
+      "original_working_sha256": "cd3a53d40142bf793eed86c6f5afb14778325f60bbd308312263ff0a750cdc79",
+      "current_working_sha256": "cd3a53d40142bf793eed86c6f5afb14778325f60bbd308312263ff0a750cdc79",
+      "unchanged": true,
+      "current_path": "docs/Reviews/foundation-check-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/identity-authority-check-inputs.json",
+      "original_working_sha256": "d950fb0c7d33e7f73bff3a3315b862f7f008d2e4733cb40f6a53885d90057d16",
+      "current_working_sha256": "d950fb0c7d33e7f73bff3a3315b862f7f008d2e4733cb40f6a53885d90057d16",
+      "unchanged": true,
+      "current_path": "docs/Reviews/identity-authority-check-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/identity-authority-source-inputs.json",
+      "original_working_sha256": "afa39bd4264cee5994c6f16136c9cb34cc4b1d876a5352ec46c80ca902d6bfbb",
+      "current_working_sha256": "afa39bd4264cee5994c6f16136c9cb34cc4b1d876a5352ec46c80ca902d6bfbb",
+      "unchanged": true,
+      "current_path": "docs/Reviews/identity-authority-source-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/identity-authority-source-reconciliation.md",
+      "original_working_sha256": "9ede882c85f9f3263c32d0462927733aa5d9fc837582c767583320bf52ced390",
+      "current_working_sha256": "9ede882c85f9f3263c32d0462927733aa5d9fc837582c767583320bf52ced390",
+      "unchanged": true,
+      "current_path": "docs/Reviews/identity-authority-source-reconciliation.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/initial-release-candidate-inventory.json",
+      "original_working_sha256": "96f39ccc7c178813a2c09dec695de124ad05813a5932accbfb809c1403d46bcb",
+      "current_working_sha256": "96f39ccc7c178813a2c09dec695de124ad05813a5932accbfb809c1403d46bcb",
+      "unchanged": true,
+      "current_path": "docs/Reviews/initial-release-candidate-inventory.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/lighthouse-source-inputs.json",
+      "original_working_sha256": "dca78c6833a10707cd8de81084f94ab1f069ea07f073637a1375d93c5b80a494",
+      "current_working_sha256": "dca78c6833a10707cd8de81084f94ab1f069ea07f073637a1375d93c5b80a494",
+      "unchanged": true,
+      "current_path": "docs/Reviews/lighthouse-source-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/lighthouse-source-reconciliation.md",
+      "original_working_sha256": "b7a1866e1abaa33dc158acfe4d3001289086dc442eaf15cf28c2d11b1427b873",
+      "current_working_sha256": "b7a1866e1abaa33dc158acfe4d3001289086dc442eaf15cf28c2d11b1427b873",
+      "unchanged": true,
+      "current_path": "docs/Reviews/lighthouse-source-reconciliation.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/lighthouse-verification.json",
+      "original_working_sha256": "b9c43bdb050fd1112de6b337ba1c820372fc79bf4eaca61e2839e5556d1b192e",
+      "current_working_sha256": "b9c43bdb050fd1112de6b337ba1c820372fc79bf4eaca61e2839e5556d1b192e",
+      "unchanged": true,
+      "current_path": "docs/Reviews/lighthouse-verification.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/local-contract-check-inputs.json",
+      "original_working_sha256": "fc204fae4de6db84492e1666824e5fb5acb5dcbf5dca48b65c8a03d2d3ff0d41",
+      "current_working_sha256": "fc204fae4de6db84492e1666824e5fb5acb5dcbf5dca48b65c8a03d2d3ff0d41",
+      "unchanged": true,
+      "current_path": "docs/Reviews/local-contract-check-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/local-contract-checker-observations.json",
+      "original_working_sha256": "bf99e3f79ba7b7525e19887cf78781e47e6f12191a20ad5d3d83f0489086b871",
+      "current_working_sha256": "bf99e3f79ba7b7525e19887cf78781e47e6f12191a20ad5d3d83f0489086b871",
+      "unchanged": true,
+      "current_path": "docs/Reviews/local-contract-checker-observations.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/local-contract-source-inputs.json",
+      "original_working_sha256": "94ef0aea2e71310f646af3f2a58587d7f5a0d5c1a93e6286d2498a77a1201a88",
+      "current_working_sha256": "94ef0aea2e71310f646af3f2a58587d7f5a0d5c1a93e6286d2498a77a1201a88",
+      "unchanged": true,
+      "current_path": "docs/Reviews/local-contract-source-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/local-contract-source-reconciliation.md",
+      "original_working_sha256": "eaf179d4fc0d85c11e14b2d1f9e3f4f56a17354477a0886194f22991b3c1152c",
+      "current_working_sha256": "eaf179d4fc0d85c11e14b2d1f9e3f4f56a17354477a0886194f22991b3c1152c",
+      "unchanged": true,
+      "current_path": "docs/Reviews/local-contract-source-reconciliation.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/persistence-check-inputs.json",
+      "original_working_sha256": "69b0b4f35789d8bdf3fddfa32fbee32fbdaef865a5a7f41ef2f13388b8958dad",
+      "current_working_sha256": "69b0b4f35789d8bdf3fddfa32fbee32fbdaef865a5a7f41ef2f13388b8958dad",
+      "unchanged": true,
+      "current_path": "docs/Reviews/persistence-check-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/persistence-source-inputs.json",
+      "original_working_sha256": "28aee4b2f884553c59643ae4f75f606ea813181bbe1119a05c2929eb293eae9e",
+      "current_working_sha256": "28aee4b2f884553c59643ae4f75f606ea813181bbe1119a05c2929eb293eae9e",
+      "unchanged": true,
+      "current_path": "docs/Reviews/persistence-source-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/persistence-source-reconciliation.md",
+      "original_working_sha256": "5f52dbe4a857aff2694dacdd185718e3a01fa231e4fd9a459e8dd40d98e49716",
+      "current_working_sha256": "5f52dbe4a857aff2694dacdd185718e3a01fa231e4fd9a459e8dd40d98e49716",
+      "unchanged": true,
+      "current_path": "docs/Reviews/persistence-source-reconciliation.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/planning-check-inputs.json",
+      "original_working_sha256": "131c85356cdd0dba5bb504926c65c0f193fd330d450c09fdcb5ebceae370f03d",
+      "current_working_sha256": "131c85356cdd0dba5bb504926c65c0f193fd330d450c09fdcb5ebceae370f03d",
+      "unchanged": true,
+      "current_path": "docs/Reviews/planning-check-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/planning-observations.json",
+      "original_working_sha256": "2f42360e52247bf2e81ef454c8f3b666613833f0a62fb8b59584e015cbbb0d01",
+      "current_working_sha256": "2f42360e52247bf2e81ef454c8f3b666613833f0a62fb8b59584e015cbbb0d01",
+      "unchanged": true,
+      "current_path": "docs/Reviews/planning-observations.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/planning-source-inputs.json",
+      "original_working_sha256": "ae15358a16bcf9dfde0f2421c953a3803af08979ce9dcdf4ef047e902b88c4a4",
+      "current_working_sha256": "ae15358a16bcf9dfde0f2421c953a3803af08979ce9dcdf4ef047e902b88c4a4",
+      "unchanged": true,
+      "current_path": "docs/Reviews/planning-source-inputs.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/planning-source-reconciliation.md",
+      "original_working_sha256": "68e2fbbb3eceb1594bea5de8ea4fd9cf5159fd70f0822b6a179c02b60d2dbe8b",
+      "current_working_sha256": "68e2fbbb3eceb1594bea5de8ea4fd9cf5159fd70f0822b6a179c02b60d2dbe8b",
+      "unchanged": true,
+      "current_path": "docs/Reviews/planning-source-reconciliation.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13-readiness-assessment.md",
+      "original_working_sha256": "f25732dbd5e882eaf8df18cb06374fb1665509a03804d15272188470a19bcc03",
+      "current_working_sha256": "f25732dbd5e882eaf8df18cb06374fb1665509a03804d15272188470a19bcc03",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13-readiness-assessment.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/audit_followup.py",
+      "original_working_sha256": "ad4a17b47538de4cf7be69b06898c9bc6f2fa8771121b560703bad36803124e0",
+      "current_working_sha256": "ad4a17b47538de4cf7be69b06898c9bc6f2fa8771121b560703bad36803124e0",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/audit_followup.py",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/check_navigation_delta.py",
+      "original_working_sha256": "db2b37288667d2c615a956bf7b4e6ccd01aa6dd1989dfe10998211c599b60a2f",
+      "current_working_sha256": "db2b37288667d2c615a956bf7b4e6ccd01aa6dd1989dfe10998211c599b60a2f",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/check_navigation_delta.py",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/check_profile_delta.py",
+      "original_working_sha256": "04b3fbca77b0e7bff0727964c821e5b75f1de7c75ec21a0c27af0fac2c4d24d8",
+      "current_working_sha256": "04b3fbca77b0e7bff0727964c821e5b75f1de7c75ec21a0c27af0fac2c4d24d8",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/check_profile_delta.py",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/commands.jsonl",
+      "original_working_sha256": "978f605baf9c1181f832a535825f12954163618424107b39ff0df6196d9432b0",
+      "current_working_sha256": "978f605baf9c1181f832a535825f12954163618424107b39ff0df6196d9432b0",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/commands.jsonl",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/comparison-facts.json",
+      "original_working_sha256": "f0d794a0d85c99525aad1bb046e01cff54f7778279259477ea3d31646262a697",
+      "current_working_sha256": "f0d794a0d85c99525aad1bb046e01cff54f7778279259477ea3d31646262a697",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/comparison-facts.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/delivery-manifest.json",
+      "original_working_sha256": "e35d3c86e2326d95945e63d11ef0238e2b1845f59964f9676f4303357f96b253",
+      "current_working_sha256": "e35d3c86e2326d95945e63d11ef0238e2b1845f59964f9676f4303357f96b253",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/delivery-manifest.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/input-integrity-after.json",
+      "original_working_sha256": "a18b691aec305147aa87057b920b5f9abd98e0a0ec4544035d2faab2c2fd7316",
+      "current_working_sha256": "a18b691aec305147aa87057b920b5f9abd98e0a0ec4544035d2faab2c2fd7316",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/input-integrity-after.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/input-inventory-before.json",
+      "original_working_sha256": "acd8fb5c6173bbc841062cd9c333d35ac0a74217b144133a2434e6ed83f4738e",
+      "current_working_sha256": "acd8fb5c6173bbc841062cd9c333d35ac0a74217b144133a2434e6ed83f4738e",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/input-inventory-before.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/navigation-delta-check.json",
+      "original_working_sha256": "60e62ba2996b2c8c8b68813acc74480029b1021172eda4e31e581fb0835821ac",
+      "current_working_sha256": "60e62ba2996b2c8c8b68813acc74480029b1021172eda4e31e581fb0835821ac",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/navigation-delta-check.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/normalize_reports.py",
+      "original_working_sha256": "82d549e8a6b301280b078153fe11284cc92bea2a7a4653b097a9217f2cbbbcd3",
+      "current_working_sha256": "82d549e8a6b301280b078153fe11284cc92bea2a7a4653b097a9217f2cbbbcd3",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/normalize_reports.py",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/old-new-file-delta.json",
+      "original_working_sha256": "1ad445c645e7db3d0e62eab21d61d45097629514aabc6d8ce8f22e20afc9a6c0",
+      "current_working_sha256": "1ad445c645e7db3d0e62eab21d61d45097629514aabc6d8ce8f22e20afc9a6c0",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/old-new-file-delta.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/old-new.diff",
+      "original_working_sha256": "4818b0130caec7809a5e9fab83c50332d8b89e63f5a38c0340749b0ecf3558a1",
+      "current_working_sha256": "4818b0130caec7809a5e9fab83c50332d8b89e63f5a38c0340749b0ecf3558a1",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/old-new.diff",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/parsed_reads.jsonl",
+      "original_working_sha256": "b8aeda6252fdd10b0255f5ef608018782a564111ae7c207108b263adb8457228",
+      "current_working_sha256": "b8aeda6252fdd10b0255f5ef608018782a564111ae7c207108b263adb8457228",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/parsed_reads.jsonl",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/profile-wording-delta-check.json",
+      "original_working_sha256": "3a91e07ac0c5d708c4d986dd06986956e1f4517e88edd5ae333959ff3e6107df",
+      "current_working_sha256": "3a91e07ac0c5d708c4d986dd06986956e1f4517e88edd5ae333959ff3e6107df",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/profile-wording-delta-check.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/reads.jsonl",
+      "original_working_sha256": "b21672e125448c40826f3ea475ba5f3381f9d058141544e24884955debbed81a",
+      "current_working_sha256": "b21672e125448c40826f3ea475ba5f3381f9d058141544e24884955debbed81a",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/reads.jsonl",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/report-ontology-check.json",
+      "original_working_sha256": "8b1a7469ae2a40c085d7ab48fdf84be549d9cd29429ba6af7587f116a882a111",
+      "current_working_sha256": "8b1a7469ae2a40c085d7ab48fdf84be549d9cd29429ba6af7587f116a882a111",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/report-ontology-check.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/retention.json",
+      "original_working_sha256": "20f408af05600113cdf3618a390799b7384bd53e11785ccbe6d683d94fe4be90",
+      "current_working_sha256": "20f408af05600113cdf3618a390799b7384bd53e11785ccbe6d683d94fe4be90",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/retention.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/review.md",
+      "original_working_sha256": "ae813370b9e48d815ce005a536493ec92833adac2b7760ff445fb8e4006837ab",
+      "current_working_sha256": "ae813370b9e48d815ce005a536493ec92833adac2b7760ff445fb8e4006837ab",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/review.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/review_probe.py",
+      "original_working_sha256": "00350703c854f4d47f22442cc542f02be40a5a149dbcb9573089aa72319fdaec",
+      "current_working_sha256": "00350703c854f4d47f22442cc542f02be40a5a149dbcb9573089aa72319fdaec",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/review_probe.py",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/review_read.py",
+      "original_working_sha256": "ff1295570c25b2d3f32b84096a7e180e6d95747039bb7d0f81e994426ec3fb21",
+      "current_working_sha256": "ff1295570c25b2d3f32b84096a7e180e6d95747039bb7d0f81e994426ec3fb21",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/review_read.py",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/run_checks.py",
+      "original_working_sha256": "67b419eaddf941be10ecd1f5365ee74283f85c5820365baacd9b2ed1b92071d0",
+      "current_working_sha256": "67b419eaddf941be10ecd1f5365ee74283f85c5820365baacd9b2ed1b92071d0",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/run_checks.py",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/supplement.md",
+      "original_working_sha256": "4c46925d8a9cea4ae10945b39305419715ddaa384e8f53c6ad46c14be4c6a89b",
+      "current_working_sha256": "4c46925d8a9cea4ae10945b39305419715ddaa384e8f53c6ad46c14be4c6a89b",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/supplement.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/t01r-independent-audit.json",
+      "original_working_sha256": "366bc10b4f944a69519c585fb85d583352539507c10e98278f7a7c3b9e2f8105",
+      "current_working_sha256": "366bc10b4f944a69519c585fb85d583352539507c10e98278f7a7c3b9e2f8105",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/t01r-independent-audit.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/t06r-independent-audit.json",
+      "original_working_sha256": "0e13aa68d0ae130f3621151206b43bdcdbac98881dd7a21340c96c501fa77ba1",
+      "current_working_sha256": "0e13aa68d0ae130f3621151206b43bdcdbac98881dd7a21340c96c501fa77ba1",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/t06r-independent-audit.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/validate_reports.py",
+      "original_working_sha256": "e84ae8de1a3488e397e8f8f5cedfeca2cded9dcd765d5630d2133393850cb386",
+      "current_working_sha256": "e84ae8de1a3488e397e8f8f5cedfeca2cded9dcd765d5630d2133393850cb386",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/validate_reports.py",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/final/write_delivery_manifest.py",
+      "original_working_sha256": "7e9e456779116bc030d8a0c01f918618bfeff87618124b7943f1163cfde57934",
+      "current_working_sha256": "7e9e456779116bc030d8a0c01f918618bfeff87618124b7943f1163cfde57934",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/final/write_delivery_manifest.py",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/baseline-files.json",
+      "original_working_sha256": "339464f8c00b87a2eb2884367f8f08f7d394352ff77fde05c989ddbacf9e31ef",
+      "current_working_sha256": "339464f8c00b87a2eb2884367f8f08f7d394352ff77fde05c989ddbacf9e31ef",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/independent/baseline-files.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/candidate-profile-check.json",
+      "original_working_sha256": "f738bc3d77dd77630a005ab51210a01a0acf282f2bf20c155f001527ed9d8aa2",
+      "current_working_sha256": "f738bc3d77dd77630a005ab51210a01a0acf282f2bf20c155f001527ed9d8aa2",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/independent/candidate-profile-check.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/documentation-check.json",
+      "original_working_sha256": "0e5eebc17424b1a6729cd5593bff5b6f5dd0ec25606cbbc31e6aa9391cb73d7a",
+      "current_working_sha256": "0e5eebc17424b1a6729cd5593bff5b6f5dd0ec25606cbbc31e6aa9391cb73d7a",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/independent/documentation-check.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/file-reads.json",
+      "original_working_sha256": "d7647c0954194df21d55d16c5857c12e87410f82ea4a34d8fc868e691ac42033",
+      "current_working_sha256": "d7647c0954194df21d55d16c5857c12e87410f82ea4a34d8fc868e691ac42033",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/independent/file-reads.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/illustrative-evidence-check.json",
+      "original_working_sha256": "a4ed994fa028c8fa99cf523b1ee91125ec0ea4049d37fef26aa112b2234c7628",
+      "current_working_sha256": "a4ed994fa028c8fa99cf523b1ee91125ec0ea4049d37fef26aa112b2234c7628",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/independent/illustrative-evidence-check.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/integrity-comparison.json",
+      "original_working_sha256": "d0c54c2eef4f1d2ac920f00f09b24ac0d0047796b161ec716439794f5236e2ce",
+      "current_working_sha256": "d0c54c2eef4f1d2ac920f00f09b24ac0d0047796b161ec716439794f5236e2ce",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/independent/integrity-comparison.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/manifest-inspection.json",
+      "original_working_sha256": "385ba8d320cf449fe5f3a3437a8461a7bd29d3dd6c9e973bec08f6fe9c71f2a7",
+      "current_working_sha256": "385ba8d320cf449fe5f3a3437a8461a7bd29d3dd6c9e973bec08f6fe9c71f2a7",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/independent/manifest-inspection.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/pilot-tests.json",
+      "original_working_sha256": "b5678bf435c7f19b85eb347f603f46d8fc91a0f05f48cca250e0bdd4a8dd6cc7",
+      "current_working_sha256": "b5678bf435c7f19b85eb347f603f46d8fc91a0f05f48cca250e0bdd4a8dd6cc7",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/independent/pilot-tests.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/reads.jsonl",
+      "original_working_sha256": "cdd8a859dcc3fa92287a66bd7b22a7080846ded7265ceb9dc96f559889565ca4",
+      "current_working_sha256": "cdd8a859dcc3fa92287a66bd7b22a7080846ded7265ceb9dc96f559889565ca4",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/independent/reads.jsonl",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/retention.json",
+      "original_working_sha256": "c5a920259b47b622a9e9a3c5f89d5f79f1c600288c57a38677ed525efe796eac",
+      "current_working_sha256": "c5a920259b47b622a9e9a3c5f89d5f79f1c600288c57a38677ed525efe796eac",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/independent/retention.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/review-evidence.json",
+      "original_working_sha256": "dbc323743bc751510637ecd1e5e34bb817b045b3a2690253d6b25dbbfa336cb1",
+      "current_working_sha256": "dbc323743bc751510637ecd1e5e34bb817b045b3a2690253d6b25dbbfa336cb1",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/independent/review-evidence.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/review-notes.md",
+      "original_working_sha256": "1a12cac8c96aab34c29c36c8e03415ce5590df62e1bccfb6df09f6117eb07b27",
+      "current_working_sha256": "1a12cac8c96aab34c29c36c8e03415ce5590df62e1bccfb6df09f6117eb07b27",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/independent/review-notes.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/snapshot-verify.json",
+      "original_working_sha256": "1c89eb3fe4c7842687f3a4bab1855dba85dafe629e9ee08c970c5d8b0f987cf2",
+      "current_working_sha256": "1c89eb3fe4c7842687f3a4bab1855dba85dafe629e9ee08c970c5d8b0f987cf2",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/independent/snapshot-verify.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T01.json",
+      "original_working_sha256": "7687c197be7838374d78518f0449d551af152030365708f3b8a70c9d8fde9715",
+      "current_working_sha256": "7687c197be7838374d78518f0449d551af152030365708f3b8a70c9d8fde9715",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/trials/T01.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T01R.json",
+      "original_working_sha256": "a6f51bfdf626babadf373600751b2bd8280765069a805695223d6d84ccf5196d",
+      "current_working_sha256": "a6f51bfdf626babadf373600751b2bd8280765069a805695223d6d84ccf5196d",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/trials/T01R.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T02.json",
+      "original_working_sha256": "e52c1112df7e5c902ab0522d4481aeef71e5077524f09613eac4aa93ef89a637",
+      "current_working_sha256": "e52c1112df7e5c902ab0522d4481aeef71e5077524f09613eac4aa93ef89a637",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/trials/T02.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T03.json",
+      "original_working_sha256": "fa6a5863dfaa2d8433ba647555ddd0364025697371ffdf14a8e57bffab15dab0",
+      "current_working_sha256": "fa6a5863dfaa2d8433ba647555ddd0364025697371ffdf14a8e57bffab15dab0",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/trials/T03.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T04.json",
+      "original_working_sha256": "1fe18dfe4832617cd2695813657b359b8e1ec7f2b82dd4ce9a46afc8c40cdd5d",
+      "current_working_sha256": "1fe18dfe4832617cd2695813657b359b8e1ec7f2b82dd4ce9a46afc8c40cdd5d",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/trials/T04.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T05.json",
+      "original_working_sha256": "31e9fa34c023a6c0f468e34c267e3713198bac74b971ad6f6d1fc17f12a7381b",
+      "current_working_sha256": "31e9fa34c023a6c0f468e34c267e3713198bac74b971ad6f6d1fc17f12a7381b",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/trials/T05.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T06.json",
+      "original_working_sha256": "40c9fc8b5726ea1d5a4309d46b42a9f91260aa89986b0c88af82dcc38ceb8e3a",
+      "current_working_sha256": "40c9fc8b5726ea1d5a4309d46b42a9f91260aa89986b0c88af82dcc38ceb8e3a",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/trials/T06.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T06R.json",
+      "original_working_sha256": "1eb6a2018283ab15db4c80643b3b186d4837da497f4c71b3bc3497e27eac6690",
+      "current_working_sha256": "1eb6a2018283ab15db4c80643b3b186d4837da497f4c71b3bc3497e27eac6690",
+      "unchanged": true,
+      "current_path": "docs/Reviews/wp13/trials/T06R.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/__ai__.md",
+      "original_working_sha256": "889e51303430c408d8dc76d32e3f897850292bed224d7047f131debf5fe304ce",
+      "current_working_sha256": "889e51303430c408d8dc76d32e3f897850292bed224d7047f131debf5fe304ce",
+      "unchanged": true,
+      "current_path": "docs/__ai__.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/studies/craig-architecture-historical-evolution.md",
+      "original_working_sha256": "d281a54c07b93f61f0e9cb16f0fc68482c73ad0d48edb99ab61626a3d1850295",
+      "current_working_sha256": "d281a54c07b93f61f0e9cb16f0fc68482c73ad0d48edb99ab61626a3d1850295",
+      "unchanged": true,
+      "current_path": "docs/studies/craig-architecture-historical-evolution.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/studies/craig-architecture-research-findings.md",
+      "original_working_sha256": "c38b832b34095dc4c1e739ae69d43697c014845f44e4eebdd6ad3070f98042b2",
+      "current_working_sha256": "c38b832b34095dc4c1e739ae69d43697c014845f44e4eebdd6ad3070f98042b2",
+      "unchanged": true,
+      "current_path": "docs/studies/craig-architecture-research-findings.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/studies/simba-architecture-study.md",
+      "original_working_sha256": "244bfad0e22631847143a04c0261b0da67823b374e32ce2717cc28755daca5fd",
+      "current_working_sha256": "244bfad0e22631847143a04c0261b0da67823b374e32ce2717cc28755daca5fd",
+      "unchanged": true,
+      "current_path": "docs/studies/simba-architecture-study.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/studies/simba-source-inventory.md",
+      "original_working_sha256": "1d71cf09c74f8df4fdebe795798567bf600d4950f2e66abc8104849bbad41662",
+      "current_working_sha256": "1d71cf09c74f8df4fdebe795798567bf600d4950f2e66abc8104849bbad41662",
+      "unchanged": true,
+      "current_path": "docs/studies/simba-source-inventory.md",
+      "movement": "none"
+    },
+    {
+      "path": "docs/studies/simba-source-manifest.json",
+      "original_working_sha256": "2d1ca780eeb9c4db76cea6025bd21c9bbae4ee7bdb307922c253b9669de78b32",
+      "current_working_sha256": "2d1ca780eeb9c4db76cea6025bd21c9bbae4ee7bdb307922c253b9669de78b32",
+      "unchanged": true,
+      "current_path": "docs/studies/simba-source-manifest.json",
+      "movement": "none"
+    },
+    {
+      "path": "docs/studies/source-inventory.md",
+      "original_working_sha256": "399ba9bf8acb32bbeece03f6edd17a1264194e8ccc3c506f43b7747243d64c3c",
+      "current_working_sha256": "399ba9bf8acb32bbeece03f6edd17a1264194e8ccc3c506f43b7747243d64c3c",
+      "unchanged": true,
+      "current_path": "docs/studies/source-inventory.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/authority-change-during-work.md",
+      "original_working_sha256": "7b24aaec440cae25291628b9fe292cdaed5fe4881cd447935892ed1ec23d5b48",
+      "current_working_sha256": "7b24aaec440cae25291628b9fe292cdaed5fe4881cd447935892ed1ec23d5b48",
+      "unchanged": true,
+      "current_path": "examples/authority-change-during-work.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/bounded-delegation-and-return.md",
+      "original_working_sha256": "6fc3212505a56581de825095bd58b72a7202fcc09825561c2025a505fe7e1824",
+      "current_working_sha256": "6fc3212505a56581de825095bd58b72a7202fcc09825561c2025a505fe7e1824",
+      "unchanged": true,
+      "current_path": "examples/bounded-delegation-and-return.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/compact-adoption-record.md",
+      "original_working_sha256": "1253127da80eb037ed264082289510a0ef7d3ccef69828064152323d88be15c3",
+      "current_working_sha256": "1253127da80eb037ed264082289510a0ef7d3ccef69828064152323d88be15c3",
+      "unchanged": true,
+      "current_path": "examples/compact-adoption-record.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/component-contract-map.md",
+      "original_working_sha256": "7bf6eb1b302f29ed5c4e0bfe01ae485a965f33bbbc22d410a28df1dac1e12a25",
+      "current_working_sha256": "7bf6eb1b302f29ed5c4e0bfe01ae485a965f33bbbc22d410a28df1dac1e12a25",
+      "unchanged": true,
+      "current_path": "examples/component-contract-map.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/contextual-resource-access.md",
+      "original_working_sha256": "59e50cd9be0b25b781d18691a8c1b84444d011795c77d6e0906f0b8d6caeb0d0",
+      "current_working_sha256": "59e50cd9be0b25b781d18691a8c1b84444d011795c77d6e0906f0b8d6caeb0d0",
+      "unchanged": true,
+      "current_path": "examples/contextual-resource-access.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/delegated-revision-approval.md",
+      "original_working_sha256": "731e59ddf485f2f63687b5ecdabcd7dd0d487f9bda4ecd7484f698b7a2f6019d",
+      "current_working_sha256": "731e59ddf485f2f63687b5ecdabcd7dd0d487f9bda4ecd7484f698b7a2f6019d",
+      "unchanged": true,
+      "current_path": "examples/delegated-revision-approval.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/domain-context-map.md",
+      "original_working_sha256": "e090f9ce1741d2dd6acde4a671a28ed19133a7fb887d30fdca34f4e1e4787144",
+      "current_working_sha256": "e090f9ce1741d2dd6acde4a671a28ed19133a7fb887d30fdca34f4e1e4787144",
+      "unchanged": true,
+      "current_path": "examples/domain-context-map.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/domain-identity-and-history.md",
+      "original_working_sha256": "87c80a187180cae3c9ea5afe73d1b521ebc7f0ad94f2f03e4a164d5114fb173e",
+      "current_working_sha256": "87c80a187180cae3c9ea5afe73d1b521ebc7f0ad94f2f03e4a164d5114fb173e",
+      "unchanged": true,
+      "current_path": "examples/domain-identity-and-history.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/domain-work-lifecycle.md",
+      "original_working_sha256": "e01b14afcf362b02c5b49aa02c26a013f1e99c166723ec0e3c3484dcaf18dae5",
+      "current_working_sha256": "e01b14afcf362b02c5b49aa02c26a013f1e99c166723ec0e3c3484dcaf18dae5",
+      "unchanged": true,
+      "current_path": "examples/domain-work-lifecycle.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/evidence/checks.example.json",
+      "original_working_sha256": "3195a0bb3b425b372a8ee6b56a2e935dca359e60e12aa597aa5a39a13824b537",
+      "current_working_sha256": "3195a0bb3b425b372a8ee6b56a2e935dca359e60e12aa597aa5a39a13824b537",
+      "unchanged": true,
+      "current_path": "examples/evidence/checks.example.json",
+      "movement": "none"
+    },
+    {
+      "path": "examples/evidence/checks.schema.json",
+      "original_working_sha256": "0d56eec2db1992ab97892643e098445ddcbede3a95452d250b94bcb7b7f027d5",
+      "current_working_sha256": "0d56eec2db1992ab97892643e098445ddcbede3a95452d250b94bcb7b7f027d5",
+      "unchanged": true,
+      "current_path": "examples/evidence/checks.schema.json",
+      "movement": "none"
+    },
+    {
+      "path": "examples/evidence/finalization.example.json",
+      "original_working_sha256": "a96af38d8a376e11411e6f1c534c81de8d73ae3455190c1319bb572da1fa1cf6",
+      "current_working_sha256": "a96af38d8a376e11411e6f1c534c81de8d73ae3455190c1319bb572da1fa1cf6",
+      "unchanged": true,
+      "current_path": "examples/evidence/finalization.example.json",
+      "movement": "none"
+    },
+    {
+      "path": "examples/evidence/finalization.schema.json",
+      "original_working_sha256": "e3f20bcafafbe0add100fd1a08d450bd16f0b854288bcb1f8fc017c77aa59d05",
+      "current_working_sha256": "e3f20bcafafbe0add100fd1a08d450bd16f0b854288bcb1f8fc017c77aa59d05",
+      "unchanged": true,
+      "current_path": "examples/evidence/finalization.schema.json",
+      "movement": "none"
+    },
+    {
+      "path": "examples/grounded-capability-change.md",
+      "original_working_sha256": "5b8632ad299332ce9bbc9458b9fbfddee4607bcb2f89f2226e91f686ff5ee19b",
+      "current_working_sha256": "5b8632ad299332ce9bbc9458b9fbfddee4607bcb2f89f2226e91f686ff5ee19b",
+      "unchanged": true,
+      "current_path": "examples/grounded-capability-change.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/local-contract-reconciliation.md",
+      "original_working_sha256": "d2ae3353a93985c2307d1e8c1b6965a577196afa2be1444f7ec4160064a23c2c",
+      "current_working_sha256": "d2ae3353a93985c2307d1e8c1b6965a577196afa2be1444f7ec4160064a23c2c",
+      "unchanged": true,
+      "current_path": "examples/local-contract-reconciliation.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/local-contract-subtree.md",
+      "original_working_sha256": "7aa986247859f9355dcabefe730535b5045db6939556daab43cd405420531e94",
+      "current_working_sha256": "7aa986247859f9355dcabefe730535b5045db6939556daab43cd405420531e94",
+      "unchanged": true,
+      "current_path": "examples/local-contract-subtree.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/multi-boundary-change.md",
+      "original_working_sha256": "d74478d4a6597bc28445629d5cca136f5e58f4d27ed597865c2ad1d0628c6ef7",
+      "current_working_sha256": "d74478d4a6597bc28445629d5cca136f5e58f4d27ed597865c2ad1d0628c6ef7",
+      "unchanged": true,
+      "current_path": "examples/multi-boundary-change.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/python/README.md",
+      "original_working_sha256": "0bce3fd777e51ac51466a9873bf5b0133821164868d07eaf715204a420b76522",
+      "current_working_sha256": "0bce3fd777e51ac51466a9873bf5b0133821164868d07eaf715204a420b76522",
+      "unchanged": true,
+      "current_path": "examples/python/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/python/migration_demo.py",
+      "original_working_sha256": "31289341c4a7a0e6f58fc9ff3f89e050833b7d3d167d2988d109233a932f0ca6",
+      "current_working_sha256": "31289341c4a7a0e6f58fc9ff3f89e050833b7d3d167d2988d109233a932f0ca6",
+      "unchanged": true,
+      "current_path": "examples/python/migration_demo.py",
+      "movement": "none"
+    },
+    {
+      "path": "examples/python/pyproject.toml",
+      "original_working_sha256": "c56a3c354029255070fe99de364c65da6cd003af5b784b88c4e7209fd24596a7",
+      "current_working_sha256": "c56a3c354029255070fe99de364c65da6cd003af5b784b88c4e7209fd24596a7",
+      "unchanged": true,
+      "current_path": "examples/python/pyproject.toml",
+      "movement": "none"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/__init__.py",
+      "original_working_sha256": "02cc93759f991daf35c6ea454fdf91ffb9e313022966f21a6621e571db32b6b0",
+      "current_working_sha256": "02cc93759f991daf35c6ea454fdf91ffb9e313022966f21a6621e571db32b6b0",
+      "unchanged": true,
+      "current_path": "examples/python/src/guide_fixture/__init__.py",
+      "movement": "none"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/adapters.py",
+      "original_working_sha256": "f5fd650a08b2e582a1f88545d3a9ea0f6fcbc88e9637726b01ad9ce5a31aef1b",
+      "current_working_sha256": "f5fd650a08b2e582a1f88545d3a9ea0f6fcbc88e9637726b01ad9ce5a31aef1b",
+      "unchanged": true,
+      "current_path": "examples/python/src/guide_fixture/adapters.py",
+      "movement": "none"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/application.py",
+      "original_working_sha256": "e373c253d58ab0c39750561e94f6cdc19afbc20837b2f8c1753268ea63db054c",
+      "current_working_sha256": "e373c253d58ab0c39750561e94f6cdc19afbc20837b2f8c1753268ea63db054c",
+      "unchanged": true,
+      "current_path": "examples/python/src/guide_fixture/application.py",
+      "movement": "none"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/bootstrap.py",
+      "original_working_sha256": "e763ceaf5b4b621626cb73d856ceafbb89ab8fd17c2a34af1244d6dbd129828b",
+      "current_working_sha256": "e763ceaf5b4b621626cb73d856ceafbb89ab8fd17c2a34af1244d6dbd129828b",
+      "unchanged": true,
+      "current_path": "examples/python/src/guide_fixture/bootstrap.py",
+      "movement": "none"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/contracts/__init__.py",
+      "original_working_sha256": "90a6bedaed6475087cb56d347edf1efc0776270bc4c7168e031521b2c6db9fa2",
+      "current_working_sha256": "90a6bedaed6475087cb56d347edf1efc0776270bc4c7168e031521b2c6db9fa2",
+      "unchanged": true,
+      "current_path": "examples/python/src/guide_fixture/contracts/__init__.py",
+      "movement": "none"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/contracts/requests.py",
+      "original_working_sha256": "7f24f300941900c4c3b1549be3bad16e9d70ee7a4ff6ee12179bf580c90aaac9",
+      "current_working_sha256": "7f24f300941900c4c3b1549be3bad16e9d70ee7a4ff6ee12179bf580c90aaac9",
+      "unchanged": true,
+      "current_path": "examples/python/src/guide_fixture/contracts/requests.py",
+      "movement": "none"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/contracts/transactions.py",
+      "original_working_sha256": "0a42f2299ed1fcd8603e935d4864174543d3b86e01ee1f010218b9b1315f601c",
+      "current_working_sha256": "0a42f2299ed1fcd8603e935d4864174543d3b86e01ee1f010218b9b1315f601c",
+      "unchanged": true,
+      "current_path": "examples/python/src/guide_fixture/contracts/transactions.py",
+      "movement": "none"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/domain/__init__.py",
+      "original_working_sha256": "6d312d4f58d5c1d455b72303d17ca562509304dee3d9b6d8146e1db1c9ec08f7",
+      "current_working_sha256": "6d312d4f58d5c1d455b72303d17ca562509304dee3d9b6d8146e1db1c9ec08f7",
+      "unchanged": true,
+      "current_path": "examples/python/src/guide_fixture/domain/__init__.py",
+      "movement": "none"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/domain/errors.py",
+      "original_working_sha256": "e57a78de1c7a0e4f3a5d0779c92cf8574aa907f5c73857b44cf59f2fe99b7fec",
+      "current_working_sha256": "e57a78de1c7a0e4f3a5d0779c92cf8574aa907f5c73857b44cf59f2fe99b7fec",
+      "unchanged": true,
+      "current_path": "examples/python/src/guide_fixture/domain/errors.py",
+      "movement": "none"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/domain/requests.py",
+      "original_working_sha256": "c019e29b78f43758b754c8ab56086b839f42e14f8caa5b78f8a5cd36ec8eeea8",
+      "current_working_sha256": "c019e29b78f43758b754c8ab56086b839f42e14f8caa5b78f8a5cd36ec8eeea8",
+      "unchanged": true,
+      "current_path": "examples/python/src/guide_fixture/domain/requests.py",
+      "movement": "none"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/orm.py",
+      "original_working_sha256": "800866c64316ac65cde5047cc33afebcc65ebf8def553adadf85630a1f360de3",
+      "current_working_sha256": "800866c64316ac65cde5047cc33afebcc65ebf8def553adadf85630a1f360de3",
+      "unchanged": true,
+      "current_path": "examples/python/src/guide_fixture/orm.py",
+      "movement": "none"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/repositories.py",
+      "original_working_sha256": "c8ee14e79c60610222983f42174fc86633e8194d632a70190f1a3b9928e3a672",
+      "current_working_sha256": "c8ee14e79c60610222983f42174fc86633e8194d632a70190f1a3b9928e3a672",
+      "unchanged": true,
+      "current_path": "examples/python/src/guide_fixture/repositories.py",
+      "movement": "none"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/transactions.py",
+      "original_working_sha256": "ebaac9307aa2c5891e1bf8794a12684cebcb708078e51845e3547d4655e0c1e9",
+      "current_working_sha256": "ebaac9307aa2c5891e1bf8794a12684cebcb708078e51845e3547d4655e0c1e9",
+      "unchanged": true,
+      "current_path": "examples/python/src/guide_fixture/transactions.py",
+      "movement": "none"
+    },
+    {
+      "path": "examples/python/tests/test_architecture.py",
+      "original_working_sha256": "899d7b908b53f9df51ab8d08c933369bc52ccfd484e38facd00f7f9318acc8dd",
+      "current_working_sha256": "899d7b908b53f9df51ab8d08c933369bc52ccfd484e38facd00f7f9318acc8dd",
+      "unchanged": true,
+      "current_path": "examples/python/tests/test_architecture.py",
+      "movement": "none"
+    },
+    {
+      "path": "examples/python/tests/test_flow.py",
+      "original_working_sha256": "33d5bdbac33a07bc8987f0ed358f29be0dba1423841f546abe7f9ccb8d18ce60",
+      "current_working_sha256": "33d5bdbac33a07bc8987f0ed358f29be0dba1423841f546abe7f9ccb8d18ce60",
+      "unchanged": true,
+      "current_path": "examples/python/tests/test_flow.py",
+      "movement": "none"
+    },
+    {
+      "path": "examples/python/tests/test_transactions.py",
+      "original_working_sha256": "af10e50a342bd0fa589eef3a499c43ad4f8ef8b8640ad9ec1272882038c1e8a2",
+      "current_working_sha256": "af10e50a342bd0fa589eef3a499c43ad4f8ef8b8640ad9ec1272882038c1e8a2",
+      "unchanged": true,
+      "current_path": "examples/python/tests/test_transactions.py",
+      "movement": "none"
+    },
+    {
+      "path": "examples/repository-operation-handoff.md",
+      "original_working_sha256": "28d79bbc489bab48ae2266fc15d2a53d90040a3009246e3de6eada3235081625",
+      "current_working_sha256": "28d79bbc489bab48ae2266fc15d2a53d90040a3009246e3de6eada3235081625",
+      "unchanged": true,
+      "current_path": "examples/repository-operation-handoff.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/runtime-projection-and-drift.md",
+      "original_working_sha256": "20a7a25321919e8aac4576ce47a2e2ff574d80cab50bdf4409e72c759ef404d2",
+      "current_working_sha256": "20a7a25321919e8aac4576ce47a2e2ff574d80cab50bdf4409e72c759ef404d2",
+      "unchanged": true,
+      "current_path": "examples/runtime-projection-and-drift.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/single-contributor-workflow.md",
+      "original_working_sha256": "7bdf3dae0d807944cfa11fd0f80879f0785146a04948c60b6887b3c5bec09175",
+      "current_working_sha256": "7bdf3dae0d807944cfa11fd0f80879f0785146a04948c60b6887b3c5bec09175",
+      "unchanged": true,
+      "current_path": "examples/single-contributor-workflow.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/state-change-and-publication.md",
+      "original_working_sha256": "c3479cffb20f9950710df5a0c55262f45f909e726f25da6b3205c1048713027c",
+      "current_working_sha256": "c3479cffb20f9950710df5a0c55262f45f909e726f25da6b3205c1048713027c",
+      "unchanged": true,
+      "current_path": "examples/state-change-and-publication.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/state-recovery-and-schema-change.md",
+      "original_working_sha256": "b4e7b99354a7958f843389b1f6bea7e00bf81997e95864ae215199db6e5714ae",
+      "current_working_sha256": "b4e7b99354a7958f843389b1f6bea7e00bf81997e95864ae215199db6e5714ae",
+      "unchanged": true,
+      "current_path": "examples/state-recovery-and-schema-change.md",
+      "movement": "none"
+    },
+    {
+      "path": "examples/verification-packet.md",
+      "original_working_sha256": "5dfef0972b89cf200a3b097cafffd826d9b15994ed0888c6e273a28eb7aa1a02",
+      "current_working_sha256": "5dfef0972b89cf200a3b097cafffd826d9b15994ed0888c6e273a28eb7aa1a02",
+      "unchanged": true,
+      "current_path": "examples/verification-packet.md",
+      "movement": "none"
+    },
+    {
+      "path": "profiles/README.md",
+      "original_working_sha256": "85cb12d2fb7637a3573a1469e97ea055eb9bf61035f8696d97db07fd20610e07",
+      "current_working_sha256": "85cb12d2fb7637a3573a1469e97ea055eb9bf61035f8696d97db07fd20610e07",
+      "unchanged": true,
+      "current_path": "profiles/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "profiles/core.json",
+      "original_working_sha256": "ff15a5feec912caebbb932c878ac96779f2b3674623371de4e8e47ec8bd880b1",
+      "current_working_sha256": "ff15a5feec912caebbb932c878ac96779f2b3674623371de4e8e47ec8bd880b1",
+      "unchanged": true,
+      "current_path": "profiles/core.json",
+      "movement": "none"
+    },
+    {
+      "path": "profiles/core.md",
+      "original_working_sha256": "c75a14d99b1670cecf772c6fa1bbf10f75564dc7f2cfe5840a8fabcb04e8bdd6",
+      "current_working_sha256": "c75a14d99b1670cecf772c6fa1bbf10f75564dc7f2cfe5840a8fabcb04e8bdd6",
+      "unchanged": true,
+      "current_path": "profiles/core.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/accountability-evidence.md",
+      "original_working_sha256": "49e7e00141b6eb9df0180c17a3e695a9ce198172915d39689c26f33096dc0199",
+      "current_working_sha256": "49e7e00141b6eb9df0180c17a3e695a9ce198172915d39689c26f33096dc0199",
+      "unchanged": true,
+      "current_path": "templates/accountability-evidence.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/agent-runtime-mapping.md",
+      "original_working_sha256": "d49c7328b5d6bf71ebb624568c8fd9b20bdf1902b09eccb91af463f22cf525c8",
+      "current_working_sha256": "d49c7328b5d6bf71ebb624568c8fd9b20bdf1902b09eccb91af463f22cf525c8",
+      "unchanged": true,
+      "current_path": "templates/agent-runtime-mapping.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/agent-work-record.md",
+      "original_working_sha256": "101e784ec46179d719f75203e834394595fc338fcb36e4931ac8a3031f70fcf0",
+      "current_working_sha256": "101e784ec46179d719f75203e834394595fc338fcb36e4931ac8a3031f70fcf0",
+      "unchanged": true,
+      "current_path": "templates/agent-work-record.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/agent-workflow.md",
+      "original_working_sha256": "83c4836e3fc79314ab4e361e0111890258370f16f012b5580217623109e2f858",
+      "current_working_sha256": "83c4836e3fc79314ab4e361e0111890258370f16f012b5580217623109e2f858",
+      "unchanged": true,
+      "current_path": "templates/agent-workflow.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/architecture-discovery.md",
+      "original_working_sha256": "4a7b7abecf64e79eb74dbd457c9a0fb9c772a01dc4b391a6fe37f49534010f0a",
+      "current_working_sha256": "4a7b7abecf64e79eb74dbd457c9a0fb9c772a01dc4b391a6fe37f49534010f0a",
+      "unchanged": true,
+      "current_path": "templates/architecture-discovery.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/authority-decision.md",
+      "original_working_sha256": "ad96b7e523d556d5bb508ce7c5f3a40ae476d361cf0c67c424bda2a1be6d6845",
+      "current_working_sha256": "ad96b7e523d556d5bb508ce7c5f3a40ae476d361cf0c67c424bda2a1be6d6845",
+      "unchanged": true,
+      "current_path": "templates/authority-decision.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/bounded-task-plan.md",
+      "original_working_sha256": "c6474094f5be413bf17b9cb99416faa89e9bb27f70eeeb147ba51c31430f8ea8",
+      "current_working_sha256": "c6474094f5be413bf17b9cb99416faa89e9bb27f70eeeb147ba51c31430f8ea8",
+      "unchanged": true,
+      "current_path": "templates/bounded-task-plan.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/change-intake.md",
+      "original_working_sha256": "e9d58300d477a6d56618828fd5de9818ee55c47ebd4ac1e0f787a4e4cac13917",
+      "current_working_sha256": "e9d58300d477a6d56618828fd5de9818ee55c47ebd4ac1e0f787a4e4cac13917",
+      "unchanged": true,
+      "current_path": "templates/change-intake.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/component-contract-map.md",
+      "original_working_sha256": "09f208b263af5eed70eea0dbf5db752d5dc2ee1a11cf8b36a5771309d74c1407",
+      "current_working_sha256": "09f208b263af5eed70eea0dbf5db752d5dc2ee1a11cf8b36a5771309d74c1407",
+      "unchanged": true,
+      "current_path": "templates/component-contract-map.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/contract-reconciliation.md",
+      "original_working_sha256": "454a9d0a5024281aa5d5d289acd0741507d9fdd84eab458035841b13a9e065e2",
+      "current_working_sha256": "454a9d0a5024281aa5d5d289acd0741507d9fdd84eab458035841b13a9e065e2",
+      "unchanged": true,
+      "current_path": "templates/contract-reconciliation.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/deviation-record.md",
+      "original_working_sha256": "4ca6daba7e4ab06eabc22058cc2b9b27ad57e604ec937b8539003f33c8a7325e",
+      "current_working_sha256": "4ca6daba7e4ab06eabc22058cc2b9b27ad57e604ec937b8539003f33c8a7325e",
+      "unchanged": true,
+      "current_path": "templates/deviation-record.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/domain-model-decision.md",
+      "original_working_sha256": "8473e041725143b0da79a075b223eaf8be49f6adad6b67f0d5a75359dc6b05a5",
+      "current_working_sha256": "8473e041725143b0da79a075b223eaf8be49f6adad6b67f0d5a75359dc6b05a5",
+      "unchanged": true,
+      "current_path": "templates/domain-model-decision.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/local-contract.md",
+      "original_working_sha256": "03edebd41d77106fcc2ba0c04da152b539bd4feeb216cbd701b7da3898fe5f61",
+      "current_working_sha256": "03edebd41d77106fcc2ba0c04da152b539bd4feeb216cbd701b7da3898fe5f61",
+      "unchanged": true,
+      "current_path": "templates/local-contract.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/project-binding.md",
+      "original_working_sha256": "87fc63534f4db7e26f95af758dedba7be755d8304d6af772d63c0d44cbc3d1db",
+      "current_working_sha256": "87fc63534f4db7e26f95af758dedba7be755d8304d6af772d63c0d44cbc3d1db",
+      "unchanged": true,
+      "current_path": "templates/project-binding.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/repository-operation-binding.md",
+      "original_working_sha256": "e75fcfa2a9b88b07635073efee547586fdd9e1b550a4d3fe1ab1ee4fc11c1d77",
+      "current_working_sha256": "e75fcfa2a9b88b07635073efee547586fdd9e1b550a4d3fe1ab1ee4fc11c1d77",
+      "unchanged": true,
+      "current_path": "templates/repository-operation-binding.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/review-record.md",
+      "original_working_sha256": "d44fd9d578e188faaf847c21745205bfb9e7f80fd70d341406d7f8d9138ef2a2",
+      "current_working_sha256": "d44fd9d578e188faaf847c21745205bfb9e7f80fd70d341406d7f8d9138ef2a2",
+      "unchanged": true,
+      "current_path": "templates/review-record.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/schema-change-plan.md",
+      "original_working_sha256": "c11c2f22cacfcce2b431d7069a291ed537bf443eff8b9be5dce84e9d0ade2415",
+      "current_working_sha256": "c11c2f22cacfcce2b431d7069a291ed537bf443eff8b9be5dce84e9d0ade2415",
+      "unchanged": true,
+      "current_path": "templates/schema-change-plan.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/state-boundary-decision.md",
+      "original_working_sha256": "4ad2b4471128f6c79049ebff129c23a9be48cf7d4511d92fc7d272cdddfdc8ae",
+      "current_working_sha256": "4ad2b4471128f6c79049ebff129c23a9be48cf7d4511d92fc7d272cdddfdc8ae",
+      "unchanged": true,
+      "current_path": "templates/state-boundary-decision.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/upgrade-assessment.md",
+      "original_working_sha256": "24a5f7d453693727281e6efdbc5ec74480103aee810c9aace6324d1990eeffb2",
+      "current_working_sha256": "24a5f7d453693727281e6efdbc5ec74480103aee810c9aace6324d1990eeffb2",
+      "unchanged": true,
+      "current_path": "templates/upgrade-assessment.md",
+      "movement": "none"
+    },
+    {
+      "path": "templates/verification-profile.md",
+      "original_working_sha256": "31d386f47556b4f74dfaa811cb1eb05286923c7f6f989100fa37911789819675",
+      "current_working_sha256": "31d386f47556b4f74dfaa811cb1eb05286923c7f6f989100fa37911789819675",
+      "unchanged": true,
+      "current_path": "templates/verification-profile.md",
+      "movement": "none"
+    },
+    {
+      "path": "tools/README.md",
+      "original_working_sha256": "76bf176750d9ad6e45814275caef33a19100ef23282e190a68e90d803b448be4",
+      "current_working_sha256": "76bf176750d9ad6e45814275caef33a19100ef23282e190a68e90d803b448be4",
+      "unchanged": true,
+      "current_path": "tools/README.md",
+      "movement": "none"
+    },
+    {
+      "path": "tools/__ai__.md",
+      "original_working_sha256": "b2697d51967a4b0961579bb9845c2cacdd6a1c1d00eacba648df83358251afcf",
+      "current_working_sha256": "b2697d51967a4b0961579bb9845c2cacdd6a1c1d00eacba648df83358251afcf",
+      "unchanged": true,
+      "current_path": "tools/__ai__.md",
+      "movement": "none"
+    },
+    {
+      "path": "tools/adoption.py",
+      "original_working_sha256": "c4124efa06d265aa0eaac6a4d01abf2cda39daeaf4ea5861d9a241abef791947",
+      "current_working_sha256": "c4124efa06d265aa0eaac6a4d01abf2cda39daeaf4ea5861d9a241abef791947",
+      "unchanged": true,
+      "current_path": "tools/adoption.py",
+      "movement": "none"
+    },
+    {
+      "path": "tools/check_examples.py",
+      "original_working_sha256": "1a886ca380f37f0d6d77b5f6ae0d4a50f0f7e39f2c9147b212b2ad9e7a573835",
+      "current_working_sha256": "1a886ca380f37f0d6d77b5f6ae0d4a50f0f7e39f2c9147b212b2ad9e7a573835",
+      "unchanged": true,
+      "current_path": "tools/check_examples.py",
+      "movement": "none"
+    },
+    {
+      "path": "tools/doclib.py",
+      "original_working_sha256": "5db2dddef58ba22d793f3c2f68f963506ff68970178b83c6f9d4b23753703495",
+      "current_working_sha256": "5db2dddef58ba22d793f3c2f68f963506ff68970178b83c6f9d4b23753703495",
+      "unchanged": true,
+      "current_path": "tools/doclib.py",
+      "movement": "none"
+    },
+    {
+      "path": "tools/docs.py",
+      "original_working_sha256": "e8149760e035adaad91fdd5023bac3538117ae2b045734ff5e6e46c7ab6ccbcd",
+      "current_working_sha256": "e8149760e035adaad91fdd5023bac3538117ae2b045734ff5e6e46c7ab6ccbcd",
+      "unchanged": true,
+      "current_path": "tools/docs.py",
+      "movement": "none"
+    },
+    {
+      "path": "tools/requirements.txt",
+      "original_working_sha256": "a607e34f8f3c405d7e17bd059a081662f806a4d6fcf7101fb9bd2ed06c3d0e2a",
+      "current_working_sha256": "a607e34f8f3c405d7e17bd059a081662f806a4d6fcf7101fb9bd2ed06c3d0e2a",
+      "unchanged": true,
+      "current_path": "tools/requirements.txt",
+      "movement": "none"
+    },
+    {
+      "path": "tools/source_ledger.py",
+      "original_working_sha256": "4e44a751868eb10e743997fec4ce945c91ccfe5b28e6a2f998e431aa72965807",
+      "current_working_sha256": "4e44a751868eb10e743997fec4ce945c91ccfe5b28e6a2f998e431aa72965807",
+      "unchanged": true,
+      "current_path": "tools/source_ledger.py",
+      "movement": "none"
+    },
+    {
+      "path": "tools/test_adoption.py",
+      "original_working_sha256": "b2cfe778967281a1f2c3ccdf4da3c15fefc91b29d333f581e06291597843282b",
+      "current_working_sha256": "b2cfe778967281a1f2c3ccdf4da3c15fefc91b29d333f581e06291597843282b",
+      "unchanged": true,
+      "current_path": "tools/test_adoption.py",
+      "movement": "none"
+    },
+    {
+      "path": "tools/test_docs.py",
+      "original_working_sha256": "674308ea45a55298ac9e7dc63ec3f8d76e0c402b7c5c338d1f67e42d8e7bfc70",
+      "current_working_sha256": "674308ea45a55298ac9e7dc63ec3f8d76e0c402b7c5c338d1f67e42d8e7bfc70",
+      "unchanged": true,
+      "current_path": "tools/test_docs.py",
+      "movement": "none"
+    },
+    {
+      "path": "tools/test_examples.py",
+      "original_working_sha256": "0a81d15c13d97b5a338331e293e78d41dd117c49f0fa9d3ee63ee8a2c8e5c3f9",
+      "current_working_sha256": "0a81d15c13d97b5a338331e293e78d41dd117c49f0fa9d3ee63ee8a2c8e5c3f9",
+      "unchanged": true,
+      "current_path": "tools/test_examples.py",
+      "movement": "none"
+    },
+    {
+      "path": "tools/test_source_ledger.py",
+      "original_working_sha256": "4c63539a862ec9ae04d4c046fa98e2aeafbe5f715df424dbbd109846978bd133",
+      "current_working_sha256": "4c63539a862ec9ae04d4c046fa98e2aeafbe5f715df424dbbd109846978bd133",
+      "unchanged": true,
+      "current_path": "tools/test_source_ledger.py",
+      "movement": "none"
+    }
+  ],
+  "all_296_working_hashes_unchanged": true,
+  "historical_review_files": [
+    {
+      "path": "docs/Reviews/adoption-observations.json",
+      "prior_git_blob": "abdd6e244ea795212ce649e69b2d1be8cb4a3941",
+      "prior_git_sha256": "d208045b933d6e34e5ee36903274cf7deb67026cca15c8552aa34fc0c0a65991",
+      "current_working_sha256": "d208045b933d6e34e5ee36903274cf7deb67026cca15c8552aa34fc0c0a65991",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/adoption-source-inputs.json",
+      "prior_git_blob": "d9b7d2d721b0b000d9212fbb06d39e939d116af8",
+      "prior_git_sha256": "17d44dfb47df97f45c1129c0a961f354d796b5d634f61a92d0e0aacac0dad5c8",
+      "current_working_sha256": "17d44dfb47df97f45c1129c0a961f354d796b5d634f61a92d0e0aacac0dad5c8",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/adoption-source-reconciliation.md",
+      "prior_git_blob": "e1cd8ed41ed2079fa560fb20cc2ee2634f55e3fb",
+      "prior_git_sha256": "3960d73620212e5b81646f1492e1d0dc4614b41a5f51a3804f26f0fe173af39a",
+      "current_working_sha256": "3960d73620212e5b81646f1492e1d0dc4614b41a5f51a3804f26f0fe173af39a",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/agentic-development-check-inputs.json",
+      "prior_git_blob": "ea842ca36f8c19431ce0fb88c23489655b9ae958",
+      "prior_git_sha256": "a55d08babc6afd08cea83de9a13331d7b4f78f2bda036b6a48078748d6c0c811",
+      "current_working_sha256": "a55d08babc6afd08cea83de9a13331d7b4f78f2bda036b6a48078748d6c0c811",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/agentic-development-source-inputs.json",
+      "prior_git_blob": "547d2c816ea854996a8fe82ae5a0a01268b0537a",
+      "prior_git_sha256": "2e8ba652fb87a91bfe82058a515fe31a1200708ca883321e0dc6764bf3664a0c",
+      "current_working_sha256": "2e8ba652fb87a91bfe82058a515fe31a1200708ca883321e0dc6764bf3664a0c",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/agentic-development-source-observations.json",
+      "prior_git_blob": "7191e92e82b159e2d8bf5bbe8a4d5d771dcc6f5a",
+      "prior_git_sha256": "bc3042826dd4ed7b7d4a7bda98ce4dc0738715a06eb9d6e2757477d421af4d41",
+      "current_working_sha256": "bc3042826dd4ed7b7d4a7bda98ce4dc0738715a06eb9d6e2757477d421af4d41",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/agentic-development-source-reconciliation.md",
+      "prior_git_blob": "c9cd8f76676ab070e3f4fe05c5a0ba96d85435ad",
+      "prior_git_sha256": "4fa8369ab464ddd5e5830353155dbf527326110722c6b8800eaf67496c247d7a",
+      "current_working_sha256": "4fa8369ab464ddd5e5830353155dbf527326110722c6b8800eaf67496c247d7a",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/architecture-check-inputs.json",
+      "prior_git_blob": "0723d94abd95ea6fa38f8fb20854692e67895715",
+      "prior_git_sha256": "247df917ffe762a75d2fcefdd97d8ddbe1c7ba654a1084b34a0cc6d9afeec3a3",
+      "current_working_sha256": "44e206411e6cd3401fde45342d5d63fdb9480655ce265a4e824035e8c2a68861",
+      "git_content_unchanged": true,
+      "raw_matches_git": false,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/architecture-source-inputs.json",
+      "prior_git_blob": "299960128445100dcf7931d1dc27b8357d6621cb",
+      "prior_git_sha256": "b26a5e4d90927a8a1075ce158c9d6681951999c673325c2875b162bc19257a99",
+      "current_working_sha256": "2f3f6749ab3f2d4b30905d078b89d7a1b3c7ae5a5ce4640a1152d3e81410e78d",
+      "git_content_unchanged": true,
+      "raw_matches_git": false,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/architecture-source-reconciliation.md",
+      "prior_git_blob": "3d6b3240b97ec01508db67811ccd91a9ff7f6737",
+      "prior_git_sha256": "9b9e69e3fe1a06ec50187c6c12ab27c72be506412c5e31b75e8ea182e1c0000d",
+      "current_working_sha256": "a8228e545fbff0a9da0d1ce3dc8d8ef007511b879c192ddde658717f0d252b73",
+      "git_content_unchanged": true,
+      "raw_matches_git": false,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/assurance-check-inputs.json",
+      "prior_git_blob": "5e96d2ee073837c0f84d88175cea2ac5696a7b51",
+      "prior_git_sha256": "b481ca36f476e30ae77ab889fff24898d2f62f196ddf29dac463cbf2037701c1",
+      "current_working_sha256": "b481ca36f476e30ae77ab889fff24898d2f62f196ddf29dac463cbf2037701c1",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/assurance-observations.json",
+      "prior_git_blob": "795787705195ba6cda77501a47483c50378113ef",
+      "prior_git_sha256": "26abc0b29e18a2ee8badc7274402ea664865b55562fe297910acee511df02272",
+      "current_working_sha256": "26abc0b29e18a2ee8badc7274402ea664865b55562fe297910acee511df02272",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/assurance-source-inputs.json",
+      "prior_git_blob": "62629e617f60ae168a04e3bfaabef21bf76c63b3",
+      "prior_git_sha256": "c323712e7067e108307e64535ddfc5b4a7f2bc5707b28f97ee8c8e01355a2646",
+      "current_working_sha256": "c323712e7067e108307e64535ddfc5b4a7f2bc5707b28f97ee8c8e01355a2646",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/assurance-source-reconciliation.md",
+      "prior_git_blob": "b0f6d090cb7877baccaa888759ec8634cba589a6",
+      "prior_git_sha256": "996dac49ce9b8a719f1bdc9308f49db014b6bc145f7f96223c95c7efda105bd2",
+      "current_working_sha256": "996dac49ce9b8a719f1bdc9308f49db014b6bc145f7f96223c95c7efda105bd2",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/dace-01-baseline.md",
+      "prior_git_blob": "cff266d0a8228f45e78a565159b62a32cdabcd09",
+      "prior_git_sha256": "0518ee9e7d39f078aee7b23d3f174cce0b9e4081bd55e86c535203aa13bc2d25",
+      "current_working_sha256": "0518ee9e7d39f078aee7b23d3f174cce0b9e4081bd55e86c535203aa13bc2d25",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/dace-assets/analyze_information_architecture.py",
+      "prior_git_blob": "a886d314deef886456614b37fed0647170ff8278",
+      "prior_git_sha256": "2d419f5efead31458e48ea1baffd54b4bb329c3f625e129e469c15a7c96d6348",
+      "current_working_sha256": "2d419f5efead31458e48ea1baffd54b4bb329c3f625e129e469c15a7c96d6348",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/dace-assets/baseline-checks.json",
+      "prior_git_blob": "b409b685d1052add82a16620225e32df493469df",
+      "prior_git_sha256": "fbd6a29e2b373251da6c375bdb2e5554790c2c53d5770501652aa4c033a0a41e",
+      "current_working_sha256": "fbd6a29e2b373251da6c375bdb2e5554790c2c53d5770501652aa4c033a0a41e",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/dace-assets/baseline.json",
+      "prior_git_blob": "807f0358c9f7d0ead1402758cd2b72ba53bd388b",
+      "prior_git_sha256": "56e8817df9d877496c7cd648ca4d2afa07bde27f4f07bbf493222f1ae990e845",
+      "current_working_sha256": "56e8817df9d877496c7cd648ca4d2afa07bde27f4f07bbf493222f1ae990e845",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/dace-assets/findings-evidence.json",
+      "prior_git_blob": "c2382aa023b151cbba31eb5a01c7e28668ab75fe",
+      "prior_git_sha256": "c39116a6420c7fd2a842a9753d061755115ff3a26b7e1c1e2f004e7cc0c14a48",
+      "current_working_sha256": "c39116a6420c7fd2a842a9753d061755115ff3a26b7e1c1e2f004e7cc0c14a48",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/dace-assets/g1-design-checks.json",
+      "prior_git_blob": "f6de6edc75aa7f65bbc379571cc00154a4b281d5",
+      "prior_git_sha256": "ac1a538ef8db95bd0dab305f360504ed51c4e731d94a5f850425f9540d8794f0",
+      "current_working_sha256": "ac1a538ef8db95bd0dab305f360504ed51c4e731d94a5f850425f9540d8794f0",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/dace-assets/measure_inventory.py",
+      "prior_git_blob": "b2d991c21e87930fa7ca771402b77e8c79be3452",
+      "prior_git_sha256": "cfce8a62ab132c68490aa09997c9d2f6709526d9e5a3f117b9c1a55f660401c3",
+      "current_working_sha256": "cfce8a62ab132c68490aa09997c9d2f6709526d9e5a3f117b9c1a55f660401c3",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/dace-assets/original-master-specification.txt",
+      "prior_git_blob": "314e6b61d81fae93d19bd6f96c05b78aa3fd8f97",
+      "prior_git_sha256": "848cf0b1ff88310a2c98784ccbebc2d374084b06092e7f5ac09c161ee1eadfb5",
+      "current_working_sha256": "848cf0b1ff88310a2c98784ccbebc2d374084b06092e7f5ac09c161ee1eadfb5",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/dace-assets/preservation.json",
+      "prior_git_blob": "204dead46592df5cd1c6731defdf625491b98416",
+      "prior_git_sha256": "7218bdc0bc9d5a5ad430cf0f99f7b3f53e1ee47ec22cc9bd2fdb3609883e0efe",
+      "current_working_sha256": "7218bdc0bc9d5a5ad430cf0f99f7b3f53e1ee47ec22cc9bd2fdb3609883e0efe",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/dace-assets/reproduce_findings.py",
+      "prior_git_blob": "9e4fd0b26ac0cfb087d937f01be393e6ee00eaee",
+      "prior_git_sha256": "39a6e7a430007b9bb1a709c385b5831a1b18fbb8229b028d925673f8c9119c4f",
+      "current_working_sha256": "39a6e7a430007b9bb1a709c385b5831a1b18fbb8229b028d925673f8c9119c4f",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/dace-assets/working-checks.json",
+      "prior_git_blob": "9c64fe63642ea3bd87eec0281ba1f16be7fa1ac8",
+      "prior_git_sha256": "da7c6d67a4f4eff4cc65267fd95c0aa343eac5fcd33e480ba595e8b6624c77ad",
+      "current_working_sha256": "da7c6d67a4f4eff4cc65267fd95c0aa343eac5fcd33e480ba595e8b6624c77ad",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/dace-g1-design-assessment.md",
+      "prior_git_blob": "c237d5c2c4e960c4bcdae5608fa0869c9d4efa26",
+      "prior_git_sha256": "82caeb15628be64f003aaf08efb2443a0293d2116321facd72a6dceff6244b0c",
+      "current_working_sha256": "82caeb15628be64f003aaf08efb2443a0293d2116321facd72a6dceff6244b0c",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/domain-modeling-check-inputs.json",
+      "prior_git_blob": "4a03c773922d07d7b541580f0e239c8b767a24b1",
+      "prior_git_sha256": "3067337521e84b8d363ffbddada7fdce58e76b22f955b7ea0fe2edcb1d588173",
+      "current_working_sha256": "3067337521e84b8d363ffbddada7fdce58e76b22f955b7ea0fe2edcb1d588173",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/domain-modeling-source-inputs.json",
+      "prior_git_blob": "1388860d24fa6488feb911ee56c6b5e397dff069",
+      "prior_git_sha256": "3a706925f4061a7a06220950386a99cc07aaa30101796d69ddd5bcce3c5f58e1",
+      "current_working_sha256": "3a706925f4061a7a06220950386a99cc07aaa30101796d69ddd5bcce3c5f58e1",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/domain-modeling-source-reconciliation.md",
+      "prior_git_blob": "304bd44733b0b4b2213ab80e19b5d7b2803ae2cf",
+      "prior_git_sha256": "14aac51dc51e15b077e1c1c22b49a52e45eae4a93b0be8f7bec4634b86d4abcf",
+      "current_working_sha256": "14aac51dc51e15b077e1c1c22b49a52e45eae4a93b0be8f7bec4634b86d4abcf",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/final-source-inputs.json",
+      "prior_git_blob": "ef02efa7a22cdce69ccb06f313a5be0d611077b1",
+      "prior_git_sha256": "ce367bf0477ce4989ac3182eb58834b204facab3cb591aa7a6933f4937748644",
+      "current_working_sha256": "ce367bf0477ce4989ac3182eb58834b204facab3cb591aa7a6933f4937748644",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/final-source-reconciliation.md",
+      "prior_git_blob": "8e2cac755b3bfb0453c282a946fe17cbaee86506",
+      "prior_git_sha256": "1d4bba6b70f125cfd4d9da42b85481ef0a354655403428782a5f3f2475c442d8",
+      "current_working_sha256": "1d4bba6b70f125cfd4d9da42b85481ef0a354655403428782a5f3f2475c442d8",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/foundation-assessment.md",
+      "prior_git_blob": "e26acdc1e1559094c073a0b1a4dd7f65c697830e",
+      "prior_git_sha256": "13511febabd9b9c3f435e0f2910178414db61999a49443c5bd815a66836a2676",
+      "current_working_sha256": "1dc1544eb57b6dc27918f99eae27ab1887a6e45b936d66f4250294aec811d191",
+      "git_content_unchanged": true,
+      "raw_matches_git": false,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/foundation-check-inputs.json",
+      "prior_git_blob": "fba2759f9e5234be1c6dc61e76f2ac6718c12212",
+      "prior_git_sha256": "0fca5efbbb6fe92e427b3b57adc3cee118adb35bbec350307637d83787aea450",
+      "current_working_sha256": "cd3a53d40142bf793eed86c6f5afb14778325f60bbd308312263ff0a750cdc79",
+      "git_content_unchanged": true,
+      "raw_matches_git": false,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/identity-authority-check-inputs.json",
+      "prior_git_blob": "c218ff21057c0f58aac5ab40e4b2a41d9e9d95df",
+      "prior_git_sha256": "d950fb0c7d33e7f73bff3a3315b862f7f008d2e4733cb40f6a53885d90057d16",
+      "current_working_sha256": "d950fb0c7d33e7f73bff3a3315b862f7f008d2e4733cb40f6a53885d90057d16",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/identity-authority-source-inputs.json",
+      "prior_git_blob": "012289950e67e2e6ce4cadf1ada674e3cfa2466d",
+      "prior_git_sha256": "afa39bd4264cee5994c6f16136c9cb34cc4b1d876a5352ec46c80ca902d6bfbb",
+      "current_working_sha256": "afa39bd4264cee5994c6f16136c9cb34cc4b1d876a5352ec46c80ca902d6bfbb",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/identity-authority-source-reconciliation.md",
+      "prior_git_blob": "1530375dbe7f69894c1bbc40be3e5a99bb6dbb13",
+      "prior_git_sha256": "9ede882c85f9f3263c32d0462927733aa5d9fc837582c767583320bf52ced390",
+      "current_working_sha256": "9ede882c85f9f3263c32d0462927733aa5d9fc837582c767583320bf52ced390",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/initial-release-candidate-inventory.json",
+      "prior_git_blob": "4f8404bb1144e956adb0d83df4d75446ee4324f8",
+      "prior_git_sha256": "96f39ccc7c178813a2c09dec695de124ad05813a5932accbfb809c1403d46bcb",
+      "current_working_sha256": "96f39ccc7c178813a2c09dec695de124ad05813a5932accbfb809c1403d46bcb",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/lighthouse-source-inputs.json",
+      "prior_git_blob": "b0ffad0e4dad17917ad81a0c7f9cff050bee671a",
+      "prior_git_sha256": "dca78c6833a10707cd8de81084f94ab1f069ea07f073637a1375d93c5b80a494",
+      "current_working_sha256": "dca78c6833a10707cd8de81084f94ab1f069ea07f073637a1375d93c5b80a494",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/lighthouse-source-reconciliation.md",
+      "prior_git_blob": "2151e91cee4581979c3d2e40083f0f544a240a4a",
+      "prior_git_sha256": "b7a1866e1abaa33dc158acfe4d3001289086dc442eaf15cf28c2d11b1427b873",
+      "current_working_sha256": "b7a1866e1abaa33dc158acfe4d3001289086dc442eaf15cf28c2d11b1427b873",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/lighthouse-verification.json",
+      "prior_git_blob": "f62956bbb5769d650d1114f9225d4f4fb464a3be",
+      "prior_git_sha256": "b9c43bdb050fd1112de6b337ba1c820372fc79bf4eaca61e2839e5556d1b192e",
+      "current_working_sha256": "b9c43bdb050fd1112de6b337ba1c820372fc79bf4eaca61e2839e5556d1b192e",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/local-contract-check-inputs.json",
+      "prior_git_blob": "02ac30831f2c7a2a1a56f2566673942ce0770091",
+      "prior_git_sha256": "fc204fae4de6db84492e1666824e5fb5acb5dcbf5dca48b65c8a03d2d3ff0d41",
+      "current_working_sha256": "fc204fae4de6db84492e1666824e5fb5acb5dcbf5dca48b65c8a03d2d3ff0d41",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/local-contract-checker-observations.json",
+      "prior_git_blob": "e0a0a81f78de23c44112b1d13866e3e9aeef7093",
+      "prior_git_sha256": "bf99e3f79ba7b7525e19887cf78781e47e6f12191a20ad5d3d83f0489086b871",
+      "current_working_sha256": "bf99e3f79ba7b7525e19887cf78781e47e6f12191a20ad5d3d83f0489086b871",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/local-contract-source-inputs.json",
+      "prior_git_blob": "3732ef5f75e52f8395eb3234735accd2b0e52815",
+      "prior_git_sha256": "94ef0aea2e71310f646af3f2a58587d7f5a0d5c1a93e6286d2498a77a1201a88",
+      "current_working_sha256": "94ef0aea2e71310f646af3f2a58587d7f5a0d5c1a93e6286d2498a77a1201a88",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/local-contract-source-reconciliation.md",
+      "prior_git_blob": "9761cd7f217637ba62c43e4744d925614aa9efc6",
+      "prior_git_sha256": "eaf179d4fc0d85c11e14b2d1f9e3f4f56a17354477a0886194f22991b3c1152c",
+      "current_working_sha256": "eaf179d4fc0d85c11e14b2d1f9e3f4f56a17354477a0886194f22991b3c1152c",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/persistence-check-inputs.json",
+      "prior_git_blob": "5505b9d4016cbaca39fa677d62db4722a669aa8e",
+      "prior_git_sha256": "69b0b4f35789d8bdf3fddfa32fbee32fbdaef865a5a7f41ef2f13388b8958dad",
+      "current_working_sha256": "69b0b4f35789d8bdf3fddfa32fbee32fbdaef865a5a7f41ef2f13388b8958dad",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/persistence-source-inputs.json",
+      "prior_git_blob": "a5934382e0b2d9730f7cfb6447ff2d14eb5189a3",
+      "prior_git_sha256": "28aee4b2f884553c59643ae4f75f606ea813181bbe1119a05c2929eb293eae9e",
+      "current_working_sha256": "28aee4b2f884553c59643ae4f75f606ea813181bbe1119a05c2929eb293eae9e",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/persistence-source-reconciliation.md",
+      "prior_git_blob": "83598cb69dc444ba67c070ac36979cf052651274",
+      "prior_git_sha256": "5f52dbe4a857aff2694dacdd185718e3a01fa231e4fd9a459e8dd40d98e49716",
+      "current_working_sha256": "5f52dbe4a857aff2694dacdd185718e3a01fa231e4fd9a459e8dd40d98e49716",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/planning-check-inputs.json",
+      "prior_git_blob": "6e291581242668717a57795c956aff64dfda62bf",
+      "prior_git_sha256": "131c85356cdd0dba5bb504926c65c0f193fd330d450c09fdcb5ebceae370f03d",
+      "current_working_sha256": "131c85356cdd0dba5bb504926c65c0f193fd330d450c09fdcb5ebceae370f03d",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/planning-observations.json",
+      "prior_git_blob": "6532076e01f8ee5378aec571b4fd3942a7816a4c",
+      "prior_git_sha256": "2f42360e52247bf2e81ef454c8f3b666613833f0a62fb8b59584e015cbbb0d01",
+      "current_working_sha256": "2f42360e52247bf2e81ef454c8f3b666613833f0a62fb8b59584e015cbbb0d01",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/planning-source-inputs.json",
+      "prior_git_blob": "d2c716517dd37f42142e7993fee2b89049b286fb",
+      "prior_git_sha256": "ae15358a16bcf9dfde0f2421c953a3803af08979ce9dcdf4ef047e902b88c4a4",
+      "current_working_sha256": "ae15358a16bcf9dfde0f2421c953a3803af08979ce9dcdf4ef047e902b88c4a4",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/planning-source-reconciliation.md",
+      "prior_git_blob": "c56c0f3a658e4ff945bfbbd00f0adc7e060e210e",
+      "prior_git_sha256": "68e2fbbb3eceb1594bea5de8ea4fd9cf5159fd70f0822b6a179c02b60d2dbe8b",
+      "current_working_sha256": "68e2fbbb3eceb1594bea5de8ea4fd9cf5159fd70f0822b6a179c02b60d2dbe8b",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/post-pass-a-independent-review.md",
+      "prior_git_blob": "d4094f44089cc7dd284cef629d8d761a66785cfa",
+      "prior_git_sha256": "c4bd8a7267316b04c9336b80331fb8129d2faae98f26acb9baf79ccc9d6c4565",
+      "current_working_sha256": "c4bd8a7267316b04c9336b80331fb8129d2faae98f26acb9baf79ccc9d6c4565",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13-readiness-assessment.md",
+      "prior_git_blob": "b73c4a3a0a85939d19b9deece36339d6e0c6556d",
+      "prior_git_sha256": "f25732dbd5e882eaf8df18cb06374fb1665509a03804d15272188470a19bcc03",
+      "current_working_sha256": "f25732dbd5e882eaf8df18cb06374fb1665509a03804d15272188470a19bcc03",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/audit_followup.py",
+      "prior_git_blob": "01c64812f1fac67d3271d4e372502c0242a81263",
+      "prior_git_sha256": "ad4a17b47538de4cf7be69b06898c9bc6f2fa8771121b560703bad36803124e0",
+      "current_working_sha256": "ad4a17b47538de4cf7be69b06898c9bc6f2fa8771121b560703bad36803124e0",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/check_navigation_delta.py",
+      "prior_git_blob": "6e41ecc77f0aadc2a8560c444aa5856ce93eb0a5",
+      "prior_git_sha256": "db2b37288667d2c615a956bf7b4e6ccd01aa6dd1989dfe10998211c599b60a2f",
+      "current_working_sha256": "db2b37288667d2c615a956bf7b4e6ccd01aa6dd1989dfe10998211c599b60a2f",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/check_profile_delta.py",
+      "prior_git_blob": "ab80d8e2288945e253ec79ef40f740809269e3dc",
+      "prior_git_sha256": "04b3fbca77b0e7bff0727964c821e5b75f1de7c75ec21a0c27af0fac2c4d24d8",
+      "current_working_sha256": "04b3fbca77b0e7bff0727964c821e5b75f1de7c75ec21a0c27af0fac2c4d24d8",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/commands.jsonl",
+      "prior_git_blob": "d1ea2268663330881c6cb969c9f547dc7cedbd10",
+      "prior_git_sha256": "978f605baf9c1181f832a535825f12954163618424107b39ff0df6196d9432b0",
+      "current_working_sha256": "978f605baf9c1181f832a535825f12954163618424107b39ff0df6196d9432b0",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/comparison-facts.json",
+      "prior_git_blob": "1e304f5efb12f8d912fc5dbb8df5a16aaa493619",
+      "prior_git_sha256": "f0d794a0d85c99525aad1bb046e01cff54f7778279259477ea3d31646262a697",
+      "current_working_sha256": "f0d794a0d85c99525aad1bb046e01cff54f7778279259477ea3d31646262a697",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/delivery-manifest.json",
+      "prior_git_blob": "9194f3f7cfa7d7a15a7a293ed1aeca9c45a5e2f9",
+      "prior_git_sha256": "e35d3c86e2326d95945e63d11ef0238e2b1845f59964f9676f4303357f96b253",
+      "current_working_sha256": "e35d3c86e2326d95945e63d11ef0238e2b1845f59964f9676f4303357f96b253",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/input-integrity-after.json",
+      "prior_git_blob": "9c2213775556f55665470c798e1a0ceec0e1baf1",
+      "prior_git_sha256": "a18b691aec305147aa87057b920b5f9abd98e0a0ec4544035d2faab2c2fd7316",
+      "current_working_sha256": "a18b691aec305147aa87057b920b5f9abd98e0a0ec4544035d2faab2c2fd7316",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/input-inventory-before.json",
+      "prior_git_blob": "e6cf60506e6f91dcfde7bc8b17e933459c9a874f",
+      "prior_git_sha256": "acd8fb5c6173bbc841062cd9c333d35ac0a74217b144133a2434e6ed83f4738e",
+      "current_working_sha256": "acd8fb5c6173bbc841062cd9c333d35ac0a74217b144133a2434e6ed83f4738e",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/navigation-delta-check.json",
+      "prior_git_blob": "94afc2354a25c55f3ceeb09d3280ffb8cc1e8743",
+      "prior_git_sha256": "60e62ba2996b2c8c8b68813acc74480029b1021172eda4e31e581fb0835821ac",
+      "current_working_sha256": "60e62ba2996b2c8c8b68813acc74480029b1021172eda4e31e581fb0835821ac",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/normalize_reports.py",
+      "prior_git_blob": "ff44d6cbe573767d3b6ab71316f84c5652437021",
+      "prior_git_sha256": "82d549e8a6b301280b078153fe11284cc92bea2a7a4653b097a9217f2cbbbcd3",
+      "current_working_sha256": "82d549e8a6b301280b078153fe11284cc92bea2a7a4653b097a9217f2cbbbcd3",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/old-new-file-delta.json",
+      "prior_git_blob": "7f912e7c8c1ae4321c422e0de183faf5dc9dfb5c",
+      "prior_git_sha256": "1ad445c645e7db3d0e62eab21d61d45097629514aabc6d8ce8f22e20afc9a6c0",
+      "current_working_sha256": "1ad445c645e7db3d0e62eab21d61d45097629514aabc6d8ce8f22e20afc9a6c0",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/old-new.diff",
+      "prior_git_blob": "0d7eb43d9e289b4879ddcffdbfa3a6b083dd94ac",
+      "prior_git_sha256": "4818b0130caec7809a5e9fab83c50332d8b89e63f5a38c0340749b0ecf3558a1",
+      "current_working_sha256": "4818b0130caec7809a5e9fab83c50332d8b89e63f5a38c0340749b0ecf3558a1",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/parsed_reads.jsonl",
+      "prior_git_blob": "52585fc53dd8101d6180f075759a91edc9097ea8",
+      "prior_git_sha256": "b8aeda6252fdd10b0255f5ef608018782a564111ae7c207108b263adb8457228",
+      "current_working_sha256": "b8aeda6252fdd10b0255f5ef608018782a564111ae7c207108b263adb8457228",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/profile-wording-delta-check.json",
+      "prior_git_blob": "873bf82c6f342bf1a996d68f8924ff426b870f3e",
+      "prior_git_sha256": "3a91e07ac0c5d708c4d986dd06986956e1f4517e88edd5ae333959ff3e6107df",
+      "current_working_sha256": "3a91e07ac0c5d708c4d986dd06986956e1f4517e88edd5ae333959ff3e6107df",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/reads.jsonl",
+      "prior_git_blob": "4782dbeb39a9c131ffb2d8cbbecb2c81cbdcd9db",
+      "prior_git_sha256": "b21672e125448c40826f3ea475ba5f3381f9d058141544e24884955debbed81a",
+      "current_working_sha256": "b21672e125448c40826f3ea475ba5f3381f9d058141544e24884955debbed81a",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/report-ontology-check.json",
+      "prior_git_blob": "432bf5d5181394b5ac3bbbe8216d9e216a4c855e",
+      "prior_git_sha256": "8b1a7469ae2a40c085d7ab48fdf84be549d9cd29429ba6af7587f116a882a111",
+      "current_working_sha256": "8b1a7469ae2a40c085d7ab48fdf84be549d9cd29429ba6af7587f116a882a111",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/retention.json",
+      "prior_git_blob": "733a21d3c82d08e47d90ff8976d93f187fd2c2d3",
+      "prior_git_sha256": "20f408af05600113cdf3618a390799b7384bd53e11785ccbe6d683d94fe4be90",
+      "current_working_sha256": "20f408af05600113cdf3618a390799b7384bd53e11785ccbe6d683d94fe4be90",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/review.md",
+      "prior_git_blob": "26dc108604ce2b5c2daa1106f48973606ff5e1fc",
+      "prior_git_sha256": "ae813370b9e48d815ce005a536493ec92833adac2b7760ff445fb8e4006837ab",
+      "current_working_sha256": "ae813370b9e48d815ce005a536493ec92833adac2b7760ff445fb8e4006837ab",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/review_probe.py",
+      "prior_git_blob": "9e76765c0256589c860c87351c089eb189070dbc",
+      "prior_git_sha256": "00350703c854f4d47f22442cc542f02be40a5a149dbcb9573089aa72319fdaec",
+      "current_working_sha256": "00350703c854f4d47f22442cc542f02be40a5a149dbcb9573089aa72319fdaec",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/review_read.py",
+      "prior_git_blob": "03474b576f1379c389376c1d342438e6e2931253",
+      "prior_git_sha256": "ff1295570c25b2d3f32b84096a7e180e6d95747039bb7d0f81e994426ec3fb21",
+      "current_working_sha256": "ff1295570c25b2d3f32b84096a7e180e6d95747039bb7d0f81e994426ec3fb21",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/run_checks.py",
+      "prior_git_blob": "0f88026d7c412145d503ed995e805aa7e7ceeb66",
+      "prior_git_sha256": "67b419eaddf941be10ecd1f5365ee74283f85c5820365baacd9b2ed1b92071d0",
+      "current_working_sha256": "67b419eaddf941be10ecd1f5365ee74283f85c5820365baacd9b2ed1b92071d0",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/supplement.md",
+      "prior_git_blob": "1a410d4a7b035a973598b9851814301a6e961dec",
+      "prior_git_sha256": "4c46925d8a9cea4ae10945b39305419715ddaa384e8f53c6ad46c14be4c6a89b",
+      "current_working_sha256": "4c46925d8a9cea4ae10945b39305419715ddaa384e8f53c6ad46c14be4c6a89b",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/t01r-independent-audit.json",
+      "prior_git_blob": "e381cb855cd46f195eec21a42f73d5f06071ec0c",
+      "prior_git_sha256": "366bc10b4f944a69519c585fb85d583352539507c10e98278f7a7c3b9e2f8105",
+      "current_working_sha256": "366bc10b4f944a69519c585fb85d583352539507c10e98278f7a7c3b9e2f8105",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/t06r-independent-audit.json",
+      "prior_git_blob": "3e756b3dd73b881d39e01fd6913046f6dff6fd50",
+      "prior_git_sha256": "0e13aa68d0ae130f3621151206b43bdcdbac98881dd7a21340c96c501fa77ba1",
+      "current_working_sha256": "0e13aa68d0ae130f3621151206b43bdcdbac98881dd7a21340c96c501fa77ba1",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/validate_reports.py",
+      "prior_git_blob": "98aaef67a12314bbc21dfecdcc5462182948d83f",
+      "prior_git_sha256": "e84ae8de1a3488e397e8f8f5cedfeca2cded9dcd765d5630d2133393850cb386",
+      "current_working_sha256": "e84ae8de1a3488e397e8f8f5cedfeca2cded9dcd765d5630d2133393850cb386",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/final/write_delivery_manifest.py",
+      "prior_git_blob": "ac6b5855ce062dbf961f680f81ead9a98dc693f7",
+      "prior_git_sha256": "7e9e456779116bc030d8a0c01f918618bfeff87618124b7943f1163cfde57934",
+      "current_working_sha256": "7e9e456779116bc030d8a0c01f918618bfeff87618124b7943f1163cfde57934",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/baseline-files.json",
+      "prior_git_blob": "4acbf3b6b3977729eee83fc3f985ead0d7eb6d78",
+      "prior_git_sha256": "339464f8c00b87a2eb2884367f8f08f7d394352ff77fde05c989ddbacf9e31ef",
+      "current_working_sha256": "339464f8c00b87a2eb2884367f8f08f7d394352ff77fde05c989ddbacf9e31ef",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/candidate-profile-check.json",
+      "prior_git_blob": "7f732ff6709dd5dfcb8c74687d2d01cfcc27701c",
+      "prior_git_sha256": "f738bc3d77dd77630a005ab51210a01a0acf282f2bf20c155f001527ed9d8aa2",
+      "current_working_sha256": "f738bc3d77dd77630a005ab51210a01a0acf282f2bf20c155f001527ed9d8aa2",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/documentation-check.json",
+      "prior_git_blob": "838502a03b63cebb8bffa63c875f757003d456f6",
+      "prior_git_sha256": "0e5eebc17424b1a6729cd5593bff5b6f5dd0ec25606cbbc31e6aa9391cb73d7a",
+      "current_working_sha256": "0e5eebc17424b1a6729cd5593bff5b6f5dd0ec25606cbbc31e6aa9391cb73d7a",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/file-reads.json",
+      "prior_git_blob": "e247bbe3bda88e4db01af1ecbd80dc9cf5267c21",
+      "prior_git_sha256": "d7647c0954194df21d55d16c5857c12e87410f82ea4a34d8fc868e691ac42033",
+      "current_working_sha256": "d7647c0954194df21d55d16c5857c12e87410f82ea4a34d8fc868e691ac42033",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/illustrative-evidence-check.json",
+      "prior_git_blob": "4e20d009510303fdc0b78b9ba3abb65ebd9ae355",
+      "prior_git_sha256": "a4ed994fa028c8fa99cf523b1ee91125ec0ea4049d37fef26aa112b2234c7628",
+      "current_working_sha256": "a4ed994fa028c8fa99cf523b1ee91125ec0ea4049d37fef26aa112b2234c7628",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/integrity-comparison.json",
+      "prior_git_blob": "dd82936e4e058deca2a158b22e65c674dad1f425",
+      "prior_git_sha256": "d0c54c2eef4f1d2ac920f00f09b24ac0d0047796b161ec716439794f5236e2ce",
+      "current_working_sha256": "d0c54c2eef4f1d2ac920f00f09b24ac0d0047796b161ec716439794f5236e2ce",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/manifest-inspection.json",
+      "prior_git_blob": "611c91e4c78fe0de2e7e9bf377d2809a7f7c76cf",
+      "prior_git_sha256": "385ba8d320cf449fe5f3a3437a8461a7bd29d3dd6c9e973bec08f6fe9c71f2a7",
+      "current_working_sha256": "385ba8d320cf449fe5f3a3437a8461a7bd29d3dd6c9e973bec08f6fe9c71f2a7",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/pilot-tests.json",
+      "prior_git_blob": "a0658af6011c29eee343b5b5a1a2af5b42aefbcb",
+      "prior_git_sha256": "b5678bf435c7f19b85eb347f603f46d8fc91a0f05f48cca250e0bdd4a8dd6cc7",
+      "current_working_sha256": "b5678bf435c7f19b85eb347f603f46d8fc91a0f05f48cca250e0bdd4a8dd6cc7",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/reads.jsonl",
+      "prior_git_blob": "ef99fa89636129379df186f7b8ad796b2415417d",
+      "prior_git_sha256": "cdd8a859dcc3fa92287a66bd7b22a7080846ded7265ceb9dc96f559889565ca4",
+      "current_working_sha256": "cdd8a859dcc3fa92287a66bd7b22a7080846ded7265ceb9dc96f559889565ca4",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/retention.json",
+      "prior_git_blob": "746f0ae9d0915c0280e3664dc03cedc15117a803",
+      "prior_git_sha256": "c5a920259b47b622a9e9a3c5f89d5f79f1c600288c57a38677ed525efe796eac",
+      "current_working_sha256": "c5a920259b47b622a9e9a3c5f89d5f79f1c600288c57a38677ed525efe796eac",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/review-evidence.json",
+      "prior_git_blob": "c047d3a1d79a3c8fdd990edae966f17e5dc33c4d",
+      "prior_git_sha256": "dbc323743bc751510637ecd1e5e34bb817b045b3a2690253d6b25dbbfa336cb1",
+      "current_working_sha256": "dbc323743bc751510637ecd1e5e34bb817b045b3a2690253d6b25dbbfa336cb1",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/review-notes.md",
+      "prior_git_blob": "40295ea3ad877c953877318a8ac95589b8d8437b",
+      "prior_git_sha256": "1a12cac8c96aab34c29c36c8e03415ce5590df62e1bccfb6df09f6117eb07b27",
+      "current_working_sha256": "1a12cac8c96aab34c29c36c8e03415ce5590df62e1bccfb6df09f6117eb07b27",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/independent/snapshot-verify.json",
+      "prior_git_blob": "7a8b491c6a46ac60b2baf3898afec3fe535a92fb",
+      "prior_git_sha256": "1c89eb3fe4c7842687f3a4bab1855dba85dafe629e9ee08c970c5d8b0f987cf2",
+      "current_working_sha256": "1c89eb3fe4c7842687f3a4bab1855dba85dafe629e9ee08c970c5d8b0f987cf2",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T01.json",
+      "prior_git_blob": "a296685f67a6963cf2a45c0f41b82cd86f3bf84b",
+      "prior_git_sha256": "7687c197be7838374d78518f0449d551af152030365708f3b8a70c9d8fde9715",
+      "current_working_sha256": "7687c197be7838374d78518f0449d551af152030365708f3b8a70c9d8fde9715",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T01R.json",
+      "prior_git_blob": "eb1a725bdeaa8ec11ab2c861d2d223f5c6019ca8",
+      "prior_git_sha256": "a6f51bfdf626babadf373600751b2bd8280765069a805695223d6d84ccf5196d",
+      "current_working_sha256": "a6f51bfdf626babadf373600751b2bd8280765069a805695223d6d84ccf5196d",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T02.json",
+      "prior_git_blob": "3ad02e7ee3b7a7142fda6596c350a4ddd62cca9d",
+      "prior_git_sha256": "e52c1112df7e5c902ab0522d4481aeef71e5077524f09613eac4aa93ef89a637",
+      "current_working_sha256": "e52c1112df7e5c902ab0522d4481aeef71e5077524f09613eac4aa93ef89a637",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T03.json",
+      "prior_git_blob": "f686ee0081acb77b8c2473e804b01f8c685fe110",
+      "prior_git_sha256": "fa6a5863dfaa2d8433ba647555ddd0364025697371ffdf14a8e57bffab15dab0",
+      "current_working_sha256": "fa6a5863dfaa2d8433ba647555ddd0364025697371ffdf14a8e57bffab15dab0",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T04.json",
+      "prior_git_blob": "0cc22b7932cfec87b5b6b48fada91d8f022843e9",
+      "prior_git_sha256": "1fe18dfe4832617cd2695813657b359b8e1ec7f2b82dd4ce9a46afc8c40cdd5d",
+      "current_working_sha256": "1fe18dfe4832617cd2695813657b359b8e1ec7f2b82dd4ce9a46afc8c40cdd5d",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T05.json",
+      "prior_git_blob": "a231a6a39d84e3d49f1a5d0d4f527280e26e1a37",
+      "prior_git_sha256": "31e9fa34c023a6c0f468e34c267e3713198bac74b971ad6f6d1fc17f12a7381b",
+      "current_working_sha256": "31e9fa34c023a6c0f468e34c267e3713198bac74b971ad6f6d1fc17f12a7381b",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T06.json",
+      "prior_git_blob": "03f8a21dfbf051105e9a832abf0adb68aac0ea0f",
+      "prior_git_sha256": "40c9fc8b5726ea1d5a4309d46b42a9f91260aa89986b0c88af82dcc38ceb8e3a",
+      "current_working_sha256": "40c9fc8b5726ea1d5a4309d46b42a9f91260aa89986b0c88af82dcc38ceb8e3a",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    },
+    {
+      "path": "docs/Reviews/wp13/trials/T06R.json",
+      "prior_git_blob": "aff5cafe166f5eb7e97d5910b1a540c282cb9255",
+      "prior_git_sha256": "1eb6a2018283ab15db4c80643b3b186d4837da497f4c71b3bc3497e27eac6690",
+      "current_working_sha256": "1eb6a2018283ab15db4c80643b3b186d4837da497f4c71b3bc3497e27eac6690",
+      "git_content_unchanged": true,
+      "raw_matches_git": true,
+      "original_subject_retained": true
+    }
+  ],
+  "prior_reviews_count": 100,
+  "all_prior_review_git_content_unchanged": true,
+  "original_draft": {
+    "path": "original-master-specification.txt",
+    "sha256": "848cf0b1ff88310a2c98784ccbebc2d374084b06092e7f5ac09c161ee1eadfb5",
+    "unchanged": true
+  },
+  "source_ledger": {
+    "path": "docs/Planning/initial-release-source-disposition.json",
+    "sha256": "bff367fdfbeb9930cdb56288cf85d79e06bb5bf77a7ade02281ea7157fae8492",
+    "entries": 395,
+    "unchanged": true
+  },
+  "guarded": [
+    {
+      "path": "profiles/core.json",
+      "working_sha256": "ff15a5feec912caebbb932c878ac96779f2b3674623371de4e8e47ec8bd880b1",
+      "unchanged_from_prior": true
+    },
+    {
+      "path": "catalog.json",
+      "working_sha256": "c0a86b164841b80e9f10743a746875f65a6c461026949340bd615bc3bcc70ddf",
+      "unchanged_from_prior": true
+    },
+    {
+      "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+      "working_sha256": "c41dd92f7e2716826e7b5a6001a3aa81bd467f0c7f7538582669ea3be76d8e08",
+      "unchanged_from_prior": true
+    },
+    {
+      "path": "docs/Authoritative/Identity/initial-profile-and-version-policy.md",
+      "working_sha256": "211ccc5bf6aba8cd6e4cfef7f7790e383d0297ef8572d529a6b2d57846f40656",
+      "unchanged_from_prior": true
+    },
+    {
+      "path": "docs/Authoritative/Identity/approval-and-deviation-policy.md",
+      "working_sha256": "37b131bccb5a7df7047463e4d47689a1589a2c6607f347991eba9c7712c200da",
+      "unchanged_from_prior": true
+    }
+  ],
+  "path_mapping": "All 296 original paths map identically to current paths. Approved G2 is logical only.",
+  "limits": "Byte/hash and Git canonical-content preservation do not prove future semantic completeness. New artifacts are additive; H01/H09-H14 remain explicit review/design work, not activated requirements."
+}

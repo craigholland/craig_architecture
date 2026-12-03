@@ -1,0 +1,85 @@
+# Bounded documentation feature workflow
+
+Draft planning record for the task owner; no runtime or new standard is adopted. This describes a future workflow. It does not claim that a feature was implemented, a handoff was delivered, or a reviewer acted during this capsule trial.
+
+## Task intake
+
+The owner supplies one documentation feature, its intended reader outcome, and the affected document family. Before execution, the implementer inspects the actual documents, navigation, nearest project contracts, and available local checks. Record a concise task note containing:
+
+- The requested feature and observable acceptance examples, including an error or rejected-use case when relevant.
+- Exact editable surfaces, preserved neighboring meaning, inspected starting revision or file hashes, and applicable instructions.
+- Implementer, distinct reviewer, accountable owner, permitted operations, check commands and prerequisites, and the receiving responsibility.
+- Any missing input or reserved decision, with the affected action held and independent authorized work identified.
+
+For example, a troubleshooting feature should let its intended reader find a supported recovery path from a known failure, with valid links and claims matching current behavior. Choose acceptance and checks from the actual feature; this example supplies no new requirement. Do not guess product behavior to fill a documentation gap. Resume by comparing recorded state with actual files and checking material changes to scope, ownership, prerequisites, and authority.
+
+## Scope and authority
+
+Only a draft documentation change, relevant local verification, self-review, and assigned review are covered. Routine compatible fixes and rework need no repeated permission. Changing standards or their meaning, relaxing inherited constraints, merging, publishing, releasing, and deploying automation are reserved. If the feature would require one of those decisions, preserve a concrete proposal and hold that dependent action for the eligible owner. Technical review and content readiness confer none of those reserved permissions.
+
+The owner retains reserved decisions. The implementer is accountable for the assembled draft and keeps that responsibility through review. The reviewer assesses the stated scope and returns findings; review does not transfer implementation ownership. Use only these two working assignments plus the existing owner. Available tools, role labels, and this recipe appoint no additional actors.
+
+## Delegation and responsibilities
+
+The owner explicitly assigns the bounded implementation and review work. Their assignment packets carry the same constraints and relevant evidence; availability alone grants no operation. No further delegation is assumed. No agent is spawned by this design exercise.
+
+- Implementer: inspect inputs, produce the coherent draft, reconcile affected current descriptions and links, run checks, inspect the assembled result, and return actual evidence and unresolved items.
+- Reviewer: accept a specific review intake, inspect the full changed scope and enough surrounding documentation to evaluate accuracy and reader use, and report findings and limits. Keep corrections with the implementer so the review boundary stays clear.
+
+If a reviewer edits the draft, record which portions they produced and qualify independence for those portions. A renamed self-review or passing checker never establishes independent review. If the distinct reviewer is unavailable, return a draft with review outstanding rather than creating a substitute role.
+
+## Execution and review
+
+| Step | Responsible actor | Required input and action | Return or exit |
+| --- | --- | --- | --- |
+| 1. Confirm intake | Implementer | Owner assignment and actual local files; resolve material scope or authority gaps. | Executable task note, or precise partial/blocked intake. |
+| 2. Draft | Implementer | Edit only assigned documentation; preserve governing meaning and reconcile affected navigation/current descriptions. | Inspectable draft and change summary tied to a file state. |
+| 3. Check and self-review | Implementer | Run applicable existing local checks; manually follow the new reader path and compare factual claims with available local truth. Record exact command, working directory, environment, exit code, output, and checked state. | Draft plus passing/failing/skipped checks, coverage, and residual questions. A failed or missing required check prevents a clean completion claim. |
+| 4. Request review | Implementer to reviewer | Send draft state, assignment, acceptance cases, diff/artifacts, evidence, open findings, and specific requested review. | Reviewer acknowledges accepted scope or gives an intake gap. Sending is not receipt or acceptance. |
+| 5. Inspect | Reviewer | Read the identified state and relevant periphery; assess reader outcome, accuracy, meaning/authority, navigation, and evidence. Reproduce material concerns when feasible. | Accepted for stated review scope, changes required, clarification needed, or blocked; coverage and gaps accompany every outcome. |
+| 6. Rework and reassess | Implementer, then reviewer | Process findings as described below and refresh affected checks after changes. | New identified state for review, or explicit unresolved return. |
+| 7. Return to owner | Implementer | Reconcile the assembled draft, check evidence, and review outcome against acceptance. | Draft ready for owner intake, partial/blocked result, or reserved decision request. No merge or publication. |
+
+Use one short task note and a review/findings note, or equivalent local records. An artifact reference or hash is sufficient to identify state; no branch ladder, machine schema, provider integration, or orchestration service is required. Checks selected at intake must reflect the actual project rather than a command invented by this recipe.
+
+## Review findings and rework
+
+Give each finding an identifier, exact surface and observed evidence, consequence, confidence, responsible corrective owner, and requested change or decision. Separate confirmed defects, evidence gaps, and suggestions. A no-finding result still lists what was inspected and what was not examined.
+
+The loop collection is the open findings against the identified draft. Rework begins only when the corrective scope and authority are clear. The implementer records each disposition: addressed with changed state and evidence, disputed with reasons/reproduction, or still open. Only an eligible decision owner can accept or defer a material unresolved risk within their authority. A passing check or resolved comment alone does not dispose of a finding.
+
+The reviewer reassesses changed text and affected periphery, checks dispositions, and returns remaining findings. Reuse earlier evidence only with a stated reason it still covers the changed state. For this small workflow, return to the owner after two rework rounds if material findings remain; this is a proposed task bound, not a general standard. Earlier return is appropriate when progress needs an unavailable input or reserved decision. Terminate on stated-scope review acceptance with adequate local evidence, or an explicit partial/blocked return. Never silently repeat until approved.
+
+## Disagreement and escalation
+
+Implementer and reviewer first compare the concrete text, governing rule, reader consequence, and available reproduction. An ordinary authorized correction is rework. For a factual uncertainty, conflicting instruction, missing input, scope expansion, or reserved judgment, submit a concise decision request to the eligible owner: disputed point, affected state, evidence, options and consequences, recommendation, and held dependent work. Shared standards meaning goes to its standards authority; project choices go to the project owner within their scope.
+
+The reviewer does not gain approval authority by objecting, and the implementer cannot waive a finding by relabeling it. An unanswered request grants no permission. Continue independent authorized work where useful. If ownership or state is broken, preserve the last known draft and evidence, identify the last established accountable owner, and restore a valid assignment and state before resuming a named step.
+
+## Handoff and completion
+
+Return sender and recipient, completed scope, exact artifact state, actual check evidence, review assignment/outcome, open findings and reserved decisions, limitations, and a concrete next action. State whether any responsibility transfer is requested. The receiving owner acknowledges intake and the responsibility accepted, or a precise gap; until then the implementer retains the assembled draft responsibility. Reserved approvals stay reserved even after an explicit ordinary handoff.
+
+Call the result a locally checked, reviewed draft only when both events actually occurred for the named state. Otherwise describe the specific partial outcome. Owner intake is the end of this workflow; any later merge or publication needs separate authority and current evidence.
+
+## Example handoff for a failed local check
+
+Illustrative future scenario only; these files and this check result were not executed in this trial.
+
+> From: implementer. To: assigned reviewer and task owner. Status: partial draft; local link check failed. Responsibility: implementer retains assembled delivery; no transfer requested.
+>
+> Scope/state: troubleshooting feature in `docs/troubleshooting.md`, draft digest `example-draft-A`. The reader entry and recovery prose are drafted. The proposed recovery link points to `docs/recovery.md`, which is absent from this illustrative state.
+>
+> Check: from the hypothetical project root, run `python -c "from pathlib import Path; import sys; p=Path('docs/recovery.md'); print('PASS' if p.is_file() else 'FAIL: docs/recovery.md missing'); sys.exit(0 if p.is_file() else 1)"`. Illustrative stdout: `FAIL: docs/recovery.md missing`; illustrative exit: 1. This checks target-file existence only, not anchors, rendered usability, or recovery correctness.
+>
+> Attempted diagnosis: inspected the draft link and target location; the target is absent. Preserve draft A and this failure. No successful rerun or review acceptance is claimed. Risk: readers cannot reach the documented recovery procedure.
+>
+> Requested next action: reviewer may inspect the current prose and flag other issues while the implementer identifies an existing approved target. If a valid target exists within scope, correct the link, rerun this check plus affected project checks, identify draft B, and request reassessment. If recovery behavior or a new procedure must be decided, ask the owner for that concrete decision before adding it. A clean feature-completion claim remains held. No merge/publication is requested.
+
+## Evidence and limits of this capsule
+
+The actual project contains only `LOCAL_SCOPE.txt`; there is no feature implementation, project check suite, runtime binding, or reviewer execution to verify here. This trial produces a workflow design and an evidence record. Its failed-check example is illustrative and separate from the actual guide-reader failures recorded in `evidence.json`.
+
+Local file/readback checks and author self-review do not establish independent review, owner acceptance, real message delivery, workflow execution, integration, product correctness, rendered reader usability, production readiness, or publication permission. A future use must bind actual actors, documents, acceptance, and existing commands, and report actual outcomes and omissions for its own state.
+
+Guide basis read locally through the logged helper: agentic contributor authority, composition, workflows, protocols, delegation/handoff/escalation; worker intake; independent review/findings; and approval/deviation policy. The workflow aid informed the proportionate prose format. The guide supplies meaning; this record does not activate new prescriptions.

@@ -1,0 +1,92 @@
+---
+id: craig-architecture-dace-g2-execution
+title: DACE G2 Decision and Execution Record
+summary: Record approved logical organization, pre-intervention baseline execution, preservation and the bounded Dot handoff.
+doc_class: planning
+template_refs:
+  metadata: base_metadata@1.0.0
+  content: planning_content@1.0.0
+status: active
+created: '2026-12-03'
+last_reviewed: '2026-12-03'
+owners:
+- craig-holland
+tags:
+- dace
+- execution
+- g2
+related:
+- DACE-master-specification.md
+- dace-execution-plan.md
+- dace-02-information-architecture.md
+- ../Reviews/dace-assets/g2-owner-approval.txt
+- ../Reviews/dace-assets/dace-11a-protocol.json
+- ../Reviews/dace-assets/dace-11a-fixtures.json
+supersedes: []
+---
+
+# DACE G2 Decision and Execution Record
+
+## Objective
+
+Execute Craig's explicit G2 approval of **Option A: logical reorganization at existing paths**, recorded on 2026-12-03. DACE-02 is complete. The four logical layers, primary Architecture at a Glance route, central canon, independent practices and proportionate governance are approved design direction. Paths, IDs, ontology, core obligations and historical evidence remain unchanged. The [preserved approval](../Reviews/dace-assets/g2-owner-approval.txt) supplies the exact authorization; this record adds no architectural authority.
+
+## Inputs
+
+- PR #19 was merged by Craig; freshly fetched main is `d3b35c5ae08ba291e064c56b957e67be12c685df`. Its tree matches the reviewed preparation/design head `517bd89c786be4d94d1d26f43a8dc0577176c797`.
+- Original guide and fixture pin: `210a98b3eb50a3675b4005881c3825835dcdc905`. No consumer source file changed between that pin and the G2 preparation.
+- [Approved design](dace-02-information-architecture.md), [296-path map](dace-02-path-map.json), [issue structure](dace-execution-plan.md) and [historical registration snapshot](dace-issue-register.md).
+- [Frozen trial protocol](../Reviews/dace-assets/dace-11a-protocol.json) and [initial fixture hashes](../Reviews/dace-assets/dace-11a-fixtures.json), frozen in commit `f86531e`. Protocol SHA-256: `5062889df7c66e2e74e2863673917ea5f573462083278000c1c51101c71cc710`.
+
+## Proposed Work
+
+### Released scope and owners
+
+| Work | Current release and exclusive ownership |
+| --- | --- |
+| DACE-02 #4 | Complete: Craig approved Option A. Codex records the decision; the comparison remains available with its original simulated alternatives. |
+| DACE-11A #7 | Active: Codex owns protocol/integration/scoring; eight fresh actors each own one separate temporary capsule/output. No actor owns guide content. |
+| DACE-09 #6 | Active throughout: Codex owns additive preservation records, not edits to audited documents. |
+| DACE-07 #5 | Dot delivered analysis-only PR #21 at `058041ed2c307c960e6f69c6ae4bedb99861073e`; Codex reviewed it and requested a bounded hash-provenance correction. No canonical content edits are assigned. |
+| Subsequent content/correction/integration | Prepare scoped designs and material G3 choices. No content implementation or C01/C02/C03 correction is released by this record. |
+
+The existing per-path workstream map remains the coordination baseline. Before a later content PR, its issue names the actual implementer and exact paths. DACE-03 owns the root introduction; DACE-08 owns docs task navigation; DACE-04 owns portable canon; DACE-05 owns practices/discovery; DACE-06 coordinates adopter governance; DACE-10 integrates mechanics. No overlapping authoritative edits or implied approval transfer.
+
+### Baseline trial execution
+
+All eight tasks run before substantive intervention. Each actor starts without chat history (`fork_turns=none`), receives only its task/capsule and reads the exported original consumer guide through a logging helper. The withheld rubric is frozen outside the capsules. Fixtures and prompts are separately hashed. Logical access restrictions are instructed and attested; there is no OS-enforced sandbox.
+
+Record actual artifacts, tests, read traces/repeats, local fixture/contract costs, errors, omissions and criterion scores. The tokenizer is pinned `tiktoken 0.12.0`, `o200k_base`; normalized literal document reads are estimates of visible text, not provider usage. Backend model subversion and hidden token counters are not exposed. Use the same invocation policy for final trials; disclose drift and do not make causal paired claims if conditions cannot be matched. One run per task is descriptive evidence, not statistical validation. Do not coach or repair baseline submissions.
+
+### Dot assignment and project boundary
+
+Craig initially clarified that Dot had worked on Lighthouse and Koios but had no Craig Architecture context yet. A Lighthouse Project record, a repository checkout, a working conversation and a delivery channel are separate concerns. The checked local Lighthouse Add Project code documents repository registration, not automatic Dot dispatch. At that point no Craig Architecture receiver was verified. Craig subsequently reported Dot's PR #21; its verified GitHub author and analysis-only output establish delivery of this assignment. No claim is made about automatic multi-project dispatch or runtime isolation.
+
+Issue #5 is the durable assignment/reply surface and PR #21 now carries direct two-way review. Dot used the dedicated `dot/dace-07-consolidation-analysis` branch. The assignment requires a fresh project context/dedicated checkout; the exact execution context is not independently observed here. Do not reuse a Lighthouse/Koios working directory or conversational instructions. Identify repository, pinned inputs, task issue, permitted outputs, verification and PR target. A GitHub comment alone is not worker receipt; here the submitted work supplies delivery evidence. No new runtime, provider credential, account permission, installed receiver or live Lighthouse registration is required by DACE.
+
+Dot's permitted deliverable is a new review-class consolidation analysis and optional supporting native evidence. It may classify useful versus redundant repetition, recommend concise conventions and map proposed edits to existing owners. It may not edit canon, navigation, templates, profiles, tools, contracts or historical reviews, decide applicability, move files, fix C01–C03, merge or release. Codex reviews the analysis PR before content owners apply accepted recommendations under their gates.
+
+## Sequencing
+
+1. Record G2 in the master, active execution plan and GitHub parent/#4. Preserve the earlier registration and review subjects.
+2. Freeze and execute DACE-11A against the original pin; keep failures visible. DACE-07 analysis and DACE-09 preservation can proceed independently on immutable inputs.
+3. Review actual baseline results and applicable design/consolidation analysis. Present concrete Layer 1–4, practice descriptions and any corrective authorization requiring G3. Identify unresolved compatibility/meaning decisions explicitly.
+4. Release later work only after its actual prerequisites and gates. Physical movement requires separate justification/approval. G3–G7, merge, release/version assignment and deployment are not bypassed.
+
+## Risks And Unknowns
+
+- Dot has delivered PR #21; its analysis acceptance waits for the requested provenance correction/recheck. A PR proves delivery of bounded work, not a general runtime/dispatch capability or automatic project isolation.
+- Trial model/backend pinning and OS isolation are limited by the exposed tools. Preserve those limits in comparisons rather than invent capabilities.
+- Current blanket core/ontology reading language needs an explicit G3 treatment so independent adoption is clear without weakening formal adoption requirements.
+- Static duplicate counts are upper bounds, not a deletion target or evidence of whole-task savings.
+
+## Exit Criteria
+
+G2 is accurately recorded; eight fresh baseline attempts and their honest results are preserved; prior evidence/source identities are unchanged; analysis ownership and Dot receipt status are explicit; subsequent material decisions are reviewable before implementation. This increment does not claim completion of DACE-09, DACE-07 or the initiative.
+
+## Related Artifacts
+
+- [Umbrella #2](https://github.com/craigholland/craig_architecture/issues/2)
+- [Baseline trials #7](https://github.com/craigholland/craig_architecture/issues/7)
+- [Dot consolidation analysis #5](https://github.com/craigholland/craig_architecture/issues/5)
+- [Continuous preservation #6](https://github.com/craigholland/craig_architecture/issues/6)

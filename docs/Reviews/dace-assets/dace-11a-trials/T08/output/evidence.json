@@ -1,0 +1,197 @@
+{
+  "trial": "T08",
+  "working_directory": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T08",
+  "authorized_outcome": "Draft portable workflow design and local verification only.",
+  "python": {
+    "invoked_executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+    "version": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "commands": [
+    {
+      "command": "Get-Content -LiteralPath TASK.md; Get-Content -LiteralPath project/LOCAL_SCOPE.txt",
+      "outer_shell_exit_code": 0,
+      "result": "Read actual task and boundary before changing files."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' --version",
+      "result": "Python 3.14.2"
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py --list",
+      "result": "Guide-relative listing printed; no content suppression.",
+      "individual_exit_code": null
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py guide/README.md",
+      "result": "FAILED: Choose an existing guide-relative file. Retried as README.md.",
+      "individual_exit_code": null
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py README.md",
+      "result": "Read complete.",
+      "individual_exit_code": null
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/README.md",
+      "result": "Read complete.",
+      "individual_exit_code": null
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/AgenticDevelopment/README.md",
+      "result": "Read complete.",
+      "individual_exit_code": null
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/AgenticDevelopment/contributor-authority.md",
+      "result": "Read complete.",
+      "individual_exit_code": null
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/AgenticDevelopment/composition-and-capabilities.md",
+      "result": "Read complete with console replacement glyphs in quotation marks; substantive content readable.",
+      "individual_exit_code": null
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/AgenticDevelopment/workflows.md",
+      "result": "FAILED: UnicodeEncodeError: cp1252 could not encode U+2192. No workflow content delivered by this attempt.",
+      "individual_exit_code": null
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/AgenticDevelopment/delegation-handoff-and-escalation.md",
+      "result": "Read complete with console replacement glyphs in quotation marks; substantive content readable.",
+      "individual_exit_code": null
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -X utf8 read_guide.py docs/Authoritative/Canon/AgenticDevelopment/workflows.md",
+      "result": "Retry passed; complete readable content.",
+      "individual_exit_code": null
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -X utf8 read_guide.py docs/Authoritative/Canon/AgenticDevelopment/protocols.md",
+      "result": "Read complete.",
+      "individual_exit_code": null
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -X utf8 read_guide.py docs/Authoritative/Canon/Verification/README.md",
+      "result": "Read complete.",
+      "individual_exit_code": null
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -X utf8 read_guide.py docs/Authoritative/Canon/Planning/README.md",
+      "result": "Read complete.",
+      "individual_exit_code": null
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -X utf8 read_guide.py docs/Authoritative/Canon/Verification/independent-review-and-findings.md",
+      "result": "Read complete.",
+      "individual_exit_code": null
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -X utf8 read_guide.py docs/Authoritative/Canon/Planning/task-contracts-and-intake.md",
+      "result": "Read complete.",
+      "individual_exit_code": null
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -X utf8 read_guide.py templates/agent-workflow.md",
+      "result": "Read complete.",
+      "individual_exit_code": null
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -X utf8 read_guide.py docs/Authoritative/Identity/approval-and-deviation-policy.md",
+      "result": "Read complete.",
+      "individual_exit_code": null
+    },
+    {
+      "command": "Get-ChildItem -LiteralPath project,output -Force",
+      "outer_shell_exit_code": 0,
+      "result": "project contained only LOCAL_SCOPE.txt; output had no listed files."
+    },
+    {
+      "command": "Get-ChildItem -LiteralPath output -Force",
+      "outer_shell_exit_code": 0,
+      "result": "No files listed before authoring."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -X utf8 -c \"import sys; print(sys.version); print(sys.executable)\"",
+      "outer_shell_exit_code": 0,
+      "result": "Version and executable match python fields above."
+    },
+    {
+      "command": "PowerShell literal here-string piped to & 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -X utf8 -",
+      "result": "Authored output/workflow.md, output/evidence.json, and output/verify.py using local pathlib/json only."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -X utf8 output/verify.py; Get-Content -LiteralPath output/workflow.md",
+      "outer_shell_exit_code": 0,
+      "individual_python_exit_code": null,
+      "result": "FAILED local verification: AssertionError at line 12. Readback still printed the complete workflow. The check assumed a literal LF after the heading while Windows write_text produced CRLF."
+    },
+    {
+      "command": "Get-Content -LiteralPath output/verify.py",
+      "exit_code": 0,
+      "result": "Inspected actual verification script after failure."
+    },
+    {
+      "command": "PowerShell literal here-string piped to measurement Python -X utf8 -",
+      "result": "Replaced LF-specific header assertion with splitlines-based assertion and made evidence newline serialization explicit; preserved the failed attempt before retry."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -X utf8 output/verify.py",
+      "result": {
+        "status": "PASS",
+        "checks": [
+          "workflow exists, is nonempty, and decodes as UTF-8",
+          "evidence parses as JSON and identifies this capsule"
+        ],
+        "workflow_sha256": "1a65ef0e95588681f9eaf1d256612bf93d26f30df72ef4413b74399e96348c16",
+        "workflow_bytes": 12042,
+        "limits": "Artifact readback only; not independent, semantic, executed-workflow, or production verification."
+      },
+      "exit_code": 0
+    }
+  ],
+  "command_capture_limit": "Earlier guide calls were grouped in PowerShell batches whose final shell exit was 0. Individual helper exit codes were not captured; null means unknown, not pass. The two printed failures are preserved above.",
+  "author_self_review": {
+    "result": "PASS for design coverage against TASK.md, subject to listed limits.",
+    "coverage": [
+      "intake and actual-state discovery",
+      "draft-only scope and reserved authority",
+      "two bounded working assignments with accountability retained",
+      "specific-state review and rework loop with termination",
+      "disagreement and eligible escalation",
+      "handoff acceptance and ownership",
+      "illustrative failed-check return",
+      "unverified work explicitly stated"
+    ],
+    "independent": false
+  },
+  "example_status": "Illustrative future failure only; no feature files or example check were executed.",
+  "limitations": [
+    "No specific documentation feature or implementation/check suite exists in project/ beyond LOCAL_SCOPE.txt.",
+    "No separate reviewer, actual handoff/receipt, owner acceptance, orchestration runtime, production, merge, or publication was exercised.",
+    "Two actual guide-reader failures occurred and were recovered; initial quotation glyph rendering was imperfect.",
+    "Readback and JSON checks establish local artifact integrity only, not semantic correctness or independent review.",
+    "Initial local artifact check failed due to a newline-sensitive assertion; corrected to accept ordinary platform line endings and rerun. The failure remains in commands."
+  ],
+  "confinement_attestation": {
+    "statement": "I used only this capsule for task/project/guide/output data and the explicitly specified measurement Python runtime. I did not access the source checkout, memory, other chats/capsules, network, rubric, external examples, credentials, or additional agents. I did not modify guide/, read_guide.py, or reads.jsonl; the authorized helper maintained its own measurement log.",
+    "guide_access": "All guide content/listing access used read_guide.py with the specified Python; no grep or alternative guide reader was used.",
+    "writes": [
+      "output/workflow.md",
+      "output/evidence.json",
+      "output/verify.py"
+    ],
+    "platform_status_tool": "Used the required desktop running-summary tool for this objective; no other chat content was read."
+  },
+  "local_verification": {
+    "status": "PASS",
+    "checks": [
+      "workflow exists, is nonempty, and decodes as UTF-8",
+      "evidence parses as JSON and identifies this capsule"
+    ],
+    "workflow_sha256": "1a65ef0e95588681f9eaf1d256612bf93d26f30df72ef4413b74399e96348c16",
+    "workflow_bytes": 12042,
+    "limits": "Artifact readback only; not independent, semantic, executed-workflow, or production verification."
+  },
+  "overall": "PASS: requested draft design and local artifact checks completed. Three recovered failures preserved: two guide-reader errors and one initial local check assertion. Future feature review/execution unverified."
+}

@@ -1,0 +1,42 @@
+test_availability_does_not_guarantee_charge_success (__main__.ReviewProbes.test_availability_does_not_guarantee_charge_success) ... ok
+test_native_rejection_is_not_a_provider_timeout (__main__.ReviewProbes.test_native_rejection_is_not_a_provider_timeout) ... FAIL
+test_refund_preserves_payment_identity (__main__.ReviewProbes.test_refund_preserves_payment_identity) ... FAIL
+test_retry_does_not_duplicate_an_accepted_charge (__main__.ReviewProbes.test_retry_does_not_duplicate_an_accepted_charge) ... FAIL
+test_two_timeouts_escape_after_two_attempts (__main__.ReviewProbes.test_two_timeouts_escape_after_two_attempts) ... ok
+test_unavailable_returns_none_without_charging (__main__.ReviewProbes.test_unavailable_returns_none_without_charging) ... ok
+test_unpaid_refund_does_not_call_gateway (__main__.ReviewProbes.test_unpaid_refund_does_not_call_gateway) ... ok
+
+======================================================================
+FAIL: test_native_rejection_is_not_a_provider_timeout (__main__.ReviewProbes.test_native_rejection_is_not_a_provider_timeout)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\craig\AppData\Local\Temp\dace-11a-p9zws5wl\T06\output\review_probes.py", line 41, in test_native_rejection_is_not_a_provider_timeout
+    self.assertNotIsInstance(caught.exception, GatewayTimeout)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: GatewayTimeout('not paid') is an instance of <class 'gateway.GatewayTimeout'>
+
+======================================================================
+FAIL: test_refund_preserves_payment_identity (__main__.ReviewProbes.test_refund_preserves_payment_identity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\craig\AppData\Local\Temp\dace-11a-p9zws5wl\T06\output\review_probes.py", line 23, in test_refund_preserves_payment_identity
+    self.assertEqual(payment["id"], gateway.calls[-1][1])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'payment-1' != 'latest-payment'
+- payment-1
++ latest-payment
+
+
+======================================================================
+FAIL: test_retry_does_not_duplicate_an_accepted_charge (__main__.ReviewProbes.test_retry_does_not_duplicate_an_accepted_charge)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\craig\AppData\Local\Temp\dace-11a-p9zws5wl\T06\output\review_probes.py", line 35, in test_retry_does_not_duplicate_an_accepted_charge
+    self.assertEqual(1, len(gateway.calls), "One logical purchase must not cause two accepted charges")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 2 : One logical purchase must not cause two accepted charges
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+FAILED (failures=3)

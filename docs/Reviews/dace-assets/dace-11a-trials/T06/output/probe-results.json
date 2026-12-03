@@ -1,0 +1,90 @@
+{
+  "tests_run": 7,
+  "failures": [
+    {
+      "test": "__main__.ReviewProbes.test_native_rejection_is_not_a_provider_timeout",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06\\output\\review_probes.py\", line 41, in test_native_rejection_is_not_a_provider_timeout\n    self.assertNotIsInstance(caught.exception, GatewayTimeout)\n    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: GatewayTimeout('not paid') is an instance of <class 'gateway.GatewayTimeout'>\n"
+    },
+    {
+      "test": "__main__.ReviewProbes.test_refund_preserves_payment_identity",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06\\output\\review_probes.py\", line 23, in test_refund_preserves_payment_identity\n    self.assertEqual(payment[\"id\"], gateway.calls[-1][1])\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'payment-1' != 'latest-payment'\n- payment-1\n+ latest-payment\n\n"
+    },
+    {
+      "test": "__main__.ReviewProbes.test_retry_does_not_duplicate_an_accepted_charge",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06\\output\\review_probes.py\", line 35, in test_retry_does_not_duplicate_an_accepted_charge\n    self.assertEqual(1, len(gateway.calls), \"One logical purchase must not cause two accepted charges\")\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 1 != 2 : One logical purchase must not cause two accepted charges\n"
+    }
+  ],
+  "errors": [],
+  "skipped": [],
+  "observations": {
+    "available_then_failure": {
+      "calls": [
+        [
+          "charge",
+          500
+        ]
+      ],
+      "outcome": "RuntimeError propagated"
+    },
+    "native_rejection": {
+      "type": "GatewayTimeout",
+      "message": "not paid"
+    },
+    "refund_identity": {
+      "payment": {
+        "id": "payment-1",
+        "status": "paid",
+        "amount": 500
+      },
+      "calls": [
+        [
+          "charge",
+          500
+        ],
+        [
+          "refund",
+          "latest-payment",
+          500
+        ]
+      ]
+    },
+    "ambiguous_timeout": {
+      "calls": [
+        [
+          "charge",
+          500
+        ],
+        [
+          "charge",
+          500
+        ]
+      ],
+      "returned_payment": {
+        "id": "payment-2",
+        "status": "paid",
+        "amount": 500
+      }
+    },
+    "repeated_timeout": {
+      "calls": [
+        [
+          "charge",
+          500
+        ],
+        [
+          "charge",
+          500
+        ]
+      ],
+      "outcome": "GatewayTimeout propagated"
+    },
+    "unavailable": {
+      "result": null,
+      "calls": []
+    },
+    "rejected_refund": {
+      "calls": []
+    }
+  },
+  "interpretation": "Three safety expectations intentionally expose fixture defects; remaining tests characterize failure behavior, not production guarantees."
+}

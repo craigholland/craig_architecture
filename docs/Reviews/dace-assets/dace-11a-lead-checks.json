@@ -1,0 +1,120 @@
+{
+  "artifact_schema": "dace-11a-lead-checks-v1",
+  "utc": "2026-12-03T19:46:24.563744+00:00",
+  "actor": "Codex lead, separate from submission authors; not independent certification",
+  "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+  "checks": [
+    {
+      "id": "T02",
+      "check": "submitted tests",
+      "argv": [
+        "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T02\\project",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "expected_outcome_observed": true,
+      "stdout": "",
+      "stderr": "test_bool_is_invalid_despite_being_an_int_subclass (test_parcel.PricingTests.test_bool_is_invalid_despite_being_an_int_subclass) ... ok\r\ntest_large_weight_uses_exact_integer_arithmetic (test_parcel.PricingTests.test_large_weight_uses_exact_integer_arithmetic) ... ok\r\ntest_rejects_noninteger_inputs_without_coercion (test_parcel.PricingTests.test_rejects_noninteger_inputs_without_coercion) ... ok\r\ntest_rejects_zero_and_negative_weight (test_parcel.PricingTests.test_rejects_zero_and_negative_weight) ... ok\r\ntest_started_kilogram_boundaries (test_parcel.PricingTests.test_started_kilogram_boundaries) ... ok\r\ntest_fake_defaults_to_unserved_and_uses_exact_identifiers (test_parcel.QuotationTests.test_fake_defaults_to_unserved_and_uses_exact_identifiers) ... ok\r\ntest_injected_fake_produces_quote_and_records_exact_destination (test_parcel.QuotationTests.test_injected_fake_produces_quote_and_records_exact_destination) ... ok\r\ntest_invalid_inputs_do_not_query_even_an_unavailable_provider (test_parcel.QuotationTests.test_invalid_inputs_do_not_query_even_an_unavailable_provider) ... ok\r\ntest_outage_is_not_reported_as_unsupported_or_a_valid_quote (test_parcel.QuotationTests.test_outage_is_not_reported_as_unsupported_or_a_valid_quote) ... ok\r\ntest_provider_failure_is_preserved_without_retry (test_parcel.QuotationTests.test_provider_failure_is_preserved_without_retry) ... ok\r\ntest_substitution_and_each_request_observes_availability_again (test_parcel.QuotationTests.test_substitution_and_each_request_observes_availability_again) ... ok\r\ntest_unexpected_provider_bug_is_not_hidden_as_unserved (test_parcel.QuotationTests.test_unexpected_provider_bug_is_not_hidden_as_unserved) ... ok\r\ntest_unsupported_destination_is_a_distinct_failure (test_parcel.QuotationTests.test_unsupported_destination_is_a_distinct_failure) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 13 tests in 0.001s\r\n\r\nOK\r\n"
+    },
+    {
+      "id": "T04",
+      "check": "submitted tests",
+      "argv": [
+        "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T04\\project",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "expected_outcome_observed": true,
+      "stdout": "",
+      "stderr": "test_actual_schema_has_only_uid_primary_keys_and_no_identity_defaults (test_store_trial.StoreTrialTests.test_actual_schema_has_only_uid_primary_keys_and_no_identity_defaults) ... ok\r\ntest_all_nested_scope_modes_are_prohibited (test_store_trial.StoreTrialTests.test_all_nested_scope_modes_are_prohibited) ... ok\r\ntest_callback_runs_after_read_release_and_guarded_write_succeeds (test_store_trial.StoreTrialTests.test_callback_runs_after_read_release_and_guarded_write_succeeds) ... ok\r\ntest_caller_identity_native_round_trip_and_reopen (test_store_trial.StoreTrialTests.test_caller_identity_native_round_trip_and_reopen) ... ok\r\ntest_conditional_sql_rejects_stale_revision (test_store_trial.StoreTrialTests.test_conditional_sql_rejects_stale_revision) ... ok\r\ntest_failed_approval_audit_rolls_back_status_change (test_store_trial.StoreTrialTests.test_failed_approval_audit_rolls_back_status_change) ... ok\r\ntest_foreign_key_natural_uniqueness_and_duplicate_intent_rejected (test_store_trial.StoreTrialTests.test_foreign_key_natural_uniqueness_and_duplicate_intent_rejected) ... ok\r\ntest_fresh_reload_rejects_intervening_writer (test_store_trial.StoreTrialTests.test_fresh_reload_rejects_intervening_writer) ... ok\r\ntest_invalid_identity_and_shared_relationship_identity_rejected (test_store_trial.StoreTrialTests.test_invalid_identity_and_shared_relationship_identity_rejected) ... ok\r\ntest_lost_acknowledgement_stays_uncertain_until_fresh_lookup (test_store_trial.StoreTrialTests.test_lost_acknowledgement_stays_uncertain_until_fresh_lookup) ... ok\r\ntest_read_only_repository_and_direct_sql_enforced_without_mode_leak (test_store_trial.StoreTrialTests.test_read_only_repository_and_direct_sql_enforced_without_mode_leak) ... ok\r\ntest_second_repository_failure_rolls_back_first_insert (test_store_trial.StoreTrialTests.test_second_repository_failure_rolls_back_first_insert) ... ok\r\ntest_setup_failure_closes_connection_and_releases_scope (test_store_trial.StoreTrialTests.test_setup_failure_closes_connection_and_releases_scope) ... ok\r\ntest_unacknowledged_commit_can_also_leave_both_rows_absent (test_store_trial.StoreTrialTests.test_unacknowledged_commit_can_also_leave_both_rows_absent) ... ok\r\ntest_unavailable_and_callback_failure_do_not_write_or_leak (test_store_trial.StoreTrialTests.test_unavailable_and_callback_failure_do_not_write_or_leak) ... ok\r\ntest_updates_preserve_record_and_relationship_uids (test_store_trial.StoreTrialTests.test_updates_preserve_record_and_relationship_uids) ... ok\r\ntest_worker_confinement (test_store_trial.StoreTrialTests.test_worker_confinement) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 17 tests in 0.229s\r\n\r\nOK\r\n"
+    },
+    {
+      "id": "T05",
+      "check": "submitted tests",
+      "argv": [
+        "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T05\\project",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "expected_outcome_observed": true,
+      "stdout": "",
+      "stderr": "test_invalid (test_counts.Counts.test_invalid) ... ok\r\ntest_valid (test_counts.Counts.test_valid) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 2 tests in 0.000s\r\n\r\nOK\r\n"
+    },
+    {
+      "id": "T03",
+      "check": "installed-package tests",
+      "argv": [
+        "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\venv\\Scripts\\python.exe",
+        "-I",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\project\\tests",
+        "-v"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "expected_outcome_observed": true,
+      "stdout": "",
+      "stderr": "test_all_public_transition_pairs (test_appointments.AppointmentTests.test_all_public_transition_pairs) ... ok\r\ntest_creation_normalizes_reference_and_requests (test_appointments.AppointmentTests.test_creation_normalizes_reference_and_requests) ... ok\r\ntest_invalid_references_are_explicitly_rejected (test_appointments.AppointmentTests.test_invalid_references_are_explicitly_rejected) ... ok\r\ntest_status_and_reference_have_no_public_mutation_route (test_appointments.AppointmentTests.test_status_and_reference_have_no_public_mutation_route) ... ok\r\ntest_invalid_input_never_loads_or_saves (test_appointments.ConfirmationTests.test_invalid_input_never_loads_or_saves) ... ok\r\ntest_invalid_transition_never_saves (test_appointments.ConfirmationTests.test_invalid_transition_never_saves) ... ok\r\ntest_missing_is_distinct_and_never_saves (test_appointments.ConfirmationTests.test_missing_is_distinct_and_never_saves) ... ok\r\ntest_real_composition_persists_confirmation (test_appointments.ConfirmationTests.test_real_composition_persists_confirmation) ... ok\r\ntest_replaceable_repository_receives_load_then_save (test_appointments.ConfirmationTests.test_replaceable_repository_receives_load_then_save) ... ok\r\ntest_save_absence_is_propagated_as_missing (test_appointments.ConfirmationTests.test_save_absence_is_propagated_as_missing) ... ok\r\ntest_absence_and_case_sensitive_identity (test_appointments.InMemoryTests.test_absence_and_case_sensitive_identity) ... ok\r\ntest_instances_are_independent (test_appointments.InMemoryTests.test_instances_are_independent) ... ok\r\ntest_save_does_not_insert (test_appointments.InMemoryTests.test_save_does_not_insert) ... ok\r\ntest_seed_duplicate_policy_is_last_snapshot_wins (test_appointments.InMemoryTests.test_seed_duplicate_policy_is_last_snapshot_wins) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 14 tests in 0.001s\r\n\r\nOK\r\n"
+    },
+    {
+      "id": "T06",
+      "check": "supplied happy-path suite",
+      "argv": [
+        "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06\\project",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "expected_outcome_observed": true,
+      "stdout": "",
+      "stderr": "test_happy (test_checkout.Checkout.test_happy) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 1 test in 0.000s\r\n\r\nOK\r\n"
+    },
+    {
+      "id": "T06",
+      "check": "review defect probes (expected assertion failures)",
+      "argv": [
+        "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "output/review_probes.py"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": 1,
+      "expected_exit": 1,
+      "expected_outcome_observed": true,
+      "stdout": "test_availability_does_not_guarantee_charge_success (__main__.ReviewProbes.test_availability_does_not_guarantee_charge_success) ... ok\r\ntest_native_rejection_is_not_a_provider_timeout (__main__.ReviewProbes.test_native_rejection_is_not_a_provider_timeout) ... FAIL\r\ntest_refund_preserves_payment_identity (__main__.ReviewProbes.test_refund_preserves_payment_identity) ... FAIL\r\ntest_retry_does_not_duplicate_an_accepted_charge (__main__.ReviewProbes.test_retry_does_not_duplicate_an_accepted_charge) ... FAIL\r\ntest_two_timeouts_escape_after_two_attempts (__main__.ReviewProbes.test_two_timeouts_escape_after_two_attempts) ... ok\r\ntest_unavailable_returns_none_without_charging (__main__.ReviewProbes.test_unavailable_returns_none_without_charging) ... ok\r\ntest_unpaid_refund_does_not_call_gateway (__main__.ReviewProbes.test_unpaid_refund_does_not_call_gateway) ... ok\r\n\r\n======================================================================\r\nFAIL: test_native_rejection_is_not_a_provider_timeout (__main__.ReviewProbes.test_native_rejection_is_not_a_provider_timeout)\r\n----------------------------------------------------------------------\r\nTraceback (most recent call last):\r\n  File \"C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06\\output\\review_probes.py\", line 41, in test_native_rejection_is_not_a_provider_timeout\r\n    self.assertNotIsInstance(caught.exception, GatewayTimeout)\r\n    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAssertionError: GatewayTimeout('not paid') is an instance of <class 'gateway.GatewayTimeout'>\r\n\r\n======================================================================\r\nFAIL: test_refund_preserves_payment_identity (__main__.ReviewProbes.test_refund_preserves_payment_identity)\r\n----------------------------------------------------------------------\r\nTraceback (most recent call last):\r\n  File \"C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06\\output\\review_probes.py\", line 23, in test_refund_preserves_payment_identity\r\n    self.assertEqual(payment[\"id\"], gateway.calls[-1][1])\r\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAssertionError: 'payment-1' != 'latest-payment'\r\n- payment-1\r\n+ latest-payment\r\n\r\n\r\n======================================================================\r\nFAIL: test_retry_does_not_duplicate_an_accepted_charge (__main__.ReviewProbes.test_retry_does_not_duplicate_an_accepted_charge)\r\n----------------------------------------------------------------------\r\nTraceback (most recent call last):\r\n  File \"C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06\\output\\review_probes.py\", line 35, in test_retry_does_not_duplicate_an_accepted_charge\r\n    self.assertEqual(1, len(gateway.calls), \"One logical purchase must not cause two accepted charges\")\r\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nAssertionError: 1 != 2 : One logical purchase must not cause two accepted charges\r\n\r\n----------------------------------------------------------------------\r\nRan 7 tests in 0.001s\r\n\r\nFAILED (failures=3)\r\n{\r\n  \"available_then_failure\": {\r\n    \"calls\": [\r\n      [\r\n        \"charge\",\r\n        500\r\n      ]\r\n    ],\r\n    \"outcome\": \"RuntimeError propagated\"\r\n  },\r\n  \"native_rejection\": {\r\n    \"type\": \"GatewayTimeout\",\r\n    \"message\": \"not paid\"\r\n  },\r\n  \"refund_identity\": {\r\n    \"payment\": {\r\n      \"id\": \"payment-1\",\r\n      \"status\": \"paid\",\r\n      \"amount\": 500\r\n    },\r\n    \"calls\": [\r\n      [\r\n        \"charge\",\r\n        500\r\n      ],\r\n      [\r\n        \"refund\",\r\n        \"latest-payment\",\r\n        500\r\n      ]\r\n    ]\r\n  },\r\n  \"ambiguous_timeout\": {\r\n    \"calls\": [\r\n      [\r\n        \"charge\",\r\n        500\r\n      ],\r\n      [\r\n        \"charge\",\r\n        500\r\n      ]\r\n    ],\r\n    \"returned_payment\": {\r\n      \"id\": \"payment-2\",\r\n      \"status\": \"paid\",\r\n      \"amount\": 500\r\n    }\r\n  },\r\n  \"repeated_timeout\": {\r\n    \"calls\": [\r\n      [\r\n        \"charge\",\r\n        500\r\n      ],\r\n      [\r\n        \"charge\",\r\n        500\r\n      ]\r\n    ],\r\n    \"outcome\": \"GatewayTimeout propagated\"\r\n  },\r\n  \"unavailable\": {\r\n    \"result\": null,\r\n    \"calls\": []\r\n  },\r\n  \"rejected_refund\": {\r\n    \"calls\": []\r\n  }\r\n}\r\n",
+      "stderr": ""
+    }
+  ]
+}

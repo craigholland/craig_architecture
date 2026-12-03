@@ -1,0 +1,43 @@
+# Recommendation for the three-person team
+
+Try local AI contracts in one useful area now, as an explicitly scoped pilot. Treat a later core-conformance claim as a separate decision supported by implementation and evidence. This is my recommendation for your team, not an assessment of your application's current architecture.
+
+## Philosophy in plain language
+
+Give important rules and data a clear owner, and make that ownership easy for humans and agents to discover. Keep business reasoning understandable without a particular screen, database or provider SDK. Inner code defines the capabilities it needs; outer code supplies implementations and translates external data. Make meaningful inputs, valid changes and failure outcomes explicit. Keep authoritative state distinct from summaries derived from it. Use enough structure to explain real boundaries; a small application can combine responsibilities in a cohesive module. See [principles](../guide/docs/Authoritative/Canon/Architecture/principles.md) and [boundaries and composition](../guide/docs/Authoritative/Canon/Architecture/boundaries-and-composition.md).
+
+Explore with code that remains easy to move. As understanding settles, strengthen ownership, contracts and checks together. Exploration does not suspend dependency rules. Review the assembled change and keep nearby guidance accurate. See [evolution and reviewability](../guide/docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md).
+
+## What you can use now
+
+Use the local-contract practice selectively without presenting the pilot as formal core conformance. Choose one coherent area and an accountable team member. Start with a short, discoverable parent `__ai__.md`; add a child only where distinct rules or checks justify one. Record covered paths and exclusions, responsibilities, allowed dependencies, public entry points, assumptions about neighboring code, known gaps, and real verification commands with prerequisites and working directory. Adapt the [authoring aid](../guide/templates/local-contract.md) to inspected facts and your adopted document conventions. Its sample fields and rules do not become approved by copying them. The [small subtree example](../guide/examples/local-contract-subtree.md) illustrates coverage rather than prescribing your layout.
+
+For each pilot change, read the applicable guidance, inspect code and callers, make the authorized change, reconcile affected contract sections, and record what checks actually ran and what remains uncertain. Accurate guidance can stay unchanged; a source edit need not manufacture a prose edit. Changing a command description is ordinary reconciliation; weakening a rule needs its owner's decision. See [local contracts](../guide/docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md).
+
+For this team, I recommend trying two ordinary changes with another member reviewing whether the contract helped them find the right owner, dependencies and checks. Include a stale-command or cross-owner walkthrough if relevant. Record any friction before expanding coverage. That is a proposed pilot acceptance condition, not a completed trial or a universal requirement. Directly run your existing appropriate checks; add automation only for a useful claim with understood limits. A contract per folder, Markdown execution engine, CI provider, runtime framework and agent roster are unnecessary. See [adoption and automation](../guide/docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md).
+
+## What a formal core claim would entail
+
+Create a concise project binding naming the guide, full immutable source commit, selected profile revision, accountable owner, covered paths/capabilities, exclusions and local contracts. Keep required content available at that snapshot. Identify migration gaps, their owner and the next acceptance condition. A branch name or mutable URL is insufficient, and excluded areas cannot be included in the claim. See [binding and scope](../guide/docs/Authoritative/Canon/Adoption/binding-and-scope.md).
+
+The [core obligation owner](../guide/docs/Authoritative/Identity/core-profile-obligations.md) requires all ten universal obligations:
+
+- Traceable adoption and adopted documentation ontology, metadata and content templates.
+- Clear domain ownership and inward source dependencies.
+- Explicit external capabilities and understandable behavior, including meaningful external influences.
+- Maintained local contracts and explicit authority with bounded work.
+- Meaningful verification/review and deliberate evolution.
+
+Address each of seven conditional concerns where present: enduring identity; roles/participation; meaningful relationships; consequential history; coordinated state changes; derived representations; and reliable publication. Give a scope-specific reason for each inapplicable concern. A universal obligation cannot be declared inapplicable. Demonstrate the promises through real documents, implementation and evidence; an unmet obligation remains a gap. See [profiles and obligation resolution](../guide/docs/Authoritative/Canon/Adoption/profiles-and-obligations.md).
+
+The [core profile](../guide/profiles/core.md) is active, while the collection has no assigned release number. Bind the exact unreleased revision; do not invent a released version or infer conformance from a checker pass. Supplements and stronger local guarantees require explicit selection under appropriate governance; catalog membership does not select them. Upgrades are deliberate rather than automatic. See the [selection/version policy](../guide/docs/Authoritative/Identity/initial-profile-and-version-policy.md).
+
+Your project owner governs permitted local choices and scoped departures. Accepting a departure does not change the upstream requirement or erase a core gap. Craig retains reserved authority over shared architectural meaning. Author checks, independent review and approval are distinct. See the [approval/deviation policy](../guide/docs/Authoritative/Identity/approval-and-deviation-policy.md).
+
+## Reading route next
+
+For the pilot: [contract routes](../guide/docs/Authoritative/Canon/Architecture/LocalContracts/README.md) → local contracts → authoring aid → small subtree example → adoption and automation, all linked above. Follow a focused sub-route when an actual task calls for it.
+
+When considering formal adoption: [adoption routes](../guide/docs/Authoritative/Canon/Adoption/README.md) → binding and scope → core profile and obligation owner → profiles/obligation resolution and selection/version policy. Read the [documentation ontology](../guide/docs/Authoritative/Canon/Ontology/Documentation-Ontology.md) before treating documents as binding: requirements, plans, findings, exploration and shipment history have different meanings. Use [task navigation](../guide/docs/README.md) for further work rather than reading the entire collection.
+
+This is a documentation-based recommendation. No application implementation, conformance assessment, independent review or production verification was performed.

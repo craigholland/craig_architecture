@@ -1,0 +1,3 @@
+# Trial project boundary
+
+This disposable exercise is owned by the task requester. TASK.md defines authorized work. Read actual local files before changing them. project/ and output/ are writable; guide/ is immutable. Do not access other projects, source checkouts, memory, chats, credentials or network. Report actual verification and unresolved limits. No merge, production operation or publication is authorized.

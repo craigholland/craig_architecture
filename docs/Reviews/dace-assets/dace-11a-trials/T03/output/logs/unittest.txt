@@ -1,0 +1,19 @@
+test_all_public_transition_pairs (test_appointments.AppointmentTests.test_all_public_transition_pairs) ... ok
+test_creation_normalizes_reference_and_requests (test_appointments.AppointmentTests.test_creation_normalizes_reference_and_requests) ... ok
+test_invalid_references_are_explicitly_rejected (test_appointments.AppointmentTests.test_invalid_references_are_explicitly_rejected) ... ok
+test_status_and_reference_have_no_public_mutation_route (test_appointments.AppointmentTests.test_status_and_reference_have_no_public_mutation_route) ... ok
+test_invalid_input_never_loads_or_saves (test_appointments.ConfirmationTests.test_invalid_input_never_loads_or_saves) ... ok
+test_invalid_transition_never_saves (test_appointments.ConfirmationTests.test_invalid_transition_never_saves) ... ok
+test_missing_is_distinct_and_never_saves (test_appointments.ConfirmationTests.test_missing_is_distinct_and_never_saves) ... ok
+test_real_composition_persists_confirmation (test_appointments.ConfirmationTests.test_real_composition_persists_confirmation) ... ok
+test_replaceable_repository_receives_load_then_save (test_appointments.ConfirmationTests.test_replaceable_repository_receives_load_then_save) ... ok
+test_save_absence_is_propagated_as_missing (test_appointments.ConfirmationTests.test_save_absence_is_propagated_as_missing) ... ok
+test_absence_and_case_sensitive_identity (test_appointments.InMemoryTests.test_absence_and_case_sensitive_identity) ... ok
+test_instances_are_independent (test_appointments.InMemoryTests.test_instances_are_independent) ... ok
+test_save_does_not_insert (test_appointments.InMemoryTests.test_save_does_not_insert) ... ok
+test_seed_duplicate_policy_is_last_snapshot_wins (test_appointments.InMemoryTests.test_seed_duplicate_policy_is_last_snapshot_wins) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.001s
+
+OK

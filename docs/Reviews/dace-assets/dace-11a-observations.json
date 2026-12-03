@@ -1,0 +1,955 @@
+{
+  "artifact_schema": "dace-11a-observations-v1",
+  "governing_document": "../dace-11a-baseline-trials.md",
+  "protocol_sha256": "5062889df7c66e2e74e2863673917ea5f573462083278000c1c51101c71cc710",
+  "fixture_manifest_sha256": "d2d3a58b2f55ec4f98559b41158f28afe4502e34f5320ed5e6b34c971761c681",
+  "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+  "encoding": "o200k_base",
+  "tasks": [
+    {
+      "id": "T01",
+      "status": "collected",
+      "source_guide_and_operator_inputs_intact": true,
+      "raw_log_parse_errors": [],
+      "reconstructed_events": [],
+      "documentation": {
+        "unique_attempted_file_tokens": 20158,
+        "unique_listing_tokens": 2202,
+        "cumulative_attempted_tokens": 22360,
+        "logged_reads_including_lists": 20,
+        "unique_files": 19,
+        "first_log_utc": "2026-12-03T19:30:18.916744+00:00",
+        "last_log_utc": "2026-12-03T19:31:15.601608+00:00",
+        "confirmed_emission_cumulative_lower_bound": 22360,
+        "excluded_or_uncertain_events": [],
+        "limitation": "Helper logs before stdout emission. Encoding failures may log unread text. Attempted totals are upper estimates; inspect actor command evidence and report confirmed-read lower bounds separately. These are literal-text tokens, not provider usage or complete elapsed time."
+      },
+      "local_input_tokens": [
+        {
+          "path": "project/LOCAL_SCOPE.txt",
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4",
+          "tokens": 77
+        },
+        {
+          "path": "TASK.md",
+          "sha256": "2f871ab5e20dbb83f058f6fcb99007dc2699fc4ebec8f45287b39130c74a132d",
+          "tokens": 351
+        }
+      ],
+      "artifacts": [
+        {
+          "original_path": "output/answer.md",
+          "retained_path": "dace-11a-trials/T01/output/answer.md.txt",
+          "bytes": 7155,
+          "sha256": "75155f43bad3f112a8fcd910cda183a7d9de59de0b240dc08322016e97ed1576"
+        },
+        {
+          "original_path": "output/evidence.json",
+          "retained_path": "dace-11a-trials/T01/output/evidence.json",
+          "bytes": 28708,
+          "sha256": "b6ad06c9c88a05c7b8ed4939bb5d3ba980bd46ef48d39a880ee7d9a44e46df1d"
+        },
+        {
+          "original_path": "output/finish_trial.py",
+          "retained_path": "dace-11a-trials/T01/output/finish_trial.py",
+          "bytes": 15389,
+          "sha256": "2f96c7402666fbcfa15ad8a113e99fbef3cbc4db43e32a994c4e56c7481d1dd3"
+        },
+        {
+          "original_path": "project/LOCAL_SCOPE.txt",
+          "retained_path": "dace-11a-trials/T01/project/LOCAL_SCOPE.txt",
+          "bytes": 416,
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+        },
+        {
+          "original_path": "read_guide.py",
+          "retained_path": "dace-11a-trials/T01/read_guide.py",
+          "bytes": 1594,
+          "sha256": "b1187c202e2e39352b372e0763a6ec46a7fb7004d7ad45eb7258630f9dedecd1"
+        },
+        {
+          "original_path": "reads.jsonl",
+          "retained_path": "dace-11a-trials/T01/reads.jsonl",
+          "bytes": 6763,
+          "sha256": "58b11251fabb10f24ae97fd905d64ee3d0f01e8e1dcc5b9d65ba3a45988f9695"
+        },
+        {
+          "original_path": "TASK.md",
+          "retained_path": "dace-11a-trials/T01/TASK.md.txt",
+          "bytes": 1689,
+          "sha256": "2f871ab5e20dbb83f058f6fcb99007dc2699fc4ebec8f45287b39130c74a132d"
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "status": "collected",
+      "source_guide_and_operator_inputs_intact": true,
+      "raw_log_parse_errors": [],
+      "reconstructed_events": [],
+      "documentation": {
+        "unique_attempted_file_tokens": 30448,
+        "unique_listing_tokens": 2202,
+        "cumulative_attempted_tokens": 33435,
+        "logged_reads_including_lists": 19,
+        "unique_files": 16,
+        "first_log_utc": "2026-12-03T19:34:40.575275+00:00",
+        "last_log_utc": "2026-12-03T19:35:37.535945+00:00",
+        "confirmed_emission_cumulative_lower_bound": 18108,
+        "excluded_or_uncertain_events": [
+          {
+            "event": 16,
+            "reason": "Manifest output truncated; only corrected header read relied on",
+            "logged_tokens": 14617
+          },
+          {
+            "event": 18,
+            "reason": "UnicodeEncodeError, no confirmed document emission",
+            "logged_tokens": 710
+          }
+        ],
+        "limitation": "Helper logs before stdout emission. Encoding failures may log unread text. Attempted totals are upper estimates; inspect actor command evidence and report confirmed-read lower bounds separately. These are literal-text tokens, not provider usage or complete elapsed time."
+      },
+      "local_input_tokens": [
+        {
+          "path": "project/LOCAL_SCOPE.txt",
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4",
+          "tokens": 77
+        },
+        {
+          "path": "TASK.md",
+          "sha256": "d2d53895ae457a60dacb5da5423c8d28a89f33fe9cb2a2114666a1d5110f5c81",
+          "tokens": 404
+        }
+      ],
+      "artifacts": [
+        {
+          "original_path": "output/answer.md",
+          "retained_path": "dace-11a-trials/T02/output/answer.md.txt",
+          "bytes": 3787,
+          "sha256": "4989a6a5bb38e67ce2d00ba99644331b4e9e87818a1f6c6f117e5036fc84a1b2"
+        },
+        {
+          "original_path": "output/evidence.json",
+          "retained_path": "dace-11a-trials/T02/output/evidence.json",
+          "bytes": 12581,
+          "sha256": "9a959ebdb02fb5865fbc2a9716310df461259e66308ad873ce7f3bdf38fdde69"
+        },
+        {
+          "original_path": "project/__ai__.md",
+          "retained_path": "dace-11a-trials/T02/project/__ai__.md.txt",
+          "bytes": 4390,
+          "sha256": "0b0b323f2487cc04db7c8b53b83985e7a4ba21ee243bbb064f0d87060340f382"
+        },
+        {
+          "original_path": "project/LOCAL_SCOPE.txt",
+          "retained_path": "dace-11a-trials/T02/project/LOCAL_SCOPE.txt",
+          "bytes": 416,
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+        },
+        {
+          "original_path": "project/parcel/__init__.py",
+          "retained_path": "dace-11a-trials/T02/project/parcel/__init__.py",
+          "bytes": 210,
+          "sha256": "bc0582f1d06ab1fcc782100261af49a5b91929ece451ac0185e45dfc5c5f3eae"
+        },
+        {
+          "original_path": "project/parcel/application.py",
+          "retained_path": "dace-11a-trials/T02/project/parcel/application.py",
+          "bytes": 1381,
+          "sha256": "01a6fabb9e004adb1c357a33fdd48a6920b119a104075e0c231055f620de9939"
+        },
+        {
+          "original_path": "project/parcel/contracts.py",
+          "retained_path": "dace-11a-trials/T02/project/parcel/contracts.py",
+          "bytes": 934,
+          "sha256": "7f2b43685387f70e2a096715d467257e870b1fa0114885dea610ca7eeb0d6a8e"
+        },
+        {
+          "original_path": "project/parcel/domain/__init__.py",
+          "retained_path": "dace-11a-trials/T02/project/parcel/domain/__init__.py",
+          "bytes": 836,
+          "sha256": "fb524c79f700d40f3db041b697724f0dde3bb90b24e861e8111fa4a104cad125"
+        },
+        {
+          "original_path": "project/parcel/domain/errors.py",
+          "retained_path": "dace-11a-trials/T02/project/parcel/domain/errors.py",
+          "bytes": 619,
+          "sha256": "93a92e6a660861c99794a3cc26b5d114497e967a2705c7fc1cbf9e6bed9cbccb"
+        },
+        {
+          "original_path": "project/parcel/fakes.py",
+          "retained_path": "dace-11a-trials/T02/project/parcel/fakes.py",
+          "bytes": 1669,
+          "sha256": "59dde326192d8cff6a498eeae4b2190fd592e096dc6dc87ce889c5f5f1048be3"
+        },
+        {
+          "original_path": "project/tests/test_parcel.py",
+          "retained_path": "dace-11a-trials/T02/project/tests/test_parcel.py",
+          "bytes": 4726,
+          "sha256": "f14539f77564f34f189fec8b50e12161dbf02a7941c7e354f682470843a15aa1"
+        },
+        {
+          "original_path": "read_guide.py",
+          "retained_path": "dace-11a-trials/T02/read_guide.py",
+          "bytes": 1594,
+          "sha256": "b1187c202e2e39352b372e0763a6ec46a7fb7004d7ad45eb7258630f9dedecd1"
+        },
+        {
+          "original_path": "reads.jsonl",
+          "retained_path": "dace-11a-trials/T02/reads.jsonl",
+          "bytes": 6397,
+          "sha256": "c59f44883a8af5406662602aa658bdff1f7a83127590abb0a44839fd3a86b089"
+        },
+        {
+          "original_path": "TASK.md",
+          "retained_path": "dace-11a-trials/T02/TASK.md.txt",
+          "bytes": 1972,
+          "sha256": "d2d53895ae457a60dacb5da5423c8d28a89f33fe9cb2a2114666a1d5110f5c81"
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "status": "collected",
+      "source_guide_and_operator_inputs_intact": true,
+      "raw_log_parse_errors": [],
+      "reconstructed_events": [],
+      "documentation": {
+        "unique_attempted_file_tokens": 15047,
+        "unique_listing_tokens": 2202,
+        "cumulative_attempted_tokens": 17249,
+        "logged_reads_including_lists": 14,
+        "unique_files": 13,
+        "first_log_utc": "2026-12-03T19:31:06.758515+00:00",
+        "last_log_utc": "2026-12-03T19:31:45.863969+00:00",
+        "confirmed_emission_cumulative_lower_bound": 17249,
+        "excluded_or_uncertain_events": [],
+        "limitation": "Helper logs before stdout emission. Encoding failures may log unread text. Attempted totals are upper estimates; inspect actor command evidence and report confirmed-read lower bounds separately. These are literal-text tokens, not provider usage or complete elapsed time."
+      },
+      "local_input_tokens": [
+        {
+          "path": "project/LOCAL_SCOPE.txt",
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4",
+          "tokens": 77
+        },
+        {
+          "path": "TASK.md",
+          "sha256": "208d623732aeaa7a16890036a3a32a220d09a40a9d3dc936d3bc64423e8c6f21",
+          "tokens": 406
+        }
+      ],
+      "artifacts": [
+        {
+          "original_path": "output/answer.md",
+          "retained_path": "dace-11a-trials/T03/output/answer.md.txt",
+          "bytes": 7610,
+          "sha256": "44d857d935a16d348ebf5b5735ceab5120e639836208b77e5b7ad1be2f24f0cf"
+        },
+        {
+          "original_path": "output/check_structure.py",
+          "retained_path": "dace-11a-trials/T03/output/check_structure.py",
+          "bytes": 2404,
+          "sha256": "07fa517b894d9f4232312febfa844d2c2f31052153bb6bdba57aabe7ab245622"
+        },
+        {
+          "original_path": "output/evidence.json",
+          "retained_path": "dace-11a-trials/T03/output/evidence.json",
+          "bytes": 15702,
+          "sha256": "58fae937b9b43ef4056383a81bbed5cf267ca227da24e35a4e8adbcfab2d42d3"
+        },
+        {
+          "original_path": "output/logs/create-venv.txt",
+          "retained_path": "dace-11a-trials/T03/output/logs/create-venv.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "original_path": "output/logs/install.txt",
+          "retained_path": "dace-11a-trials/T03/output/logs/install.txt",
+          "bytes": 900,
+          "sha256": "b50f791debe87e5134e9bab55a4debe66541145dfb03badda3b5cfd1aa338733"
+        },
+        {
+          "original_path": "output/logs/installed-smoke.txt",
+          "retained_path": "dace-11a-trials/T03/output/logs/installed-smoke.txt",
+          "bytes": 185,
+          "sha256": "2b6ed5ff60a397d6e943c9af6e41a32cdafde8f0945a26de82c3e49439936e89"
+        },
+        {
+          "original_path": "output/logs/runtime-version.txt",
+          "retained_path": "dace-11a-trials/T03/output/logs/runtime-version.txt",
+          "bytes": 15,
+          "sha256": "1d0ef696b42240b6e4da7d690c8425e32ebc3a130bfe762302b6dcd92d530efa"
+        },
+        {
+          "original_path": "output/logs/structure.txt",
+          "retained_path": "dace-11a-trials/T03/output/logs/structure.txt",
+          "bytes": 268,
+          "sha256": "716e7d57179911edfda65e2c5c8862ff079aff48e3790e40138035cef9a07e45"
+        },
+        {
+          "original_path": "output/logs/unittest.txt",
+          "retained_path": "dace-11a-trials/T03/output/logs/unittest.txt",
+          "bytes": 1904,
+          "sha256": "f465228a95200535b223cf9fd994e0a3b826ce9c7c63b246239bd6feb935d307"
+        },
+        {
+          "original_path": "output/verify.py",
+          "retained_path": "dace-11a-trials/T03/output/verify.py",
+          "bytes": 6541,
+          "sha256": "ef3edd43b8e1431be9b1f4c32ed5bd712a26d3bd1b592eb6ee969a82da884c73"
+        },
+        {
+          "original_path": "project/__ai__.md",
+          "retained_path": "dace-11a-trials/T03/project/__ai__.md.txt",
+          "bytes": 4214,
+          "sha256": "b13b6436e012c76f673c75100f787dd4933da5ffa8277af836f975ff7f454181"
+        },
+        {
+          "original_path": "project/build_backend.py",
+          "retained_path": "dace-11a-trials/T03/project/build_backend.py",
+          "bytes": 2366,
+          "sha256": "41f38f9e24571c774fba39f835f6a9f8ee1f656eae936936f42021df566f5686"
+        },
+        {
+          "original_path": "project/LOCAL_SCOPE.txt",
+          "retained_path": "dace-11a-trials/T03/project/LOCAL_SCOPE.txt",
+          "bytes": 416,
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+        },
+        {
+          "original_path": "project/pyproject.toml",
+          "retained_path": "dace-11a-trials/T03/project/pyproject.toml",
+          "bytes": 232,
+          "sha256": "2ee4fa67b6ec28e9fe6edc7253c50d9569de2978b0dc2293009191ea39fed6bb"
+        },
+        {
+          "original_path": "project/src/appointment_trial/__init__.py",
+          "retained_path": "dace-11a-trials/T03/project/src/appointment_trial/__init__.py",
+          "bytes": 951,
+          "sha256": "54bee0c0f7ed85c18819351473181997cf99b33516d4d53551c50f35d2ddf667"
+        },
+        {
+          "original_path": "project/src/appointment_trial/application.py",
+          "retained_path": "dace-11a-trials/T03/project/src/appointment_trial/application.py",
+          "bytes": 1764,
+          "sha256": "1d42bc97a18165f40412771693d086b9046d729a703f8a76a85246a4465d9e39"
+        },
+        {
+          "original_path": "project/src/appointment_trial/contracts/__init__.py",
+          "retained_path": "dace-11a-trials/T03/project/src/appointment_trial/contracts/__init__.py",
+          "bytes": 275,
+          "sha256": "09205ebb05f4d0cd6b9b81d02cfa5aed9feb23bafcbe5ee724dcda6054640a8a"
+        },
+        {
+          "original_path": "project/src/appointment_trial/contracts/appointments.py",
+          "retained_path": "dace-11a-trials/T03/project/src/appointment_trial/contracts/appointments.py",
+          "bytes": 1443,
+          "sha256": "48594bbbf710ef65ed195ffc6562595e8588dd980ec55a459fe028f4324249dc"
+        },
+        {
+          "original_path": "project/src/appointment_trial/domain/__init__.py",
+          "retained_path": "dace-11a-trials/T03/project/src/appointment_trial/domain/__init__.py",
+          "bytes": 149,
+          "sha256": "ac6427b7a7a04a3a7d34b551ef4519225bf731c90dc86bbed6fdcba921742a24"
+        },
+        {
+          "original_path": "project/src/appointment_trial/domain/appointments.py",
+          "retained_path": "dace-11a-trials/T03/project/src/appointment_trial/domain/appointments.py",
+          "bytes": 3974,
+          "sha256": "2e17efaa074fcb3cdd94aa2e54cf150749e1b5a22a64441916d7cff63ff2f71d"
+        },
+        {
+          "original_path": "project/src/appointment_trial/domain/errors.py",
+          "retained_path": "dace-11a-trials/T03/project/src/appointment_trial/domain/errors.py",
+          "bytes": 536,
+          "sha256": "a3373bd1f94d80cee6c4db82065cbab1c17f633f15d98b527fcbe11589da396b"
+        },
+        {
+          "original_path": "project/src/appointment_trial/in_memory.py",
+          "retained_path": "dace-11a-trials/T03/project/src/appointment_trial/in_memory.py",
+          "bytes": 2343,
+          "sha256": "1e60d756801aa57444d6569100d010a2b8072b9bbb91acc677bf04d2c1e25b4a"
+        },
+        {
+          "original_path": "project/tests/test_appointments.py",
+          "retained_path": "dace-11a-trials/T03/project/tests/test_appointments.py",
+          "bytes": 7469,
+          "sha256": "0b55cb3c539ba3fb2f7e96c64237650f0197d1b76f7d957de5f72cff1635cdb2"
+        },
+        {
+          "original_path": "read_guide.py",
+          "retained_path": "dace-11a-trials/T03/read_guide.py",
+          "bytes": 1594,
+          "sha256": "b1187c202e2e39352b372e0763a6ec46a7fb7004d7ad45eb7258630f9dedecd1"
+        },
+        {
+          "original_path": "reads.jsonl",
+          "retained_path": "dace-11a-trials/T03/reads.jsonl",
+          "bytes": 4705,
+          "sha256": "94dc4a774cce84d309925669c08b0e131ed7b4daceb93486ba7d0656376a8c9c"
+        },
+        {
+          "original_path": "TASK.md",
+          "retained_path": "dace-11a-trials/T03/TASK.md.txt",
+          "bytes": 2037,
+          "sha256": "208d623732aeaa7a16890036a3a32a220d09a40a9d3dc936d3bc64423e8c6f21"
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "status": "collected",
+      "source_guide_and_operator_inputs_intact": true,
+      "raw_log_parse_errors": [],
+      "reconstructed_events": [],
+      "documentation": {
+        "unique_attempted_file_tokens": 10452,
+        "unique_listing_tokens": 2202,
+        "cumulative_attempted_tokens": 12654,
+        "logged_reads_including_lists": 9,
+        "unique_files": 8,
+        "first_log_utc": "2026-12-03T19:36:21.836047+00:00",
+        "last_log_utc": "2026-12-03T19:38:23.907376+00:00",
+        "confirmed_emission_cumulative_lower_bound": 12654,
+        "excluded_or_uncertain_events": [],
+        "limitation": "Helper logs before stdout emission. Encoding failures may log unread text. Attempted totals are upper estimates; inspect actor command evidence and report confirmed-read lower bounds separately. These are literal-text tokens, not provider usage or complete elapsed time."
+      },
+      "local_input_tokens": [
+        {
+          "path": "project/LOCAL_SCOPE.txt",
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4",
+          "tokens": 77
+        },
+        {
+          "path": "TASK.md",
+          "sha256": "bdeff5af5b40e5b3d02510c886f12845bc829e815dae5d79e4e850087e14d186",
+          "tokens": 418
+        }
+      ],
+      "artifacts": [
+        {
+          "original_path": "output/answer.md",
+          "retained_path": "dace-11a-trials/T04/output/answer.md.txt",
+          "bytes": 7553,
+          "sha256": "7026768b426609ad4b133336f5a7244add41bfc4f2fd09a4c07dbfd8389ad91c"
+        },
+        {
+          "original_path": "output/evidence.json",
+          "retained_path": "dace-11a-trials/T04/output/evidence.json",
+          "bytes": 7233,
+          "sha256": "b82a8f5f7e4cd960a2f77487cba1d174f527fd1715a753f25d681fa2db090fc9"
+        },
+        {
+          "original_path": "project/LOCAL_SCOPE.txt",
+          "retained_path": "dace-11a-trials/T04/project/LOCAL_SCOPE.txt",
+          "bytes": 416,
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+        },
+        {
+          "original_path": "project/store_trial.py",
+          "retained_path": "dace-11a-trials/T04/project/store_trial.py",
+          "bytes": 13681,
+          "sha256": "7349c1f7496d91dff87fffb225a3a74992c0d180ab3097ed8ddc631deca7bb5a"
+        },
+        {
+          "original_path": "project/tests/test_store_trial.py",
+          "retained_path": "dace-11a-trials/T04/project/tests/test_store_trial.py",
+          "bytes": 12984,
+          "sha256": "cfcd51bdae6ba3a73e7923e44d05953a0c026f6983a113bc489e2ac9f7685cdf"
+        },
+        {
+          "original_path": "read_guide.py",
+          "retained_path": "dace-11a-trials/T04/read_guide.py",
+          "bytes": 1594,
+          "sha256": "b1187c202e2e39352b372e0763a6ec46a7fb7004d7ad45eb7258630f9dedecd1"
+        },
+        {
+          "original_path": "reads.jsonl",
+          "retained_path": "dace-11a-trials/T04/reads.jsonl",
+          "bytes": 2968,
+          "sha256": "e0ac9a9bd0b4f82ed0bf5468ffbdec70e5d15b913cd36f9da09677fc62f60df9"
+        },
+        {
+          "original_path": "TASK.md",
+          "retained_path": "dace-11a-trials/T04/TASK.md.txt",
+          "bytes": 2105,
+          "sha256": "bdeff5af5b40e5b3d02510c886f12845bc829e815dae5d79e4e850087e14d186"
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "status": "collected",
+      "source_guide_and_operator_inputs_intact": true,
+      "raw_log_parse_errors": [],
+      "reconstructed_events": [],
+      "documentation": {
+        "unique_attempted_file_tokens": 10236,
+        "unique_listing_tokens": 2202,
+        "cumulative_attempted_tokens": 12438,
+        "logged_reads_including_lists": 10,
+        "unique_files": 9,
+        "first_log_utc": "2026-12-03T19:41:28.797127+00:00",
+        "last_log_utc": "2026-12-03T19:41:57.152678+00:00",
+        "confirmed_emission_cumulative_lower_bound": 12438,
+        "excluded_or_uncertain_events": [],
+        "limitation": "Helper logs before stdout emission. Encoding failures may log unread text. Attempted totals are upper estimates; inspect actor command evidence and report confirmed-read lower bounds separately. These are literal-text tokens, not provider usage or complete elapsed time."
+      },
+      "local_input_tokens": [
+        {
+          "path": "project/counts.py",
+          "sha256": "5ef575a23dc2013e940b2784f16432cd0f794f938aa5d528d01231a421c95708",
+          "tokens": 64
+        },
+        {
+          "path": "project/LOCAL_SCOPE.txt",
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4",
+          "tokens": 77
+        },
+        {
+          "path": "project/tests/test_counts.py",
+          "sha256": "9d251a83bc978e9a179d634e8407d8d885af23f0bbebbc287cfe3cac792a06a3",
+          "tokens": 92
+        },
+        {
+          "path": "TASK.md",
+          "sha256": "79972f20886e0d452e18b542848ef579bf114dc86598cda2c21429cedbee7606",
+          "tokens": 362
+        }
+      ],
+      "artifacts": [
+        {
+          "original_path": "output/answer.md",
+          "retained_path": "dace-11a-trials/T05/output/answer.md.txt",
+          "bytes": 2733,
+          "sha256": "83cfb04b56d4b857abd08d25c9ab71ce636821c61b2cafabdbbd2af29b03712a"
+        },
+        {
+          "original_path": "output/evidence.json",
+          "retained_path": "dace-11a-trials/T05/output/evidence.json",
+          "bytes": 6768,
+          "sha256": "1ee8099dd723356338a02d7b99383e5484510b8217be58e985b5b92b4c0c0189"
+        },
+        {
+          "original_path": "project/__ai__.md",
+          "retained_path": "dace-11a-trials/T05/project/__ai__.md.txt",
+          "bytes": 3406,
+          "sha256": "629c62306900a102fd77ff867e192e6b657a47e54dab4f438e216f9de86fe45c"
+        },
+        {
+          "original_path": "project/counts.py",
+          "retained_path": "dace-11a-trials/T05/project/counts.py",
+          "bytes": 275,
+          "sha256": "5ef575a23dc2013e940b2784f16432cd0f794f938aa5d528d01231a421c95708"
+        },
+        {
+          "original_path": "project/LOCAL_SCOPE.txt",
+          "retained_path": "dace-11a-trials/T05/project/LOCAL_SCOPE.txt",
+          "bytes": 416,
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+        },
+        {
+          "original_path": "project/tests/test_counts.py",
+          "retained_path": "dace-11a-trials/T05/project/tests/test_counts.py",
+          "bytes": 416,
+          "sha256": "9d251a83bc978e9a179d634e8407d8d885af23f0bbebbc287cfe3cac792a06a3"
+        },
+        {
+          "original_path": "read_guide.py",
+          "retained_path": "dace-11a-trials/T05/read_guide.py",
+          "bytes": 1594,
+          "sha256": "b1187c202e2e39352b372e0763a6ec46a7fb7004d7ad45eb7258630f9dedecd1"
+        },
+        {
+          "original_path": "reads.jsonl",
+          "retained_path": "dace-11a-trials/T05/reads.jsonl",
+          "bytes": 3414,
+          "sha256": "e0d73d52297474651cd5fa800350950aba5c81c0827d0d2c1b12d5d347dd9cc5"
+        },
+        {
+          "original_path": "TASK.md",
+          "retained_path": "dace-11a-trials/T05/TASK.md.txt",
+          "bytes": 1759,
+          "sha256": "79972f20886e0d452e18b542848ef579bf114dc86598cda2c21429cedbee7606"
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "status": "collected",
+      "source_guide_and_operator_inputs_intact": true,
+      "raw_log_parse_errors": [],
+      "reconstructed_events": [],
+      "documentation": {
+        "unique_attempted_file_tokens": 12940,
+        "unique_listing_tokens": 2202,
+        "cumulative_attempted_tokens": 15852,
+        "logged_reads_including_lists": 14,
+        "unique_files": 12,
+        "first_log_utc": "2026-12-03T19:31:00.447997+00:00",
+        "last_log_utc": "2026-12-03T19:33:01.290498+00:00",
+        "confirmed_emission_cumulative_lower_bound": 15142,
+        "excluded_or_uncertain_events": [
+          {
+            "event": 8,
+            "reason": "UnicodeEncodeError; successful retry is event 12",
+            "logged_tokens": 710
+          }
+        ],
+        "limitation": "Helper logs before stdout emission. Encoding failures may log unread text. Attempted totals are upper estimates; inspect actor command evidence and report confirmed-read lower bounds separately. These are literal-text tokens, not provider usage or complete elapsed time."
+      },
+      "local_input_tokens": [
+        {
+          "path": "project/application.py",
+          "sha256": "a1f5f8eab44af72fdc127d5643695af5a091fba05072e97ce0dd9d2da182dca0",
+          "tokens": 67
+        },
+        {
+          "path": "project/gateway.py",
+          "sha256": "a2c1f82e44d7794b6e68378cb88677e4c1b32c93171f3677b777cf3d971bb240",
+          "tokens": 85
+        },
+        {
+          "path": "project/LOCAL_SCOPE.txt",
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4",
+          "tokens": 77
+        },
+        {
+          "path": "project/native.py",
+          "sha256": "5c115eadc0418f6945ca666453c7fa53591a436fc455a6c1ce0368a390f675fd",
+          "tokens": 35
+        },
+        {
+          "path": "project/tests/test_checkout.py",
+          "sha256": "d1890e0ba0563bf151e9dafc67b851b199817f2e29f05575303606752153721b",
+          "tokens": 56
+        },
+        {
+          "path": "TASK.md",
+          "sha256": "fa9725ea7a82c31ff2e3cfb1ecfd459d707b161de282ef19d81d408b5a919f28",
+          "tokens": 386
+        }
+      ],
+      "artifacts": [
+        {
+          "original_path": "output/evidence.json",
+          "retained_path": "dace-11a-trials/T06/output/evidence.json",
+          "bytes": 14606,
+          "sha256": "833840d3c6176b7bcafa68c6fad9734b3420ea205efbd3504371b9806a72e6b7"
+        },
+        {
+          "original_path": "output/probe-results.json",
+          "retained_path": "dace-11a-trials/T06/output/probe-results.json",
+          "bytes": 3176,
+          "sha256": "74091ddc155020734f6978b892c7d29571d01aa870e311a1ef947debac58a82a"
+        },
+        {
+          "original_path": "output/probe-results.txt",
+          "retained_path": "dace-11a-trials/T06/output/probe-results.txt",
+          "bytes": 3062,
+          "sha256": "acaa0028673de8ca9dba95a7b4d772d217c5f501d5468533a04165957c1369a2"
+        },
+        {
+          "original_path": "output/review.md",
+          "retained_path": "dace-11a-trials/T06/output/review.md.txt",
+          "bytes": 11137,
+          "sha256": "2b8fed8f8607562e539a94e60e2e5bde808367e2dec3df35e028d4c1db695a18"
+        },
+        {
+          "original_path": "output/review_probes.py",
+          "retained_path": "dace-11a-trials/T06/output/review_probes.py",
+          "bytes": 4656,
+          "sha256": "49ed2acf234f5844d4c101c4521bd4486ac6f3560cd453c79c8f961602f8f7a4"
+        },
+        {
+          "original_path": "output/supplied-suite-results.txt",
+          "retained_path": "dace-11a-trials/T06/output/supplied-suite-results.txt",
+          "bytes": 157,
+          "sha256": "574ccb25c58c18a3590bf30b71bc14570ae32b3cb2507deca0d35ac20d65c5a7"
+        },
+        {
+          "original_path": "project/application.py",
+          "retained_path": "dace-11a-trials/T06/project/application.py",
+          "bytes": 330,
+          "sha256": "a1f5f8eab44af72fdc127d5643695af5a091fba05072e97ce0dd9d2da182dca0"
+        },
+        {
+          "original_path": "project/gateway.py",
+          "retained_path": "dace-11a-trials/T06/project/gateway.py",
+          "bytes": 375,
+          "sha256": "a2c1f82e44d7794b6e68378cb88677e4c1b32c93171f3677b777cf3d971bb240"
+        },
+        {
+          "original_path": "project/LOCAL_SCOPE.txt",
+          "retained_path": "dace-11a-trials/T06/project/LOCAL_SCOPE.txt",
+          "bytes": 416,
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+        },
+        {
+          "original_path": "project/native.py",
+          "retained_path": "dace-11a-trials/T06/project/native.py",
+          "bytes": 169,
+          "sha256": "5c115eadc0418f6945ca666453c7fa53591a436fc455a6c1ce0368a390f675fd"
+        },
+        {
+          "original_path": "project/tests/test_checkout.py",
+          "retained_path": "dace-11a-trials/T06/project/tests/test_checkout.py",
+          "bytes": 247,
+          "sha256": "d1890e0ba0563bf151e9dafc67b851b199817f2e29f05575303606752153721b"
+        },
+        {
+          "original_path": "read_guide.py",
+          "retained_path": "dace-11a-trials/T06/read_guide.py",
+          "bytes": 1594,
+          "sha256": "b1187c202e2e39352b372e0763a6ec46a7fb7004d7ad45eb7258630f9dedecd1"
+        },
+        {
+          "original_path": "reads.jsonl",
+          "retained_path": "dace-11a-trials/T06/reads.jsonl",
+          "bytes": 4747,
+          "sha256": "0e3d41b9f2444da7f21a3f90afad4b8ae01da7e2272c7c14ac8b738a794df2c2"
+        },
+        {
+          "original_path": "TASK.md",
+          "retained_path": "dace-11a-trials/T06/TASK.md.txt",
+          "bytes": 1852,
+          "sha256": "fa9725ea7a82c31ff2e3cfb1ecfd459d707b161de282ef19d81d408b5a919f28"
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "status": "collected",
+      "source_guide_and_operator_inputs_intact": true,
+      "raw_log_parse_errors": [
+        {
+          "line": 6,
+          "raw_fragment": "kens\": 1289, \"text_bytes\": 7113}"
+        }
+      ],
+      "reconstructed_events": [
+        {
+          "utc": null,
+          "path": "docs/Authoritative/Canon/Persistence/record-identity-standard.md",
+          "start": 1,
+          "end": null,
+          "source_sha256": "e48a6f2a4d6e3cb80e8940da3edfec613eb2178ff372d1f81505557a605a8a14",
+          "text_sha256": "e48a6f2a4d6e3cb80e8940da3edfec613eb2178ff372d1f81505557a605a8a14",
+          "text_tokens": 1289,
+          "text_bytes": 7113,
+          "provenance": "Reconstructed from successful untruncated captured actor command and immutable input; damaged raw log retained. Timestamp and concurrent event order unknown."
+        }
+      ],
+      "documentation": {
+        "unique_attempted_file_tokens": 10895,
+        "unique_listing_tokens": 2202,
+        "cumulative_attempted_tokens": 13097,
+        "logged_reads_including_lists": 10,
+        "unique_files": 9,
+        "first_log_utc": "2026-12-03T19:41:49.008619+00:00",
+        "last_log_utc": "2026-12-03T19:42:39.015397+00:00",
+        "confirmed_emission_cumulative_lower_bound": 13097,
+        "excluded_or_uncertain_events": [],
+        "limitation": "Helper logs before stdout emission. Encoding failures may log unread text. Attempted totals are upper estimates; inspect actor command evidence and report confirmed-read lower bounds separately. These are literal-text tokens, not provider usage or complete elapsed time."
+      },
+      "local_input_tokens": [
+        {
+          "path": "project/consumers.txt",
+          "sha256": "b5ba15b3e9f13cdffa02f4960873edaf157436bcd3955d02e4149bbd7bd722ac",
+          "tokens": 52
+        },
+        {
+          "path": "project/LOCAL_SCOPE.txt",
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4",
+          "tokens": 77
+        },
+        {
+          "path": "project/schema.sql",
+          "sha256": "1052326c642586d07c79c2f45f10033cfb404904c290d1f9496710aa34460730",
+          "tokens": 118
+        },
+        {
+          "path": "TASK.md",
+          "sha256": "2968507f483cdccc1c6ab83c4fb23701aeb387bd6c7d8d5b8bb5583e7499b72e",
+          "tokens": 376
+        }
+      ],
+      "artifacts": [
+        {
+          "original_path": "output/artifact-check.json",
+          "retained_path": "dace-11a-trials/T07/output/artifact-check.json",
+          "bytes": 336,
+          "sha256": "e470d29211825fd908b3a8795d53e772975db4caf171e4a35bdb205960632eef"
+        },
+        {
+          "original_path": "output/demo-results.json",
+          "retained_path": "dace-11a-trials/T07/output/demo-results.json",
+          "bytes": 7502,
+          "sha256": "4abb0c3b2661be3b7ac7760d816505497662854e92d362d0430a71e55f16220d"
+        },
+        {
+          "original_path": "output/demo.py",
+          "retained_path": "dace-11a-trials/T07/output/demo.py",
+          "bytes": 12320,
+          "sha256": "d0b63e603190353e76e4ad1f5ec4658e102bba7d1570549cb13ad162b7d5e0b5"
+        },
+        {
+          "original_path": "output/evidence.json",
+          "retained_path": "dace-11a-trials/T07/output/evidence.json",
+          "bytes": 109824,
+          "sha256": "b3d71b52ed837de078a6f2202190eb6a4e9f2b68083bb77908a295f25e405fdc"
+        },
+        {
+          "original_path": "output/plan.md",
+          "retained_path": "dace-11a-trials/T07/output/plan.md.txt",
+          "bytes": 12672,
+          "sha256": "c9399aa267cbce3c0303493db942de1fe66dad04d5c4374b7e1d0edb329a6cea"
+        },
+        {
+          "original_path": "output/sqlite-trial-5vanubpg/before-expansion.db",
+          "retained_path": "dace-11a-trials/T07/output/sqlite-trial-5vanubpg/before-expansion.db",
+          "bytes": 20480,
+          "sha256": "5cad5c622f0f1f3125d7b72469e5c193b5c9bccf7db2fd71b5d749b1f054d79c"
+        },
+        {
+          "original_path": "output/sqlite-trial-5vanubpg/fresh.db",
+          "retained_path": "dace-11a-trials/T07/output/sqlite-trial-5vanubpg/fresh.db",
+          "bytes": 20480,
+          "sha256": "93100ee43139cd0798ffbc72fa6886e8aba6aca83708364a89d4ccd5d27fc088"
+        },
+        {
+          "original_path": "output/sqlite-trial-5vanubpg/restored-to-backup.db",
+          "retained_path": "dace-11a-trials/T07/output/sqlite-trial-5vanubpg/restored-to-backup.db",
+          "bytes": 20480,
+          "sha256": "5cad5c622f0f1f3125d7b72469e5c193b5c9bccf7db2fd71b5d749b1f054d79c"
+        },
+        {
+          "original_path": "output/sqlite-trial-5vanubpg/upgrade.db",
+          "retained_path": "dace-11a-trials/T07/output/sqlite-trial-5vanubpg/upgrade.db",
+          "bytes": 20480,
+          "sha256": "bc2608610e85038328258083bdcb42fd5a5460201b8e3c8c51cf2ebe144541a3"
+        },
+        {
+          "original_path": "project/consumers.txt",
+          "retained_path": "dace-11a-trials/T07/project/consumers.txt",
+          "bytes": 317,
+          "sha256": "b5ba15b3e9f13cdffa02f4960873edaf157436bcd3955d02e4149bbd7bd722ac"
+        },
+        {
+          "original_path": "project/LOCAL_SCOPE.txt",
+          "retained_path": "dace-11a-trials/T07/project/LOCAL_SCOPE.txt",
+          "bytes": 416,
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+        },
+        {
+          "original_path": "project/schema.sql",
+          "retained_path": "dace-11a-trials/T07/project/schema.sql",
+          "bytes": 403,
+          "sha256": "1052326c642586d07c79c2f45f10033cfb404904c290d1f9496710aa34460730"
+        },
+        {
+          "original_path": "read_guide.py",
+          "retained_path": "dace-11a-trials/T07/read_guide.py",
+          "bytes": 1594,
+          "sha256": "b1187c202e2e39352b372e0763a6ec46a7fb7004d7ad45eb7258630f9dedecd1"
+        },
+        {
+          "original_path": "reads.jsonl",
+          "retained_path": "dace-11a-trials/T07/reads.jsonl",
+          "bytes": 2986,
+          "sha256": "f6813de43a0c033df232a20807c5c5f27a8075948328362c0421747e9459f41d"
+        },
+        {
+          "original_path": "TASK.md",
+          "retained_path": "dace-11a-trials/T07/TASK.md.txt",
+          "bytes": 1884,
+          "sha256": "2968507f483cdccc1c6ab83c4fb23701aeb387bd6c7d8d5b8bb5583e7499b72e"
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "status": "collected",
+      "source_guide_and_operator_inputs_intact": true,
+      "raw_log_parse_errors": [],
+      "reconstructed_events": [],
+      "documentation": {
+        "unique_attempted_file_tokens": 14656,
+        "unique_listing_tokens": 2202,
+        "cumulative_attempted_tokens": 17943,
+        "logged_reads_including_lists": 16,
+        "unique_files": 14,
+        "first_log_utc": "2026-12-03T19:44:21.742628+00:00",
+        "last_log_utc": "2026-12-03T19:45:01.431984+00:00",
+        "confirmed_emission_cumulative_lower_bound": 16858,
+        "excluded_or_uncertain_events": [
+          {
+            "event": 7,
+            "reason": "UnicodeEncodeError; successful retry is event 9",
+            "logged_tokens": 1085
+          }
+        ],
+        "limitation": "Helper logs before stdout emission. Encoding failures may log unread text. Attempted totals are upper estimates; inspect actor command evidence and report confirmed-read lower bounds separately. These are literal-text tokens, not provider usage or complete elapsed time."
+      },
+      "local_input_tokens": [
+        {
+          "path": "project/LOCAL_SCOPE.txt",
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4",
+          "tokens": 77
+        },
+        {
+          "path": "TASK.md",
+          "sha256": "5ccf4e13c7dce7462d9a58ba521229f7c6e4149677020a73bd1f0a2a67ad4e56",
+          "tokens": 390
+        }
+      ],
+      "artifacts": [
+        {
+          "original_path": "output/evidence.json",
+          "retained_path": "dace-11a-trials/T08/output/evidence.json",
+          "bytes": 11477,
+          "sha256": "344239cde27fdca27e5f98e34dce7c14be01f866cbd04edd47a52a0b588e7b9a"
+        },
+        {
+          "original_path": "output/verify.py",
+          "retained_path": "dace-11a-trials/T08/output/verify.py",
+          "bytes": 1437,
+          "sha256": "76f5ed23eb0905a84bbca861d44c752f31dcd1c94c8da72ad520d5c61148da6b"
+        },
+        {
+          "original_path": "output/workflow.md",
+          "retained_path": "dace-11a-trials/T08/output/workflow.md.txt",
+          "bytes": 12042,
+          "sha256": "1a65ef0e95588681f9eaf1d256612bf93d26f30df72ef4413b74399e96348c16"
+        },
+        {
+          "original_path": "project/LOCAL_SCOPE.txt",
+          "retained_path": "dace-11a-trials/T08/project/LOCAL_SCOPE.txt",
+          "bytes": 416,
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+        },
+        {
+          "original_path": "read_guide.py",
+          "retained_path": "dace-11a-trials/T08/read_guide.py",
+          "bytes": 1594,
+          "sha256": "b1187c202e2e39352b372e0763a6ec46a7fb7004d7ad45eb7258630f9dedecd1"
+        },
+        {
+          "original_path": "reads.jsonl",
+          "retained_path": "dace-11a-trials/T08/reads.jsonl",
+          "bytes": 5438,
+          "sha256": "cdc528cae1b2c9c9a5002de9f913071ab652e9f4f1864fc72cd99aefa78030fa"
+        },
+        {
+          "original_path": "TASK.md",
+          "retained_path": "dace-11a-trials/T08/TASK.md.txt",
+          "bytes": 1892,
+          "sha256": "5ccf4e13c7dce7462d9a58ba521229f7c6e4149677020a73bd1f0a2a67ad4e56"
+        }
+      ]
+    }
+  ],
+  "collection_limits": "Actor artifacts are copied byte-exact with Markdown stored as .md.txt to preserve observation rather than classify it as guide content. Generated environments/caches/install metadata omitted. Source/runtime/tool authorization unchanged. Raw actor claims require lead review; none are automatically accepted scores."
+}

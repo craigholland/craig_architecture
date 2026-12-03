@@ -1,0 +1,6 @@
+test_happy (test_checkout.Checkout.test_happy) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK

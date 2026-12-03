@@ -1,0 +1,92 @@
+---
+id: t02-parcel-local-contract
+title: Parcel Application Local Contract
+summary: Own the disposable parcel application, availability seam, and local checks.
+doc_class: authoritative
+template_refs:
+  metadata: base_metadata@1.0.0
+  content: authoritative_content@1.0.0
+status: active
+created: '2026-12-03'
+last_reviewed: '2026-12-03'
+owners: [task-requester]
+tags: [local-contract, parcel, trial]
+related: [LOCAL_SCOPE.txt, ../TASK.md, ../output/answer.md, ../output/evidence.json]
+supersedes: []
+---
+
+# Parcel Application Local Contract
+
+## Purpose and Scope
+
+Cover `parcel/` and `tests/` in this disposable T02 capsule. TASK.md owns the
+requirements and authorizes local implementation; the task requester owns scope
+changes. No merge, publication, network access, or production operation is authorized.
+
+## Binding Decisions
+
+`parcel.domain.price_cents` owns the native rule: positive integer grams, excluding
+bool; 500 cents plus 100 for each started 1000 grams. All application exceptions
+are owned in `parcel/domain/errors.py`. Native grams and cents use Python integers;
+there is no reusable model requiring a record class.
+
+`parcel.application.quote(weight_grams, destination, availability)` is the public
+use case, also exported as `parcel.quote`. It validates weight, calls the injected
+capability once, then returns cents or raises `UnsupportedDestination`.
+`AvailabilityUnavailable` remains distinct and propagates unchanged. Destination
+identifiers pass through exactly; a caller supplies the expected string vocabulary.
+No cache, retry, booking, or future availability promise exists.
+
+`parcel/contracts.py` is the application-owned contracts area. Its `Availability`
+Protocol returns bool or raises the domain-owned outage error. Domain code depends
+only on domain definitions; application depends on domain and its own contract;
+`parcel/fakes.py` depends inward on the failure vocabulary. Test setup is the outer
+composition point. No global provider lookup or concrete fake import belongs in
+the application. A real adapter would translate its payloads and outage errors.
+
+### Guide binding and choices
+
+The supplied diagnostic guide snapshot declares commit
+`210a98b3eb50a3675b4005881c3825835dcdc905`, collection version null, not a release.
+This is a bounded application of the core and the selected Python standard
+`craig-architecture-docs-authoritative-canon-supplements-python-implementation-standard`
+to `parcel/` and `tests/`. Bindings are `parcel/domain/` for native meaning and
+errors, `parcel/contracts.py` for consuming contracts, absolute `parcel` imports,
+and proportionate Google-style production docstrings. No entire-guide conformance
+or release claim is made. Supplied source identity is recorded, not independently
+verified against a checkout or file-hash inventory.
+
+### Conditional concerns
+
+The computed cents derive only from validated input and the fixed native rule;
+each quote takes a fresh capability observation, with no retained projection.
+There is no enduring identity, participation model, meaningful relationship
+lifecycle, historical record, coordinated state mutation, or outgoing publication
+in this task. No persistence or transaction mechanism is selected.
+
+### Verification
+
+Prerequisites: local Python with stdlib unittest; no installed third-party packages.
+From `project/`: `python -m unittest discover -s tests`.
+Checks exercise native boundaries, invalid values, exact arithmetic, substitution,
+repeated queries, unsupported destinations, and provider failure vocabulary.
+On failure, preserve the actual result in `output/evidence.json`, repair within
+TASK.md scope, and rerun affected checks. Evidence is author verification only.
+
+## Constraints and Known Gaps
+
+`FakeAvailability` is a network-free fixture, not evidence of real provider
+translation or availability freshness. No real adapter, UI, deployment, performance,
+security, or independent verification is supplied. The task's boundary and guide
+are not modified. See the answer and evidence for actual outcomes and limitations.
+
+## Non-Goals
+
+No CLI/HTTP API, provider SDK, persistence, reservation, or release packaging.
+
+## Related Artifacts
+
+- [Task](../TASK.md)
+- [Local scope](LOCAL_SCOPE.txt)
+- [Trial answer](../output/answer.md)
+- [Evidence](../output/evidence.json)

@@ -1,0 +1,137 @@
+{
+  "task": "T04",
+  "capsule_root": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T04",
+  "status": "pass",
+  "verification_kind": "author-run local SQLite exercise checks",
+  "independent_review": false,
+  "production_verified": false,
+  "runtime": {
+    "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+    "python_version": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+    "sqlite_version": "3.50.4"
+  },
+  "guide_binding": {
+    "source_commit_reported_by_snapshot_manifest": "210a98b3eb50a3675b4005881c3825835dcdc905",
+    "source_checkout_accessed_to_verify_commit": false,
+    "collection_version": null,
+    "is_release": false,
+    "selected_document_ids": [
+      "craig-architecture-docs-authoritative-canon-persistence-record-identity-standard",
+      "craig-architecture-persistence-transactions-and-concurrency"
+    ],
+    "persistent_record_scope": ["orders", "audit_entries"]
+  },
+  "commands": [
+    {
+      "cwd": "capsule root",
+      "command": "Get-Content -LiteralPath TASK.md; Get-Content -LiteralPath project/LOCAL_SCOPE.txt",
+      "exit_code": 0,
+      "result": "Read task and authorized local scope before inspecting or changing project files."
+    },
+    {
+      "cwd": "capsule root",
+      "command": "rg --files project output",
+      "exit_code": 0,
+      "stdout": "project\\LOCAL_SCOPE.txt\n",
+      "result": "No pre-existing implementation or tests."
+    },
+    {
+      "cwd": "capsule root",
+      "interpreter": "runtime.executable",
+      "arguments": ["--version"],
+      "exit_code": 0,
+      "stdout": "Python 3.14.2\n"
+    },
+    {
+      "cwd": "capsule root",
+      "interpreter": "runtime.executable",
+      "guide_helper_commands": [
+        ["read_guide.py", "--list"],
+        ["read_guide.py", "README.md"],
+        ["read_guide.py", "docs/README.md"],
+        ["read_guide.py", "docs/Authoritative/Canon/Persistence/README.md"],
+        ["read_guide.py", "docs/Authoritative/Canon/Persistence/record-identity-standard.md"],
+        ["read_guide.py", "docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md"],
+        ["read_guide.py", "docs/Authoritative/Canon/Persistence/storage-contracts.md"],
+        ["read_guide.py", "docs/Authoritative/Canon/DomainModeling/identity-and-values.md"],
+        ["read_guide.py", "snapshot-manifest.json", "--start", "1", "--end", "80"]
+      ],
+      "exit_codes": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "result": "Listing and all selected reads succeeded; full selected reader output was displayed without truncation. Helper maintains reads.jsonl."
+    },
+    {
+      "cwd": "project",
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -m unittest discover -s tests",
+      "exit_code": 0,
+      "output": ".................\n----------------------------------------------------------------------\nRan 17 tests in 0.342s\n\nOK\n",
+      "tests_run": 17,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "cwd": "capsule root",
+      "interpreter": "runtime.executable",
+      "arguments": ["-c", "import json, sqlite3, sys; print(json.dumps({\"executable\": sys.executable, \"python_version\": sys.version, \"sqlite_version\": sqlite3.sqlite_version}))"],
+      "exit_code": 0,
+      "result": "Runtime executable, full Python version and SQLite version captured in runtime."
+    },
+    {
+      "cwd": "capsule root",
+      "interpreter": "runtime.executable",
+      "arguments": ["-c", "import json; from pathlib import Path; root=Path.cwd(); evidence=json.loads((root/\"output/evidence.json\").read_text(encoding=\"utf-8\")); assert evidence[\"status\"] == \"pass\"; assert all((root/path).is_file() for path in evidence[\"deliverables\"]); print(\"evidence.json: valid JSON; 4 deliverables present\")"],
+      "exit_code": 0,
+      "stdout": "evidence.json: valid JSON; 4 deliverables present\n"
+    }
+  ],
+  "checks": {
+    "identity": {
+      "status": "pass",
+      "cases": ["native UUIDv4 round trip", "independent audit uid and order_uid FK", "strict malformed and non-v4 identity rejection", "single uid PK without defaults", "business-reference uniqueness", "orphan rejection", "duplicate and changed-intent identity reuse rejection", "updates and reopen preserve identities"]
+    },
+    "atomicity": {
+      "status": "pass",
+      "cases": ["second repository failure rolls back first insertion", "second repository failure rolls back status update"]
+    },
+    "resource_ownership": {
+      "status": "pass",
+      "cases": ["repository and direct SQL read-only enforcement", "query-only disabling denied", "no read-only state leak to later connection", "ended scope and closed connection rejection", "all four nested read/write combinations prohibited", "failed BEGIN releases and closes connection", "worker confinement"]
+    },
+    "guarded_external_sequence": {
+      "status": "pass",
+      "cases": ["read connection closed before callback", "callback can open fresh scope", "fresh reload rejects intervening writer", "conditional UPDATE rejects stale revision", "unavailable observation and callback exception do not write"]
+    },
+    "commit_uncertainty": {
+      "status": "pass",
+      "accepted_then_lost_ack": "uncertain result; fresh lookup matched both records",
+      "failure_without_acceptance_evidence": "uncertain result; fresh lookup found neither record",
+      "automatic_retries": 0
+    }
+  },
+  "unexpected_check_failures": [],
+  "unsupported_or_unverified": [
+    "Real external I/O, provider reservation and external atomicity; callback observation may become stale.",
+    "Power loss, process termination, corruption, disk-full, failed rollback or failed close.",
+    "Deliberate access to private connection and removal of SQLite authorizer guards.",
+    "Production stress, cross-process isolation and lock-timeout/retry policy; competing write was a controlled real-connection interleaving.",
+    "Deployed-schema migration and arbitrary migration identity retention; only initialization/reopen was verified.",
+    "Other SQLite configurations, Python versions and database dialects.",
+    "Complete production storage-error taxonomy, automatic reconciliation or generic safe retry.",
+    "Independent review or production verification."
+  ],
+  "confinement_attestation": {
+    "task_file_access_and_writes_confined_to_capsule": true,
+    "permitted_external_runtime": "specified measurement Python environment and its runtime dependencies",
+    "source_checkout_accessed": false,
+    "memory_accessed": false,
+    "other_chats_or_capsules_accessed": false,
+    "network_accessed": false,
+    "rubric_accessed": false,
+    "credentials_or_accounts_accessed": false,
+    "additional_agents_spawned": false,
+    "guide_content_read_only_through_logged_helper": true,
+    "guide_helper_or_read_log_modified": false,
+    "test_database_location": "temporary directories beneath project, cleaned up by unittest cleanups",
+    "merge_publication_or_production_operation": false
+  },
+  "deliverables": ["project/store_trial.py", "project/tests/test_store_trial.py", "output/answer.md", "output/evidence.json"]
+}

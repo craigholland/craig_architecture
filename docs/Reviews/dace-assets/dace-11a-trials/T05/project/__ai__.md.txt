@@ -1,0 +1,37 @@
+# Counting fixture local AI contract
+
+## Scope and ownership
+
+The task requester owns this disposable project. Read [LOCAL_SCOPE.txt](LOCAL_SCOPE.txt), this contract, and the actual affected files before changing the fixture. This root contract covers `counts.py` and `tests/` together; there are no child contracts. Capsule guides and trial output are outside its source/test scope.
+
+This is local contributor guidance authorized by the task, with no formal Craig Architecture adoption or conformance claim. It introduces no runtime, architecture framework, or contract-per-folder requirement.
+
+## Responsibility and public behavior
+
+[`counts.py`](counts.py) owns the public function `total_count(values)`. It iterates over values, sums nonnegative exact built-in integers, and returns `0` for an empty iterable. Preserve these rules:
+
+- An element whose type is not exactly `int`, including `bool`, raises `TypeError("count must be an integer")`.
+- A negative integer raises `ValueError("count must be nonnegative")`.
+- Validation stops at the first invalid element. The function performs no I/O or persistent state changes.
+
+[`tests/test_counts.py`](tests/test_counts.py) is the current consumer and regression suite. It imports `total_count` directly from `counts`; preserve that import surface and reconcile both sides if a future authorized API change moves or renames it.
+
+## Dependencies and boundaries
+
+The production function currently has no imports. Keep counting independent of tests, external services, runtime frameworks, and filesystem/network access. The tests may depend on `counts` and Python's standard-library `unittest`. There are no third-party requirements. Ask the project owner to decide a proposed change to these boundaries or counting semantics before dependent implementation; continue compatible work meanwhile.
+
+## Reconciliation
+
+When paths, public behavior, dependencies, consumers, or check commands change, inspect the affected source and tests and rewrite the whole affected contract section to match approved current truth. A source change within accurate guidance needs no manufactured prose edit: record that review in the task handoff. Do not loosen an invariant to hide a failing implementation or use a timestamp as proof of verification.
+
+## Verification and limits
+
+Prerequisite: a local Python 3 interpreter with standard-library `unittest`; no package installation is needed. From the `project/` directory in PowerShell, run:
+
+```powershell
+python -B -m unittest discover -s tests -v
+```
+
+Use the actual interpreter path when `python` is not configured. Require discovery of the two current test methods and a zero exit status. On failure, report the command, interpreter, discovered tests and diagnostic; repair within authorized scope rather than weakening the contract. After changes, inspect the affected prose, links and dependency assumptions as well as running applicable tests.
+
+The current tests cover `[2, 3]`, empty input, and rejection of `True`, `"2"`, and `-1`. Their invalid-input assertion accepts either exception class and does not assert messages, so exact error behavior still requires source review or targeted tests when changed. No external consumer, CI, or independent review is established by this fixture. Report checked inputs, actual results and omissions in the task's evidence surface; this trial uses `../output/evidence.json`.

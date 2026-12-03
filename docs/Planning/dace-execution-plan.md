@@ -1,7 +1,7 @@
 ---
 id: craig-architecture-dace-execution-plan
 title: DACE Approved Issue Structure and Gated Execution Plan
-summary: Record the approved issue structure, bounded corrective scope, exclusive ownership and limited DACE-02 execution authorization.
+summary: Record the approved issue structure, G2 logical organization, baseline and preservation execution, exclusive ownership and subsequent gates.
 doc_class: planning
 template_refs:
   metadata: base_metadata@1.0.0
@@ -23,6 +23,7 @@ related:
 - ../Authoritative/Canon/Planning/decomposition-and-sequencing.md
 - dace-issue-register.md
 - dace-02-information-architecture.md
+- dace-g2-execution.md
 supersedes: []
 ---
 
@@ -30,13 +31,14 @@ supersedes: []
 
 ## Objective
 
-Simplify finding, understanding and correctly applying Craig Architecture. Craig approved the baseline and proposed issue structure and authorized backlog creation and beginning DACE-02 on 2026-12-03. The [issue register](dace-issue-register.md) records the actual backlog. Only DACE-02 design is newly active; other implementation/trial dispatch and substantive restructuring remain gated. The corrected [master specification](DACE-master-specification.md) owns DACE intent within its approved scope. Existing authoritative decisions continue to govern architectural meaning.
+Simplify finding, understanding and correctly applying Craig Architecture. Craig approved G2 Option A on 2026-12-03: logical reorganization at existing paths. DACE-02 is complete; fresh baseline trials and continuous preservation are active, with consolidation analysis authorized for a bounded Dot assignment. The [G2 execution record](dace-g2-execution.md) records current scope and delivery limits. The [issue register](dace-issue-register.md) retains the original registration snapshot. The corrected [master specification](DACE-master-specification.md) owns DACE intent within its approved scope. Existing authoritative decisions continue to govern architectural meaning; subsequent content/corrective implementation remains gated.
 
 ## Inputs
 
 - Craig's 2026-12-03 approval of the seven recommendations and G0-only authorization.
 - Craig's subsequent explicit G1 approval of the baseline/issue structure, issue creation and DACE-02 design; no broader execution is inferred.
 - Craig's later explicit authorization on 2026-12-03 to push unpublished preparation/design work and open a pull request. This grants Git/PR publication, with G2, merge and substantive implementation still gated.
+- Craig's subsequent formal G2 approval and execution authorization: complete DACE-02; execute DACE-11A before intervention; begin continuous DACE-09; authorize DACE-07 analysis; prepare material G3 decisions. PR #19 is now merged; no later merge or release authority is inferred.
 - [Read-only baseline and actual counts](../Reviews/dace-01-baseline.md), [native measurement evidence](../Reviews/dace-assets/baseline.json), [preservation witness](../Reviews/dace-assets/preservation.json) and [baseline checks](../Reviews/dace-assets/baseline-checks.json).
 - [Preserved R01–R06 findings and fresh reproductions](../Reviews/post-pass-a-independent-review.md).
 - Existing core/profile/version/approval/ontology owners, local contracts and tools. No selected-standard activation, new ontology class, runtime or project directory layout follows from this proposal.
@@ -54,7 +56,7 @@ Each approved child below carries the DACE parent/master brief; objective and sc
 | Approved child | Objective, source → intended deliverable | Candidate responsibility / dependencies | Acceptance, verification and PR boundary |
 | --- | --- | --- | --- |
 | DACE-01 — Inventory and baseline | Pinned existing Git tree → new maintainer counts, duplicates, eight static task reading sets, coverage/limits and preservation evidence. | Codex; G0 complete and accepted at G1; issue #3 closed. | Reproducible full-commit/blob/hash inventory; no baseline file changed. Existing checks recorded; estimates distinguished from actual trials. Handoff these records, no consumer PR/move. |
-| DACE-02 — Information architecture comparison | Existing task routes, class regions, selected-practice boundaries, export/profile/tool bindings → logical-first target map and alternatives. | Codex lead; issue #4 active for design after G1 approval. G2 decision remains pending. | Compare unchanged paths versus moves: reference breakage, tooling, ontology, consumer compatibility, rollback/cost and measured benefit. Propose single content owners. Design-only PR/decision for G2; no moves. |
+| DACE-02 — Information architecture comparison | Existing task routes, class regions, selected-practice boundaries, export/profile/tool bindings → logical-first target map and alternatives. | Codex lead; issue #4 complete with Craig's G2 approval of Option A. | Comparison and existing-path ownership map accepted. Physical movement remains separately gated; material content/applicability decisions proceed to G3. |
 | DACE-03 — Architecture at a glance | Root README, docs task navigation, architecture principles → concise introductory experience at existing paths initially. | One named implementer, candidate Dot; G2/G3 and baseline trials. | A newcomer can explain philosophy, modular adoption versus core, and next route in 5–10 minutes; no historical/governance reading prerequisite. Validate links, scope and quality/reading-cost observations. Bounded content PR. |
 | DACE-04 — Canon content | Architecture, DomainModeling, Persistence, IdentityAndAuthority → approved consolidated/clarified concept owners. | Assigned canon-content owner, candidate Dot; G2/G3, DACE-07 recommendations and relevant corrections. | Preserve technical depth, H02–H07 meanings and optional/core distinction; every affected requirement mapped. Source/destination review and applicable document/example checks. Content PRs by coherent concept; no parallel migration edits. |
 | DACE-05 — Modular practice library | Existing supplements, local contracts, agentic/planning/verification practices → concise catalog and practical explanations. | Assigned practice-content owner, candidate Dot; G2/G3, C03 and baseline trials. | Separate nature, adoption relationship and technology scope using minimal prose/tables/existing metadata. Named prerequisites, examples and verification; no new ontology/resolver. Independent-practice adoption case passes without unrelated selection. Bounded practice PRs. |
@@ -83,26 +85,26 @@ Quality and efficiency remain separate: completion/pass/fail and severity-weight
 ## Sequencing
 
 1. **G0, complete:** corrected specification, preserved/reproduced R01–R06, pinned inventory and proposed issues. The exact approved preparation is preserved in local commit `9a5ea9f68c693e7d2683c8a5ca22b4d3e8098b9d`; its G0 evidence retains its original subject.
-2. **G1, accepted:** Craig approved the baseline/issue structure and authorized issue creation and DACE-02 design. The parent/16 children now exist; only the explicitly authorized design work is newly active. The fresh-trial protocol remains proposed until trial execution is assigned.
+2. **G1, accepted:** Craig approved the baseline/issue structure and authorized issue creation and DACE-02 design. The parent/16 children exist; earlier registration evidence retains that subject.
 3. **Before intervention:** DACE-11A captures clean baseline behavior. DACE-02/07 can analyze immutable inputs meanwhile; DACE-09 audits continuously. Baseline tasks can expose existing defects; do not silently fix baseline inputs or discard failures.
-4. **G2:** approve logical-first information architecture and migration strategy; any physical moves require an explicit compatibility decision with demonstrated benefit. No approval inferred from the illustrative numbered tree.
+4. **G2, approved:** Option A uses four logical layers at existing paths/IDs. DACE-11A and continuous DACE-09 are released; DACE-07 may analyze without competing edits. Any physical move still requires an explicit compatibility decision with demonstrated benefit. No approval follows from the illustrative numbered tree. See the [current execution record](dace-g2-execution.md).
 5. **Bounded corrections and G3 design:** implement only authorized C01/C02/C03 and relevant layer/practice choices. Keep correction-only comparisons distinguishable from documentation effects where they affect trial fixtures; record unchanged versus corrected local-project inputs explicitly.
 6. **G4/G5:** content owners deliver coherent increments; DACE-10 integrates the approved map, routes and mechanics with per-increment preservation/checks. Meaning changes follow actual approval policy.
 7. **G6/G7:** run matched final trials and assess all deltas, open findings and limitations; Craig reviews/accepts. Release assignment/publication remains separately unauthorized.
 
 ## Risks And Unknowns
 
-- Logical navigation may solve more than physical movement; do not prejudge the G2 decision.
+- Logical organization is the approved initial approach; there is no approved physical movement.
 - Three million literal repository tokens include native evidence payloads; they are not the ordinary consumer reading requirement. The Markdown/task baseline is the relevant initial comparison.
-- Static task sets omit unsupplied local project contracts and observed repeat reads. Fresh trial outcomes/model usage are not yet available.
+- The frozen protocol supplies local fixtures/contracts and observed read logging; actual trial results and model-version exposure limits must be reported separately from the static estimates.
 - If fixture corrections affect the same project inputs used in baseline/final trials, separate the correction effect or retain a compatible fixed task fixture; do not credit code fixes as documentation efficiency.
 - Original full ChatGPT review execution/severity is not available in the recovered recap; later author probes and recommendations are labeled separately.
 - New shared prescriptions recovered from H01/H09–H14 may need G3 decisions. A historical source assessment does not activate them.
-- The issue backlog exists, but no implementation/trial assignment has been sent to Dot. Current authority covers issue administration and DACE-02 design only; subsequent execution/approvals remain explicit.
+- Dot delivered PR #21 for #5; Codex's review requests a bounded provenance correction before acceptance. That delivery is distinct from the eight fresh Codex trial actors and does not establish a general dispatch capability. Subsequent content/corrective execution and approvals remain explicit.
 
 ## Exit Criteria
 
-The G0 baseline/proposal handoff is accepted. The G1 handoff supplies actual parent/16-child issue registration, verified hierarchy/dependencies and the DACE-02 logical-versus-physical information-architecture proposal for G2 review. No baseline implementation or authoritative file changes are implied. Craig can assess the next scope without reconstructing earlier chats.
+The G0/G1 handoffs are accepted and DACE-02 is complete at G2. The current increment records approval, fresh baseline outcomes, continuous preservation and bounded analysis handoff, then presents material G3 choices. No baseline implementation or authoritative file changes are implied. Craig can assess the next scope without reconstructing earlier chats.
 
 For later initiative completion: all approved workstreams and findings have explicit dispositions, historical meaning/compatibility are preserved, quality does not regress, task consumption improves under the agreed comparison and Craig accepts G7. This exit statement does not authorize subsequent work.
 
