@@ -54,6 +54,8 @@ When updates can arrive twice or out of order, choose a rule that matches the re
 
 ### State recovery limits honestly
 
+When choosing a derived representation, prefer a design that can recreate its intended current output from available authoritative inputs and declared transformations, where practical. Preserve the inputs needed for the recovery promise actually chosen. If external observations, retention costs or lossy transformations prevent recreation, state the limitation and the chosen refresh, reconciliation or recovery approach. This preference does not require retaining every historical input, exact historical reproducibility or a universal full-rebuild guarantee.
+
 Full rebuildability is a guarantee requiring available inputs, applicable transformations, and a bounded target. It does not follow from calling something derived. Some projections are completely reconstructible; others need an external provider, retained snapshots, or unavailable historical versions. A deliberately lossy display can have a refresh expectation without historical reproducibility.
 
 State whether the relevant promise is refresh from current truth, reconciliation of divergence, exact historical reconstruction, or recovery from a retained snapshot plus later changes. Identify what is unavailable or lost. Preserve needed inputs where the chosen promise requires them; do not silently promote a derived copy into authority because recovery is inconvenient.
