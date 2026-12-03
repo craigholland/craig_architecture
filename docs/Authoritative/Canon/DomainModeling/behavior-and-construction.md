@@ -9,7 +9,7 @@ template_refs:
   content: authoritative_content@1.0.0
 status: active
 created: '2026-12-02'
-last_reviewed: '2026-12-02'
+last_reviewed: '2026-12-03'
 owners:
 - craig-holland
 tags:
@@ -20,6 +20,7 @@ related:
 - README.md
 - identity-and-values.md
 - invariants-and-aggregates.md
+- semantic-type-ownership.md
 supersedes: []
 ---
 
@@ -46,6 +47,10 @@ Use when deciding where behavior belongs or how models are created, loaded, and 
 | Repository/store capability | Supply the load/save/query semantics an inward consumer actually needs. | Generic CRUD for every entity, with hidden transaction or delivery guarantees. |
 
 An object method, pure function, or module can own the same domain rule. Rich behavior does not require object-oriented syntax. Avoid both rules scattered among adapters and a universal service that accumulates unrelated responsibilities.
+
+### Semantic type ownership
+
+Reusable native application types belong to their domain meaning even during exploration. Follow [semantic ownership](semantic-type-ownership.md) to distinguish service validation, storage/provider shapes and exclusively private execution state. Decorator syntax or the first service caller is not ownership.
 
 ### Construct meaningful valid states
 

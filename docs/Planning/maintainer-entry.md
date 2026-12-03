@@ -8,7 +8,7 @@ template_refs:
   content: planning_content@1.0.0
 status: active
 created: '2026-12-02'
-last_reviewed: '2026-12-02'
+last_reviewed: '2026-12-03'
 owners:
 - craig-holland
 tags:
@@ -20,6 +20,7 @@ related:
 - initial-release-buildout.md
 - buildout-status.md
 - adoption-and-versioning-candidates.md
+- ../Reviews/lighthouse-source-reconciliation.md
 supersedes: []
 ---
 
@@ -36,6 +37,8 @@ Route authorized contributors to live repository instructions and buildout evide
 ## Proposed Work
 
 Read the [approved plan](initial-release-buildout.md), [status](buildout-status.md), selected source-disposition package and relevant child contract. Maintainer source checks use `python tools/docs.py sources`. Ordinary guide users need none of these records.
+
+For the additional architectural-standards pass, use the [H02–H08 reconciliation](../Reviews/lighthouse-source-reconciliation.md), its exact source witness and command evidence. That assessment extends source coverage without replacing earlier reviews or changing the approved core/version policy; remaining historical findings retain separate scope.
 
 ## Sequencing
 

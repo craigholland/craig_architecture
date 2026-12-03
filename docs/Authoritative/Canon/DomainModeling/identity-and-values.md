@@ -9,7 +9,7 @@ template_refs:
   content: authoritative_content@1.0.0
 status: active
 created: '2026-12-02'
-last_reviewed: '2026-12-02'
+last_reviewed: '2026-12-03'
 owners:
 - craig-holland
 tags:
@@ -20,6 +20,7 @@ related:
 - README.md
 - temporal-meaning.md
 - participants-and-relationships.md
+- ../Persistence/record-identity-standard.md
 supersedes: []
 ---
 
@@ -40,6 +41,8 @@ Use when continuity, comparison, measurement, imported claims, or derived answer
 An entity is a concept whose continuity matters independently of its current attributes. A person can change a name; an accepted work item can change assignee. Decide which changes preserve identity, which create a new thing, and how merges, duplicates, external aliases, and deletion affect references when those operations exist.
 
 A database primary key is a storage mechanism. A domain identifier expresses continuity in a stated namespace. They may coincide, but the choice needs to preserve meaning. Natural keys, scoped sequence numbers, opaque strings, and UUIDs have different tradeoffs. Avoid using a mutable display name as identity merely because it is convenient. A local identifier is not automatically globally meaningful or proof of authenticity.
+
+The separately selected [Record Identity Standard](../Persistence/record-identity-standard.md) imposes strict independent UUIDv4 `uid` primary identities and related rules within its covered persistence scope. It does not change the core's general domain-identity choices above.
 
 ### Values express comparison
 

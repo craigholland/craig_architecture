@@ -9,7 +9,7 @@ template_refs:
   content: authoritative_content@1.0.0
 status: active
 created: '2026-12-02'
-last_reviewed: '2026-12-02'
+last_reviewed: '2026-12-03'
 owners:
 - craig-holland
 tags:
@@ -50,6 +50,8 @@ A storage port expresses an inward consumer's required capability. It can be a p
 | What happens on retry? | Operation identity, repeated request meaning, result lookup, and any duplicate-effect limits. |
 
 Include only questions affecting behavior. A `save` name alone answers none of them. A flush that sends writes within a transaction need not mean commit; an object returned from a mapper need not mean persisted success.
+
+For a shared transaction, application services own the logical boundary and infrastructure owns its resource/commit mechanics. Repositories participate without independent commits. The selected [transaction ownership standard](transactions-and-concurrency.md#transaction-ownership-and-resource-lifetime-standard) supplies explicit session binding, short read/external-I/O/fresh-mutation phases and failure semantics.
 
 ### Translate storage representations
 

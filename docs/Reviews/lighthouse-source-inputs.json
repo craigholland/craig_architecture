@@ -1,0 +1,546 @@
+{
+  "artifact_schema": "craig-architecture-lighthouse-source-inputs-v1",
+  "governing_document": "lighthouse-source-reconciliation.md",
+  "base_revision": "4bc1de16f5d80f0f01e30dc63789989bdaf3b8ba",
+  "source_revision": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+  "source_state_before": {
+    "head": "2ac37ecb771f9907779e0ec4dbe76a1525229326",
+    "status_sha256": "25ce5734e2bf8796765af03f58ab061e16f4b48b7ca93b9589c68300864c3ff8"
+  },
+  "source_state_after": {
+    "head": "2ac37ecb771f9907779e0ec4dbe76a1525229326",
+    "status_sha256": "25ce5734e2bf8796765af03f58ab061e16f4b48b7ca93b9589c68300864c3ff8"
+  },
+  "sources": [
+    {
+      "source_id": "lighthouse:docs/architecture/standards/Craig-Architecture.md",
+      "repository": "lighthouse",
+      "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+      "path": "docs/architecture/standards/Craig-Architecture.md",
+      "git_blob": "b4979c92eb7c6977f258f545dbcfeca575fccc54",
+      "source_url": "https://github.com/craigholland/lighthouse/blob/e5688cd7941134833ac6102fa8d2d4ab15c07ac4/docs/architecture/standards/Craig-Architecture.md",
+      "bytes": 13174,
+      "sha256": "ba9cf7f560682689d3a18d1e0d1659fa648e4ef18e782d3b1a02fc40bc96cc15",
+      "lines": 162,
+      "reading_scope": "Complete substantive content, including constraints, non-goals, applicability/status qualifications and project bindings; no linked source execution or implied runtime proof."
+    },
+    {
+      "source_id": "lighthouse:docs/architecture/standards/Craig-Architecture-Python.md",
+      "repository": "lighthouse",
+      "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+      "path": "docs/architecture/standards/Craig-Architecture-Python.md",
+      "git_blob": "c0c743a2ddd4c875549f8c6ea95d50215b40d8e7",
+      "source_url": "https://github.com/craigholland/lighthouse/blob/e5688cd7941134833ac6102fa8d2d4ab15c07ac4/docs/architecture/standards/Craig-Architecture-Python.md",
+      "bytes": 11506,
+      "sha256": "256c0fc98c585f8dc260f43da7377a1820267cbdf5cf088f5c7681c01e9e1fec",
+      "lines": 118,
+      "reading_scope": "Complete substantive content, including constraints, non-goals, applicability/status qualifications and project bindings; no linked source execution or implied runtime proof."
+    },
+    {
+      "source_id": "lighthouse:docs/architecture/standards/AI_Guidance/Craig-Architecture-AI-Guidance.md",
+      "repository": "lighthouse",
+      "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+      "path": "docs/architecture/standards/AI_Guidance/Craig-Architecture-AI-Guidance.md",
+      "git_blob": "c7e42e9cd95ca7098c0f5e92676f6149af45db0b",
+      "source_url": "https://github.com/craigholland/lighthouse/blob/e5688cd7941134833ac6102fa8d2d4ab15c07ac4/docs/architecture/standards/AI_Guidance/Craig-Architecture-AI-Guidance.md",
+      "bytes": 5578,
+      "sha256": "bb92309d915418be6b167a258129c94ae1a8ab1f0f09e36e9200dd1b0aa17f5e",
+      "lines": 65,
+      "reading_scope": "Complete substantive content, including constraints, non-goals, applicability/status qualifications and project bindings; no linked source execution or implied runtime proof."
+    },
+    {
+      "source_id": "lighthouse:docs/architecture/standards/README.md",
+      "repository": "lighthouse",
+      "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+      "path": "docs/architecture/standards/README.md",
+      "git_blob": "dd73f7a45c0babe7d4733bcf91d6656cb6d4b769",
+      "source_url": "https://github.com/craigholland/lighthouse/blob/e5688cd7941134833ac6102fa8d2d4ab15c07ac4/docs/architecture/standards/README.md",
+      "bytes": 3695,
+      "sha256": "3eada19ab000adaffd91f50d9538539462acc0840c8b33c038f1bc155b0ad984",
+      "lines": 58,
+      "reading_scope": "Complete substantive content, including constraints, non-goals, applicability/status qualifications and project bindings; no linked source execution or implied runtime proof."
+    },
+    {
+      "source_id": "lighthouse:docs/architecture/lighthouse-bindings.md",
+      "repository": "lighthouse",
+      "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+      "path": "docs/architecture/lighthouse-bindings.md",
+      "git_blob": "bbeacfb0e025222f2b0af4078e92f93c283268c3",
+      "source_url": "https://github.com/craigholland/lighthouse/blob/e5688cd7941134833ac6102fa8d2d4ab15c07ac4/docs/architecture/lighthouse-bindings.md",
+      "bytes": 8401,
+      "sha256": "6a01cefb73c1fdf0938bb5b164aa6fec3bc557c561143f0b5c06d766ef763e8c",
+      "lines": 112,
+      "reading_scope": "Complete substantive content, including constraints, non-goals, applicability/status qualifications and project bindings; no linked source execution or implied runtime proof."
+    }
+  ],
+  "preservation": {
+    "prior_entry_count": 390,
+    "total_entry_count": 395,
+    "original_json_rows_identical": true,
+    "original_row_serialization_sha256": "a2b885241c468e928cb356d02ffa661a704451e289ac8d21da2fdea7a3928f44",
+    "prior_source_sets_unchanged": true,
+    "prior_reviews": [
+      {
+        "path": "docs/Reviews/adoption-observations.json",
+        "git_blob": "abdd6e244ea795212ce649e69b2d1be8cb4a3941",
+        "current_working_sha256": "d208045b933d6e34e5ee36903274cf7deb67026cca15c8552aa34fc0c0a65991"
+      },
+      {
+        "path": "docs/Reviews/adoption-source-inputs.json",
+        "git_blob": "d9b7d2d721b0b000d9212fbb06d39e939d116af8",
+        "current_working_sha256": "17d44dfb47df97f45c1129c0a961f354d796b5d634f61a92d0e0aacac0dad5c8"
+      },
+      {
+        "path": "docs/Reviews/adoption-source-reconciliation.md",
+        "git_blob": "e1cd8ed41ed2079fa560fb20cc2ee2634f55e3fb",
+        "current_working_sha256": "3960d73620212e5b81646f1492e1d0dc4614b41a5f51a3804f26f0fe173af39a"
+      },
+      {
+        "path": "docs/Reviews/agentic-development-check-inputs.json",
+        "git_blob": "ea842ca36f8c19431ce0fb88c23489655b9ae958",
+        "current_working_sha256": "a55d08babc6afd08cea83de9a13331d7b4f78f2bda036b6a48078748d6c0c811"
+      },
+      {
+        "path": "docs/Reviews/agentic-development-source-inputs.json",
+        "git_blob": "547d2c816ea854996a8fe82ae5a0a01268b0537a",
+        "current_working_sha256": "2e8ba652fb87a91bfe82058a515fe31a1200708ca883321e0dc6764bf3664a0c"
+      },
+      {
+        "path": "docs/Reviews/agentic-development-source-observations.json",
+        "git_blob": "7191e92e82b159e2d8bf5bbe8a4d5d771dcc6f5a",
+        "current_working_sha256": "bc3042826dd4ed7b7d4a7bda98ce4dc0738715a06eb9d6e2757477d421af4d41"
+      },
+      {
+        "path": "docs/Reviews/agentic-development-source-reconciliation.md",
+        "git_blob": "c9cd8f76676ab070e3f4fe05c5a0ba96d85435ad",
+        "current_working_sha256": "4fa8369ab464ddd5e5830353155dbf527326110722c6b8800eaf67496c247d7a"
+      },
+      {
+        "path": "docs/Reviews/architecture-check-inputs.json",
+        "git_blob": "0723d94abd95ea6fa38f8fb20854692e67895715",
+        "current_working_sha256": "44e206411e6cd3401fde45342d5d63fdb9480655ce265a4e824035e8c2a68861"
+      },
+      {
+        "path": "docs/Reviews/architecture-source-inputs.json",
+        "git_blob": "299960128445100dcf7931d1dc27b8357d6621cb",
+        "current_working_sha256": "2f3f6749ab3f2d4b30905d078b89d7a1b3c7ae5a5ce4640a1152d3e81410e78d"
+      },
+      {
+        "path": "docs/Reviews/architecture-source-reconciliation.md",
+        "git_blob": "3d6b3240b97ec01508db67811ccd91a9ff7f6737",
+        "current_working_sha256": "a8228e545fbff0a9da0d1ce3dc8d8ef007511b879c192ddde658717f0d252b73"
+      },
+      {
+        "path": "docs/Reviews/assurance-check-inputs.json",
+        "git_blob": "5e96d2ee073837c0f84d88175cea2ac5696a7b51",
+        "current_working_sha256": "b481ca36f476e30ae77ab889fff24898d2f62f196ddf29dac463cbf2037701c1"
+      },
+      {
+        "path": "docs/Reviews/assurance-observations.json",
+        "git_blob": "795787705195ba6cda77501a47483c50378113ef",
+        "current_working_sha256": "26abc0b29e18a2ee8badc7274402ea664865b55562fe297910acee511df02272"
+      },
+      {
+        "path": "docs/Reviews/assurance-source-inputs.json",
+        "git_blob": "62629e617f60ae168a04e3bfaabef21bf76c63b3",
+        "current_working_sha256": "c323712e7067e108307e64535ddfc5b4a7f2bc5707b28f97ee8c8e01355a2646"
+      },
+      {
+        "path": "docs/Reviews/assurance-source-reconciliation.md",
+        "git_blob": "b0f6d090cb7877baccaa888759ec8634cba589a6",
+        "current_working_sha256": "996dac49ce9b8a719f1bdc9308f49db014b6bc145f7f96223c95c7efda105bd2"
+      },
+      {
+        "path": "docs/Reviews/domain-modeling-check-inputs.json",
+        "git_blob": "4a03c773922d07d7b541580f0e239c8b767a24b1",
+        "current_working_sha256": "3067337521e84b8d363ffbddada7fdce58e76b22f955b7ea0fe2edcb1d588173"
+      },
+      {
+        "path": "docs/Reviews/domain-modeling-source-inputs.json",
+        "git_blob": "1388860d24fa6488feb911ee56c6b5e397dff069",
+        "current_working_sha256": "3a706925f4061a7a06220950386a99cc07aaa30101796d69ddd5bcce3c5f58e1"
+      },
+      {
+        "path": "docs/Reviews/domain-modeling-source-reconciliation.md",
+        "git_blob": "304bd44733b0b4b2213ab80e19b5d7b2803ae2cf",
+        "current_working_sha256": "14aac51dc51e15b077e1c1c22b49a52e45eae4a93b0be8f7bec4634b86d4abcf"
+      },
+      {
+        "path": "docs/Reviews/final-source-inputs.json",
+        "git_blob": "ef02efa7a22cdce69ccb06f313a5be0d611077b1",
+        "current_working_sha256": "ce367bf0477ce4989ac3182eb58834b204facab3cb591aa7a6933f4937748644"
+      },
+      {
+        "path": "docs/Reviews/final-source-reconciliation.md",
+        "git_blob": "8e2cac755b3bfb0453c282a946fe17cbaee86506",
+        "current_working_sha256": "1d4bba6b70f125cfd4d9da42b85481ef0a354655403428782a5f3f2475c442d8"
+      },
+      {
+        "path": "docs/Reviews/foundation-assessment.md",
+        "git_blob": "e26acdc1e1559094c073a0b1a4dd7f65c697830e",
+        "current_working_sha256": "1dc1544eb57b6dc27918f99eae27ab1887a6e45b936d66f4250294aec811d191"
+      },
+      {
+        "path": "docs/Reviews/foundation-check-inputs.json",
+        "git_blob": "fba2759f9e5234be1c6dc61e76f2ac6718c12212",
+        "current_working_sha256": "cd3a53d40142bf793eed86c6f5afb14778325f60bbd308312263ff0a750cdc79"
+      },
+      {
+        "path": "docs/Reviews/identity-authority-check-inputs.json",
+        "git_blob": "c218ff21057c0f58aac5ab40e4b2a41d9e9d95df",
+        "current_working_sha256": "d950fb0c7d33e7f73bff3a3315b862f7f008d2e4733cb40f6a53885d90057d16"
+      },
+      {
+        "path": "docs/Reviews/identity-authority-source-inputs.json",
+        "git_blob": "012289950e67e2e6ce4cadf1ada674e3cfa2466d",
+        "current_working_sha256": "afa39bd4264cee5994c6f16136c9cb34cc4b1d876a5352ec46c80ca902d6bfbb"
+      },
+      {
+        "path": "docs/Reviews/identity-authority-source-reconciliation.md",
+        "git_blob": "1530375dbe7f69894c1bbc40be3e5a99bb6dbb13",
+        "current_working_sha256": "9ede882c85f9f3263c32d0462927733aa5d9fc837582c767583320bf52ced390"
+      },
+      {
+        "path": "docs/Reviews/initial-release-candidate-inventory.json",
+        "git_blob": "4f8404bb1144e956adb0d83df4d75446ee4324f8",
+        "current_working_sha256": "96f39ccc7c178813a2c09dec695de124ad05813a5932accbfb809c1403d46bcb"
+      },
+      {
+        "path": "docs/Reviews/local-contract-check-inputs.json",
+        "git_blob": "02ac30831f2c7a2a1a56f2566673942ce0770091",
+        "current_working_sha256": "fc204fae4de6db84492e1666824e5fb5acb5dcbf5dca48b65c8a03d2d3ff0d41"
+      },
+      {
+        "path": "docs/Reviews/local-contract-checker-observations.json",
+        "git_blob": "e0a0a81f78de23c44112b1d13866e3e9aeef7093",
+        "current_working_sha256": "bf99e3f79ba7b7525e19887cf78781e47e6f12191a20ad5d3d83f0489086b871"
+      },
+      {
+        "path": "docs/Reviews/local-contract-source-inputs.json",
+        "git_blob": "3732ef5f75e52f8395eb3234735accd2b0e52815",
+        "current_working_sha256": "94ef0aea2e71310f646af3f2a58587d7f5a0d5c1a93e6286d2498a77a1201a88"
+      },
+      {
+        "path": "docs/Reviews/local-contract-source-reconciliation.md",
+        "git_blob": "9761cd7f217637ba62c43e4744d925614aa9efc6",
+        "current_working_sha256": "eaf179d4fc0d85c11e14b2d1f9e3f4f56a17354477a0886194f22991b3c1152c"
+      },
+      {
+        "path": "docs/Reviews/persistence-check-inputs.json",
+        "git_blob": "5505b9d4016cbaca39fa677d62db4722a669aa8e",
+        "current_working_sha256": "69b0b4f35789d8bdf3fddfa32fbee32fbdaef865a5a7f41ef2f13388b8958dad"
+      },
+      {
+        "path": "docs/Reviews/persistence-source-inputs.json",
+        "git_blob": "a5934382e0b2d9730f7cfb6447ff2d14eb5189a3",
+        "current_working_sha256": "28aee4b2f884553c59643ae4f75f606ea813181bbe1119a05c2929eb293eae9e"
+      },
+      {
+        "path": "docs/Reviews/persistence-source-reconciliation.md",
+        "git_blob": "83598cb69dc444ba67c070ac36979cf052651274",
+        "current_working_sha256": "5f52dbe4a857aff2694dacdd185718e3a01fa231e4fd9a459e8dd40d98e49716"
+      },
+      {
+        "path": "docs/Reviews/planning-check-inputs.json",
+        "git_blob": "6e291581242668717a57795c956aff64dfda62bf",
+        "current_working_sha256": "131c85356cdd0dba5bb504926c65c0f193fd330d450c09fdcb5ebceae370f03d"
+      },
+      {
+        "path": "docs/Reviews/planning-observations.json",
+        "git_blob": "6532076e01f8ee5378aec571b4fd3942a7816a4c",
+        "current_working_sha256": "2f42360e52247bf2e81ef454c8f3b666613833f0a62fb8b59584e015cbbb0d01"
+      },
+      {
+        "path": "docs/Reviews/planning-source-inputs.json",
+        "git_blob": "d2c716517dd37f42142e7993fee2b89049b286fb",
+        "current_working_sha256": "ae15358a16bcf9dfde0f2421c953a3803af08979ce9dcdf4ef047e902b88c4a4"
+      },
+      {
+        "path": "docs/Reviews/planning-source-reconciliation.md",
+        "git_blob": "c56c0f3a658e4ff945bfbbd00f0adc7e060e210e",
+        "current_working_sha256": "68e2fbbb3eceb1594bea5de8ea4fd9cf5159fd70f0822b6a179c02b60d2dbe8b"
+      },
+      {
+        "path": "docs/Reviews/wp13-readiness-assessment.md",
+        "git_blob": "b73c4a3a0a85939d19b9deece36339d6e0c6556d",
+        "current_working_sha256": "f25732dbd5e882eaf8df18cb06374fb1665509a03804d15272188470a19bcc03"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/audit_followup.py",
+        "git_blob": "01c64812f1fac67d3271d4e372502c0242a81263",
+        "current_working_sha256": "ad4a17b47538de4cf7be69b06898c9bc6f2fa8771121b560703bad36803124e0"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/check_navigation_delta.py",
+        "git_blob": "6e41ecc77f0aadc2a8560c444aa5856ce93eb0a5",
+        "current_working_sha256": "db2b37288667d2c615a956bf7b4e6ccd01aa6dd1989dfe10998211c599b60a2f"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/check_profile_delta.py",
+        "git_blob": "ab80d8e2288945e253ec79ef40f740809269e3dc",
+        "current_working_sha256": "04b3fbca77b0e7bff0727964c821e5b75f1de7c75ec21a0c27af0fac2c4d24d8"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/commands.jsonl",
+        "git_blob": "d1ea2268663330881c6cb969c9f547dc7cedbd10",
+        "current_working_sha256": "978f605baf9c1181f832a535825f12954163618424107b39ff0df6196d9432b0"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/comparison-facts.json",
+        "git_blob": "1e304f5efb12f8d912fc5dbb8df5a16aaa493619",
+        "current_working_sha256": "f0d794a0d85c99525aad1bb046e01cff54f7778279259477ea3d31646262a697"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/delivery-manifest.json",
+        "git_blob": "9194f3f7cfa7d7a15a7a293ed1aeca9c45a5e2f9",
+        "current_working_sha256": "e35d3c86e2326d95945e63d11ef0238e2b1845f59964f9676f4303357f96b253"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/input-integrity-after.json",
+        "git_blob": "9c2213775556f55665470c798e1a0ceec0e1baf1",
+        "current_working_sha256": "a18b691aec305147aa87057b920b5f9abd98e0a0ec4544035d2faab2c2fd7316"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/input-inventory-before.json",
+        "git_blob": "e6cf60506e6f91dcfde7bc8b17e933459c9a874f",
+        "current_working_sha256": "acd8fb5c6173bbc841062cd9c333d35ac0a74217b144133a2434e6ed83f4738e"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/navigation-delta-check.json",
+        "git_blob": "94afc2354a25c55f3ceeb09d3280ffb8cc1e8743",
+        "current_working_sha256": "60e62ba2996b2c8c8b68813acc74480029b1021172eda4e31e581fb0835821ac"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/normalize_reports.py",
+        "git_blob": "ff44d6cbe573767d3b6ab71316f84c5652437021",
+        "current_working_sha256": "82d549e8a6b301280b078153fe11284cc92bea2a7a4653b097a9217f2cbbbcd3"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/old-new-file-delta.json",
+        "git_blob": "7f912e7c8c1ae4321c422e0de183faf5dc9dfb5c",
+        "current_working_sha256": "1ad445c645e7db3d0e62eab21d61d45097629514aabc6d8ce8f22e20afc9a6c0"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/old-new.diff",
+        "git_blob": "0d7eb43d9e289b4879ddcffdbfa3a6b083dd94ac",
+        "current_working_sha256": "4818b0130caec7809a5e9fab83c50332d8b89e63f5a38c0340749b0ecf3558a1"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/parsed_reads.jsonl",
+        "git_blob": "52585fc53dd8101d6180f075759a91edc9097ea8",
+        "current_working_sha256": "b8aeda6252fdd10b0255f5ef608018782a564111ae7c207108b263adb8457228"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/profile-wording-delta-check.json",
+        "git_blob": "873bf82c6f342bf1a996d68f8924ff426b870f3e",
+        "current_working_sha256": "3a91e07ac0c5d708c4d986dd06986956e1f4517e88edd5ae333959ff3e6107df"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/reads.jsonl",
+        "git_blob": "4782dbeb39a9c131ffb2d8cbbecb2c81cbdcd9db",
+        "current_working_sha256": "b21672e125448c40826f3ea475ba5f3381f9d058141544e24884955debbed81a"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/report-ontology-check.json",
+        "git_blob": "432bf5d5181394b5ac3bbbe8216d9e216a4c855e",
+        "current_working_sha256": "8b1a7469ae2a40c085d7ab48fdf84be549d9cd29429ba6af7587f116a882a111"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/retention.json",
+        "git_blob": "733a21d3c82d08e47d90ff8976d93f187fd2c2d3",
+        "current_working_sha256": "20f408af05600113cdf3618a390799b7384bd53e11785ccbe6d683d94fe4be90"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/review.md",
+        "git_blob": "26dc108604ce2b5c2daa1106f48973606ff5e1fc",
+        "current_working_sha256": "ae813370b9e48d815ce005a536493ec92833adac2b7760ff445fb8e4006837ab"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/review_probe.py",
+        "git_blob": "9e76765c0256589c860c87351c089eb189070dbc",
+        "current_working_sha256": "00350703c854f4d47f22442cc542f02be40a5a149dbcb9573089aa72319fdaec"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/review_read.py",
+        "git_blob": "03474b576f1379c389376c1d342438e6e2931253",
+        "current_working_sha256": "ff1295570c25b2d3f32b84096a7e180e6d95747039bb7d0f81e994426ec3fb21"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/run_checks.py",
+        "git_blob": "0f88026d7c412145d503ed995e805aa7e7ceeb66",
+        "current_working_sha256": "67b419eaddf941be10ecd1f5365ee74283f85c5820365baacd9b2ed1b92071d0"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/supplement.md",
+        "git_blob": "1a410d4a7b035a973598b9851814301a6e961dec",
+        "current_working_sha256": "4c46925d8a9cea4ae10945b39305419715ddaa384e8f53c6ad46c14be4c6a89b"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/t01r-independent-audit.json",
+        "git_blob": "e381cb855cd46f195eec21a42f73d5f06071ec0c",
+        "current_working_sha256": "366bc10b4f944a69519c585fb85d583352539507c10e98278f7a7c3b9e2f8105"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/t06r-independent-audit.json",
+        "git_blob": "3e756b3dd73b881d39e01fd6913046f6dff6fd50",
+        "current_working_sha256": "0e13aa68d0ae130f3621151206b43bdcdbac98881dd7a21340c96c501fa77ba1"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/validate_reports.py",
+        "git_blob": "98aaef67a12314bbc21dfecdcc5462182948d83f",
+        "current_working_sha256": "e84ae8de1a3488e397e8f8f5cedfeca2cded9dcd765d5630d2133393850cb386"
+      },
+      {
+        "path": "docs/Reviews/wp13/final/write_delivery_manifest.py",
+        "git_blob": "ac6b5855ce062dbf961f680f81ead9a98dc693f7",
+        "current_working_sha256": "7e9e456779116bc030d8a0c01f918618bfeff87618124b7943f1163cfde57934"
+      },
+      {
+        "path": "docs/Reviews/wp13/independent/baseline-files.json",
+        "git_blob": "4acbf3b6b3977729eee83fc3f985ead0d7eb6d78",
+        "current_working_sha256": "339464f8c00b87a2eb2884367f8f08f7d394352ff77fde05c989ddbacf9e31ef"
+      },
+      {
+        "path": "docs/Reviews/wp13/independent/candidate-profile-check.json",
+        "git_blob": "7f732ff6709dd5dfcb8c74687d2d01cfcc27701c",
+        "current_working_sha256": "f738bc3d77dd77630a005ab51210a01a0acf282f2bf20c155f001527ed9d8aa2"
+      },
+      {
+        "path": "docs/Reviews/wp13/independent/documentation-check.json",
+        "git_blob": "838502a03b63cebb8bffa63c875f757003d456f6",
+        "current_working_sha256": "0e5eebc17424b1a6729cd5593bff5b6f5dd0ec25606cbbc31e6aa9391cb73d7a"
+      },
+      {
+        "path": "docs/Reviews/wp13/independent/file-reads.json",
+        "git_blob": "e247bbe3bda88e4db01af1ecbd80dc9cf5267c21",
+        "current_working_sha256": "d7647c0954194df21d55d16c5857c12e87410f82ea4a34d8fc868e691ac42033"
+      },
+      {
+        "path": "docs/Reviews/wp13/independent/illustrative-evidence-check.json",
+        "git_blob": "4e20d009510303fdc0b78b9ba3abb65ebd9ae355",
+        "current_working_sha256": "a4ed994fa028c8fa99cf523b1ee91125ec0ea4049d37fef26aa112b2234c7628"
+      },
+      {
+        "path": "docs/Reviews/wp13/independent/integrity-comparison.json",
+        "git_blob": "dd82936e4e058deca2a158b22e65c674dad1f425",
+        "current_working_sha256": "d0c54c2eef4f1d2ac920f00f09b24ac0d0047796b161ec716439794f5236e2ce"
+      },
+      {
+        "path": "docs/Reviews/wp13/independent/manifest-inspection.json",
+        "git_blob": "611c91e4c78fe0de2e7e9bf377d2809a7f7c76cf",
+        "current_working_sha256": "385ba8d320cf449fe5f3a3437a8461a7bd29d3dd6c9e973bec08f6fe9c71f2a7"
+      },
+      {
+        "path": "docs/Reviews/wp13/independent/pilot-tests.json",
+        "git_blob": "a0658af6011c29eee343b5b5a1a2af5b42aefbcb",
+        "current_working_sha256": "b5678bf435c7f19b85eb347f603f46d8fc91a0f05f48cca250e0bdd4a8dd6cc7"
+      },
+      {
+        "path": "docs/Reviews/wp13/independent/reads.jsonl",
+        "git_blob": "ef99fa89636129379df186f7b8ad796b2415417d",
+        "current_working_sha256": "cdd8a859dcc3fa92287a66bd7b22a7080846ded7265ceb9dc96f559889565ca4"
+      },
+      {
+        "path": "docs/Reviews/wp13/independent/retention.json",
+        "git_blob": "746f0ae9d0915c0280e3664dc03cedc15117a803",
+        "current_working_sha256": "c5a920259b47b622a9e9a3c5f89d5f79f1c600288c57a38677ed525efe796eac"
+      },
+      {
+        "path": "docs/Reviews/wp13/independent/review-evidence.json",
+        "git_blob": "c047d3a1d79a3c8fdd990edae966f17e5dc33c4d",
+        "current_working_sha256": "dbc323743bc751510637ecd1e5e34bb817b045b3a2690253d6b25dbbfa336cb1"
+      },
+      {
+        "path": "docs/Reviews/wp13/independent/review-notes.md",
+        "git_blob": "40295ea3ad877c953877318a8ac95589b8d8437b",
+        "current_working_sha256": "1a12cac8c96aab34c29c36c8e03415ce5590df62e1bccfb6df09f6117eb07b27"
+      },
+      {
+        "path": "docs/Reviews/wp13/independent/snapshot-verify.json",
+        "git_blob": "7a8b491c6a46ac60b2baf3898afec3fe535a92fb",
+        "current_working_sha256": "1c89eb3fe4c7842687f3a4bab1855dba85dafe629e9ee08c970c5d8b0f987cf2"
+      },
+      {
+        "path": "docs/Reviews/wp13/trials/T01.json",
+        "git_blob": "a296685f67a6963cf2a45c0f41b82cd86f3bf84b",
+        "current_working_sha256": "7687c197be7838374d78518f0449d551af152030365708f3b8a70c9d8fde9715"
+      },
+      {
+        "path": "docs/Reviews/wp13/trials/T01R.json",
+        "git_blob": "eb1a725bdeaa8ec11ab2c861d2d223f5c6019ca8",
+        "current_working_sha256": "a6f51bfdf626babadf373600751b2bd8280765069a805695223d6d84ccf5196d"
+      },
+      {
+        "path": "docs/Reviews/wp13/trials/T02.json",
+        "git_blob": "3ad02e7ee3b7a7142fda6596c350a4ddd62cca9d",
+        "current_working_sha256": "e52c1112df7e5c902ab0522d4481aeef71e5077524f09613eac4aa93ef89a637"
+      },
+      {
+        "path": "docs/Reviews/wp13/trials/T03.json",
+        "git_blob": "f686ee0081acb77b8c2473e804b01f8c685fe110",
+        "current_working_sha256": "fa6a5863dfaa2d8433ba647555ddd0364025697371ffdf14a8e57bffab15dab0"
+      },
+      {
+        "path": "docs/Reviews/wp13/trials/T04.json",
+        "git_blob": "0cc22b7932cfec87b5b6b48fada91d8f022843e9",
+        "current_working_sha256": "1fe18dfe4832617cd2695813657b359b8e1ec7f2b82dd4ce9a46afc8c40cdd5d"
+      },
+      {
+        "path": "docs/Reviews/wp13/trials/T05.json",
+        "git_blob": "a231a6a39d84e3d49f1a5d0d4f527280e26e1a37",
+        "current_working_sha256": "31e9fa34c023a6c0f468e34c267e3713198bac74b971ad6f6d1fc17f12a7381b"
+      },
+      {
+        "path": "docs/Reviews/wp13/trials/T06.json",
+        "git_blob": "03f8a21dfbf051105e9a832abf0adb68aac0ea0f",
+        "current_working_sha256": "40c9fc8b5726ea1d5a4309d46b42a9f91260aa89986b0c88af82dcc38ceb8e3a"
+      },
+      {
+        "path": "docs/Reviews/wp13/trials/T06R.json",
+        "git_blob": "aff5cafe166f5eb7e97d5910b1a540c282cb9255",
+        "current_working_sha256": "1eb6a2018283ab15db4c80643b3b186d4837da497f4c71b3bc3497e27eac6690"
+      }
+    ],
+    "protected": [
+      {
+        "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+        "working_sha256_before": "c41dd92f7e2716826e7b5a6001a3aa81bd467f0c7f7538582669ea3be76d8e08",
+        "working_sha256_after": "c41dd92f7e2716826e7b5a6001a3aa81bd467f0c7f7538582669ea3be76d8e08",
+        "base_git_blob": "b2f0deb7a83933f8f1ac1289198b19e3f1284a2b",
+        "committed_content_unchanged": true
+      },
+      {
+        "path": "docs/Authoritative/Identity/initial-profile-and-version-policy.md",
+        "working_sha256_before": "211ccc5bf6aba8cd6e4cfef7f7790e383d0297ef8572d529a6b2d57846f40656",
+        "working_sha256_after": "211ccc5bf6aba8cd6e4cfef7f7790e383d0297ef8572d529a6b2d57846f40656",
+        "base_git_blob": "1338103f626e0c46b37b954b8b5e48e668f59b0e",
+        "committed_content_unchanged": true
+      },
+      {
+        "path": "docs/Authoritative/Identity/approval-and-deviation-policy.md",
+        "working_sha256_before": "37b131bccb5a7df7047463e4d47689a1589a2c6607f347991eba9c7712c200da",
+        "working_sha256_after": "37b131bccb5a7df7047463e4d47689a1589a2c6607f347991eba9c7712c200da",
+        "base_git_blob": "ecdc0deecd01088bf4177ab75724e9ff03a21af4",
+        "committed_content_unchanged": true
+      },
+      {
+        "path": "profiles/core.md",
+        "working_sha256_before": "c75a14d99b1670cecf772c6fa1bbf10f75564dc7f2cfe5840a8fabcb04e8bdd6",
+        "working_sha256_after": "c75a14d99b1670cecf772c6fa1bbf10f75564dc7f2cfe5840a8fabcb04e8bdd6",
+        "base_git_blob": "5a458e587181658efb226a14ef978f5669c8e0d7",
+        "committed_content_unchanged": true
+      },
+      {
+        "path": "profiles/core.json",
+        "working_sha256_before": "ff15a5feec912caebbb932c878ac96779f2b3674623371de4e8e47ec8bd880b1",
+        "working_sha256_after": "ff15a5feec912caebbb932c878ac96779f2b3674623371de4e8e47ec8bd880b1",
+        "base_git_blob": "e6846522251059ea5612043065100b313461b323",
+        "committed_content_unchanged": true
+      }
+    ]
+  },
+  "limits": [
+    "Git object identity and full document reading are not source runtime verification.",
+    "Working CRLF is compared to Git LF only for committed-content comparison; all five protected raw working hashes are independently unchanged."
+  ]
+}

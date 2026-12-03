@@ -755,6 +755,40 @@
       "path": "docs/Authoritative/Canon/CI/README.md"
     },
     {
+      "id": "craig-architecture-docs-authoritative-canon-domainmodeling-semantic-type-ownership",
+      "title": "Semantic Ownership of Native Application Types",
+      "summary": "Place reusable native application concepts with their domain meaning rather than their syntax or first caller.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "architecture",
+        "applicability",
+        "implementation-standard"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/DomainModeling/semantic-type-ownership.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-persistence-record-identity-standard",
+      "title": "Record Identity Standard",
+      "summary": "Preserve independently generated permanent UUIDv4 record identities within an explicitly selected persistence scope.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "architecture",
+        "applicability",
+        "implementation-standard"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Persistence/record-identity-standard.md"
+    },
+    {
       "id": "craig-architecture-docs-authoritative-canon-planning-architecture-assessment",
       "title": "Architecture Assessment for Planned Change",
       "summary": "Explains planning resolution, rule implications, reuse choices, new seams, and actionable technical guidance.",
@@ -1041,6 +1075,23 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "docs/Authoritative/Canon/Supplements/GitHub/README.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-supplements-python-implementation-standard",
+      "title": "Python Ownership, Imports and Documentation Standard",
+      "summary": "Define the applicable Python requirements for native types, application errors, capability contracts and code documentation.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "architecture",
+        "applicability",
+        "implementation-standard"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Supplements/Python/implementation-standard.md"
     },
     {
       "id": "craig-architecture-docs-authoritative-canon-supplements-python-models-wiring-and-tests",

@@ -9,7 +9,7 @@ template_refs:
   content: authoritative_content@1.0.0
 status: active
 created: '2026-12-02'
-last_reviewed: '2026-12-02'
+last_reviewed: '2026-12-03'
 owners:
 - craig-holland
 tags:
@@ -24,6 +24,7 @@ related:
 - ../../../../examples/state-change-and-publication.md
 - ../../../../examples/state-recovery-and-schema-change.md
 - ../IdentityAndAuthority/README.md
+- record-identity-standard.md
 supersedes: []
 ---
 
@@ -44,6 +45,7 @@ Language-agnostic explanations of the approved [core obligations](../../Identity
 | Change or concern | Read | Useful result |
 | --- | --- | --- |
 | Store a fact or add a read model | [Ownership and projections](state-ownership-and-projections.md). | Identify authoritative meaning, derived inputs, freshness, and recovery limits. |
+| Select a persistent record identity convention | [Record Identity Standard](record-identity-standard.md), [domain identity](../DomainModeling/identity-and-values.md). | Explicit selection of strict independent UUIDv4 uid identities, or an honest alternative binding. |
 | Add or replace persistence | [Storage contracts](storage-contracts.md). | Express the inward consumer's required capability and map external storage shapes. |
 | Protect related changes or competing writes | [Transactions and concurrency](transactions-and-concurrency.md). | State the consistency boundary, conflict semantics, and integration evidence. |
 | Retain history or correct a fact | [Temporal storage](temporal-storage-and-correction.md), [domain time meaning](../DomainModeling/temporal-meaning.md). | Preserve the historical answers the domain actually needs. |

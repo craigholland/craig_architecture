@@ -9,7 +9,7 @@ template_refs:
   content: authoritative_content@1.0.0
 status: active
 created: '2026-12-02'
-last_reviewed: '2026-12-02'
+last_reviewed: '2026-12-03'
 owners:
 - craig-holland
 tags:
@@ -22,6 +22,8 @@ related:
 - ../DomainModeling/invariants-and-aggregates.md
 - publication-and-retries.md
 - ../../../../examples/state-change-and-publication.md
+- ../Supplements/Python/orm-and-migrations.md
+- ../../../../examples/python/README.md
 supersedes: []
 ---
 
@@ -42,6 +44,37 @@ Use when several writes or competing operations affect an invariant. The [core](
 State which facts must become visible together and which temporary inconsistencies are permitted. A transaction can group storage changes within its real boundary; one application method or shared ORM session does not automatically include every database, broker, or provider call. Define success at the point the promised operation is accepted, committed, or completed, as appropriate.
 
 Identify who starts, commits, aborts, and retries the operation. Constraints and storage mechanisms reinforce the domain rule rather than define it accidentally. If a guarantee is needed across owners, agree on its meaning and an implementation capable of it; otherwise state the coordination limits.
+
+### Transaction ownership and resource-lifetime standard
+
+For projects explicitly selecting these transaction rules, application services own the logical begin/end and which repository operations must succeed together. Infrastructure owns connection/session creation, actual commit/rollback and cleanup. Repositories in a shared operation must not independently commit it. Where several repositories need atomic participation, inject the smallest consumer-owned transaction capability that expresses that need; no generic Unit of Work framework is required.
+
+Outer composition explicitly supplies the transaction implementation and its session-bound repositories to the request/workflow. Participating repositories share the appropriate real transaction context. Avoid hidden global/context-local session discovery. Mutable ORM sessions are worker-confined and must not be shared across threads; concrete engine and scheduling mechanics remain project bindings.
+
+Complete preliminary database reads and end/release their transaction resources before waiting on provider, vault or other network I/O. Then obtain a fresh mutation transaction, reload and revalidate the relevant state before changing it. A read may have implicitly begun a transaction; treating it as harmless because no write occurred can retain locks/connections or stale state. The selected ORM guide explains that mechanism.
+
+```text
+with explicitly_supplied_read_scope():
+    preliminary = repository.load(uid)
+# read scope ended and its resources released
+observation = external_capability.observe(preliminary.external_identity)
+with explicitly_supplied_fresh_mutation_scope():
+    current = repository.load(uid)
+    validate_current_preconditions(current, observation)
+    repository.stage_change(current, observation)
+```
+
+This is a procedure, not an atomic database/provider transaction. An observation can become stale during external work; revalidation/conditional mutation must protect the domain's actual promise. Do not claim a database and external provider/store commit together automatically, or delete an external resource merely because the database acknowledgement failed.
+
+### Nested scopes, read-only work and failure
+
+Bind nested-scope semantics explicitly: prohibit nesting, join an outer scope, or use appropriately bounded savepoints/independent scopes. The choice must match the service's promise. When scopes join, a caught inner failure must retain rollback-only or equivalent failure state so the outer scope cannot silently commit partial work. Repositories cannot bypass this by committing separately. Document how incompatible nested read/write modes behave.
+
+Explain and demonstrate actual read-only enforcement, not merely a Boolean argument. State what prevents repository, ORM-flush and direct-statement writes in the covered scope, plus any bypasses. Cleanup must release transaction/session resources on success, rejection and failure, including failed setup. Read-only connection settings must not leak into later pooled work.
+
+A failed commit acknowledgement is not proof of rollback. Distinguish confirmed pre-commit failure, successful commit, and unknown outcome. A later rollback/close cannot undo a commit already accepted. Reconcile by the selected stable identity/receipt/query in a fresh scope before retry or compensation; state uncertainty if the store remains unavailable. Do not add automatic generic retries or claim external atomicity.
+
+The [Python fixture](../../../../examples/python/README.md) selects joined SQLite scopes and demonstrates shared request/note updates, caught-inner rollback-only, read-only guards/database enforcement, cleanup and a lost acknowledgement after an actual temporary commit. It does not demonstrate production concurrency, cross-process sessions or another dialect. These scoped implementation rules refine the applicable persistence choice; the approved core/profile mapping and universal topology/isolation choices remain unchanged.
 
 ### Protect against competing decisions
 

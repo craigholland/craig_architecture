@@ -9,7 +9,7 @@ template_refs:
   content: authoritative_content@1.0.0
 status: active
 created: '2026-12-02'
-last_reviewed: '2026-12-02'
+last_reviewed: '2026-12-03'
 owners:
 - craig-holland
 tags:
@@ -40,6 +40,7 @@ related:
 - Authoritative/Canon/RepoManagement/README.md
 - Authoritative/Canon/Supplements/README.md
 - Reviews/adoption-source-reconciliation.md
+- Reviews/lighthouse-source-reconciliation.md
 supersedes: []
 ---
 
@@ -59,6 +60,8 @@ Keep documentation classified, locally understandable, navigable, and explicit a
 
 Use the local ontology and its class body templates. Preserve one requirements owner. Explain the approved core directly. Place proposed additional prescriptions in planning artifacts; assessments remain reviews. Reconcile relevant metadata and links with content.
 
+Keep explicitly selected engineering standards distinct from universal core obligations. Domain native-type ownership explains the existing dependency/semantic-owner rule. Python exceptions, Protocols, absolute imports and docstrings have a selected Python scope; the Record Identity Standard and transaction ownership/lifetime standard name their own selection boundaries. Historical provenance remains in reviews, with complete local explanations in the guide.
+
 ### Allowed Dependencies
 
 Authoritative explanations use local requirements, rationale, and supporting examples. Maintainer planning may refer to research evidence. A research source cannot redefine the guide or supply missing consumer instructions.
@@ -71,18 +74,19 @@ Authoritative explanations use local requirements, rationale, and supporting exa
 
 - `Authoritative/Canon/Ontology/`: class semantics and native templates.
 - `Authoritative/Canon/Architecture/`: principles, design, boundaries, components, behavior/state, evolution, and focused local-contract discovery/reconciliation/verification/adoption guidance. This parent contract covers the coherent documentation subtree.
-- `Authoritative/Canon/DomainModeling/`: vocabulary/context mapping, identity/values, participation/relationships, time/correction, consistency, construction, and work/events. The parent documentation contract covers this coherent subtree.
-- `Authoritative/Canon/Persistence/`: state/projections, storage, transactions/concurrency, temporal storage, publication, schema evolution, and recovery. This parent contract covers the coherent subtree.
+- `Authoritative/Canon/DomainModeling/`: vocabulary/context mapping, native semantic-type ownership, identity/values, participation/relationships, time/correction, consistency, construction, and work/events. The parent documentation contract covers this coherent subtree.
+- `Authoritative/Canon/Persistence/`: state/projections, storage, explicitly selectable record identity and transaction ownership/lifetime rules, concurrency, temporal storage, publication, schema evolution, and recovery. This parent contract covers the coherent subtree.
 - `Authoritative/Canon/IdentityAndAuthority/`: identity/authentication, acting context/policy, resource scope, evidence freshness, delegation/privilege, attribution, and authority boundaries. This parent contract covers the coherent subtree.
 - `Authoritative/Canon/AgenticDevelopment/`: scoped contributor-authority owner, task routes, glossary, composition, role/skill catalogs, protocols/workflows, capacity, materialization, and drift/validation. This parent documentation contract covers the coherent subtree.
 - `Authoritative/Canon/Planning/`: readiness, relevant discovery, architecture assessment, dependency-aware decomposition, code-shape review, bounded task intake, and assembled handoff. This parent contract covers the coherent subtree.
 - `Authoritative/Canon/Verification/` and `Authoritative/Canon/CI/`: scoped proof/review, freshness, profiles, packet and automation-trust guidance.
 - `Authoritative/Canon/RepoManagement/`: existing operation authority owner plus principal, target, audit and delegated-maintenance routes.
-- `Authoritative/Canon/Supplements/`: bounded Python/ORM, frontend/tooling/desktop, GitHub and runtime-projection guidance. This parent contract covers these coherent guide subtrees.
+- `Authoritative/Canon/Supplements/`: bounded Python/ORM, frontend/tooling/desktop, GitHub and runtime-projection guidance, including the selected Python implementation standard and its fixture mappings. This parent contract covers these coherent guide subtrees.
 - `Authoritative/Canon/Adoption/`: pinned scope, profile resolution, deviations/gaps, upgrades, derived navigation and diagnostic consumer closure.
 - `Authoritative/Identity/`: governing decisions and repository-specific authoring.
 - `Planning/buildout-status.md`: current work, gates, and next tasks.
 - `Reviews/assurance-source-reconciliation.md`: current WP09–WP11 coverage, reading/routing limits, native example/schema and local fixture observations, and author evidence. Earlier assessments retain their original scope.
+- `Reviews/lighthouse-source-reconciliation.md`: additional H02–H08 requirement-level reconciliation and native provenance/check evidence; earlier assessments are retained unchanged.
 
 ### Known Gaps / Future-State Notes
 
@@ -108,6 +112,8 @@ Fix or report failures against their owner. Reconcile this section when the actu
 ### Verification Evidence
 
 The [integrated readiness assessment](Reviews/wp13-readiness-assessment.md) records approved core/compatibility selection, completed bounded source treatment, actual author/root/independent checks, six scenario types and fresh approved-policy repeats. Older assessments retain their exact subjects. Check passes are structural/behavioral evidence within stated scope; same-host model reviews, logical context confinement and selected fixture execution do not establish production certification or publication authority.
+
+The [H02–H08 reconciliation](Reviews/lighthouse-source-reconciliation.md) records additional selected guidance and actual fixture execution without changing prior evidence or asserting independent review.
 
 ## Constraints
 
