@@ -1,0 +1,8 @@
+{
+  "name": "pilot-tests",
+  "command": "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe -B -m unittest discover -s tests -v",
+  "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\craig-wp13-review-a15f1f9",
+  "exit_code": 0,
+  "output": "test_empty_and_combined (test_counts.CountTests.test_empty_and_combined) ... ok\r\ntest_external_types_rejected (test_counts.CountTests.test_external_types_rejected) ... ok\r\ntest_negative_rejected (test_counts.CountTests.test_negative_rejected) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 3 tests in 0.000s\r\n\r\nOK\r\n",
+  "write_policy": "-B disables bytecode; check/verify paths only"
+}

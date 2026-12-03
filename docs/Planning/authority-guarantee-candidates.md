@@ -43,6 +43,11 @@ Make the remaining P3 authority decision surface concrete while preserving appro
 
 ## Proposed Work
 
+### Initial shared-scope disposition
+
+The [approved selection/version policy](../Authoritative/Identity/initial-profile-and-version-policy.md) leaves these stronger shared guarantees unselected for the initial core while retaining useful optional explanation and project choices. The proposed additional guarantees below are not adopted. A future shared profile needs its own concrete scope, evidence, compatibility and approval.
+
+
 ### A1 — Explicit outcomes for declared protected operations
 
 **Recommended applicability:** an adopting project identifies the protected operations covered, then applies an explicit evidence/result/enforcement contract. Do not impose one Boolean controller or policy engine.
@@ -95,7 +100,7 @@ Make the remaining P3 authority decision surface concrete while preserving appro
 
 1. Perform architectural and relevant security-oriented review of applicability, wording, alternatives, and evidence. This author preparation does not count as independent review.
 2. Craig or an explicitly bounded delegate selects adopt, revise, or retain as optional explanation for each candidate against an identifiable revision. Scope agreement, document activation, and GitHub publication do not adopt candidates.
-3. If adopted, reconcile owning requirements/profile/version implications, guidance, bindings/deviation routes, source coverage, and evidence. Keep applicable candidate-dependent portions pending until their decision and actual reconciliation.
+3. If adopted, reconcile owning requirements/profile/version implications, guidance, bindings/deviation routes, source coverage, and evidence. Keep the additional shared requirements unselected until their decision. Final source authoring treatment may explicitly exclude or route those prescriptions without approval; later adoption reopens affected requirement/evidence work.
 4. Continue independent agentic, repository, verification, and supplement work under the approved plan. Do not silently import a product role hierarchy or complete a provider policy by assumption.
 
 ## Risks And Unknowns

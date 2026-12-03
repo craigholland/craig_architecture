@@ -1219,6 +1219,22 @@
       "path": "docs/Authoritative/Canon/Verification/visual-product-review.md"
     },
     {
+      "id": "craig-architecture-docs-authoritative-identity-initial-profile-and-version-policy",
+      "title": "Core Profile and Collection Version Policy",
+      "summary": "Records the approved core selection, optional guidance boundary and compatibility rules.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "initial-release",
+        "readiness"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Identity/initial-profile-and-version-policy.md"
+    },
+    {
       "id": "craig-architecture-docs-authoritative-identity-repository-operations",
       "title": "Repository Operational Binding",
       "summary": "Records current repository operation scope without inventing principals or provider enforcement.",
@@ -1535,6 +1551,22 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "examples/bounded-delegation-and-return.md"
+    },
+    {
+      "id": "craig-architecture-examples-compact-adoption-record",
+      "title": "A Compact Adoption Record",
+      "summary": "Show how a small project can account for the core without building extra governance machinery.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "initial-release",
+        "readiness"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/compact-adoption-record.md"
     },
     {
       "id": "craig-architecture-examples-grounded-capability-change",
@@ -2012,6 +2044,22 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "docs/Authoritative/Canon/Architecture/principles.md"
+    },
+    {
+      "id": "craig-architecture-profiles-core",
+      "title": "Core Profile",
+      "summary": "Select the approved ten universal obligations and seven conditional concerns without additional shared guarantees.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "initial-release",
+        "readiness"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "profiles/core.md"
     },
     {
       "id": "craig-architecture-profiles-readme",

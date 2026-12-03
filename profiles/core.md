@@ -1,56 +1,57 @@
 ---
 id: craig-architecture-profiles-core
-title: Core Profile Candidate
-summary: Map the approved ten universal and seven conditional obligations without
-  adding stronger guarantees.
-doc_class: planning
+title: Core Profile
+summary: Select the approved ten universal obligations and seven conditional concerns
+  without additional shared guarantees.
+doc_class: authoritative
 template_refs:
   metadata: base_metadata@1.0.0
-  content: planning_content@1.0.0
-status: draft
+  content: authoritative_content@1.0.0
+status: active
 created: '2026-12-02'
 last_reviewed: '2026-12-02'
 owners:
 - craig-holland
 tags:
-- adoption
-- candidate
+- initial-release
+- readiness
 related:
+- core.json
 - README.md
 - ../docs/Authoritative/Identity/core-profile-obligations.md
+- ../docs/Authoritative/Identity/initial-profile-and-version-policy.md
 supersedes: []
 ---
 
-# Core Profile Candidate
+# Core Profile
 
-## Objective
+## Purpose
 
-Prepare an inspectable core profile for reserved review, not activate it.
+Provide the active core selection and stable requirement lookup.
 
-## Inputs
+## Scope
 
-The approved [core owner](../docs/Authoritative/Identity/core-profile-obligations.md) and [approval policy](../docs/Authoritative/Identity/approval-and-deviation-policy.md) govern. [core.json](core.json) is native candidate lookup data.
+The [approved selection/version policy](../docs/Authoritative/Identity/initial-profile-and-version-policy.md) and [core obligation owner](../docs/Authoritative/Identity/core-profile-obligations.md) govern. The profile is active; the collection has no assigned release number.
 
-## Proposed Work
+## Binding Decisions
 
-The proposed handles U01–U10 map one-to-one to the approved universal rows; C01–C07 map one-to-one to the conditional concerns. The JSON carries exact text and owner section pointers. [Profile directory](README.md) defines the format. No separate state, authority, automation, assurance or stack candidate is included.
+[core.json](core.json) maps U01–U10 one-to-one to the ten universal rows and C01–C07 one-to-one to the seven conditional concerns at their approved owner. Exact statements, applicability kinds and owning section pointers are checked. The [profile directory](README.md) defines the native lookup format.
 
-Universal obligations cannot be marked inapplicable. Conditional concerns need an actual scope rationale. Supporting reading and related links explain application without expanding the requirement set.
+Account for every universal obligation. Explain each conditional concern when present or give a scope-specific inapplicability reason. Supporting reading, examples, aids and catalog membership do not expand this selection. Technology, domain representation and local stronger rules remain applicable project choices under their governance.
 
-## Sequencing
+Pin the full source commit and supplied profile content. Collection version is currently null/unreleased; do not invent a published release or automatically claim conformance. The separately approved compatibility policy governs deliberate evolution; native templates and schemas retain their own versions.
 
-Review this mapping with the version/compatibility proposal. Preserve candidate lifecycle and null collection version until the reserved approval is recorded against an identifiable revision. Later publishing remains separately authorized.
+## Constraints
 
-## Risks And Unknowns
+The existing core decision remains the requirements owner. No stronger state, authority, automation, assurance, provider or stack guarantee is selected by association. Actual unmet obligations remain gaps.
 
-Stable handle semantics, profile activation and first release/version semantics are reserved decisions. This mapping is not a conformance certificate or published release.
+## Non-Goals
 
-## Exit Criteria
-
-All seventeen statements resolve exactly to their active canonical owner; checked local closure and actual evidence accompany the candidate. Approval is explicit and never inferred from validation.
+No required language, uniform model/inheritance tree, runtime, role roster or CI packet. Approval of this profile does not publish a collection release.
 
 ## Related Artifacts
 
+- [Native mapping](core.json)
 - [Profile directory](README.md)
 - [Core owner](../docs/Authoritative/Identity/core-profile-obligations.md)
-- [Adoption routes](../docs/Authoritative/Canon/Adoption/README.md)
+- [Selection/version policy](../docs/Authoritative/Identity/initial-profile-and-version-policy.md)

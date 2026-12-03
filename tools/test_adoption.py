@@ -8,7 +8,7 @@ import tempfile
 import unittest
 
 from adoption import (AdoptionError, check_binding, check_profile, export, inventory,
-                      make_project, selected, verify)
+                      make_project, selected, verify, PROFILE_POLICY)
 from doclib import IGNORED, catalog_text, validate
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -75,9 +75,20 @@ class AdoptionChecks(unittest.TestCase):
         with self.assertRaisesRegex(AdoptionError, "exact core mapping"):
             check_profile(self.spec)
 
-    def test_implicit_profile_activation_rejected(self):
+    def test_unassigned_collection_version_rejected(self):
         self.change_profile(lambda p: p.update(lifecycle="active", collection_version="1.0.0"))
-        with self.assertRaisesRegex(AdoptionError, "unapproved"):
+        with self.assertRaisesRegex(AdoptionError, "unassigned"):
+            check_profile(self.spec)
+
+    def test_active_profile_requires_selection_owner(self):
+        (self.spec / PROFILE_POLICY).unlink()
+        with self.assertRaisesRegex(AdoptionError, "lacks approved"):
+            check_profile(self.spec)
+
+    def test_plan_cannot_authorize_active_profile(self):
+        path = self.spec / PROFILE_POLICY
+        path.write_text(path.read_text(encoding="utf-8").replace("doc_class: authoritative", "doc_class: planning", 1), encoding="utf-8")
+        with self.assertRaisesRegex(AdoptionError, "authoritative selection"):
             check_profile(self.spec)
 
     def test_universal_cannot_be_inapplicable(self):

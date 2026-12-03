@@ -42,6 +42,11 @@ Make the WP04 decision surface concrete without adopting stronger requirements. 
 
 ## Proposed Work
 
+### Initial shared-scope disposition
+
+The [approved selection/version policy](../Authoritative/Identity/initial-profile-and-version-policy.md) leaves these stronger shared guarantees unselected for the initial core while retaining useful optional explanation and project choices. The proposed additional guarantees below are not adopted. A future shared profile needs its own concrete scope, evidence, compatibility and approval.
+
+
 ### G1 — Bounded projection recovery, resolving P1
 
 **Proposed direction:** keep core applicability-first; offer the following stronger guarantee only where a project explicitly promises full reconstruction of a named derived target. Do not require universal full rebuildability.
@@ -94,7 +99,7 @@ Make the WP04 decision surface concrete without adopting stronger requirements. 
 
 1. Review candidate applicability, wording, alternatives, compatibility costs, and verification adequacy.
 2. Craig, or an explicit bounded delegate, selects adoption, revision, or retention as optional explanation for each candidate at an identifiable revision. Substantive independent review remains distinct from this author assessment.
-3. If adopted, reconcile the owning authoritative requirement/profile, downstream implications, guidance, source disposition, and evidence routes. Until then, candidate-dependent source portions remain pending.
+3. If adopted, reconcile the owning authoritative requirement/profile, downstream implications, guidance, source disposition, and evidence routes. Until then, the additional shared requirements remain unselected. The final source authoring assessment can explicitly exclude or route their source prescriptions without approving them; later adoption reopens affected requirement/evidence work.
 4. Continue independent WP05/WP11 and other approved work. This document does not supply those packages' unprepared policies or block unrelated core explanations.
 
 ## Risks And Unknowns

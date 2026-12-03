@@ -30,7 +30,7 @@ Make adoption inspectable without creating a large parallel specification.
 
 ## Scope
 
-Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. Candidate profile and release choices remain proposals.
+Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. The approved selection/version policy governs core activation and compatibility; release assignment and publication remain separately scoped.
 
 ## Binding Decisions
 
@@ -38,9 +38,11 @@ Application guidance under the approved [core obligations](../../Identity/core-p
 
 Use the [binding aid](../../../../templates/project-binding.md) or an equivalent ontology-compliant record. Identify the collection/repository, immutable full commit, assigned release label if any, selected profile revision, covered paths or capabilities, exclusions, accountable owner and relevant local contracts. A branch, tag name, URL or current checkout alone can move; retain the resolved commit and locally available content.
 
-Separate intended adoption from demonstrated conformance. An unreleased snapshot can support a pilot, but it has no invented release number. State the absence of a published profile and any pending decisions. Account for every universal obligation and consider each conditional concern. A conditional concern may be inapplicable with a scope-specific reason; an unmet universal obligation is a gap.
+Separate intended adoption from demonstrated conformance. An unreleased snapshot can support a pilot, but it has no invented release number. Distinguish the active core selection from the still-unreleased collection and record any actual pending decisions. Account for every universal obligation and consider each conditional concern. A conditional concern may be inapplicable with a scope-specific reason; an unmet universal obligation is a gap.
 
 ### Keep the record small
+
+The [compact counting-project record](../../../../examples/compact-adoption-record.md) shows an inspectable short form. A custom machine schema/checker is optional; group related reasons and link existing evidence when that stays clear.
 
 Link the actual rule/state/contract owners rather than copy the entire guide. One short binding and a coherent parent contract can be sufficient for a small project. Preserve necessary constraints and evidence, not repeated paperwork. Update affected facts when scope, implementation or authority changes.
 

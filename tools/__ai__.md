@@ -49,7 +49,7 @@ Python standard library plus pinned PyYAML and jsonschema development dependenci
 
 ### Public API / Key Exports
 
-`python tools/docs.py check` checks Markdown and catalog. `catalog` regenerates navigation; `catalog --check` checks freshness. `sources` checks whole-source dispositions, source-set pin agreement, and optional package coverage without contacting source repositories. `check_examples.py --root PATH` validates the fixed illustrative packet/schema set and consistency only. `adoption.py check` validates the exact candidate core mapping and local closure. `export --revision FULL_40_HEX_COMMIT --output NEW_DIRECTORY` reads local Git objects without fetch, validates a closed consumer selection and writes a diagnostic example/snapshot. It refuses existing output. `verify --snapshot PATH` checks local inventory/integrity, binding and closure without Git/source research. `--root PATH` selects a snapshot for applicable checks. Library functions are internal CLI/test support, not a published consumer API.
+`python tools/docs.py check` checks Markdown and catalog. `catalog` regenerates navigation; `catalog --check` checks freshness. `sources` checks whole-source dispositions, source-set pin agreement, and optional package coverage without contacting source repositories. `check_examples.py --root PATH` validates the fixed illustrative packet/schema set and consistency only. `adoption.py check` validates the exact core mapping, active selection-policy owner and local closure. `export --revision FULL_40_HEX_COMMIT --output NEW_DIRECTORY` reads local Git objects without fetch, validates a closed consumer selection and writes a diagnostic example/snapshot. It refuses existing output. `verify --snapshot PATH` checks local inventory/integrity, binding and closure without Git/source research. `--root PATH` selects a snapshot for applicable checks. Library functions are internal CLI/test support, not a published consumer API.
 
 ### File Index
 
@@ -60,7 +60,7 @@ Python standard library plus pinned PyYAML and jsonschema development dependenci
 - `test_source_ledger.py`: regressions for partial coverage, evidence, pin agreement, and false completion.
 - `check_examples.py`: read-only local example JSON Schema and cross-record consistency validation; no packet command execution or reference fetching.
 - `test_examples.py`: regressions for misleading result/freshness/digest claims and example markers.
-- `adoption.py` and `test_adoption.py`: candidate ownership/resolution, immutable consumer export/integrity and meaningful false-claim/dependency regressions.
+- `adoption.py` and `test_adoption.py`: core ownership/resolution and recorded active selection-policy ownership, immutable consumer export/integrity and meaningful false-claim/dependency regressions.
 - `requirements.txt`: pinned YAML and JSON Schema tooling dependencies.
 - `README.md`: prerequisites, commands, and proof limits.
 

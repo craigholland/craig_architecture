@@ -33,6 +33,11 @@ Approved core/approval policy, existing AG1–AG3 and state/authority candidates
 
 ## Proposed Work
 
+### Initial shared-scope disposition
+
+The [approved selection/version policy](../Authoritative/Identity/initial-profile-and-version-policy.md) leaves these stronger shared guarantees unselected for the initial core while retaining useful optional explanation and project choices. The proposed additional guarantees below are not adopted. A future shared profile needs its own concrete scope, evidence, compatibility and approval.
+
+
 | Candidate | Additional selected-profile choice | Required disposition |
 | --- | --- | --- |
 | V1 — Formal evidence/gates | Versioned CI/QA/finalization schemas, deterministic digest bases, manifest-selected profiles, formal independent packets, actionable finding dispositions and freshness gates. | Decide exact schema/semantic validation, review independence, required versus conditional gates and allowed later deltas. AG1 remains the automation-contract owner; example schemas are not this adoption. |

@@ -65,7 +65,7 @@ Authoritative explanations use local requirements, rationale, and supporting exa
 
 ### Public API / Key Exports
 
-`docs/README.md` supplies task routes. The architecture index routes detailed design decisions. The local ontology defines document semantics and templates. Architecture, domain-modeling, persistence, and identity/authority guides explain approved obligations and applicable optional patterns; the Identity core decision still owns minimum requirements. Agentic-development guidance adds portable models, selectable patterns, and practical procedures under the scoped contributor-authority owner. Planning guidance connects objective-specific discovery, architecture assessment, coherent decomposition, worker intake and assembled handoff to these existing owners. Verification/CI, operation and supplement explanations preserve these owners; stronger state, authority, automation, assurance/stack and adoption/version candidates remain planning proposals. Adoption guidance resolves the exact core mapping without activating those choices.
+`docs/README.md` supplies task routes. The architecture index routes detailed design decisions. The local ontology defines document semantics and templates. Architecture, domain-modeling, persistence, and identity/authority guides explain approved obligations and applicable optional patterns; the Identity core decision still owns minimum requirements. Agentic-development guidance adds portable models, selectable patterns, and practical procedures under the scoped contributor-authority owner. Planning guidance connects objective-specific discovery, architecture assessment, coherent decomposition, worker intake and assembled handoff to these existing owners. Verification/CI, operation and supplement explanations preserve these owners; stronger state, authority, automation and assurance/stack guarantees remain unselected for the initial shared core; the core selection/version policy is approved. Adoption guidance resolves the exact core mapping without activating those choices.
 
 ### File Index
 
@@ -86,7 +86,7 @@ Authoritative explanations use local requirements, rationale, and supporting exa
 
 ### Known Gaps / Future-State Notes
 
-The integrated breadth is authored, but profile/version decisions, detailed source dispositions and independent readiness work remain incomplete. No completed release-readiness assessment, independent review or six-scenario agent trial is established.
+The integrated breadth and all bounded source authoring treatments are complete; the core selection/version policy is approved. Independent review and six scenario observations are being integrated. Formal shipment and production/runtime certification remain outside this documentation pass.
 
 ### Cross-Folder Contracts
 

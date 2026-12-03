@@ -18,6 +18,8 @@ from doclib import catalog_text, read_document, validate
 OWNER = "docs/Authoritative/Identity/core-profile-obligations.md"
 OWNER_ID = "craig-architecture-core-profile-obligations"
 CATALOG_OWNER = "docs/Authoritative/Canon/Adoption/catalog-and-resolution.md"
+PROFILE_POLICY = "docs/Authoritative/Identity/initial-profile-and-version-policy.md"
+PROFILE_POLICY_ID = "craig-architecture-docs-authoritative-identity-initial-profile-and-version-policy"
 SHA = re.compile(r"[0-9a-f]{40}")
 
 
@@ -61,8 +63,13 @@ def check_profile(root):
     root = root.resolve()
     profile = load_json(root / "profiles/core.json")
     require(profile.get("artifact_schema") == "craig-architecture-profile-v1", "unsupported profile format")
-    require(profile.get("id") == "core" and profile.get("lifecycle") == "candidate"
-            and profile.get("collection_version") is None, "unapproved profile activation/version")
+    require(profile.get("id") == "core" and profile.get("lifecycle") in ("candidate", "active")
+            and profile.get("collection_version") is None, "unsupported lifecycle or unassigned collection version")
+    if profile["lifecycle"] == "active":
+        require((root / PROFILE_POLICY).is_file(), "active profile lacks approved selection-policy owner")
+        decision = read_document(root / PROFILE_POLICY)
+        require(decision.meta.get("id") == PROFILE_POLICY_ID and decision.meta.get("doc_class") == "authoritative"
+                and decision.meta.get("status") == "active", "active profile requires an active authoritative selection-policy owner")
     expected_owner = {"id": OWNER_ID, "path": OWNER}
     require(profile.get("owner") == expected_owner, "wrong profile requirement owner")
     owner = read_document(root / OWNER)
@@ -98,7 +105,7 @@ def selected(name):
     """Explicit consumer surface; never an entire authoring checkout."""
     if name in ("README.md", "docs/README.md", "tools/README.md", "tools/requirements.txt"):
         return True
-    if name in (OWNER, "docs/Authoritative/Identity/initial-release-scope.md",
+    if name in (OWNER, PROFILE_POLICY, "docs/Authoritative/Identity/initial-release-scope.md",
                 "docs/Authoritative/Identity/approval-and-deviation-policy.md"):
         return True
     if name.startswith(("docs/Authoritative/Canon/", "templates/", "examples/", "profiles/")):
@@ -129,8 +136,8 @@ def check_binding(project, profile, revision):
             and binding.get("is_example") is True, "not an example binding")
     require(binding.get("source_commit") == revision and SHA.fullmatch(revision or ""), "binding does not match immutable snapshot")
     require(binding.get("collection_version") is None and binding.get("profile") == "core"
-            and binding.get("profile_lifecycle") == "candidate" and binding.get("conformance") == "not_claimed",
-            "candidate binding cannot claim approved conformance")
+            and binding.get("profile_lifecycle") == profile["lifecycle"] and binding.get("conformance") == "not_claimed",
+            "unreleased example binding cannot claim conformance or a different profile lifecycle")
     require(binding.get("scope") == ["src/", "tests/", "README.md", "__ai__.md", "binding.example.json", "spec/"], "example scope changed")
     records = binding.get("obligations")
     require(isinstance(records, list) and all(isinstance(x, dict) for x in records)
@@ -207,7 +214,7 @@ class CountTests(unittest.TestCase):
                 with self.assertRaises(TypeError): total_count([value])
 ''', encoding="utf-8", newline="\n")
     reasons = [
-        "Pilot pins a real source commit; published collection/profile approval is absent. No conformance claim.",
+        "Pilot pins a real source commit and the selected profile lifecycle; no collection release version is assigned. No conformance claim.",
         "README and parent contract use the supplied native ontology; inspect project metadata.",
         "Count quantities are values. src/counts.py owns nonnegative integer meaning; no stored state.",
         "The pure function has no outer imports; inspect source before any dependency claim.",
@@ -227,7 +234,7 @@ class CountTests(unittest.TestCase):
     ]
     binding = dict(artifact_schema="craig-architecture-binding-example-v1", is_example=True,
                    source_repository="https://github.com/craigholland/craig_architecture", source_commit=revision,
-                   collection_version=None, profile="core", profile_lifecycle="candidate", conformance="not_claimed",
+                   collection_version=None, profile="core", profile_lifecycle=profile["lifecycle"], conformance="not_claimed",
                    scope=["src/", "tests/", "README.md", "__ai__.md", "binding.example.json", "spec/"],
                    exclusions=["production application behavior", "provider configuration", "published conformance"],
                    accountable_owner="example-project-owner (illustrative; actual assignment required)",
@@ -236,10 +243,10 @@ class CountTests(unittest.TestCase):
     (project / "binding.example.json").write_text(json.dumps(binding, indent=2) + "\n", encoding="utf-8", newline="\n")
     readme = dict(Purpose="Count nonnegative integer quantities through a pure function.",
                   Scope="Illustrative adoption pilot, covered paths in [binding](binding.example.json). The real pinned guide is in [spec](spec/README.md). No conformance is claimed.",
-                  **{"Binding Decisions": f"The source commit is `{revision}`. No collection version is assigned; the core mapping is a candidate. Read [adoption routes](spec/docs/Authoritative/Canon/Adoption/README.md) and the [parent contract](__ai__.md).\n\nFrom this project root run `python -m unittest discover -s tests`. To check the snapshot run `python spec/tools/adoption.py verify --snapshot spec` with the pinned checker dependencies installed as described in [tool usage](spec/tools/README.md). These are instructions, not evidence of execution.",
+                  **{"Binding Decisions": f"The source commit is `{revision}`. No collection version is assigned; the core mapping lifecycle is `{profile['lifecycle']}`. Read [adoption routes](spec/docs/Authoritative/Canon/Adoption/README.md) and the [parent contract](__ai__.md).\n\nFrom this project root run `python -m unittest discover -s tests`. To check the snapshot run `python spec/tools/adoption.py verify --snapshot spec` with the pinned checker dependencies installed as described in [tool usage](spec/tools/README.md). These are instructions, not evidence of execution.",
                      "Constraints": "The project owner is illustrative. The binding records all obligations and conditional reasons; plans and gaps are not verified satisfaction.",
                      "Non-Goals": "No service, database, messaging, role hierarchy, framework, release or independent agent trial.",
-                     "Related Artifacts": "- [Core candidate](spec/profiles/core.md)\n- [Local closure](spec/docs/Authoritative/Canon/Adoption/catalog-and-resolution.md)"})
+                     "Related Artifacts": "- [Core profile](spec/profiles/core.md)\n- [Local closure](spec/docs/Authoritative/Canon/Adoption/catalog-and-resolution.md)"})
     contract = dict(Purpose="Own count semantics and the small source/test subtree.", Scope="src/, tests/ and project-level binding/navigation. spec/ is a separate immutable guide snapshot; generated caches are excluded.",
                     **{"Binding Decisions": """### Architectural Rules
 
@@ -259,7 +266,7 @@ src/counts.py owns quantity meaning; tests/test_counts.py owns runnable cases; b
 
 ### Known Gaps / Future-State Notes
 
-No published profile/version, real project-owner assignment, independent review or production conformance is established.
+No published collection version, real project-owner assignment, independent review or production conformance is established. Profile lifecycle is explicit in the binding.
 
 ### Cross-Folder Contracts
 

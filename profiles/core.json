@@ -1,7 +1,7 @@
 {
   "artifact_schema": "craig-architecture-profile-v1",
   "id": "core",
-  "lifecycle": "candidate",
+  "lifecycle": "active",
   "collection_version": null,
   "owner": {
     "id": "craig-architecture-core-profile-obligations",

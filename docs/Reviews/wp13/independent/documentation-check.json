@@ -1,0 +1,8 @@
+{
+  "name": "documentation-check",
+  "command": "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe -B spec/tools/docs.py check",
+  "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\craig-wp13-review-a15f1f9",
+  "exit_code": 0,
+  "output": "Checked 143 Markdown artifacts\r\nPASS (structural evidence; semantic review and approval remain separate)\r\n",
+  "write_policy": "-B disables bytecode; check/verify paths only"
+}

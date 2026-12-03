@@ -30,7 +30,7 @@ Define derived navigation and resolve a complete local reading set.
 
 ## Scope
 
-Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. Candidate profile and release choices remain proposals.
+Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. The approved selection/version policy governs core activation and compatibility; release assignment and publication remain separately scoped.
 
 ## Binding Decisions
 
@@ -47,7 +47,7 @@ The source of truth is document metadata and native headers. Generate with `pyth
 3. Resolve the statement and applicable native metadata/content template versions. Read necessary prerequisites and explanation through local links.
 4. Keep requirement-owner pointers distinct from supporting reading and optional examples. Missing or contradictory required content is a gap; do not silently use upstream HEAD or research to fill it.
 
-The candidate `profiles/core.json` is a native lookup artifact governed by [profiles](../../../../profiles/README.md). Its handles do not add ordinary metadata fields. The checker compares its exact statements with the approved core owner and rejects inactive, example, plan or mismatched ownership. This verifies resolution, not architectural approval or a project's implementation.
+The native `profiles/core.json` is a native lookup artifact governed by [profiles](../../../../profiles/README.md). Its handles do not add ordinary metadata fields. The checker compares its exact statements with the approved core owner and its active lifecycle with the approved selection-policy owner and rejects inactive, example, plan or mismatched ownership. This verifies resolution and the presence/shape of the recorded decision, not independent authentication of approval or a project's implementation.
 
 ## Constraints
 

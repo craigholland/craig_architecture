@@ -48,5 +48,7 @@ No universal JSON schema, extra ontology class, large dossier or approval for or
 
 ## Related Artifacts
 
+- [Compact counting-project record](../examples/compact-adoption-record.md)
+
 - [Adoption routes](../docs/Authoritative/Canon/Adoption/README.md)
 - [Approval policy](../docs/Authoritative/Identity/approval-and-deviation-policy.md)

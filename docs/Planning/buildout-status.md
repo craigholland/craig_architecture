@@ -59,7 +59,7 @@ Craig approved the approach and authorized execution on 2026-12-02. The [buildou
 
 | Package | Current result | Remaining work |
 | --- | --- | --- |
-| WP00 | One hundred forty whole-source dispositions complete: 138 revised and two excluded. WP09–WP11 reconcile 223 distinct references with bounded per-package coverage/routing; 27 more whole-source records close. WP12 verifies 218 pinned references and adds qualified candidate destinations while retaining all pending decisions/reading limits. Earlier treatments and immutable provenance are retained. | Complete final dispositions for 250 entries; partial package coverage does not close mixed sources. |
+| WP00 | All 390 authoring dispositions complete: 379 revised and 11 excluded. The final 250 treatments preserve immutable identities, completed earlier package assessments and prior pending notes while explicitly accounting for the excluded source-specific remainder. | No unfinished authoring selection remains. This does not certify all source runtime behavior or approve proposed stronger guarantees. |
 | WP01 | Local ontology/templates, contributor entry, root/docs/tools contracts, task routes, checker, regressions, and derived catalog implemented. | Independent observations and later integration checks remain part of WP13. |
 | WP02 | Focused architecture guidance, design vocabulary, component/contract mapping, behavior/state guidance, and neutral examples implemented. Selected architecture portions are covered or explicitly routed to their proper disciplines. | Integrated independent observations and agent trials remain with WP13; stronger cross-discipline prescriptions retain their own gates. |
 | WP03 | Eight domain guides, a decision aid, and three neutral worked cases implemented. Scoped reconciliation covers strategic/tactical choices, participation, temporal characteristics, specialization, and work/output meaning. | Core explanations add no stronger shared prescriptions. Independent/integrated review remains; an expanded normative bundle still needs its planned Owner decision. Mixed sources retain pending discipline work and selective-inspection limits. |
@@ -72,16 +72,15 @@ Craig approved the approach and authorized execution on 2026-12-02. The [buildou
 | WP09 | Six verification and four CI guides, three shared aids, explicit example packet/finalization schemas, a read-only validator and twelve added meaningful regressions. Coverage is 66 portions covered and 58 routed. | Formal profile/schema/gate adoption remains V1/AG1; detailed project-source qualifications remain explicit. Independent review and adherence remain WP13. |
 | WP10 | Five new operation routes, existing owner preserved, scoped local binding, GitHub mapping, aid and worked operation case. Coverage is 53 portions covered and 31 routed. | Exact principal/control profile remains R1; effective host credentials/protection/admin state are not claimed inspected or configured. |
 | WP11 | Ten supplement routes/pages cover full Python topic breadth, selected ORM, frontend/tooling/desktop, GitHub and runtime mappings. A pinned installed-package fixture has six passing tests and an actual temporary SQLite autogeneration/upgrade/check/downgrade/re-upgrade demonstration. Coverage is 39 portions covered and 21 routed. | Stronger stack defaults remain S1/AG2; detailed project/runtime/large-code reading limits persist. Other versions/dialects, frontend/native/provider/runtime execution and independent review are not established. |
-| WP13 | Checker regressions, author assessments, and standalone snapshot checks support implemented increments. | Independent review, all six agent scenarios, integrated readiness assessment, and candidate inventory. |
+| WP13 | Bounded reviewers/walkthrough agents assigned under the current request. Initial independent consumer review passed scoped checks and found one P3 stale-example description; four affected routes were corrected. Six fresh-context scenarios are being executed with actual artifacts and recorded checks. | Finish all six observations, root reruns, integrated independent review, coverage/readiness assessment and candidate inventory; reserved standards decisions remain explicit. |
 
-The source ledger records authoring coverage, not approval. Core explanations identify the approved obligations as requirements owner; no stronger temporal, consistency, or delivery prescription is activated here.
+The [final source assessment](../Reviews/final-source-reconciliation.md) completes bounded authoring coverage across all packages. Earlier assessment limits remain historical evidence; their former pending source selections now have explicit final uptake/exclusion treatments. The source ledger records authoring coverage, not approval. Core explanations identify the approved obligations as requirements owner; no stronger temporal, consistency, or delivery prescription is activated here.
 
 ### Next bounded work
 
-1. Review the concrete [adoption/version candidates](adoption-and-versioning-candidates.md) and integrated candidate inventory under their actual reserved gates; complete source qualifications without treating draft integration as approval.
-2. Continue final source dispositions across the pending packages, preserving per-package coverage for mixed material.
-3. Review/dispose the concrete [state](state-guarantee-candidates.md) and [authority](authority-guarantee-candidates.md) candidates under their actual authority gates. Keep candidate-dependent source portions pending until their applicable decision.
-4. Keep [agentic automation candidates](agentic-guarantee-candidates.md) and [assurance/provider/stack candidates](assurance-and-stack-candidates.md) draft pending scoped Owner disposition; prepare WP13 independent observations without claiming an unappointed reviewer or trial.
+1. Review the concrete [first-edition decision bundle](initial-release-decision-bundle.md) under its actual reserved gates. The author recommends the exact approved core mapping and keeping stronger shared guarantees unselected.
+2. Finish the actual [WP13 execution](wp13-execution.md), integrate material fixes and independent findings, and prepare coverage/readiness and the exact candidate inventory.
+3. Preserve all source reading/runtime qualifications and separate actual approval from final authoring disposition. Formal version/distribution and publication remain separate work.
 
 ## Sequencing
 
@@ -89,13 +88,17 @@ The foundation enables subsequent topic authoring. Continue independent approved
 
 ## Risks And Unknowns
 
-The initial release is incomplete. Independent reviewer capacity, agent trials, formal release version/distribution, and authority for later publication actions remain unresolved or separately scoped. Source hosting is established and the initial push is complete; that does not establish a versioned release. A structural pass is not a release-readiness result.
+The initial release is incomplete. Review and trial actors are appointed for this pass; completion/evidence is recorded separately from appointment. Formal release version/distribution and later publication authority remain separately scoped. Source hosting is established and the initial push is complete; that does not establish a versioned release. A structural pass is not a release-readiness result.
 
 ## Exit Criteria
 
 For this increment, actual commands, meaningful regressions, local reference closure, current contracts, and the [adoption assessment](../Reviews/adoption-source-reconciliation.md) must be consistent. Earlier assessments retain their original checked scope. The comprehensive release exits only under the approved plan's full criteria.
 
 ## Related Artifacts
+
+- [Final source assessment](../Reviews/final-source-reconciliation.md)
+- [Decision bundle](initial-release-decision-bundle.md)
+- [WP13 execution](wp13-execution.md)
 
 - [Adoption assessment](../Reviews/adoption-source-reconciliation.md)
 - [AD candidates](adoption-and-versioning-candidates.md)

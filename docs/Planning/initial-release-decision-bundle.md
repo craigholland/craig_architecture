@@ -7,7 +7,7 @@ doc_class: planning
 template_refs:
   metadata: base_metadata@1.0.0
   content: planning_content@1.0.0
-status: draft
+status: archived
 created: '2026-12-02'
 last_reviewed: '2026-12-02'
 owners:
@@ -22,6 +22,7 @@ related:
 - agentic-guarantee-candidates.md
 - assurance-and-stack-candidates.md
 - wp13-execution.md
+- ../Authoritative/Identity/initial-profile-and-version-policy.md
 supersedes: []
 ---
 
@@ -36,6 +37,11 @@ Resolve author recommendations and their impact for one coherent Owner review. E
 [Core owner](../Authoritative/Identity/core-profile-obligations.md), [approval owner](../Authoritative/Identity/approval-and-deviation-policy.md), [scope](../Authoritative/Identity/initial-release-scope.md), the current [core candidate](../../profiles/core.md), and AD/G/A/AG/V/R/S candidate records. Base source revision: `a15f1f923c28b2f1d4d67a4d78fa9633b66673b5`.
 
 ## Proposed Work
+
+### Recorded disposition
+
+Craig approved the explained recommendation on 2026-12-02. The [operative decision](../Authoritative/Identity/initial-profile-and-version-policy.md) activates the exact core mapping and version policy, retains 1.0.0 as the proposed unassigned label, and leaves the fourteen stronger shared guarantees unselected for the initial core. The proposal text below is retained as its reviewed planning record; it does not claim release shipment.
+
 
 ### Recommended first-edition scope
 
@@ -82,7 +88,7 @@ Prepare this bundle; obtain substantive technical review; run the six isolated-c
 
 ## Risks And Unknowns
 
-AD1–AD3 and stronger-candidate scope dispositions remain recommended rather than Owner-approved. No profile activation, collection version assignment or release is inferred. Actual trial records distinguish supplied-context confinement from operating-system access isolation.
+The scoped recommendation is approved as recorded above. The collection release number remains unassigned; actual integrated review/trial evidence and publication authority retain their own boundaries. Historical proposal wording is not an unresolved current approval request.
 
 ## Exit Criteria
 

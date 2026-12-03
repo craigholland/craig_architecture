@@ -30,7 +30,7 @@ Keep obligations stable across upstream evolution and assess upgrades deliberate
 
 ## Scope
 
-Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. Candidate profile and release choices remain proposals.
+Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. The approved selection/version policy governs core activation and compatibility; release assignment and publication remain separately scoped.
 
 ## Binding Decisions
 
@@ -38,7 +38,7 @@ Application guidance under the approved [core obligations](../../Identity/core-p
 
 An adoption binds immutable content. A later upstream branch, tag or release does not change that binding automatically. Capture the source commit and local snapshot/digest where appropriate. Release label, collection version, native ontology template versions and supporting schema versions are distinct facts; none can substitute for another.
 
-This collection has no assigned first release label yet. Proposed numbering and compatibility classifications require the reserved Owner decision. An unassigned or candidate value is not a published release, even if its local files validate.
+This collection has no assigned first release label yet. The [approved selection/version policy](../../Identity/initial-profile-and-version-policy.md) establishes semantic major.minor.patch classification by actual effect. Major changes can invalidate previously conforming covered behavior; minor additions must be compatible and explicitly opt-in; patches preserve meaning. The proposed first label is 1.0.0, still unassigned until a separately authorized release task. An unassigned or draft value is not a published release, even if its local files validate.
 
 ### Assess before switching
 

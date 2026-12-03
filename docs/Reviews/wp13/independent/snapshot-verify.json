@@ -1,0 +1,8 @@
+{
+  "name": "snapshot-verify",
+  "command": "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe -B spec/tools/adoption.py verify --snapshot spec",
+  "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\craig-wp13-review-a15f1f9",
+  "exit_code": 0,
+  "output": "PASS (local structure/integrity only; no approval, conformance or independent trial)\r\n",
+  "write_policy": "-B disables bytecode; check/verify paths only"
+}

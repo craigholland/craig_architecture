@@ -29,19 +29,19 @@ Keep profile selection explicit and inspectable.
 
 ## Scope
 
-The core mapping is a reviewable candidate under an already approved obligation owner. No published profile or assigned collection version exists.
+The core mapping is approved and active under its existing obligation owner. The collection has no assigned release version.
 
 ## Binding Decisions
 
-[Core candidate](core.md) explains [core.json](core.json), native format `craig-architecture-profile-v1`. The document owns this local lookup format; the approved [core decision](../docs/Authoritative/Identity/core-profile-obligations.md) owns requirement meaning.
+[Core profile](core.md) explains [core.json](core.json), native format `craig-architecture-profile-v1`. The [selection/version policy](../docs/Authoritative/Identity/initial-profile-and-version-policy.md) owns active selection and compatibility. This document owns the local lookup format; the approved [core decision](../docs/Authoritative/Identity/core-profile-obligations.md) owns requirement meaning.
 
-Fields are `artifact_schema`, `id`, `lifecycle`, `collection_version`, `owner` (document ID/path), `requirements` and `supporting_reading`. Each requirement has a unique proposed `id`, `kind` (universal/conditional), exact `name`/`statement`, and an `owner` with document ID/path/fragment. Conditional statements include their concern label. Handles are candidate stable lookup names, not ontology metadata axes. Supporting IDs resolve to active authoritative explanations and do not introduce obligations. No transitive requirement inheritance is implied by related links.
+Fields are `artifact_schema`, `id`, `lifecycle`, `collection_version`, `owner` (document ID/path), `requirements` and `supporting_reading`. Each requirement has a unique stable `id`, `kind` (universal/conditional), exact `name`/`statement`, and an `owner` with document ID/path/fragment. Conditional statements include their concern label. Handles are stable lookup names, not ontology metadata axes. Supporting IDs resolve to active authoritative explanations and do not introduce obligations. No transitive requirement inheritance is implied by related links. `candidate` identifies a draft selection; `active` requires the local approved selection-policy owner.
 
-The checker compares all ten rows and seven concerns to the actual approved owner in order, checks unique IDs and canonical ownership, and rejects a changed lifecycle/version until tooling is deliberately updated for an approved profile. It does not infer approval. Additional profiles and stronger guarantee selections are absent rather than implicitly adopted.
+The checker compares all ten rows and seven concerns to the actual approved owner in order, checks unique IDs and canonical ownership, and checks candidate or approved-active lifecycle against its actual owning decision. Unassigned release versions remain rejected. It does not infer approval. Additional shared guarantees remain unselected under the approved initial scope.
 
 ## Constraints
 
-Candidate lifecycle and null collection version are intentional. Full revision pinning belongs in the consuming binding, avoiding a circular self-commit field.
+Active profile lifecycle and null collection version are distinct: approval is recorded while shipment remains unassigned. Full revision pinning belongs in the consuming binding, avoiding a circular self-commit field.
 
 ## Non-Goals
 
@@ -49,5 +49,7 @@ No mandatory stack, domain hierarchy, roster, CI packet or adoption of every cat
 
 ## Related Artifacts
 
-- [Core candidate](core.md)
+- [Approved selection/version policy](../docs/Authoritative/Identity/initial-profile-and-version-policy.md)
+
+- [Core profile](core.md)
 - [Resolution](../docs/Authoritative/Canon/Adoption/catalog-and-resolution.md)

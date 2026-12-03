@@ -1,0 +1,8 @@
+{
+  "name": "illustrative-evidence-check",
+  "command": "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe -B spec/tools/check_examples.py",
+  "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\craig-wp13-review-a15f1f9",
+  "exit_code": 0,
+  "output": "PASS (illustrative schemas/consistency only; no commands executed)\r\n",
+  "write_policy": "-B disables bytecode; check/verify paths only"
+}

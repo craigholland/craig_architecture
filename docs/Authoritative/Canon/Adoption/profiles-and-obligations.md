@@ -30,13 +30,13 @@ Separate collection breadth, adopted obligations, and optional guidance.
 
 ## Scope
 
-Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. Candidate profile and release choices remain proposals.
+Application guidance under the approved [core obligations](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). These decisions retain requirement ownership. The approved selection/version policy governs core activation and compatibility; release assignment and publication remain separately scoped.
 
 ## Binding Decisions
 
 ### Requirement ownership
 
-The approved [core decision](../../Identity/core-profile-obligations.md) owns ten universal obligations and seven conditional modeling concerns. The [candidate mapping](../../../../profiles/core.md) assigns proposed lookup handles to exactly those rows and concerns. It adds no guarantee. Until the profile bundle is approved, its JSON has `lifecycle: candidate` and `collection_version: null`.
+The approved [core decision](../../Identity/core-profile-obligations.md) owns ten universal obligations and seven conditional modeling concerns. The [active profile mapping](../../../../profiles/core.md) assigns stable lookup handles to exactly those rows and concerns. It adds no guarantee. The approved [selection/version policy](../../Identity/initial-profile-and-version-policy.md) establishes `lifecycle: active`; `collection_version: null` still records that no collection release number is assigned.
 
 A profile selects requirements and their applicability; it is not every document in the catalog. Resolve each handle to its owning active authoritative document, section and exact statement. Supporting reading explains application. Examples, aids, reviews, exploratory material and plans cannot become requirements merely by appearing in related links or a reading list.
 
@@ -44,7 +44,7 @@ A profile selects requirements and their applicability; it is not every document
 
 For each conditional concern, record whether it exists in the covered scope and why. If applicable, explain its semantics and relevant evidence at the project owner. A relationship can be a record or association when that is enough. Roles need no prescribed inheritance tree; a value need not become an entity.
 
-Choose supplements because their technology or concern applies. Record the chosen revision, purpose and project-specific rules. Selecting Python or a database does not implicitly adopt unrelated frontend/provider mechanisms or draft stronger guarantees. If selected guidance introduces a new obligation, its actual approval and applicability must be explicit.
+Choose supplements because their technology or concern applies. Record the chosen revision, purpose and project-specific rules. Selecting Python or a database does not implicitly adopt unrelated frontend/provider mechanisms or unselected stronger guarantees. If selected guidance introduces a new obligation, its actual approval and applicability must be explicit.
 
 ### Closure
 

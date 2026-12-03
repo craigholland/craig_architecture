@@ -1,0 +1,9 @@
+{
+  "path": "spec/snapshot-manifest.json",
+  "kind": "machine-parse-summary",
+  "fields": [
+    "source_commit",
+    "files.Count"
+  ],
+  "sha256": "AEA1ADF37C57F208119CDBA111AE005C2FF772C493593887029FE9F4454A65CF"
+}

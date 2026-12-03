@@ -1,0 +1,126 @@
+{
+  "artifact_schema": "craig-wp13-independent-review-evidence-v1",
+  "review_kind": "independent technical review of standalone consumer snapshot",
+  "reviewer": "/root/independent_guide_review",
+  "producer_separation": "Distinct appointed review actor; did not author or modify snapshot. Same shared orchestration/runtime and explicitly permitted interpreter dependency; not a claim of independent organization, model provider, or external certification.",
+  "permitted_inputs": [
+    "C:/Users/craig/AppData/Local/Temp/craig-wp13-review-a15f1f9"
+  ],
+  "tool_dependency": "K:/keven/codex_repo/craig_architecture/.venv/Scripts/python.exe (execution only; authoring repository not inspected)",
+  "excluded_inputs": [
+    "authoring repository",
+    "source studies",
+    "private memory",
+    "other chat history",
+    "external publications",
+    "network"
+  ],
+  "observed_source_commit": "a15f1f923c28b2f1d4d67a4d78fa9633b66673b5",
+  "source_authentication": "Not established; offline inventory/hash agreement does not authenticate the claimed Git source.",
+  "manifest_sha256": "aea1adf37c57f208119cdba111ae005c2ff772c493593887029fe9f4454a65cf",
+  "manifest_file_count": 169,
+  "all_pilot_and_snapshot_files": 175,
+  "snapshot_mutations": [],
+  "snapshot_unchanged_evidence": "integrity-comparison.json",
+  "manual_inspection_inventory": "file-reads.json",
+  "raw_emission_log": "reads.jsonl (first batch was output-truncated; normalized file-reads.json distinguishes the actual observed reads)",
+  "commands": [
+    {
+      "evidence": "pilot-tests.json",
+      "exit_code": 0,
+      "result": "3 tests passed"
+    },
+    {
+      "evidence": "documentation-check.json",
+      "exit_code": 0,
+      "result": "143 Markdown artifacts structurally checked"
+    },
+    {
+      "evidence": "illustrative-evidence-check.json",
+      "exit_code": 0,
+      "result": "illustrative schemas and cross-record consistency pass"
+    },
+    {
+      "evidence": "candidate-profile-check.json",
+      "exit_code": 0,
+      "result": "candidate mapping matches approved owner and closure"
+    },
+    {
+      "evidence": "snapshot-verify.json",
+      "exit_code": 0,
+      "result": "manifest inventory/hashes, candidate/binding/document closure pass"
+    }
+  ],
+  "findings": [
+    {
+      "id": "R1",
+      "severity": "P3",
+      "category": "stale factual navigation",
+      "status": "open",
+      "primary_path": "spec/docs/Authoritative/Canon/Architecture/LocalContracts/README.md",
+      "primary_lines": [
+        54,
+        54
+      ],
+      "observation": "Route promises a small real ownership tree following this repository's root/docs/tools contracts and runnable local checks, but linked example explicitly describes an illustrative counting design.",
+      "corroboration": [
+        {
+          "path": "spec/examples/local-contract-subtree.md",
+          "lines": [
+            31,
+            57
+          ],
+          "meaning": "Illustrative counting tool with optional adapter and separately linked runnable generated consumer example."
+        },
+        {
+          "path": "spec/docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md",
+          "lines": [
+            70,
+            70
+          ],
+          "meaning": "Calls the same example actual commands for this repository."
+        },
+        {
+          "path": "spec/docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md",
+          "lines": [
+            71,
+            71
+          ],
+          "meaning": "Calls the example this repository's present tooling."
+        },
+        {
+          "path": "spec/docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md",
+          "lines": [
+            77,
+            77
+          ],
+          "meaning": "Labels link Actual subtree example."
+        }
+      ],
+      "consequence": "A reader can mistake an illustrative design for inspected implementation evidence and follow a route expecting root/docs/tools contract coverage it does not provide.",
+      "correction": "Reconcile these descriptions to an illustrative counting subtree. Point runnable pilot checks to the generated consumer project separately and describe their actual scope. Preserve the example's explicit unexecuted-design/proof limits.",
+      "owner": "Authorized maintainer; meaning-preserving factual/navigation correction under approval policy.",
+      "blocking": false
+    }
+  ],
+  "conclusion": "No material defect found preventing diagnostic use within manually reviewed scope. One P3 factual/navigation correction. Not a comprehensive release readiness or six-trial adherence result.",
+  "candidate_approval": {
+    "mapping": "Reviewed mapping preserves exact ten universal and seven conditional owner statements; supporting reading and examples do not inherit requirement ownership.",
+    "pending": [
+      "stable handle semantics",
+      "profile activation",
+      "first release/version and compatibility semantics",
+      "approval against identifiable revision",
+      "separate publication authority"
+    ],
+    "decision_authority": "Reserved architectural approval belongs to Craig under supplied policy. Reviewer provides findings only.",
+    "satisfied_by_checks": false
+  },
+  "limitations": [
+    "Manual review did not read all 143 guide bodies. See exact full/body/range inventory.",
+    "Did not run full tooling regression suite, optional Python/ORM fixture tests/migrations, exporter, provider checks, CI, or any six fresh-agent adherence trials.",
+    "No network, Git object database/source authenticity check, authoring research reconciliation, or external publication comparison.",
+    "No claim of conformance, approved profile, assigned collection version, production guarantees, or authority to publish."
+  ]
+}
+

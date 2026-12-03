@@ -6,7 +6,7 @@ doc_class: planning
 template_refs:
   metadata: base_metadata@1.0.0
   content: planning_content@1.0.0
-status: draft
+status: archived
 created: '2026-12-02'
 last_reviewed: '2026-12-02'
 owners:
@@ -18,6 +18,7 @@ related:
 - ../../profiles/core.md
 - initial-release-buildout.md
 - ../Authoritative/Canon/Adoption/README.md
+- ../Authoritative/Identity/initial-profile-and-version-policy.md
 supersedes: []
 ---
 
@@ -33,6 +34,11 @@ The approved [plan](initial-release-buildout.md), [core](../Authoritative/Identi
 
 ## Proposed Work
 
+### Recorded disposition
+
+Craig approved the explained recommendation on 2026-12-02. The [operative decision](../Authoritative/Identity/initial-profile-and-version-policy.md) activates the exact core mapping and version policy, retains 1.0.0 as the proposed unassigned label, and leaves the fourteen stronger shared guarantees unselected for the initial core. The proposal text below is retained as its reviewed planning record; it does not claim release shipment.
+
+
 | Candidate | Recommendation | Effect and boundary |
 | --- | --- | --- |
 | AD1 — core profile | Approve the exact U01–U10/C01–C07 mapping and native profile lookup shape in [core candidate](../../profiles/core.md). | Retain the approved seventeen statements and applicability. Handles are stable lookup identifiers; corrections must preserve traceability. No stronger guarantees or obligatory stacks. |
@@ -47,7 +53,7 @@ Author and locally verify the candidate, record research-free consumer observati
 
 ## Risks And Unknowns
 
-All AD candidates remain unapproved. Proposed 1.0.0 is not an assigned label, tag, release or conformance target. Initial packaging destination and publication authority remain unresolved. WP13 independent review and six actual agent trials remain pending.
+The scoped recommendation is approved as recorded above. The collection release number remains unassigned; actual integrated review/trial evidence and publication authority retain their own boundaries. Historical proposal wording is not an unresolved current approval request.
 
 ## Exit Criteria
 

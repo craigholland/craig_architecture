@@ -1,0 +1,877 @@
+[
+  {
+    "path": "__ai__.md",
+    "length": 2606,
+    "sha256": "21A852CEF90CE4278D7E34E6EE325DAC9BDEB307190421EEA080C5876A89DB6E"
+  },
+  {
+    "path": "binding.example.json",
+    "length": 3739,
+    "sha256": "EA0A645D74AC786D53280C7F076875D61BEE068F629B38E6B314E6366FDF4424"
+  },
+  {
+    "path": "README.md",
+    "length": 1615,
+    "sha256": "C715526B8843374987E8CD244DFE39B2FCF5F01C5FEA18206AA70E7003A0DD25"
+  },
+  {
+    "path": "spec\\catalog.json",
+    "length": 84776,
+    "sha256": "7174571CE0D919FD4AC5EE100A9C90C4614D765ED78C14BD18D882D347E7F881"
+  },
+  {
+    "path": "spec\\README.md",
+    "length": 7811,
+    "sha256": "21A467260287066AF5972F62E81D6ACA12CC6088210EC05311039DC1BCE762CE"
+  },
+  {
+    "path": "spec\\snapshot-manifest.json",
+    "length": 35794,
+    "sha256": "AEA1ADF37C57F208119CDBA111AE005C2FF772C493593887029FE9F4454A65CF"
+  },
+  {
+    "path": "spec\\docs\\README.md",
+    "length": 8915,
+    "sha256": "80EBC61747BFC3E49792B390F5254A27F3E909894DA98AA65DE53F0A41CB685D"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Adoption\\binding-and-scope.md",
+    "length": 3045,
+    "sha256": "56A88C7485C345147A6BE576D1DE5AFB3B354A5E2CBE9549BE26BF35444AB2AB"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Adoption\\catalog-and-resolution.md",
+    "length": 3371,
+    "sha256": "E5EA416A5314BA6682C1560FECA835E29ED67C74614CC633FAC16D70C9B85FDB"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Adoption\\consumer-snapshots.md",
+    "length": 4379,
+    "sha256": "84D8E9318775F1368D78F386E14BAB795FECF5D19736E53638F397940FFBD871"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Adoption\\decisions-and-deviations.md",
+    "length": 3037,
+    "sha256": "03FDD1D82D2C26C1121F8C17BE04775564F11770CD410B52D53FBBC16CAAC7B4"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Adoption\\profiles-and-obligations.md",
+    "length": 3355,
+    "sha256": "20844CBA65DEA6645E90A7B74F60DE64E12D1E97933735906C98D198D3FE6520"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Adoption\\README.md",
+    "length": 3005,
+    "sha256": "71E0DF492FAB23A87530C037AA7F26BA0C428FF5CBE9E4ABD45085814E60C168"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Adoption\\version-and-compatibility.md",
+    "length": 3396,
+    "sha256": "4B671C2CA63E40CBBB99E6C93CE6D9F0459316DCDEA5FD267DE6EDE7C9D538C0"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\AgenticDevelopment\\bindings-and-materialization.md",
+    "length": 5054,
+    "sha256": "943E0F4802CA48F1172791CE663A54D3CA8348FF3F8DFC3AA7711FAEE2D6BBE0"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\AgenticDevelopment\\capability-catalog.md",
+    "length": 7472,
+    "sha256": "00D9F644450FF04E6221506B9E9775B617EA4122A065C5888F04B11F69D15BE1"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\AgenticDevelopment\\capacity-and-coordination.md",
+    "length": 4327,
+    "sha256": "3BBD601F8B73AE7E160676BA083477E78B21CFED425194B19F6877AC6BC1A32D"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\AgenticDevelopment\\composition-and-capabilities.md",
+    "length": 4611,
+    "sha256": "A4393C8075E1A5DB41B0C88D1A65E55A130A26807837B24FCA9D4F8FC14FE977"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\AgenticDevelopment\\contributor-authority.md",
+    "length": 3868,
+    "sha256": "17775FD44AA4DFB831CBEBEC06A5ADC786111FE6943FFCB7DF4432254B1A96CA"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\AgenticDevelopment\\delegation-handoff-and-escalation.md",
+    "length": 4971,
+    "sha256": "1B2C08B6F62E02EB2BE66BE9993AD3D8504192D1D5681D6B4AA162F0CD776E0A"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\AgenticDevelopment\\glossary.md",
+    "length": 5818,
+    "sha256": "A3F907820891A18E8B1D1BBA91EC06453A4B14CDB9E33D99F55AAB57D27ACDB4"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\AgenticDevelopment\\protocols.md",
+    "length": 5824,
+    "sha256": "E5DB504CB34C78A005DF212B7B548C6C5569D34C51012818CB4E841015A85FC5"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\AgenticDevelopment\\README.md",
+    "length": 4792,
+    "sha256": "9B7E284E049C7DB7B99202ACCCA50A2E2DF4C02A84E6880AD2DC2C508DE96992"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\AgenticDevelopment\\role-and-specialist-catalog.md",
+    "length": 5398,
+    "sha256": "A5B5E55BFA3CB9135DA68771EAFAA668150AC74669BF41CD6977DC12D966F8B6"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\AgenticDevelopment\\traceability-drift-and-validation.md",
+    "length": 5561,
+    "sha256": "B2910C5C73DB40C2E2C7A7AB8A2BDDB80D47BF5B012323E643D81793B32D0186"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\AgenticDevelopment\\workflows.md",
+    "length": 5690,
+    "sha256": "040DF53E78E33C54B9703D0B0BEE49A09A6CEF789E35812522755D9650421396"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Architecture\\behavior-and-state.md",
+    "length": 5200,
+    "sha256": "844A1C602DD29910CB04DEF29E31764095F8AA1CDD78C4D1AEED2E111B11ED9A"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Architecture\\boundaries-and-composition.md",
+    "length": 5811,
+    "sha256": "227287E96B15B2837ACE330783144CD88051020F6E1ECD9EE9C3F96F0551D8A2"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Architecture\\components-and-contracts.md",
+    "length": 6986,
+    "sha256": "C29A870D3461E7737712BA2A930AF9D462E2095042B8C286DFE1080E416B769A"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Architecture\\design-principles.md",
+    "length": 5947,
+    "sha256": "794BF9FDE3123B7091F2F9459B31DD33794FADC9B8A41A5B0DA91BD6241900AD"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Architecture\\evolution-and-reviewability.md",
+    "length": 3805,
+    "sha256": "E37E82D52DA8CFBCAEE5843F0FBFA2C7A75EC689B00AAE39C5435D165B9F843A"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Architecture\\principles.md",
+    "length": 5777,
+    "sha256": "3A3CDD7C32244F910E91F6E670039B0CBDB590A50B7594FF63F83AAECCA96C39"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Architecture\\README.md",
+    "length": 5032,
+    "sha256": "7198739334EC5E19B7BE6C4D5C3254D742B546FA149BDCAAC98C26D72BBCA2DD"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Architecture\\LocalContracts\\adoption-and-automation.md",
+    "length": 5769,
+    "sha256": "F49720DE0F18A7C1763EA4B17537F20DE805F739FCD25008CE4C50DF1C12B661"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Architecture\\LocalContracts\\local-contracts.md",
+    "length": 4706,
+    "sha256": "EC02DB81BC82B7344E297FDA3151A35117D67957F090B55FF763CC0CF9A91CA2"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Architecture\\LocalContracts\\README.md",
+    "length": 4363,
+    "sha256": "98DA121689867F868146FE306F8DC7C5DC1CF1E725F41E013D47D48D41EF8AAD"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Architecture\\LocalContracts\\reconciliation-and-authority.md",
+    "length": 5074,
+    "sha256": "4C0B75C387EDF45F9F5A1AEC9B09D7FAF4F5B211CD79F97CC53395CCF3FEFBFF"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Architecture\\LocalContracts\\scope-and-discovery.md",
+    "length": 4547,
+    "sha256": "21DDAF00EB1D1C9C03E0F6C48646ABF3773BB813BEA21AA79CED8C3B073FCBB6"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Architecture\\LocalContracts\\verification-and-trust.md",
+    "length": 5550,
+    "sha256": "FB3192FE846B3C83BB6CDA1F94FF55030226D140463505C720BABC936AA4C393"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\CI\\automation-and-trust.md",
+    "length": 3166,
+    "sha256": "1640E2C80CAC22464E736CCF1A6AB4C52A6FC5EB99D202B8145D3886CA95B027"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\CI\\check-selection-and-execution.md",
+    "length": 3313,
+    "sha256": "4263A361CAD913AB9840CEA3BCE2CFCB7658161515163A5806F81AAA8B54E885"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\CI\\packets-and-finalization.md",
+    "length": 3372,
+    "sha256": "847F1AA5FD083564778E3469A76112A2F1F7BD08362F073E28EC0F0A9220E729"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\CI\\README.md",
+    "length": 2694,
+    "sha256": "B4C3589A6429F42B7138D083325F4D72963A201EC9AF1B17CEDFFC90E41BD2D3"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\DomainModeling\\behavior-and-construction.md",
+    "length": 5131,
+    "sha256": "23E0CF0E9E6520E8E3D8489D6D86A419A16A535EA8BDCBAAFCF686A3E1C000D1"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\DomainModeling\\identity-and-values.md",
+    "length": 4769,
+    "sha256": "786D01BE03B38BFFA4EC68780BC6D22F94E5ACCF7441A4B36BA63364F19BE9CF"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\DomainModeling\\invariants-and-aggregates.md",
+    "length": 4513,
+    "sha256": "DDA33FB19CA2BA05CC46D6ACAC65214C8C584BB9A8C5DCC02B5EB1E72F88F7F7"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\DomainModeling\\language-and-contexts.md",
+    "length": 4518,
+    "sha256": "A8DD5A7C078A7CBC2980667ABE3CBFF3756F1169D10D64C8700FE63EA4D025C3"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\DomainModeling\\participants-and-relationships.md",
+    "length": 4960,
+    "sha256": "11730AF97E51E714FD9036B7380171E70F014B923A57002C0AAA04E5053E94B0"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\DomainModeling\\README.md",
+    "length": 5450,
+    "sha256": "55AE51BAE414A63DBA5B6A0F9213A346A35DC03794F515165CA4A19C481528CE"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\DomainModeling\\temporal-meaning.md",
+    "length": 4745,
+    "sha256": "A0901EAED6209A01B52D794A4C38540A1E9A475926FAE44C266CA02F1F1A9E06"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\DomainModeling\\work-and-events.md",
+    "length": 5125,
+    "sha256": "C1461275B2AC2E6FD51979D6E8A1940DF8DDAF4AF6EDFFC935B9438F559A3953"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\IdentityAndAuthority\\acting-context-and-policy.md",
+    "length": 5007,
+    "sha256": "798542A879FB0B51A7A6306B8E6FF55D112EC4B073D62C4EC32346ABD4717E2B"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\IdentityAndAuthority\\attribution-and-accountability.md",
+    "length": 4535,
+    "sha256": "377541B7610AA36EE950E152E8ECD206F36DDC37ECB96796B4BE123A1A0729E5"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\IdentityAndAuthority\\authority-boundaries.md",
+    "length": 4609,
+    "sha256": "B5DB6ABA1BE304717D90ACA60759B8AEE9B47406A076E05615AEDE0D442C86B0"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\IdentityAndAuthority\\delegation-and-privileged-operations.md",
+    "length": 4410,
+    "sha256": "64FEF234AFB3D0268F52E8612E83C9223D40F80AB126ACD044CCA70FDBC44AE9"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\IdentityAndAuthority\\evidence-freshness-and-revocation.md",
+    "length": 4651,
+    "sha256": "F8C860C6947A1F2252254CFDDF54D316AD784BAFD5E069878C83FE186179FD17"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\IdentityAndAuthority\\identity-and-authentication.md",
+    "length": 4380,
+    "sha256": "C58DCE5BD00B17788EE46911BCC3249F993EB6CF1B136F0BC26CBA9093C2DCD8"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\IdentityAndAuthority\\README.md",
+    "length": 5021,
+    "sha256": "AF024547656A7FF10024444F792A062F0224BA2B8ADB4A05748EAD2A2EBC0AE5"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\IdentityAndAuthority\\resource-scope-and-relationships.md",
+    "length": 4115,
+    "sha256": "E37FDDB9D98F4148536CF159BCD0A570F64CD91E3C6901D062667ED41874B7A6"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Ontology\\authoritative_content.md",
+    "length": 1580,
+    "sha256": "04949CE9D0499BD918DF8DF8509C652A799C1AFA718D4BE9D9F0EE42F69D7FF6"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Ontology\\base_metadata.md",
+    "length": 3187,
+    "sha256": "274A7EB09A9FD5888E116691DB403F48C5063B4E92466142EEF8F4BFAD114830"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Ontology\\Documentation-Ontology.md",
+    "length": 9488,
+    "sha256": "A81AC4B30037FACCBD22E698F9A2BA1BEFFEE1EAC9690890E657B37FD64ED997"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Ontology\\general_content.md",
+    "length": 1463,
+    "sha256": "B854F40AC4C47F85E6A77AC946C49AC8D3F50E3F863191348211A72790BAEDC3"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Ontology\\planning_content.md",
+    "length": 1613,
+    "sha256": "F090DAE95E7EEB48412D1B231A37FB8379DEBABE7A6E4E3A4F24B3E8D3D5C74A"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Ontology\\README.md",
+    "length": 3997,
+    "sha256": "6F43712DAD03409C08D9BA9EFC92D3C8DA1F30F110B52CA0808481B73E359765"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Persistence\\publication-and-retries.md",
+    "length": 5571,
+    "sha256": "F48E9803178E893938FD3C08C9974D93D0C5F99A572520AABDC7133F4B4ECC74"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Persistence\\README.md",
+    "length": 5055,
+    "sha256": "4702B7D8CD2F57303475C4EF037BDFF4176B7DAC3E5A5CA6D8263B72EE61B569"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Persistence\\recovery-and-verification.md",
+    "length": 4830,
+    "sha256": "94EA86815D82BA54730F226A6C7D60A17BB1D336B88911631689E9FD7C0B4DA2"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Persistence\\schema-evolution.md",
+    "length": 5435,
+    "sha256": "2C5BEFF1CCF13491DC5A327211C03737457C76774DE7A07AE7112738EC782E7D"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Persistence\\state-ownership-and-projections.md",
+    "length": 4573,
+    "sha256": "4673CD01887F52A7453AB47E5A6B99CE70580936B901F57A848C8AF7DCDB334C"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Persistence\\storage-contracts.md",
+    "length": 4444,
+    "sha256": "B51D27E7FDB526C6C30B40CCD2B0FF0722085E0C1CBAE7F7F588E54DABBC071B"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Persistence\\temporal-storage-and-correction.md",
+    "length": 4700,
+    "sha256": "77C9EA15778A8AE0C65B6E52CBF42C71B66F60C14C507FA32CC14F3668279412"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Persistence\\transactions-and-concurrency.md",
+    "length": 5237,
+    "sha256": "0AEFC38F97BEA75748FCD168AFE4E5C4398D06ED952E87AA19ADA1AC9C8D1D59"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Planning\\architecture-assessment.md",
+    "length": 5347,
+    "sha256": "5965B09346289231DF400793339B8E758AA7C565210A10E062C9C053FCB8DA2D"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Planning\\assembled-review-and-handoff.md",
+    "length": 5414,
+    "sha256": "404D7747C6944975AF9B5EE8CDEDA0FED5B5D480561BFD92D214B19DAC438D5C"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Planning\\code-shape-and-hotspots.md",
+    "length": 4472,
+    "sha256": "BA31C7C7EFD7B2643437943ABBEFCFC5287FBF8CC26D938490EBCEB759AAAF5B"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Planning\\decomposition-and-sequencing.md",
+    "length": 5791,
+    "sha256": "98BF53088FFEDDB98E87516E034C141B9BDA8D5E192265FA90672F1260904AB2"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Planning\\grounded-discovery.md",
+    "length": 5228,
+    "sha256": "297488ECD23E506E639747E324D7ADB7DECE585116A1C0B54402629D06983838"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Planning\\intent-and-readiness.md",
+    "length": 4990,
+    "sha256": "0CF38D1EC384A3E87120BFB058D5BDA0997704A9AA124E005F5FA8EE8F3B0198"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Planning\\README.md",
+    "length": 5129,
+    "sha256": "14BD1BF540B2D5915A08AEB7DE823712BD7D05FC32CFD40693884FD4344FF4A2"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Planning\\task-contracts-and-intake.md",
+    "length": 5750,
+    "sha256": "78DB4437DB7C501D0502BB64C0D8E5EF5A5594B9C49580093932FF15F25B5655"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\RepoManagement\\audit-and-delivery.md",
+    "length": 3063,
+    "sha256": "4F313B0BF7EA9A894E3938E16A5740C2FE195E0FF21DBFE46A4CA8A6A910A505"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\RepoManagement\\branches-and-integration.md",
+    "length": 3144,
+    "sha256": "F35416D99E31DD56827A6CECE3CBC3AC4B6718DB0BB89B6758E46F07F70C7816"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\RepoManagement\\delegated-maintenance.md",
+    "length": 3018,
+    "sha256": "1548856C19E6137B7D757F63D66241A1BD080E04FD858701668131A766C41203"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\RepoManagement\\operation-authority.md",
+    "length": 4032,
+    "sha256": "2911C4B6C0944C8BF84E2D2C5BBB0D2669FE91E0484C1BAD503A3E8C9434EC87"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\RepoManagement\\principals-and-permissions.md",
+    "length": 3263,
+    "sha256": "F4AC9B4BA33203CF4B69AB885C644D5E5CE7B0317A016A226299C0E2E5FB1355"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\RepoManagement\\README.md",
+    "length": 2822,
+    "sha256": "50A1378E610239BFEE5EBA009E457F5C811E234C13908BBE3BCB11378497AF1F"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Supplements\\README.md",
+    "length": 3102,
+    "sha256": "490C3BD88BEA6C29D8BF3E861D0BEAE1DD6EE9D509A9C96D672C6CBDAC00F652"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Supplements\\AgentRuntime\\README.md",
+    "length": 3024,
+    "sha256": "C6BA02D3B553E0ED533F4B99F853A1DD74537A026A01B37418F4E461AD24B656"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Supplements\\Frontend\\README.md",
+    "length": 2840,
+    "sha256": "9505C0ED3498FFAB2AC30A758B4ECC0AE2C703CCF22E7FD073B8F82711E9E6CF"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Supplements\\Frontend\\styling-tooling-and-desktop.md",
+    "length": 3513,
+    "sha256": "91007CA38DFE4FC47633FBF7B7CF7F94E0D60E74B13BA1DD1B4416180CF39EB8"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Supplements\\Frontend\\typed-ui-and-state.md",
+    "length": 3063,
+    "sha256": "61BEC8AFB83D2BA0D4ECB3F4B22256ED7B2846C6F7F87160D29A7DF4D17EC7FF"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Supplements\\GitHub\\README.md",
+    "length": 3476,
+    "sha256": "5F0605408CE2B634B386C91B9E1237C05756008545190480DD010FC847958476"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Supplements\\Python\\models-wiring-and-tests.md",
+    "length": 3613,
+    "sha256": "8F5E8F380F95172A319196F5382D4935EEB1BD945224402FC91A18DA8DEFBC71"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Supplements\\Python\\orm-and-migrations.md",
+    "length": 3959,
+    "sha256": "81539FF30C1BEDCC6ED24FCF25A454B00ECDCD0C039C67540BD3426BCB2582CF"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Supplements\\Python\\packages-and-contracts.md",
+    "length": 3583,
+    "sha256": "2ED19AB1DD6A0D17BA68C914B399EFF45EC80E4A5364893FCDF620C3031B1384"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Supplements\\Python\\README.md",
+    "length": 3611,
+    "sha256": "AF350EAAEDCB709758EBA79B16A946058F41B96D957CE3073EC20E9A1B1B2374"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Verification\\evidence-and-freshness.md",
+    "length": 3694,
+    "sha256": "C876AC7103EA04D7A624FFF6D9865662218CE79618DD63FB41E6353C23F472F6"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Verification\\gate-and-risk-disposition.md",
+    "length": 3505,
+    "sha256": "B6F3CC61F388251F3FA8D68C0CB03E7748A6E0FDE5B8397182B020A1FAA5DA2E"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Verification\\independent-review-and-findings.md",
+    "length": 3556,
+    "sha256": "EE3F13D3487A49E0021331C1BCD0FC66EFCF5BC36AD2E51025A603F7A53A7CEF"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Verification\\README.md",
+    "length": 3367,
+    "sha256": "40D53B3DFFF56F0A81E4DFBAA56D0C5BAB67EBD95E44DC5A7AADFD6725D85D70"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Verification\\scope-and-negative-paths.md",
+    "length": 3641,
+    "sha256": "300961C4E25E7A87164736CBFE9E8CA502C5EF96F2B51A4CA0B4505A54071F6E"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Canon\\Verification\\visual-product-review.md",
+    "length": 3106,
+    "sha256": "63C81F027743A40BFA9864B613A2617CAE91A04F925021C55580FC0C2D6B7108"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Identity\\approval-and-deviation-policy.md",
+    "length": 7574,
+    "sha256": "37B131BCCB5A7DF7047463E4D47689A1589A2C6607F347991EBA9C7712C200DA"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Identity\\core-profile-obligations.md",
+    "length": 6999,
+    "sha256": "C41DD92F7E2716826E7B5A6001A3AA81BD467F0C7F7538582669EA3BE76D8E08"
+  },
+  {
+    "path": "spec\\docs\\Authoritative\\Identity\\initial-release-scope.md",
+    "length": 7294,
+    "sha256": "EE6BF70C20DD0729CF1950304581D92F44D0422999F6CBB1F2E77C5B151308B8"
+  },
+  {
+    "path": "spec\\examples\\authority-change-during-work.md",
+    "length": 5779,
+    "sha256": "7B24AAEC440CAE25291628B9FE292CDAED5FE4881CD447935892ED1EC23D5B48"
+  },
+  {
+    "path": "spec\\examples\\bounded-delegation-and-return.md",
+    "length": 6044,
+    "sha256": "6FC3212505A56581DE825095BD58B72A7202FCC09825561C2025A505FE7E1824"
+  },
+  {
+    "path": "spec\\examples\\component-contract-map.md",
+    "length": 8255,
+    "sha256": "A67662E71B6D871FD94BAF10A989CB52B53F3F41FA59FD6F45F063592B8EEC9C"
+  },
+  {
+    "path": "spec\\examples\\contextual-resource-access.md",
+    "length": 5513,
+    "sha256": "59E50CD9BE0B25B781D18691A8C1B84444D011795C77D6E0906F0B8D6CAEB0D0"
+  },
+  {
+    "path": "spec\\examples\\delegated-revision-approval.md",
+    "length": 4974,
+    "sha256": "731E59DDF485F2F63687B5ECDABCD7DD0D487F9BDA4ECD7484F698B7A2F6019D"
+  },
+  {
+    "path": "spec\\examples\\domain-context-map.md",
+    "length": 4654,
+    "sha256": "E090F9CE1741D2DD6ACDE4A671A28ED19133A7FB887D30FDCA34F4E1E4787144"
+  },
+  {
+    "path": "spec\\examples\\domain-identity-and-history.md",
+    "length": 5483,
+    "sha256": "87C80A187180CAE3C9EA5AFE73D1B521EBC7F0AD94F2F03E4A164D5114FB173E"
+  },
+  {
+    "path": "spec\\examples\\domain-work-lifecycle.md",
+    "length": 6756,
+    "sha256": "E01B14AFCF362B02C5B49AA02C26A013F1E99C166723EC0E3C3484DCAF18DAE5"
+  },
+  {
+    "path": "spec\\examples\\grounded-capability-change.md",
+    "length": 12911,
+    "sha256": "5B8632AD299332CE9BBC9458B9FBFDDEE4607BCB2F89F2226E91F686FF5EE19B"
+  },
+  {
+    "path": "spec\\examples\\local-contract-reconciliation.md",
+    "length": 6103,
+    "sha256": "D2AE3353A93985C2307D1E8C1B6965A577196AFA2BE1444F7EC4160064A23C2C"
+  },
+  {
+    "path": "spec\\examples\\local-contract-subtree.md",
+    "length": 3846,
+    "sha256": "7AA986247859F9355DCABEFE730535B5045DB6939556DAAB43CD405420531E94"
+  },
+  {
+    "path": "spec\\examples\\multi-boundary-change.md",
+    "length": 6861,
+    "sha256": "D74478D4A6597BC28445629D5CCA136F5E58F4D27ED597865C2AD1D0628C6EF7"
+  },
+  {
+    "path": "spec\\examples\\repository-operation-handoff.md",
+    "length": 2892,
+    "sha256": "28D79BBC489BAB48AE2266FC15D2A53D90040A3009246E3DE6EADA3235081625"
+  },
+  {
+    "path": "spec\\examples\\runtime-projection-and-drift.md",
+    "length": 5325,
+    "sha256": "20A7A25321919E8AAC4576CE47A2E2FF574D80CAB50BDF4409E72C759EF404D2"
+  },
+  {
+    "path": "spec\\examples\\single-contributor-workflow.md",
+    "length": 4700,
+    "sha256": "7BDF3DAE0D807944CFA11FD0F80879F0785146A04948C60B6887B3C5BEC09175"
+  },
+  {
+    "path": "spec\\examples\\state-change-and-publication.md",
+    "length": 6859,
+    "sha256": "C3479CFFB20F9950710DF5A0C55262F45F909E726F25DA6B3205C1048713027C"
+  },
+  {
+    "path": "spec\\examples\\state-recovery-and-schema-change.md",
+    "length": 6769,
+    "sha256": "B4E7B99354A7958F843389B1F6BEA7E00BF81997E95864AE215199DB6E5714AE"
+  },
+  {
+    "path": "spec\\examples\\verification-packet.md",
+    "length": 3911,
+    "sha256": "5DFEF0972B89CF200A3B097CAFFFD826D9B15994ED0888C6E273A28EB7AA1A02"
+  },
+  {
+    "path": "spec\\examples\\evidence\\checks.example.json",
+    "length": 790,
+    "sha256": "3195A0BB3B425B372A8EE6B56A2E935DCA359E60E12AA597AA5A39A13824B537"
+  },
+  {
+    "path": "spec\\examples\\evidence\\checks.schema.json",
+    "length": 3639,
+    "sha256": "0D56EEC2DB1992AB97892643E098445DDCBEDE3A95452D250B94BCB7B7F027D5"
+  },
+  {
+    "path": "spec\\examples\\evidence\\finalization.example.json",
+    "length": 566,
+    "sha256": "A96AF38D8A376E11411E6F1C534C81DE8D73AE3455190C1319BB572DA1FA1CF6"
+  },
+  {
+    "path": "spec\\examples\\evidence\\finalization.schema.json",
+    "length": 1751,
+    "sha256": "E3F20BCAFAFBE0ADD100FD1A08D450BD16F0B854288BCB1F8FC017C77AA59D05"
+  },
+  {
+    "path": "spec\\examples\\python\\migration_demo.py",
+    "length": 2705,
+    "sha256": "BABB377735592ADD6C3E0695E707ECC891849FABEB447956C0E233CA7ADCA9B8"
+  },
+  {
+    "path": "spec\\examples\\python\\pyproject.toml",
+    "length": 379,
+    "sha256": "C56A3C354029255070FE99DE364C65DA6CD003AF5B784B88C4E7209FD24596A7"
+  },
+  {
+    "path": "spec\\examples\\python\\README.md",
+    "length": 4123,
+    "sha256": "DDE4B3BA9CEC4150CA8C33C2F3D86CF871635ACFE83E0336264381E27B256A94"
+  },
+  {
+    "path": "spec\\examples\\python\\src\\guide_fixture\\__init__.py",
+    "length": 129,
+    "sha256": "24B88D65D820C39B2A99EF70EE016C893B951A6B03E4A9CB97846938D036986A"
+  },
+  {
+    "path": "spec\\examples\\python\\src\\guide_fixture\\adapters.py",
+    "length": 351,
+    "sha256": "36C31C9EC22997BD79045C267E559358E60ED58B4DDEF45A5A4846D847B8AD7B"
+  },
+  {
+    "path": "spec\\examples\\python\\src\\guide_fixture\\application.py",
+    "length": 257,
+    "sha256": "5E09CCF4D7E98ED0B65A37721D2C041F4DB90FA8EF0979388BA5E70FF2493295"
+  },
+  {
+    "path": "spec\\examples\\python\\src\\guide_fixture\\bootstrap.py",
+    "length": 188,
+    "sha256": "7C6D143AF3036D5D348370A1E35109AE663D66872F40E83EFA126A8AB122BFBA"
+  },
+  {
+    "path": "spec\\examples\\python\\src\\guide_fixture\\domain.py",
+    "length": 573,
+    "sha256": "07DAD33F33716D6ABE757511C8144238BF35B0B4AB1E4D770754CDDD796FF85C"
+  },
+  {
+    "path": "spec\\examples\\python\\src\\guide_fixture\\orm.py",
+    "length": 481,
+    "sha256": "883A2904AEBA37089740034305C2CC0986EB01D8218367D601B2E4615779A48B"
+  },
+  {
+    "path": "spec\\examples\\python\\src\\guide_fixture\\ports.py",
+    "length": 188,
+    "sha256": "3B77D3B44A25885ABB6FD45A788A8494368481443F72057717081B311ACDE814"
+  },
+  {
+    "path": "spec\\examples\\python\\tests\\test_flow.py",
+    "length": 1943,
+    "sha256": "E4D1464CC122BCC1AF3FAAC8C797DBF268C4E08F92A5D83558F13B65E3B76466"
+  },
+  {
+    "path": "spec\\profiles\\core.json",
+    "length": 8868,
+    "sha256": "3B0B0A43B896BAD2FEC97C3F627C039491DDF944BEB61BCF224F17613FC8CBAB"
+  },
+  {
+    "path": "spec\\profiles\\core.md",
+    "length": 2279,
+    "sha256": "A87CAA273979C211E0397A9B8E89C04B8B14A6FFDE3E0D97B6D7FBED2618C296"
+  },
+  {
+    "path": "spec\\profiles\\README.md",
+    "length": 2416,
+    "sha256": "09F0C63EF16BE527262F896C4F73FAC0E05F733CEEF08E1FC888AE3C24DB4820"
+  },
+  {
+    "path": "spec\\templates\\accountability-evidence.md",
+    "length": 3028,
+    "sha256": "49E7E00141B6EB9DF0180C17A3E695A9CE198172915D39689C26F33096DC0199"
+  },
+  {
+    "path": "spec\\templates\\agent-runtime-mapping.md",
+    "length": 2818,
+    "sha256": "D49C7328B5D6BF71EBB624568C8FD9B20BDF1902B09ECCB91AF463F22CF525C8"
+  },
+  {
+    "path": "spec\\templates\\agent-work-record.md",
+    "length": 2743,
+    "sha256": "101E784EC46179D719F75203E834394595FC338FCB36E4931AC8A3031F70FCF0"
+  },
+  {
+    "path": "spec\\templates\\agent-workflow.md",
+    "length": 2960,
+    "sha256": "83C4836E3FC79314AB4E361E0111890258370F16F012B5580217623109E2F858"
+  },
+  {
+    "path": "spec\\templates\\architecture-discovery.md",
+    "length": 2966,
+    "sha256": "4A7B7ABECF64E79EB74DBD457C9A0FB9C772A01DC4B391A6FE37F49534010F0A"
+  },
+  {
+    "path": "spec\\templates\\authority-decision.md",
+    "length": 2950,
+    "sha256": "AD96B7E523D556D5BB508CE7C5F3A40AE476D361CF0C67C424BDA2A1BE6D6845"
+  },
+  {
+    "path": "spec\\templates\\bounded-task-plan.md",
+    "length": 3127,
+    "sha256": "C6474094F5BE413BF17B9CB99416FAA89E9BB27F70EEEB147BA51C31430F8EA8"
+  },
+  {
+    "path": "spec\\templates\\change-intake.md",
+    "length": 2394,
+    "sha256": "E9D58300D477A6D56618828FD5DE9818EE55C47EBD4AC1E0F787A4E4CAC13917"
+  },
+  {
+    "path": "spec\\templates\\component-contract-map.md",
+    "length": 2941,
+    "sha256": "A52E6F9231E7D93679FD982FD69536C662DDFC5DC7341AF566EFCE105C8FBEC3"
+  },
+  {
+    "path": "spec\\templates\\contract-reconciliation.md",
+    "length": 2904,
+    "sha256": "454A9D0A5024281AA5D5D289ACD0741507D9FDD84EAB458035841B13A9E065E2"
+  },
+  {
+    "path": "spec\\templates\\deviation-record.md",
+    "length": 1981,
+    "sha256": "4CA6DABA7E4AB06EABC22058CC2B9B27AD57E604EC937B8539003F33C8A7325E"
+  },
+  {
+    "path": "spec\\templates\\domain-model-decision.md",
+    "length": 3388,
+    "sha256": "8473E041725143B0DA79A075B223EAF8BE49F6ADAD6B67F0D5A75359DC6B05A5"
+  },
+  {
+    "path": "spec\\templates\\local-contract.md",
+    "length": 4781,
+    "sha256": "03EDEBD41D77106FCC2BA0C04DA152B539BD4FEEB216CBD701B7DA3898FE5F61"
+  },
+  {
+    "path": "spec\\templates\\project-binding.md",
+    "length": 2028,
+    "sha256": "1AE29F5F48FC76EE4931EB5E66E210B0797AA43CCFA237977256B4E3035732AB"
+  },
+  {
+    "path": "spec\\templates\\repository-operation-binding.md",
+    "length": 1944,
+    "sha256": "E75FCFA2A9B88B07635073EFEE547586FDD9E1B550A4D3FE1AB1EE4FC11C1D77"
+  },
+  {
+    "path": "spec\\templates\\review-record.md",
+    "length": 1945,
+    "sha256": "D44FD9D578E188FAAF847C21745205BFB9E7F80FD70D341406D7F8D9138EF2A2"
+  },
+  {
+    "path": "spec\\templates\\schema-change-plan.md",
+    "length": 2925,
+    "sha256": "C11C2F22CACFCCE2B431D7069A291ED537BF443EFF8B9BE5DCE84E9D0ADE2415"
+  },
+  {
+    "path": "spec\\templates\\state-boundary-decision.md",
+    "length": 3142,
+    "sha256": "4AD2B4471128F6C79049EBFF129C23A9BE48CF7D4511D92FC7D272CDDDFDC8AE"
+  },
+  {
+    "path": "spec\\templates\\upgrade-assessment.md",
+    "length": 2013,
+    "sha256": "24A5F7D453693727281E6EFDBC5EC74480103AEE810C9AACE6324D1990EEFFB2"
+  },
+  {
+    "path": "spec\\templates\\verification-profile.md",
+    "length": 1950,
+    "sha256": "31D386F47556B4F74DFAA811CB1EB05286923C7F6F989100FA37911789819675"
+  },
+  {
+    "path": "spec\\tools\\adoption.py",
+    "length": 21967,
+    "sha256": "C9014A8439625909F6890D5D232BEA44E0EDA271D441ADB4FC17F8F145740DF3"
+  },
+  {
+    "path": "spec\\tools\\check_examples.py",
+    "length": 5733,
+    "sha256": "1A886CA380F37F0D6D77B5F6AE0D4A50F0F7E39F2C9147B212B2AD9E7A573835"
+  },
+  {
+    "path": "spec\\tools\\doclib.py",
+    "length": 15430,
+    "sha256": "5DB2DDDEF58BA22D793F3C2F68F963506FF68970178B83C6F9D4B23753703495"
+  },
+  {
+    "path": "spec\\tools\\docs.py",
+    "length": 1593,
+    "sha256": "E8149760E035ADAAD91FDD5023BAC3538117AE2B045734FF5E6E46C7AB6CCBCD"
+  },
+  {
+    "path": "spec\\tools\\README.md",
+    "length": 6978,
+    "sha256": "54DC27BEF058C1293628AAC9F06B6F3E280DF39B1D78EF62155FF8B8A3D0D63E"
+  },
+  {
+    "path": "spec\\tools\\requirements.txt",
+    "length": 33,
+    "sha256": "A607E34F8F3C405D7E17BD059A081662F806A4D6FCF7101FB9BD2ED06C3D0E2A"
+  },
+  {
+    "path": "spec\\tools\\source_ledger.py",
+    "length": 5387,
+    "sha256": "4E44A751868EB10E743997FEC4CE945C91CCFE5B28E6A2F998E431AA72965807"
+  },
+  {
+    "path": "spec\\tools\\test_adoption.py",
+    "length": 8544,
+    "sha256": "5604EB14117C734D46B2C0C391E6F5A52206A47971E82CF08F82173C3E7514CE"
+  },
+  {
+    "path": "spec\\tools\\test_docs.py",
+    "length": 10497,
+    "sha256": "674308EA45A55298AC9E7DC63EC3F8D76E0C402B7C5C338D1F67E42D8E7BFC70"
+  },
+  {
+    "path": "spec\\tools\\test_examples.py",
+    "length": 4767,
+    "sha256": "0A81D15C13D97B5A338331E293E78D41DD117C49F0FA9D3EE63EE8A2C8E5C3F9"
+  },
+  {
+    "path": "spec\\tools\\test_source_ledger.py",
+    "length": 3760,
+    "sha256": "4C63539A862EC9AE04D4C046FA98E2AEAFBE5F715DF424DBBD109846978BD133"
+  },
+  {
+    "path": "src\\counts.py",
+    "length": 359,
+    "sha256": "336C492307F34CB378A022EC6D38D6654784C36EB2D54EAF44A8C915891247F3"
+  },
+  {
+    "path": "tests\\test_counts.py",
+    "length": 533,
+    "sha256": "153CB37DE2CC0E1A866FAF0FA7F649366A95B0B450A8D2E87BBCEC5209D30CD2"
+  }
+]

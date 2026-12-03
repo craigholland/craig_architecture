@@ -1,0 +1,8 @@
+{
+  "source_commit": "a15f1f923c28b2f1d4d67a4d78fa9633b66673b5",
+  "snapshot_manifest_sha256": "AEA1ADF37C57F208119CDBA111AE005C2FF772C493593887029FE9F4454A65CF",
+  "manifest_files": 169,
+  "pilot_and_spec_files": 175,
+  "changed_files": [],
+  "snapshot_unchanged": true
+}

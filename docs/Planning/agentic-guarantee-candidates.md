@@ -35,6 +35,11 @@ The approved core, approval policy, contributor-authority owner, and the agentic
 
 ## Proposed Work
 
+### Initial shared-scope disposition
+
+The [approved selection/version policy](../Authoritative/Identity/initial-profile-and-version-policy.md) leaves these stronger shared guarantees unselected for the initial core while retaining useful optional explanation and project choices. The proposed additional guarantees below are not adopted. A future shared profile needs its own concrete scope, evidence, compatibility and approval.
+
+
 | Candidate | Proposed conditional guarantee | Deliberate choice and adoption boundary |
 | --- | --- | --- |
 | AG1 — Automated workflow contracts | An explicitly adopted automated multi-actor profile uses a governed versioned machine schema for intake, delegation, return, handoff, escalation, and review state, with reference/shape validation. | Decide exact schema, required fields, persistence/resumption semantics, compatible evolution, and failure behavior. Concise inspectable prose remains valid for the approved core. |

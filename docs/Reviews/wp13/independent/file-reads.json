@@ -1,0 +1,428 @@
+[
+  {
+    "path": "__ai__.md",
+    "kind": "full-read-observed",
+    "start": 1,
+    "end": 74
+  },
+  {
+    "path": "binding.example.json",
+    "kind": "full-read-observed",
+    "start": 1,
+    "end": 111
+  },
+  {
+    "path": "README.md",
+    "kind": "full-read-observed",
+    "start": 1,
+    "end": 45
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Adoption/binding-and-scope.md",
+    "kind": "body-read-observed",
+    "start": 24,
+    "end": 61
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Adoption/catalog-and-resolution.md",
+    "kind": "body-read-observed",
+    "start": 24,
+    "end": 64
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Adoption/consumer-snapshots.md",
+    "kind": "body-read-observed",
+    "start": 24,
+    "end": 61
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Adoption/decisions-and-deviations.md",
+    "kind": "body-read-observed",
+    "start": 24,
+    "end": 63
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Adoption/profiles-and-obligations.md",
+    "kind": "body-read-observed",
+    "start": 24,
+    "end": 65
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Adoption/README.md",
+    "kind": "body-read-observed",
+    "start": 23,
+    "end": 58
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Adoption/version-and-compatibility.md",
+    "kind": "body-read-observed",
+    "start": 24,
+    "end": 65
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/AgenticDevelopment/contributor-authority.md",
+    "kind": "body-read-observed",
+    "start": 27,
+    "end": 63
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/AgenticDevelopment/README.md",
+    "kind": "body-read-observed",
+    "start": 26,
+    "end": 75
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Architecture/behavior-and-state.md",
+    "kind": "body-read-observed",
+    "start": 27,
+    "end": 97
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Architecture/boundaries-and-composition.md",
+    "kind": "body-read-observed",
+    "start": 27,
+    "end": 111
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Architecture/components-and-contracts.md",
+    "kind": "body-read-observed",
+    "start": 27,
+    "end": 102
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Architecture/design-principles.md",
+    "kind": "body-read-observed",
+    "start": 27,
+    "end": 95
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md",
+    "kind": "body-read-observed",
+    "start": 25,
+    "end": 79
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md",
+    "kind": "body-read-observed",
+    "start": 29,
+    "end": 86
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md",
+    "kind": "body-read-observed",
+    "start": 28,
+    "end": 87
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Architecture/LocalContracts/README.md",
+    "kind": "body-read-observed",
+    "start": 32,
+    "end": 80
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Architecture/LocalContracts/reconciliation-and-authority.md",
+    "kind": "body-read-observed",
+    "start": 29,
+    "end": 83
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md",
+    "kind": "body-read-observed",
+    "start": 28,
+    "end": 77
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md",
+    "kind": "body-read-observed",
+    "start": 29,
+    "end": 85
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Architecture/principles.md",
+    "kind": "body-read-observed",
+    "start": 29,
+    "end": 101
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Architecture/README.md",
+    "kind": "body-read-observed",
+    "start": 31,
+    "end": 85
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/CI/packets-and-finalization.md",
+    "kind": "body-read-observed",
+    "start": 24,
+    "end": 59
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/DomainModeling/behavior-and-construction.md",
+    "kind": "body-read-observed",
+    "start": 25,
+    "end": 80
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/DomainModeling/identity-and-values.md",
+    "kind": "body-read-observed",
+    "start": 25,
+    "end": 74
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/DomainModeling/invariants-and-aggregates.md",
+    "kind": "body-read-observed",
+    "start": 25,
+    "end": 72
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/DomainModeling/language-and-contexts.md",
+    "kind": "body-read-observed",
+    "start": 25,
+    "end": 75
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/DomainModeling/participants-and-relationships.md",
+    "kind": "body-read-observed",
+    "start": 25,
+    "end": 77
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/DomainModeling/README.md",
+    "kind": "body-read-observed",
+    "start": 30,
+    "end": 87
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/DomainModeling/temporal-meaning.md",
+    "kind": "body-read-observed",
+    "start": 25,
+    "end": 76
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/DomainModeling/work-and-events.md",
+    "kind": "body-read-observed",
+    "start": 25,
+    "end": 79
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/IdentityAndAuthority/acting-context-and-policy.md",
+    "kind": "body-read-observed",
+    "start": 27,
+    "end": 82
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/IdentityAndAuthority/attribution-and-accountability.md",
+    "kind": "body-read-observed",
+    "start": 26,
+    "end": 76
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/IdentityAndAuthority/authority-boundaries.md",
+    "kind": "body-read-observed",
+    "start": 27,
+    "end": 74
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/IdentityAndAuthority/delegation-and-privileged-operations.md",
+    "kind": "body-read-observed",
+    "start": 28,
+    "end": 72
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/IdentityAndAuthority/evidence-freshness-and-revocation.md",
+    "kind": "body-read-observed",
+    "start": 26,
+    "end": 73
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/IdentityAndAuthority/identity-and-authentication.md",
+    "kind": "body-read-observed",
+    "start": 26,
+    "end": 71
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/IdentityAndAuthority/README.md",
+    "kind": "body-read-observed",
+    "start": 28,
+    "end": 74
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/IdentityAndAuthority/resource-scope-and-relationships.md",
+    "kind": "body-read-observed",
+    "start": 26,
+    "end": 69
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Ontology/authoritative_content.md",
+    "kind": "full-read-observed",
+    "start": 1,
+    "end": 62
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Ontology/base_metadata.md",
+    "kind": "full-read-observed",
+    "start": 1,
+    "end": 61
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Ontology/Documentation-Ontology.md",
+    "kind": "full-read-observed",
+    "start": 1,
+    "end": 260
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Ontology/README.md",
+    "kind": "full-read-observed",
+    "start": 1,
+    "end": 89
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Planning/intent-and-readiness.md",
+    "kind": "body-read-observed",
+    "start": 25,
+    "end": 80
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/RepoManagement/operation-authority.md",
+    "kind": "body-read-observed",
+    "start": 28,
+    "end": 64
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Verification/evidence-and-freshness.md",
+    "kind": "body-read-observed",
+    "start": 24,
+    "end": 63
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Verification/gate-and-risk-disposition.md",
+    "kind": "body-read-observed",
+    "start": 24,
+    "end": 59
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Verification/independent-review-and-findings.md",
+    "kind": "body-read-observed",
+    "start": 24,
+    "end": 64
+  },
+  {
+    "path": "spec/docs/Authoritative/Canon/Verification/README.md",
+    "kind": "body-read-observed",
+    "start": 25,
+    "end": 64
+  },
+  {
+    "path": "spec/docs/Authoritative/Identity/approval-and-deviation-policy.md",
+    "kind": "full-read-observed",
+    "start": 1,
+    "end": 94
+  },
+  {
+    "path": "spec/docs/Authoritative/Identity/core-profile-obligations.md",
+    "kind": "full-read-observed",
+    "start": 1,
+    "end": 90
+  },
+  {
+    "path": "spec/docs/Authoritative/Identity/initial-release-scope.md",
+    "kind": "body-read-observed",
+    "start": 21,
+    "end": 76
+  },
+  {
+    "path": "spec/docs/README.md",
+    "kind": "full-read-observed",
+    "start": 1,
+    "end": 113
+  },
+  {
+    "path": "spec/examples/local-contract-subtree.md",
+    "kind": "body-read-observed",
+    "start": 24,
+    "end": 74
+  },
+  {
+    "path": "spec/examples/verification-packet.md",
+    "kind": "body-read-observed",
+    "start": 24,
+    "end": 71
+  },
+  {
+    "path": "spec/profiles/core.json",
+    "kind": "full-read-observed",
+    "start": 1,
+    "end": 203
+  },
+  {
+    "path": "spec/profiles/core.md",
+    "kind": "full-read-observed",
+    "start": 1,
+    "end": 56
+  },
+  {
+    "path": "spec/profiles/README.md",
+    "kind": "full-read-observed",
+    "start": 1,
+    "end": 53
+  },
+  {
+    "path": "spec/README.md",
+    "kind": "full-read-observed",
+    "start": 1,
+    "end": 106
+  },
+  {
+    "path": "spec/templates/local-contract.md",
+    "kind": "body-read-observed",
+    "start": 26,
+    "end": 141
+  },
+  {
+    "path": "spec/templates/project-binding.md",
+    "kind": "body-read-observed",
+    "start": 22,
+    "end": 52
+  },
+  {
+    "path": "spec/tools/adoption.py",
+    "kind": "range-read-observed",
+    "start": 1,
+    "end": 172
+  },
+  {
+    "path": "spec/tools/check_examples.py",
+    "kind": "range-read-observed",
+    "start": 1,
+    "end": 121
+  },
+  {
+    "path": "spec/tools/docs.py",
+    "kind": "full-read-observed",
+    "start": 1,
+    "end": 38
+  },
+  {
+    "path": "spec/tools/README.md",
+    "kind": "body-read-observed",
+    "start": 28,
+    "end": 124
+  },
+  {
+    "path": "spec/tools/test_source_ledger.py",
+    "kind": "range-read-observed",
+    "start": 1,
+    "end": 68
+  },
+  {
+    "path": "src/counts.py",
+    "kind": "full-read-observed",
+    "start": 1,
+    "end": 10
+  },
+  {
+    "path": "tests/test_counts.py",
+    "kind": "full-read-observed",
+    "start": 1,
+    "end": 13
+  }
+]

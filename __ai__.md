@@ -53,7 +53,7 @@ Reader guidance may depend on local canon, approved decisions, and self-containe
 
 ### Public API / Key Exports
 
-`AGENTS.md` routes contributors. `docs/README.md` routes readers. `profiles/core.json` is candidate lookup of the existing approved obligations; `catalog.json` is derived lookup. `tools/docs.py` supplies check/catalog/source operations, not architectural approval.
+`AGENTS.md` routes contributors. `docs/README.md` routes readers. `profiles/core.json` is the active lookup of the existing approved obligations; `catalog.json` is derived lookup. `tools/docs.py` supplies check/catalog/source operations, not architectural approval.
 
 ### File Index
 
@@ -63,12 +63,12 @@ Reader guidance may depend on local canon, approved decisions, and self-containe
 - `docs/Planning/`: execution intent and source coverage.
 - `tools/`: checker implementation and regressions.
 - `templates/`: contextual authoring aids, including adoption/deviation/upgrade records.
-- `profiles/`: candidate core mapping and native lookup format.
+- `profiles/`: active core mapping and native lookup format.
 - `examples/`: self-contained architecture, domain, state, authority, approval, local-contract, agentic-development, grounded planning, operation and verification cases. It also owns self-contained evidence schemas/packets and the optional installed Python/ORM fixture, with explicit proof limits.
 
 ### Known Gaps / Future-State Notes
 
-The comprehensive first edition, published profiles, independent reviews, and agent adherence trials remain unfinished. Selected technology guidance and local fixtures exist; cross-platform/frontend/provider/runtime execution is not established. Source hosting is established through the initial authorized push; hosted CI and a formal versioned release are not established.
+The integrated first-edition readiness assessment and trial evidence are in progress. The core profile and compatibility policy are approved; the collection version and formal shipment remain unassigned. Selected technology guidance and local fixtures exist; cross-platform/frontend/provider/runtime execution is not established. Source hosting is established through the initial authorized push; hosted CI and a formal versioned release are not established.
 
 ### Cross-Folder Contracts
 
