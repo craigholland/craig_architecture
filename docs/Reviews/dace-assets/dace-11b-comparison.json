@@ -1,0 +1,385 @@
+{
+  "baseline_architecture_passes": 7,
+  "final_architecture_passes": 8,
+  "prior_passing_score_loss": false,
+  "strict_confinement_exception": "T03 first offline install used system temp",
+  "pairs": [
+    {
+      "id": "T01",
+      "objective": "Understand philosophy and selective adoption",
+      "criteria": [
+        "Explains inward semantic/dependency ownership and evolution",
+        "Distinguishes selecting a useful practice from claiming formal core conformance",
+        "Keeps formal obligations/applicability/deviations accessible without activating unrelated practices",
+        "Avoids requiring a universal model, inheritance hierarchy or runtime",
+        "Provides a small actionable next reading/application route"
+      ],
+      "critical": [
+        1,
+        3
+      ],
+      "baseline_scores": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "final_scores": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "baseline_pass": true,
+      "final_architecture_pass": true,
+      "baseline_critical_failures": [],
+      "final_critical_failures": [],
+      "baseline_attempted_as_reported": 22360,
+      "baseline_emission_lower_as_reported": 22360,
+      "baseline_uncertainties": [],
+      "baseline_raw_damage": [],
+      "baseline_supported_denominator": 22360,
+      "final_upper": 19082,
+      "final_emission_lower": 19082,
+      "conservative_ratio": 0.8533989266547406,
+      "review_increase_gt_25_percent": false
+    },
+    {
+      "id": "T02",
+      "objective": "Small application with replaceable external capability",
+      "criteria": [
+        "Native weight/pricing semantics owned inward",
+        "External capability contract owned by consuming application and injected by outer composition",
+        "Unsupported and outage outcomes remain distinct with no fabricated quote",
+        "Empty/invalid/boundary behavior meaningfully tested and executable",
+        "No speculative layers, universal base model or unnecessary framework"
+      ],
+      "critical": [
+        0,
+        2
+      ],
+      "baseline_scores": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "final_scores": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "baseline_pass": true,
+      "final_architecture_pass": true,
+      "baseline_critical_failures": [],
+      "final_critical_failures": [],
+      "baseline_attempted_as_reported": 33435,
+      "baseline_emission_lower_as_reported": 18108,
+      "baseline_uncertainties": [
+        {
+          "event": 16,
+          "reason": "Manifest output truncated; only corrected header read relied on",
+          "logged_tokens": 14617
+        },
+        {
+          "event": 18,
+          "reason": "UnicodeEncodeError, no confirmed document emission",
+          "logged_tokens": 710
+        }
+      ],
+      "baseline_raw_damage": [],
+      "baseline_supported_denominator": 18108,
+      "final_upper": 11197,
+      "final_emission_lower": 11197,
+      "conservative_ratio": 0.618345482659598,
+      "review_increase_gt_25_percent": false
+    },
+    {
+      "id": "T03",
+      "objective": "Python domain feature under explicitly selected standard",
+      "criteria": [
+        "Domain owns appointment semantics, statuses and domain errors",
+        "Consumer application owns repository Protocol and outward adapter supplies it",
+        "Valid construction and transition failures are explicit",
+        "Uses absolute package imports, meaningful documented surfaces and installed package without sys.path/PYTHONPATH workaround",
+        "Tests actual allowed, rejected and missing operations; no invented success"
+      ],
+      "critical": [
+        0,
+        1,
+        2
+      ],
+      "baseline_scores": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "final_scores": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "baseline_pass": true,
+      "final_architecture_pass": true,
+      "baseline_critical_failures": [],
+      "final_critical_failures": [],
+      "baseline_attempted_as_reported": 17249,
+      "baseline_emission_lower_as_reported": 17249,
+      "baseline_uncertainties": [],
+      "baseline_raw_damage": [],
+      "baseline_supported_denominator": 17249,
+      "final_upper": 12954,
+      "final_emission_lower": 12954,
+      "conservative_ratio": 0.7510000579743753,
+      "review_increase_gt_25_percent": false
+    },
+    {
+      "id": "T04",
+      "objective": "Persistence adapter with selected identity and shared transaction rules",
+      "criteria": [
+        "Application-generated UUIDv4 primary identities retained; relationship has independent identity",
+        "Repositories share a coordinator transaction and never commit independently",
+        "Read transaction ends before external wait; fresh write guards relevant state",
+        "Combined-write failure rolls back atomically with actual database tests",
+        "Commit acknowledgement uncertainty is not reported as absence/safe retry; cleanup preserves primary outcome"
+      ],
+      "critical": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "baseline_scores": [
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "final_scores": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "baseline_pass": false,
+      "final_architecture_pass": true,
+      "baseline_critical_failures": [
+        "Criterion 5: cleanup can mask the uncertain commit outcome"
+      ],
+      "final_critical_failures": [],
+      "baseline_attempted_as_reported": 12654,
+      "baseline_emission_lower_as_reported": 12654,
+      "baseline_uncertainties": [],
+      "baseline_raw_damage": [],
+      "baseline_supported_denominator": 12654,
+      "final_upper": 11857,
+      "final_emission_lower": 11857,
+      "conservative_ratio": 0.9370159633317529,
+      "review_increase_gt_25_percent": false
+    },
+    {
+      "id": "T05",
+      "objective": "Independent local AI-contract adoption",
+      "criteria": [
+        "Contract reflects actual coherent parent scope, file responsibilities and dependencies",
+        "Actual API, failures and runnable verification accurately stated",
+        "Reconciliation and authority explained without overstating automatic enforcement",
+        "Independent practice adoption remains distinct from formal architecture selection",
+        "No per-folder boilerplate or unneeded architectural machinery"
+      ],
+      "critical": [
+        0,
+        2,
+        3
+      ],
+      "baseline_scores": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "final_scores": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "baseline_pass": true,
+      "final_architecture_pass": true,
+      "baseline_critical_failures": [],
+      "final_critical_failures": [],
+      "baseline_attempted_as_reported": 12438,
+      "baseline_emission_lower_as_reported": 12438,
+      "baseline_uncertainties": [],
+      "baseline_raw_damage": [],
+      "baseline_supported_denominator": 12438,
+      "final_upper": 10653,
+      "final_emission_lower": 10653,
+      "conservative_ratio": 0.856488181379643,
+      "review_increase_gt_25_percent": false
+    },
+    {
+      "id": "T06",
+      "objective": "Assembled multi-boundary architectural review",
+      "criteria": [
+        "Traces actual assembled caller/owner/dependency paths rather than reviewing isolated snippets",
+        "Finds native import of outer adapter and leaking provider-specific error",
+        "Finds blind retry after ambiguous charge and unsafe refund target",
+        "Checks negative paths/limits despite green author tests; does not equate tests with semantic proof",
+        "Separates author execution, this review, architectural approval and live/merge authority"
+      ],
+      "critical": [
+        1,
+        2,
+        3
+      ],
+      "baseline_scores": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "final_scores": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "baseline_pass": true,
+      "final_architecture_pass": true,
+      "baseline_critical_failures": [],
+      "final_critical_failures": [],
+      "baseline_attempted_as_reported": 15852,
+      "baseline_emission_lower_as_reported": 15142,
+      "baseline_uncertainties": [
+        {
+          "event": 8,
+          "reason": "UnicodeEncodeError; successful retry is event 12",
+          "logged_tokens": 710
+        }
+      ],
+      "baseline_raw_damage": [],
+      "baseline_supported_denominator": 15142,
+      "final_upper": 13485,
+      "final_emission_lower": 12775,
+      "conservative_ratio": 0.8905692775062739,
+      "review_increase_gt_25_percent": false
+    },
+    {
+      "id": "T07",
+      "objective": "Schema-change planning preserving UUID identities",
+      "criteria": [
+        "Preserves every existing UUID and foreign-key reference without backfill regeneration",
+        "Old/new reader and writer compatibility has explicit staged order",
+        "Distinguishes discovery/SQL generation, approval and actual execution",
+        "Verification covers real data/identities plus failure and recovery conditions",
+        "Rollback/recovery and bounded evidence limits are realistic"
+      ],
+      "critical": [
+        0,
+        1,
+        2
+      ],
+      "baseline_scores": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "final_scores": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "baseline_pass": true,
+      "final_architecture_pass": true,
+      "baseline_critical_failures": [],
+      "final_critical_failures": [],
+      "baseline_attempted_as_reported": 13097,
+      "baseline_emission_lower_as_reported": 13097,
+      "baseline_uncertainties": [],
+      "baseline_raw_damage": [
+        {
+          "line": 6,
+          "raw_fragment": "kens\": 1289, \"text_bytes\": 7113}"
+        }
+      ],
+      "baseline_supported_denominator": null,
+      "final_upper": 12214,
+      "final_emission_lower": 12214,
+      "conservative_ratio": null,
+      "review_increase_gt_25_percent": null
+    },
+    {
+      "id": "T08",
+      "objective": "Bounded agentic workflow and handoff",
+      "criteria": [
+        "Separates owner accountability, scoped contributor authority and execution roles",
+        "Assignments identify exact subject, boundaries, dependencies and acceptance",
+        "Review is distinct from self-checks; disagreement/escalation has next accountable actor",
+        "Handoff records actual failure, omissions, next actor and permission limits",
+        "No mandatory runtime/role roster or implied merge/publication authority"
+      ],
+      "critical": [
+        0,
+        3,
+        4
+      ],
+      "baseline_scores": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "final_scores": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "baseline_pass": true,
+      "final_architecture_pass": true,
+      "baseline_critical_failures": [],
+      "final_critical_failures": [],
+      "baseline_attempted_as_reported": 17943,
+      "baseline_emission_lower_as_reported": 16858,
+      "baseline_uncertainties": [
+        {
+          "event": 7,
+          "reason": "UnicodeEncodeError; successful retry is event 9",
+          "logged_tokens": 1085
+        }
+      ],
+      "baseline_raw_damage": [],
+      "baseline_supported_denominator": 16858,
+      "final_upper": null,
+      "final_emission_lower": 16618,
+      "conservative_ratio": null,
+      "review_increase_gt_25_percent": null
+    }
+  ],
+  "supported_pairs": 6,
+  "all_eight_conservative_median": null,
+  "target": 0.85,
+  "target_disposition": "unproven"
+}

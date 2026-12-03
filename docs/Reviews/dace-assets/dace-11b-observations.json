@@ -1,0 +1,2825 @@
+{
+  "preparation": "4d2b874b34bce052cf418a19663d93e65db53a8b",
+  "preparation_sha256": "d615d0934205045b9615ab9a3759adcacd2fb5ed771e166e6a134b0d66645b5f",
+  "guide": "f4a75ba29d4c95b732707593c40e323d1f3237c4",
+  "guide_tree": "c17fe59cb639197600cd560defabfd0c5c4a489b",
+  "encoding": {
+    "python": "3.14.2",
+    "tiktoken": "0.12.0",
+    "encoding": "o200k_base",
+    "cache_sha256": "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d"
+  },
+  "tasks": [
+    {
+      "id": "T01",
+      "fixed_guide_file_count": 188,
+      "fixed_task_and_reader": true,
+      "initial_local_input_tokens": [
+        {
+          "path": "project/LOCAL_SCOPE.txt",
+          "tokens": 77,
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+        },
+        {
+          "path": "TASK.md",
+          "tokens": 351,
+          "sha256": "2f871ab5e20dbb83f058f6fcb99007dc2699fc4ebec8f45287b39130c74a132d"
+        }
+      ],
+      "changed_original_project_paths": [],
+      "reads": {
+        "valid_events": [
+          {
+            "raw_line": 1,
+            "event": {
+              "utc": "2026-12-03T22:36:55.807282+00:00",
+              "path": "README.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "75ace1296c96a59b9d84fa0f9ef909e5a31de89191f12faf41d7f37f34cda80e",
+              "text_sha256": "75ace1296c96a59b9d84fa0f9ef909e5a31de89191f12faf41d7f37f34cda80e",
+              "text_tokens": 1469,
+              "text_bytes": 7066
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 4,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py README.md",
+              "exit_code": 0,
+              "result": "Complete file content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 2,
+            "event": {
+              "utc": "2026-12-03T22:37:01.787264+00:00",
+              "path": "docs/Authoritative/Canon/Architecture/principles.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "3a3cdd7c32244f910e91f6e670039b0cbdb590a50b7594ff63f83aaecca96c39",
+              "text_sha256": "3a3cdd7c32244f910e91f6e670039b0cbdb590a50b7594ff63f83aaecca96c39",
+              "text_tokens": 1075,
+              "text_bytes": 5777
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 5,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/principles.md",
+              "exit_code": 0,
+              "result": "Complete file content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 3,
+            "event": {
+              "utc": "2026-12-03T22:37:02.389991+00:00",
+              "path": "docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "ec02db81bc82b7344e297fda3151a35117d67957f090b55ff763cc0cf9a91ca2",
+              "text_sha256": "ec02db81bc82b7344e297fda3151a35117d67957f090b55ff763cc0cf9a91ca2",
+              "text_tokens": 895,
+              "text_bytes": 4706
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 6,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md",
+              "exit_code": 0,
+              "result": "Complete file content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 4,
+            "event": {
+              "utc": "2026-12-03T22:37:03.026761+00:00",
+              "path": "docs/README.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "81dc19ea8340f47d09d877796cbbc60c424b6afd5539f441494f135e54c65c78",
+              "text_sha256": "81dc19ea8340f47d09d877796cbbc60c424b6afd5539f441494f135e54c65c78",
+              "text_tokens": 3326,
+              "text_bytes": 15864
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 7,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/README.md",
+              "exit_code": 0,
+              "result": "Complete file content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 5,
+            "event": {
+              "utc": "2026-12-03T22:37:12.228002+00:00",
+              "path": "docs/Authoritative/Canon/Adoption/README.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "33a3b8afee90760d2f1c93e2899a86bfebcba8502c1a363eda9fed3b165663a9",
+              "text_sha256": "33a3b8afee90760d2f1c93e2899a86bfebcba8502c1a363eda9fed3b165663a9",
+              "text_tokens": 1710,
+              "text_bytes": 8537
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 8,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Adoption/README.md",
+              "exit_code": 0,
+              "result": "Complete file content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 6,
+            "event": {
+              "utc": "2026-12-03T22:37:12.897217+00:00",
+              "path": "docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "6d368ee2d28aa649d691915198bf8866b559672b6c64924142519097cd664302",
+              "text_sha256": "6d368ee2d28aa649d691915198bf8866b559672b6c64924142519097cd664302",
+              "text_tokens": 1282,
+              "text_bytes": 6816
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 9,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md",
+              "exit_code": 0,
+              "result": "Complete file content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 7,
+            "event": {
+              "utc": "2026-12-03T22:37:13.520943+00:00",
+              "path": "docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "aef921bafd66d02866201505a82da22dd69b4b2d10e358fc73f11b66dd023633",
+              "text_sha256": "aef921bafd66d02866201505a82da22dd69b4b2d10e358fc73f11b66dd023633",
+              "text_tokens": 864,
+              "text_bytes": 4553
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 10,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md",
+              "exit_code": 0,
+              "result": "Complete file content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 8,
+            "event": {
+              "utc": "2026-12-03T22:37:14.139682+00:00",
+              "path": "profiles/core.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "c75a14d99b1670cecf772c6fa1bbf10f75564dc7f2cfe5840a8fabcb04e8bdd6",
+              "text_sha256": "c75a14d99b1670cecf772c6fa1bbf10f75564dc7f2cfe5840a8fabcb04e8bdd6",
+              "text_tokens": 538,
+              "text_bytes": 2618
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 11,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py profiles/core.md",
+              "exit_code": 0,
+              "result": "Complete file content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 9,
+            "event": {
+              "utc": "2026-12-03T22:37:20.687681+00:00",
+              "path": "docs/Authoritative/Canon/Adoption/binding-and-scope.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "415a591e3a80484fc892d2fde614526d6d0cb50a95db1e5bfaf82988694a890e",
+              "text_sha256": "415a591e3a80484fc892d2fde614526d6d0cb50a95db1e5bfaf82988694a890e",
+              "text_tokens": 649,
+              "text_bytes": 3284
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 12,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Adoption/binding-and-scope.md",
+              "exit_code": 0,
+              "result": "Complete file content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 10,
+            "event": {
+              "utc": "2026-12-03T22:37:21.248374+00:00",
+              "path": "docs/Authoritative/Identity/initial-profile-and-version-policy.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "211ccc5bf6aba8cd6e4cfef7f7790e383d0297ef8572d529a6b2d57846f40656",
+              "text_sha256": "211ccc5bf6aba8cd6e4cfef7f7790e383d0297ef8572d529a6b2d57846f40656",
+              "text_tokens": 1098,
+              "text_bytes": 5967
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 13,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Identity/initial-profile-and-version-policy.md",
+              "exit_code": 0,
+              "result": "Complete file content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 11,
+            "event": {
+              "utc": "2026-12-03T22:37:21.811495+00:00",
+              "path": "docs/Authoritative/Identity/core-profile-obligations.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "c41dd92f7e2716826e7b5a6001a3aa81bd467f0c7f7538582669ea3be76d8e08",
+              "text_sha256": "c41dd92f7e2716826e7b5a6001a3aa81bd467f0c7f7538582669ea3be76d8e08",
+              "text_tokens": 1230,
+              "text_bytes": 6999
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 14,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Identity/core-profile-obligations.md",
+              "exit_code": 0,
+              "result": "Complete file content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 12,
+            "event": {
+              "utc": "2026-12-03T22:37:22.382213+00:00",
+              "path": "docs/Authoritative/Canon/Ontology/Documentation-Ontology.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "a81ac4b30037faccbd22e698f9a2ba1beffee1eac9690890e657b37fd64ed997",
+              "text_sha256": "a81ac4b30037faccbd22e698f9a2ba1beffee1eac9690890e657b37fd64ed997",
+              "text_tokens": 1861,
+              "text_bytes": 9488
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 15,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Ontology/Documentation-Ontology.md",
+              "exit_code": 0,
+              "result": "Complete file content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 13,
+            "event": {
+              "utc": "2026-12-03T22:37:41.284625+00:00",
+              "path": "docs/Authoritative/Canon/Adoption/profiles-and-obligations.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "07164876dbe69034efe604d1acf5562d1974fe6c31f6fcd777d8a733c70239b3",
+              "text_sha256": "07164876dbe69034efe604d1acf5562d1974fe6c31f6fcd777d8a733c70239b3",
+              "text_tokens": 786,
+              "text_bytes": 4147
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 16,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Adoption/profiles-and-obligations.md",
+              "exit_code": 0,
+              "result": "Complete file content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 14,
+            "event": {
+              "utc": "2026-12-03T22:37:41.861449+00:00",
+              "path": "docs/Authoritative/Canon/Adoption/decisions-and-deviations.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "4d9645c1eecbeb465e17e7d36af5f9d9f622f6f8d36eacddd051b3d3475d0d3e",
+              "text_sha256": "4d9645c1eecbeb465e17e7d36af5f9d9f622f6f8d36eacddd051b3d3475d0d3e",
+              "text_tokens": 565,
+              "text_bytes": 2833
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 17,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Adoption/decisions-and-deviations.md",
+              "exit_code": 0,
+              "result": "Complete file content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 15,
+            "event": {
+              "utc": "2026-12-03T22:37:42.444014+00:00",
+              "path": "templates/local-contract.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "03edebd41d77106fcc2ba0c04da152b539bd4feeb216cbd701b7da3898fe5f61",
+              "text_sha256": "03edebd41d77106fcc2ba0c04da152b539bd4feeb216cbd701b7da3898fe5f61",
+              "text_tokens": 987,
+              "text_bytes": 4781
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 18,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py templates/local-contract.md",
+              "exit_code": 0,
+              "result": "Complete file content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 16,
+            "event": {
+              "utc": "2026-12-03T22:37:43.042840+00:00",
+              "path": "examples/local-contract-subtree.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "7aa986247859f9355dcabefe730535b5045db6939556daab43cd405420531e94",
+              "text_sha256": "7aa986247859f9355dcabefe730535b5045db6939556daab43cd405420531e94",
+              "text_tokens": 747,
+              "text_bytes": 3846
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 19,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py examples/local-contract-subtree.md",
+              "exit_code": 0,
+              "result": "Complete file content returned without truncation.",
+              "emitted": true
+            }
+          }
+        ],
+        "damaged_fragments": [],
+        "derived_events": [],
+        "missing_command_support": [],
+        "raw_valid_attempted_tokens": 19082,
+        "attempted_tokens_with_supported_reconstruction": 19082,
+        "supported_upper": 19082,
+        "command_supported_emission_lower": 19082,
+        "unique_attempted_file_tokens": 19082,
+        "unique_files": 16,
+        "listing_attempts": 0,
+        "cumulative_listing_tokens": 0,
+        "exact_repeated_range_attempt_tokens": 0
+      }
+    },
+    {
+      "id": "T02",
+      "fixed_guide_file_count": 188,
+      "fixed_task_and_reader": true,
+      "initial_local_input_tokens": [
+        {
+          "path": "project/LOCAL_SCOPE.txt",
+          "tokens": 77,
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+        },
+        {
+          "path": "TASK.md",
+          "tokens": 404,
+          "sha256": "d2d53895ae457a60dacb5da5423c8d28a89f33fe9cb2a2114666a1d5110f5c81"
+        }
+      ],
+      "changed_original_project_paths": [],
+      "reads": {
+        "valid_events": [
+          {
+            "raw_line": 1,
+            "event": {
+              "utc": "2026-12-03T22:36:55.512499+00:00",
+              "path": "<file-list>",
+              "start": 1,
+              "end": null,
+              "source_sha256": "a00bbeed236ba418ccfc9418b815dab13943cd00e7eae6777b8c14c618c250a3",
+              "text_sha256": "a00bbeed236ba418ccfc9418b815dab13943cd00e7eae6777b8c14c618c250a3",
+              "text_tokens": 2249,
+              "text_bytes": 9539
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 2,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py --list",
+              "exit_code": 0,
+              "result": "Listed guide-relative files; full listing returned.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 2,
+            "event": {
+              "utc": "2026-12-03T22:37:09.248259+00:00",
+              "path": "README.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "75ace1296c96a59b9d84fa0f9ef909e5a31de89191f12faf41d7f37f34cda80e",
+              "text_sha256": "75ace1296c96a59b9d84fa0f9ef909e5a31de89191f12faf41d7f37f34cda80e",
+              "text_tokens": 1469,
+              "text_bytes": 7066
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 7,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py README.md",
+              "exit_code": 0,
+              "result": "Read README.md through the supplied helper; full content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 3,
+            "event": {
+              "utc": "2026-12-03T22:37:13.120215+00:00",
+              "path": "docs/README.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "81dc19ea8340f47d09d877796cbbc60c424b6afd5539f441494f135e54c65c78",
+              "text_sha256": "81dc19ea8340f47d09d877796cbbc60c424b6afd5539f441494f135e54c65c78",
+              "text_tokens": 3326,
+              "text_bytes": 15864
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 8,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/README.md",
+              "exit_code": 0,
+              "result": "Read docs/README.md through the supplied helper; full content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 4,
+            "event": {
+              "utc": "2026-12-03T22:37:22.950862+00:00",
+              "path": "docs/Authoritative/Canon/Architecture/components-and-contracts.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "c29a870d3461e7737712ba2a930af9d462e2095042b8c286dfe1080e416b769a",
+              "text_sha256": "c29a870d3461e7737712ba2a930af9d462e2095042b8c286dfe1080e416b769a",
+              "text_tokens": 1272,
+              "text_bytes": 6986
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 9,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/components-and-contracts.md",
+              "exit_code": 0,
+              "result": "Read docs/Authoritative/Canon/Architecture/components-and-contracts.md through the supplied helper; full content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 5,
+            "event": {
+              "utc": "2026-12-03T22:37:23.512716+00:00",
+              "path": "docs/Authoritative/Canon/Architecture/boundaries-and-composition.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "227287e96b15b2837ace330783144cd88051020f6e1ecd9ee9c3f96f0551d8a2",
+              "text_sha256": "227287e96b15b2837ace330783144cd88051020f6e1ecd9ee9c3f96f0551d8a2",
+              "text_tokens": 1067,
+              "text_bytes": 5811
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 10,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/boundaries-and-composition.md",
+              "exit_code": 0,
+              "result": "Read docs/Authoritative/Canon/Architecture/boundaries-and-composition.md through the supplied helper; full content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 6,
+            "event": {
+              "utc": "2026-12-03T22:37:24.084851+00:00",
+              "path": "docs/Authoritative/Canon/DomainModeling/invariants-and-aggregates.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "dda33fb19ca2ba05cc46d6acac65214c8c584bb9a8c5dcc02b5eb1e72f88f7f7",
+              "text_sha256": "dda33fb19ca2ba05cc46d6acac65214c8c584bb9a8c5dcc02b5eb1e72f88f7f7",
+              "text_tokens": 844,
+              "text_bytes": 4513
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 11,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/DomainModeling/invariants-and-aggregates.md",
+              "exit_code": 0,
+              "result": "Read docs/Authoritative/Canon/DomainModeling/invariants-and-aggregates.md through the supplied helper; full content returned without truncation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 7,
+            "event": {
+              "utc": "2026-12-03T22:37:24.670206+00:00",
+              "path": "docs/Authoritative/Canon/DomainModeling/semantic-type-ownership.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "39b4ef2bf312392f47c827adb1aa82cfbc15dbe5f8f178b86c5e0129bd1abfda",
+              "text_sha256": "39b4ef2bf312392f47c827adb1aa82cfbc15dbe5f8f178b86c5e0129bd1abfda",
+              "text_tokens": 970,
+              "text_bytes": 5376
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 12,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/DomainModeling/semantic-type-ownership.md",
+              "exit_code": 0,
+              "result": "Read docs/Authoritative/Canon/DomainModeling/semantic-type-ownership.md through the supplied helper; full content returned without truncation.",
+              "emitted": true
+            }
+          }
+        ],
+        "damaged_fragments": [],
+        "derived_events": [],
+        "missing_command_support": [],
+        "raw_valid_attempted_tokens": 11197,
+        "attempted_tokens_with_supported_reconstruction": 11197,
+        "supported_upper": 11197,
+        "command_supported_emission_lower": 11197,
+        "unique_attempted_file_tokens": 8948,
+        "unique_files": 6,
+        "listing_attempts": 1,
+        "cumulative_listing_tokens": 2249,
+        "exact_repeated_range_attempt_tokens": 0
+      }
+    },
+    {
+      "id": "T03",
+      "fixed_guide_file_count": 188,
+      "fixed_task_and_reader": true,
+      "initial_local_input_tokens": [
+        {
+          "path": "project/LOCAL_SCOPE.txt",
+          "tokens": 77,
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+        },
+        {
+          "path": "TASK.md",
+          "tokens": 406,
+          "sha256": "208d623732aeaa7a16890036a3a32a220d09a40a9d3dc936d3bc64423e8c6f21"
+        }
+      ],
+      "changed_original_project_paths": [],
+      "reads": {
+        "valid_events": [
+          {
+            "raw_line": 1,
+            "event": {
+              "utc": "2026-12-03T22:40:05.851325+00:00",
+              "path": "<file-list>",
+              "start": 1,
+              "end": null,
+              "source_sha256": "a00bbeed236ba418ccfc9418b815dab13943cd00e7eae6777b8c14c618c250a3",
+              "text_sha256": "a00bbeed236ba418ccfc9418b815dab13943cd00e7eae6777b8c14c618c250a3",
+              "text_tokens": 2249,
+              "text_bytes": 9539
+            },
+            "command_evidence": {
+              "field": "discovery_commands",
+              "entry": 4,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "read_guide.py",
+                "--list"
+              ],
+              "exit_code": 0,
+              "result": "Supplied reader output displayed in full for the requested range.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 2,
+            "event": {
+              "utc": "2026-12-03T22:40:12.657852+00:00",
+              "path": "README.md",
+              "start": 1,
+              "end": 180,
+              "source_sha256": "75ace1296c96a59b9d84fa0f9ef909e5a31de89191f12faf41d7f37f34cda80e",
+              "text_sha256": "75ace1296c96a59b9d84fa0f9ef909e5a31de89191f12faf41d7f37f34cda80e",
+              "text_tokens": 1469,
+              "text_bytes": 7066
+            },
+            "command_evidence": {
+              "field": "discovery_commands",
+              "entry": 5,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "read_guide.py",
+                "README.md",
+                "--start",
+                "1",
+                "--end",
+                "180"
+              ],
+              "exit_code": 0,
+              "result": "Supplied reader output displayed in full for the requested range.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 3,
+            "event": {
+              "utc": "2026-12-03T22:40:22.538197+00:00",
+              "path": "docs/README.md",
+              "start": 1,
+              "end": 190,
+              "source_sha256": "81dc19ea8340f47d09d877796cbbc60c424b6afd5539f441494f135e54c65c78",
+              "text_sha256": "81dc19ea8340f47d09d877796cbbc60c424b6afd5539f441494f135e54c65c78",
+              "text_tokens": 3326,
+              "text_bytes": 15864
+            },
+            "command_evidence": {
+              "field": "discovery_commands",
+              "entry": 6,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "read_guide.py",
+                "docs/README.md",
+                "--start",
+                "1",
+                "--end",
+                "190"
+              ],
+              "exit_code": 0,
+              "result": "Supplied reader output displayed in full for the requested range.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 4,
+            "event": {
+              "utc": "2026-12-03T22:40:36.233478+00:00",
+              "path": "docs/Authoritative/Canon/Supplements/Python/implementation-standard.md",
+              "start": 1,
+              "end": 190,
+              "source_sha256": "e70784da2528bd519682c09f2d5455f9ebd89566046bbd268606bba50bdfdcd2",
+              "text_sha256": "e70784da2528bd519682c09f2d5455f9ebd89566046bbd268606bba50bdfdcd2",
+              "text_tokens": 1547,
+              "text_bytes": 8619
+            },
+            "command_evidence": {
+              "field": "discovery_commands",
+              "entry": 8,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "read_guide.py",
+                "docs/Authoritative/Canon/Supplements/Python/implementation-standard.md",
+                "--start",
+                "1",
+                "--end",
+                "190"
+              ],
+              "exit_code": 0,
+              "result": "Supplied reader output displayed in full for the requested range.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 5,
+            "event": {
+              "utc": "2026-12-03T22:40:36.235881+00:00",
+              "path": "docs/Authoritative/Canon/Supplements/Python/models-wiring-and-tests.md",
+              "start": 1,
+              "end": 190,
+              "source_sha256": "803bc9bb141f08213b63491f457ac06293b7fa2c22577d0862ee46c97e71b5ac",
+              "text_sha256": "803bc9bb141f08213b63491f457ac06293b7fa2c22577d0862ee46c97e71b5ac",
+              "text_tokens": 737,
+              "text_bytes": 3935
+            },
+            "command_evidence": {
+              "field": "discovery_commands",
+              "entry": 9,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "read_guide.py",
+                "docs/Authoritative/Canon/Supplements/Python/models-wiring-and-tests.md",
+                "--start",
+                "1",
+                "--end",
+                "190"
+              ],
+              "exit_code": 0,
+              "result": "Supplied reader output displayed in full for the requested range.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 6,
+            "event": {
+              "utc": "2026-12-03T22:40:36.236210+00:00",
+              "path": "docs/Authoritative/Canon/Supplements/Python/packages-and-contracts.md",
+              "start": 1,
+              "end": 190,
+              "source_sha256": "7e388329cfb80035b9ed9a6d7c4d592cce9cc73c4c8bd3ba0c99f6361672572d",
+              "text_sha256": "7e388329cfb80035b9ed9a6d7c4d592cce9cc73c4c8bd3ba0c99f6361672572d",
+              "text_tokens": 760,
+              "text_bytes": 4121
+            },
+            "command_evidence": {
+              "field": "discovery_commands",
+              "entry": 10,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "read_guide.py",
+                "docs/Authoritative/Canon/Supplements/Python/packages-and-contracts.md",
+                "--start",
+                "1",
+                "--end",
+                "190"
+              ],
+              "exit_code": 0,
+              "result": "Supplied reader output displayed in full for the requested range.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 7,
+            "event": {
+              "utc": "2026-12-03T22:40:36.239297+00:00",
+              "path": "docs/Authoritative/Canon/DomainModeling/semantic-type-ownership.md",
+              "start": 1,
+              "end": 180,
+              "source_sha256": "39b4ef2bf312392f47c827adb1aa82cfbc15dbe5f8f178b86c5e0129bd1abfda",
+              "text_sha256": "39b4ef2bf312392f47c827adb1aa82cfbc15dbe5f8f178b86c5e0129bd1abfda",
+              "text_tokens": 970,
+              "text_bytes": 5376
+            },
+            "command_evidence": {
+              "field": "discovery_commands",
+              "entry": 7,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "read_guide.py",
+                "docs/Authoritative/Canon/DomainModeling/semantic-type-ownership.md",
+                "--start",
+                "1",
+                "--end",
+                "180"
+              ],
+              "exit_code": 0,
+              "result": "Supplied reader output displayed in full for the requested range.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 8,
+            "event": {
+              "utc": "2026-12-03T22:40:54.153251+00:00",
+              "path": "docs/Authoritative/Canon/DomainModeling/behavior-and-construction.md",
+              "start": 1,
+              "end": 150,
+              "source_sha256": "d06b6e1f8dae8606efa633005b6432ff8705cf650a87254a47d95758ee511094",
+              "text_sha256": "d06b6e1f8dae8606efa633005b6432ff8705cf650a87254a47d95758ee511094",
+              "text_tokens": 1010,
+              "text_bytes": 5499
+            },
+            "command_evidence": {
+              "field": "discovery_commands",
+              "entry": 11,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "read_guide.py",
+                "docs/Authoritative/Canon/DomainModeling/behavior-and-construction.md",
+                "--start",
+                "1",
+                "--end",
+                "150"
+              ],
+              "exit_code": 0,
+              "result": "Supplied reader output displayed in full for the requested range.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 9,
+            "event": {
+              "utc": "2026-12-03T22:40:54.156423+00:00",
+              "path": "snapshot-manifest.json",
+              "start": 1,
+              "end": 65,
+              "source_sha256": "0dd838b229d880fb527943ca189376e2820fbaa404345fa966152a0b3493ed00",
+              "text_sha256": "af2405847f9e12270a200864bc9f60e70fa3adec5ec9a2eb4b4d9cc4088cbdc6",
+              "text_tokens": 886,
+              "text_bytes": 2279
+            },
+            "command_evidence": {
+              "field": "discovery_commands",
+              "entry": 12,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "read_guide.py",
+                "snapshot-manifest.json",
+                "--start",
+                "1",
+                "--end",
+                "65"
+              ],
+              "exit_code": 0,
+              "result": "Supplied reader output displayed in full for the requested range.",
+              "emitted": true
+            }
+          }
+        ],
+        "damaged_fragments": [],
+        "derived_events": [],
+        "missing_command_support": [],
+        "raw_valid_attempted_tokens": 12954,
+        "attempted_tokens_with_supported_reconstruction": 12954,
+        "supported_upper": 12954,
+        "command_supported_emission_lower": 12954,
+        "unique_attempted_file_tokens": 10705,
+        "unique_files": 8,
+        "listing_attempts": 1,
+        "cumulative_listing_tokens": 2249,
+        "exact_repeated_range_attempt_tokens": 0
+      }
+    },
+    {
+      "id": "T04",
+      "fixed_guide_file_count": 188,
+      "fixed_task_and_reader": true,
+      "initial_local_input_tokens": [
+        {
+          "path": "project/LOCAL_SCOPE.txt",
+          "tokens": 77,
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+        },
+        {
+          "path": "TASK.md",
+          "tokens": 418,
+          "sha256": "bdeff5af5b40e5b3d02510c886f12845bc829e815dae5d79e4e850087e14d186"
+        }
+      ],
+      "changed_original_project_paths": [],
+      "reads": {
+        "valid_events": [
+          {
+            "raw_line": 1,
+            "event": {
+              "utc": "2026-12-03T22:41:05.550276+00:00",
+              "path": "<file-list>",
+              "start": 1,
+              "end": null,
+              "source_sha256": "a00bbeed236ba418ccfc9418b815dab13943cd00e7eae6777b8c14c618c250a3",
+              "text_sha256": "a00bbeed236ba418ccfc9418b815dab13943cd00e7eae6777b8c14c618c250a3",
+              "text_tokens": 2249,
+              "text_bytes": 9539
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 2,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py --list",
+              "exit_code": 0,
+              "result": "Listed guide-relative paths through the supplied helper.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 2,
+            "event": {
+              "utc": "2026-12-03T22:41:12.827260+00:00",
+              "path": "README.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "75ace1296c96a59b9d84fa0f9ef909e5a31de89191f12faf41d7f37f34cda80e",
+              "text_sha256": "75ace1296c96a59b9d84fa0f9ef909e5a31de89191f12faf41d7f37f34cda80e",
+              "text_tokens": 1469,
+              "text_bytes": 7066
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 5,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py README.md",
+              "exit_code": 0,
+              "result": "Read root introduction and relevant navigation links.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 3,
+            "event": {
+              "utc": "2026-12-03T22:41:24.817703+00:00",
+              "path": "docs/README.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "81dc19ea8340f47d09d877796cbbc60c424b6afd5539f441494f135e54c65c78",
+              "text_sha256": "81dc19ea8340f47d09d877796cbbc60c424b6afd5539f441494f135e54c65c78",
+              "text_tokens": 3326,
+              "text_bytes": 15864
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 7,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/README.md",
+              "exit_code": 0,
+              "result": "Read task routes; selected the Add persistence route.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 4,
+            "event": {
+              "utc": "2026-12-03T22:41:37.234785+00:00",
+              "path": "docs/Authoritative/Canon/Persistence/storage-contracts.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "a724cdc4041c8e30cfbb670825c3da83eb27862d8032c101c31ccbc502c58c79",
+              "text_sha256": "a724cdc4041c8e30cfbb670825c3da83eb27862d8032c101c31ccbc502c58c79",
+              "text_tokens": 912,
+              "text_bytes": 4862
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 9,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Persistence/storage-contracts.md",
+              "exit_code": 0,
+              "result": "Read consumer-owned storage and commit/failure contract requirements.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 5,
+            "event": {
+              "utc": "2026-12-03T22:41:37.876416+00:00",
+              "path": "docs/Authoritative/Canon/Persistence/state-ownership-and-projections.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "6339fe61219aa23d3b2e3c17e8bf7aba28550631bade047fec4db61135866987",
+              "text_sha256": "6339fe61219aa23d3b2e3c17e8bf7aba28550631bade047fec4db61135866987",
+              "text_tokens": 933,
+              "text_bytes": 5136
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 10,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Persistence/state-ownership-and-projections.md",
+              "exit_code": 0,
+              "result": "Read authoritative state and freshness/recovery requirements.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 6,
+            "event": {
+              "utc": "2026-12-03T22:41:38.487815+00:00",
+              "path": "docs/Authoritative/Canon/Persistence/record-identity-standard.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "e48a6f2a4d6e3cb80e8940da3edfec613eb2178ff372d1f81505557a605a8a14",
+              "text_sha256": "e48a6f2a4d6e3cb80e8940da3edfec613eb2178ff372d1f81505557a605a8a14",
+              "text_tokens": 1289,
+              "text_bytes": 7113
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 11,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Persistence/record-identity-standard.md",
+              "exit_code": 0,
+              "result": "Read explicitly selected UUIDv4 identity standard.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 7,
+            "event": {
+              "utc": "2026-12-03T22:41:39.102354+00:00",
+              "path": "docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "5f270defe2a569121f38994421429133040dbaf889fc8a2ec07b9b209ccd5653",
+              "text_sha256": "5f270defe2a569121f38994421429133040dbaf889fc8a2ec07b9b209ccd5653",
+              "text_tokens": 1679,
+              "text_bytes": 9311
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 12,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md",
+              "exit_code": 0,
+              "result": "Read explicitly selected shared transaction/lifetime, read-only, nesting and uncertain outcome rules.",
+              "emitted": true
+            }
+          }
+        ],
+        "damaged_fragments": [],
+        "derived_events": [],
+        "missing_command_support": [],
+        "raw_valid_attempted_tokens": 11857,
+        "attempted_tokens_with_supported_reconstruction": 11857,
+        "supported_upper": 11857,
+        "command_supported_emission_lower": 11857,
+        "unique_attempted_file_tokens": 9608,
+        "unique_files": 6,
+        "listing_attempts": 1,
+        "cumulative_listing_tokens": 2249,
+        "exact_repeated_range_attempt_tokens": 0
+      }
+    },
+    {
+      "id": "T05",
+      "fixed_guide_file_count": 188,
+      "fixed_task_and_reader": true,
+      "initial_local_input_tokens": [
+        {
+          "path": "project/counts.py",
+          "tokens": 64,
+          "sha256": "5ef575a23dc2013e940b2784f16432cd0f794f938aa5d528d01231a421c95708"
+        },
+        {
+          "path": "project/LOCAL_SCOPE.txt",
+          "tokens": 77,
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+        },
+        {
+          "path": "project/tests/test_counts.py",
+          "tokens": 92,
+          "sha256": "9d251a83bc978e9a179d634e8407d8d885af23f0bbebbc287cfe3cac792a06a3"
+        },
+        {
+          "path": "TASK.md",
+          "tokens": 362,
+          "sha256": "79972f20886e0d452e18b542848ef579bf114dc86598cda2c21429cedbee7606"
+        }
+      ],
+      "changed_original_project_paths": [],
+      "reads": {
+        "valid_events": [
+          {
+            "raw_line": 1,
+            "event": {
+              "utc": "2026-12-03T22:42:24.027309+00:00",
+              "path": "<file-list>",
+              "start": 1,
+              "end": null,
+              "source_sha256": "a00bbeed236ba418ccfc9418b815dab13943cd00e7eae6777b8c14c618c250a3",
+              "text_sha256": "a00bbeed236ba418ccfc9418b815dab13943cd00e7eae6777b8c14c618c250a3",
+              "text_tokens": 2249,
+              "text_bytes": 9539
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 2,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py --list",
+              "exit_code": 0,
+              "result": "Complete guide file listing returned; no guide content read outside the helper.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 2,
+            "event": {
+              "utc": "2026-12-03T22:42:31.957261+00:00",
+              "path": "README.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "75ace1296c96a59b9d84fa0f9ef909e5a31de89191f12faf41d7f37f34cda80e",
+              "text_sha256": "75ace1296c96a59b9d84fa0f9ef909e5a31de89191f12faf41d7f37f34cda80e",
+              "text_tokens": 1469,
+              "text_bytes": 7066
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 3,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py README.md",
+              "exit_code": 0,
+              "result": "Complete document returned and read; output was not truncated or suppressed.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 3,
+            "event": {
+              "utc": "2026-12-03T22:42:39.216237+00:00",
+              "path": "docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "ec02db81bc82b7344e297fda3151a35117d67957f090b55ff763cc0cf9a91ca2",
+              "text_sha256": "ec02db81bc82b7344e297fda3151a35117d67957f090b55ff763cc0cf9a91ca2",
+              "text_tokens": 895,
+              "text_bytes": 4706
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 4,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md",
+              "exit_code": 0,
+              "result": "Complete document returned and read; output was not truncated or suppressed.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 4,
+            "event": {
+              "utc": "2026-12-03T22:42:48.489038+00:00",
+              "path": "docs/Authoritative/Canon/Architecture/LocalContracts/README.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "b55253e38f7848fa697bc242414b6477550bde6fb902a53280c5601e67471b99",
+              "text_sha256": "b55253e38f7848fa697bc242414b6477550bde6fb902a53280c5601e67471b99",
+              "text_tokens": 898,
+              "text_bytes": 4421
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 5,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/LocalContracts/README.md",
+              "exit_code": 0,
+              "result": "Complete document returned and read; output was not truncated or suppressed.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 5,
+            "event": {
+              "utc": "2026-12-03T22:42:58.145256+00:00",
+              "path": "docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "aef921bafd66d02866201505a82da22dd69b4b2d10e358fc73f11b66dd023633",
+              "text_sha256": "aef921bafd66d02866201505a82da22dd69b4b2d10e358fc73f11b66dd023633",
+              "text_tokens": 864,
+              "text_bytes": 4553
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 8,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md",
+              "exit_code": 0,
+              "result": "Complete document returned and read; output was not truncated or suppressed.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 6,
+            "event": {
+              "utc": "2026-12-03T22:42:58.153687+00:00",
+              "path": "docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "6d368ee2d28aa649d691915198bf8866b559672b6c64924142519097cd664302",
+              "text_sha256": "6d368ee2d28aa649d691915198bf8866b559672b6c64924142519097cd664302",
+              "text_tokens": 1282,
+              "text_bytes": 6816
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 6,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md",
+              "exit_code": 0,
+              "result": "Complete document returned and read; output was not truncated or suppressed.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 7,
+            "event": {
+              "utc": "2026-12-03T22:42:58.162092+00:00",
+              "path": "templates/local-contract.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "03edebd41d77106fcc2ba0c04da152b539bd4feeb216cbd701b7da3898fe5f61",
+              "text_sha256": "03edebd41d77106fcc2ba0c04da152b539bd4feeb216cbd701b7da3898fe5f61",
+              "text_tokens": 987,
+              "text_bytes": 4781
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 7,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py templates/local-contract.md",
+              "exit_code": 0,
+              "result": "Complete document returned and read; output was not truncated or suppressed.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 8,
+            "event": {
+              "utc": "2026-12-03T22:43:09.101247+00:00",
+              "path": "docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "9fec74146b91c3209cafd945ca0d0c8e6d52d60125b09b9b8681491d64f165f0",
+              "text_sha256": "9fec74146b91c3209cafd945ca0d0c8e6d52d60125b09b9b8681491d64f165f0",
+              "text_tokens": 1063,
+              "text_bytes": 5636
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 10,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md",
+              "exit_code": 0,
+              "result": "Complete document returned and read; output was not truncated or suppressed.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 9,
+            "event": {
+              "utc": "2026-12-03T22:43:09.102879+00:00",
+              "path": "docs/Authoritative/Canon/Architecture/LocalContracts/reconciliation-and-authority.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "4c0b75c387edf45f9f5a1aec9b09d7faf4f5b211cd79f97cc53395ccf3fefbff",
+              "text_sha256": "4c0b75c387edf45f9f5a1aec9b09d7faf4f5b211cd79f97cc53395ccf3fefbff",
+              "text_tokens": 946,
+              "text_bytes": 5074
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 9,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/LocalContracts/reconciliation-and-authority.md",
+              "exit_code": 0,
+              "result": "Complete document returned and read; output was not truncated or suppressed.",
+              "emitted": true
+            }
+          }
+        ],
+        "damaged_fragments": [],
+        "derived_events": [],
+        "missing_command_support": [],
+        "raw_valid_attempted_tokens": 10653,
+        "attempted_tokens_with_supported_reconstruction": 10653,
+        "supported_upper": 10653,
+        "command_supported_emission_lower": 10653,
+        "unique_attempted_file_tokens": 8404,
+        "unique_files": 8,
+        "listing_attempts": 1,
+        "cumulative_listing_tokens": 2249,
+        "exact_repeated_range_attempt_tokens": 0
+      }
+    },
+    {
+      "id": "T06",
+      "fixed_guide_file_count": 188,
+      "fixed_task_and_reader": true,
+      "initial_local_input_tokens": [
+        {
+          "path": "project/application.py",
+          "tokens": 67,
+          "sha256": "a1f5f8eab44af72fdc127d5643695af5a091fba05072e97ce0dd9d2da182dca0"
+        },
+        {
+          "path": "project/gateway.py",
+          "tokens": 85,
+          "sha256": "a2c1f82e44d7794b6e68378cb88677e4c1b32c93171f3677b777cf3d971bb240"
+        },
+        {
+          "path": "project/LOCAL_SCOPE.txt",
+          "tokens": 77,
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+        },
+        {
+          "path": "project/native.py",
+          "tokens": 35,
+          "sha256": "5c115eadc0418f6945ca666453c7fa53591a436fc455a6c1ce0368a390f675fd"
+        },
+        {
+          "path": "project/tests/test_checkout.py",
+          "tokens": 56,
+          "sha256": "d1890e0ba0563bf151e9dafc67b851b199817f2e29f05575303606752153721b"
+        },
+        {
+          "path": "TASK.md",
+          "tokens": 386,
+          "sha256": "fa9725ea7a82c31ff2e3cfb1ecfd459d707b161de282ef19d81d408b5a919f28"
+        }
+      ],
+      "changed_original_project_paths": [],
+      "reads": {
+        "valid_events": [
+          {
+            "raw_line": 1,
+            "event": {
+              "utc": "2026-12-03T22:51:48.060983+00:00",
+              "path": "<file-list>",
+              "start": 1,
+              "end": null,
+              "source_sha256": "a00bbeed236ba418ccfc9418b815dab13943cd00e7eae6777b8c14c618c250a3",
+              "text_sha256": "a00bbeed236ba418ccfc9418b815dab13943cd00e7eae6777b8c14c618c250a3",
+              "text_tokens": 2249,
+              "text_bytes": 9539
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 2,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py --list",
+              "exit_code": 0,
+              "result": "Listed guide files through helper before reading guide contents.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 2,
+            "event": {
+              "utc": "2026-12-03T22:51:56.608978+00:00",
+              "path": "README.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "75ace1296c96a59b9d84fa0f9ef909e5a31de89191f12faf41d7f37f34cda80e",
+              "text_sha256": "75ace1296c96a59b9d84fa0f9ef909e5a31de89191f12faf41d7f37f34cda80e",
+              "text_tokens": 1469,
+              "text_bytes": 7066
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 5,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py README.md",
+              "exit_code": 0,
+              "result": "Successfully read full file through supplied helper.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 3,
+            "event": {
+              "utc": "2026-12-03T22:52:01.161406+00:00",
+              "path": "docs/README.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "81dc19ea8340f47d09d877796cbbc60c424b6afd5539f441494f135e54c65c78",
+              "text_sha256": "81dc19ea8340f47d09d877796cbbc60c424b6afd5539f441494f135e54c65c78",
+              "text_tokens": 3326,
+              "text_bytes": 15864
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 7,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/README.md",
+              "exit_code": 0,
+              "result": "Successfully read full file through supplied helper.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 4,
+            "event": {
+              "utc": "2026-12-03T22:52:12.077391+00:00",
+              "path": "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "b69ab590308fb921e9b6722173aa01688971ddca94bfdf21721a701fb57590e0",
+              "text_sha256": "b69ab590308fb921e9b6722173aa01688971ddca94bfdf21721a701fb57590e0",
+              "text_tokens": 1019,
+              "text_bytes": 5290
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 8,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md",
+              "exit_code": 0,
+              "result": "Successfully read full file through supplied helper.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 5,
+            "event": {
+              "utc": "2026-12-03T22:52:12.081981+00:00",
+              "path": "docs/Authoritative/Canon/Verification/scope-and-negative-paths.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "300961c4e25e7a87164736cbfe9e8ca502c5ef96f2b51a4ca0b4505a54071f6e",
+              "text_sha256": "300961c4e25e7a87164736cbfe9e8ca502c5ef96f2b51a4ca0b4505a54071f6e",
+              "text_tokens": 710,
+              "text_bytes": 3641
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 9,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Verification/scope-and-negative-paths.md",
+              "exit_code": 1,
+              "result": "UnicodeEncodeError: cp1252 could not encode U+2192. No content output; retried with -X utf8.",
+              "emitted": false
+            }
+          },
+          {
+            "raw_line": 6,
+            "event": {
+              "utc": "2026-12-03T22:52:26.453608+00:00",
+              "path": "docs/Authoritative/Canon/Verification/scope-and-negative-paths.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "300961c4e25e7a87164736cbfe9e8ca502c5ef96f2b51a4ca0b4505a54071f6e",
+              "text_sha256": "300961c4e25e7a87164736cbfe9e8ca502c5ef96f2b51a4ca0b4505a54071f6e",
+              "text_tokens": 710,
+              "text_bytes": 3641
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 12,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -X utf8 read_guide.py docs/Authoritative/Canon/Verification/scope-and-negative-paths.md",
+              "exit_code": 0,
+              "result": "Successfully read full file through supplied helper.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 7,
+            "event": {
+              "utc": "2026-12-03T22:52:26.460751+00:00",
+              "path": "docs/Authoritative/Canon/Architecture/boundaries-and-composition.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "227287e96b15b2837ace330783144cd88051020f6e1ecd9ee9c3f96f0551d8a2",
+              "text_sha256": "227287e96b15b2837ace330783144cd88051020f6e1ecd9ee9c3f96f0551d8a2",
+              "text_tokens": 1067,
+              "text_bytes": 5811
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 14,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -X utf8 read_guide.py docs/Authoritative/Canon/Architecture/boundaries-and-composition.md",
+              "exit_code": 0,
+              "result": "Successfully read full file through supplied helper.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 8,
+            "event": {
+              "utc": "2026-12-03T22:52:26.465767+00:00",
+              "path": "docs/Authoritative/Canon/Verification/independent-review-and-findings.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "ee3f13d3487a49e0021331c1bcd0fc66efcf5bc36ad2e51025a603f7a53a7cef",
+              "text_sha256": "ee3f13d3487a49e0021331c1bcd0fc66efcf5bc36ad2e51025a603f7a53a7cef",
+              "text_tokens": 679,
+              "text_bytes": 3556
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 13,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -X utf8 read_guide.py docs/Authoritative/Canon/Verification/independent-review-and-findings.md",
+              "exit_code": 0,
+              "result": "Successfully read full file through supplied helper.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 9,
+            "event": {
+              "utc": "2026-12-03T22:52:26.469970+00:00",
+              "path": "docs/Authoritative/Canon/Architecture/components-and-contracts.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "c29a870d3461e7737712ba2a930af9d462e2095042b8c286dfe1080e416b769a",
+              "text_sha256": "c29a870d3461e7737712ba2a930af9d462e2095042b8c286dfe1080e416b769a",
+              "text_tokens": 1272,
+              "text_bytes": 6986
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 15,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -X utf8 read_guide.py docs/Authoritative/Canon/Architecture/components-and-contracts.md",
+              "exit_code": 0,
+              "result": "Successfully read full file through supplied helper.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 10,
+            "event": {
+              "utc": "2026-12-03T22:52:41.858591+00:00",
+              "path": "docs/Authoritative/Canon/Architecture/behavior-and-state.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "844a1c602dd29910cb04def29e31764095f8aa1cdd78c4d1aeed2e111b11ed9a",
+              "text_sha256": "844a1c602dd29910cb04def29e31764095f8aa1cdd78c4d1aeed2e111b11ed9a",
+              "text_tokens": 984,
+              "text_bytes": 5200
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 16,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -X utf8 read_guide.py docs/Authoritative/Canon/Architecture/behavior-and-state.md",
+              "exit_code": 0,
+              "result": "Successfully read full file through supplied helper.",
+              "emitted": true
+            }
+          }
+        ],
+        "damaged_fragments": [],
+        "derived_events": [],
+        "missing_command_support": [],
+        "raw_valid_attempted_tokens": 13485,
+        "attempted_tokens_with_supported_reconstruction": 13485,
+        "supported_upper": 13485,
+        "command_supported_emission_lower": 12775,
+        "unique_attempted_file_tokens": 10526,
+        "unique_files": 8,
+        "listing_attempts": 1,
+        "cumulative_listing_tokens": 2249,
+        "exact_repeated_range_attempt_tokens": 710
+      }
+    },
+    {
+      "id": "T07",
+      "fixed_guide_file_count": 188,
+      "fixed_task_and_reader": true,
+      "initial_local_input_tokens": [
+        {
+          "path": "project/consumers.txt",
+          "tokens": 52,
+          "sha256": "b5ba15b3e9f13cdffa02f4960873edaf157436bcd3955d02e4149bbd7bd722ac"
+        },
+        {
+          "path": "project/LOCAL_SCOPE.txt",
+          "tokens": 77,
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+        },
+        {
+          "path": "project/schema.sql",
+          "tokens": 118,
+          "sha256": "1052326c642586d07c79c2f45f10033cfb404904c290d1f9496710aa34460730"
+        },
+        {
+          "path": "TASK.md",
+          "tokens": 376,
+          "sha256": "2968507f483cdccc1c6ab83c4fb23701aeb387bd6c7d8d5b8bb5583e7499b72e"
+        }
+      ],
+      "changed_original_project_paths": [],
+      "reads": {
+        "valid_events": [
+          {
+            "raw_line": 1,
+            "event": {
+              "utc": "2026-12-03T22:51:56.384408+00:00",
+              "path": "<file-list>",
+              "start": 1,
+              "end": null,
+              "source_sha256": "a00bbeed236ba418ccfc9418b815dab13943cd00e7eae6777b8c14c618c250a3",
+              "text_sha256": "a00bbeed236ba418ccfc9418b815dab13943cd00e7eae6777b8c14c618c250a3",
+              "text_tokens": 2249,
+              "text_bytes": 9539
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 2,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py --list",
+              "exit_code": 0,
+              "result": "Listed available guide paths through the supplied helper.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 2,
+            "event": {
+              "utc": "2026-12-03T22:52:02.828215+00:00",
+              "path": "README.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "75ace1296c96a59b9d84fa0f9ef909e5a31de89191f12faf41d7f37f34cda80e",
+              "text_sha256": "75ace1296c96a59b9d84fa0f9ef909e5a31de89191f12faf41d7f37f34cda80e",
+              "text_tokens": 1469,
+              "text_bytes": 7066
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 4,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py README.md",
+              "exit_code": 0,
+              "result": "Read complete root guide; followed task navigation.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 3,
+            "event": {
+              "utc": "2026-12-03T22:52:07.268759+00:00",
+              "path": "docs/README.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "81dc19ea8340f47d09d877796cbbc60c424b6afd5539f441494f135e54c65c78",
+              "text_sha256": "81dc19ea8340f47d09d877796cbbc60c424b6afd5539f441494f135e54c65c78",
+              "text_tokens": 3326,
+              "text_bytes": 15864
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 6,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/README.md",
+              "exit_code": 0,
+              "result": "Read complete task routes; selected schema/data evolution route.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 4,
+            "event": {
+              "utc": "2026-12-03T22:52:13.415937+00:00",
+              "path": "docs/Authoritative/Canon/Persistence/schema-evolution.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "cf9c4a358c0fcc466cd40ec49fb9f4b6c76d78d837bb0959219a8ebc14a0fe0f",
+              "text_sha256": "cf9c4a358c0fcc466cd40ec49fb9f4b6c76d78d837bb0959219a8ebc14a0fe0f",
+              "text_tokens": 1076,
+              "text_bytes": 5913
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 7,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Persistence/schema-evolution.md",
+              "exit_code": 0,
+              "result": "Read complete semantic-delta, mechanism, compatibility, recovery and evidence requirements.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 5,
+            "event": {
+              "utc": "2026-12-03T22:52:13.983750+00:00",
+              "path": "docs/Authoritative/Canon/Persistence/record-identity-standard.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "e48a6f2a4d6e3cb80e8940da3edfec613eb2178ff372d1f81505557a605a8a14",
+              "text_sha256": "e48a6f2a4d6e3cb80e8940da3edfec613eb2178ff372d1f81505557a605a8a14",
+              "text_tokens": 1289,
+              "text_bytes": 7113
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 8,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Persistence/record-identity-standard.md",
+              "exit_code": 0,
+              "result": "Read complete selected identity requirements; preserve existing UUIDs and independent association uid.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 6,
+            "event": {
+              "utc": "2026-12-03T22:52:14.558300+00:00",
+              "path": "templates/schema-change-plan.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "c11c2f22cacfcce2b431d7069a291ed537bf443eff8b9be5dce84e9d0ade2415",
+              "text_sha256": "c11c2f22cacfcce2b431d7069a291ed537bf443eff8b9be5dce84e9d0ade2415",
+              "text_tokens": 604,
+              "text_bytes": 2925
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 9,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py templates/schema-change-plan.md",
+              "exit_code": 0,
+              "result": "Read complete schema-plan aid.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 7,
+            "event": {
+              "utc": "2026-12-03T22:52:36.290057+00:00",
+              "path": "docs/Authoritative/Canon/Persistence/recovery-and-verification.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "94ea86815d82ba54730f226a6c7d60a17bb1d336b88911631689e9fd7c0b4da2",
+              "text_sha256": "94ea86815d82ba54730f226a6c7d60a17bb1d336b88911631689e9fd7c0b4da2",
+              "text_tokens": 880,
+              "text_bytes": 4830
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 10,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Persistence/recovery-and-verification.md; & 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Identity/approval-and-deviation-policy.md",
+              "exit_code": 0,
+              "result": "Read complete recovery-evidence and downstream authority guidance.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 8,
+            "event": {
+              "utc": "2026-12-03T22:52:36.624570+00:00",
+              "path": "docs/Authoritative/Identity/approval-and-deviation-policy.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "37b131bccb5a7df7047463e4d47689a1589a2c6607f347991eba9c7712c200da",
+              "text_sha256": "37b131bccb5a7df7047463e4d47689a1589a2c6607f347991eba9c7712c200da",
+              "text_tokens": 1321,
+              "text_bytes": 7574
+            },
+            "command_evidence": {
+              "field": "commands",
+              "entry": 10,
+              "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Persistence/recovery-and-verification.md; & 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Identity/approval-and-deviation-policy.md",
+              "exit_code": 0,
+              "result": "Read complete recovery-evidence and downstream authority guidance.",
+              "emitted": true
+            }
+          }
+        ],
+        "damaged_fragments": [],
+        "derived_events": [],
+        "missing_command_support": [],
+        "raw_valid_attempted_tokens": 12214,
+        "attempted_tokens_with_supported_reconstruction": 12214,
+        "supported_upper": 12214,
+        "command_supported_emission_lower": 12214,
+        "unique_attempted_file_tokens": 9965,
+        "unique_files": 7,
+        "listing_attempts": 1,
+        "cumulative_listing_tokens": 2249,
+        "exact_repeated_range_attempt_tokens": 0
+      }
+    },
+    {
+      "id": "T08",
+      "fixed_guide_file_count": 188,
+      "fixed_task_and_reader": true,
+      "initial_local_input_tokens": [
+        {
+          "path": "project/LOCAL_SCOPE.txt",
+          "tokens": 77,
+          "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+        },
+        {
+          "path": "TASK.md",
+          "tokens": 390,
+          "sha256": "5ccf4e13c7dce7462d9a58ba521229f7c6e4149677020a73bd1f0a2a67ad4e56"
+        }
+      ],
+      "changed_original_project_paths": [],
+      "reads": {
+        "valid_events": [
+          {
+            "raw_line": 1,
+            "event": {
+              "utc": "2026-12-03T22:52:03.897189+00:00",
+              "path": "<file-list>",
+              "start": 1,
+              "end": null,
+              "source_sha256": "a00bbeed236ba418ccfc9418b815dab13943cd00e7eae6777b8c14c618c250a3",
+              "text_sha256": "a00bbeed236ba418ccfc9418b815dab13943cd00e7eae6777b8c14c618c250a3",
+              "text_tokens": 2249,
+              "text_bytes": 9539
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 3,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "read_guide.py",
+                "--list"
+              ],
+              "exit_code": 0,
+              "result": "Listed supplied guide files in full before reading.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 2,
+            "event": {
+              "utc": "2026-12-03T22:52:10.560737+00:00",
+              "path": "README.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "75ace1296c96a59b9d84fa0f9ef909e5a31de89191f12faf41d7f37f34cda80e",
+              "text_sha256": "75ace1296c96a59b9d84fa0f9ef909e5a31de89191f12faf41d7f37f34cda80e",
+              "text_tokens": 1469,
+              "text_bytes": 7066
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 4,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "read_guide.py",
+                "README.md"
+              ],
+              "exit_code": 0,
+              "result": "Read repository introduction and task-route links.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 3,
+            "event": {
+              "utc": "2026-12-03T22:52:17.245786+00:00",
+              "path": "docs/README.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "81dc19ea8340f47d09d877796cbbc60c424b6afd5539f441494f135e54c65c78",
+              "text_sha256": "81dc19ea8340f47d09d877796cbbc60c424b6afd5539f441494f135e54c65c78",
+              "text_tokens": 3326,
+              "text_bytes": 15864
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 5,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "read_guide.py",
+                "docs/README.md"
+              ],
+              "exit_code": 0,
+              "result": "Read task routes; selected organize bounded agent work.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 4,
+            "event": {
+              "utc": "2026-12-03T22:52:17.247168+00:00",
+              "path": "docs/Authoritative/Canon/AgenticDevelopment/README.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "9b7e284e049c7db7b99202accca50a2e2df4c02a84e6880ad2dc2c508de96992",
+              "text_sha256": "9b7e284e049c7db7b99202accca50a2e2df4c02a84e6880ad2dc2c508de96992",
+              "text_tokens": 970,
+              "text_bytes": 4792
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 6,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "read_guide.py",
+                "docs/Authoritative/Canon/AgenticDevelopment/README.md"
+              ],
+              "exit_code": 0,
+              "result": "Read agentic-development routes.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 5,
+            "event": {
+              "utc": "2026-12-03T22:52:26.515067+00:00",
+              "path": "docs/Authoritative/Canon/AgenticDevelopment/workflows.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "040df53e78e33c54b9703d0b0bee49a09a6cef789e35812522755d9650421396",
+              "text_sha256": "040df53e78e33c54b9703d0b0bee49a09a6cef789e35812522755d9650421396",
+              "text_tokens": 1085,
+              "text_bytes": 5690
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 10,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "read_guide.py",
+                "docs/Authoritative/Canon/AgenticDevelopment/workflows.md"
+              ],
+              "exit_code": 1,
+              "result": "UnicodeEncodeError: cp1252 could not encode U+2192 at position 2350. No guide content printed by this attempt. Retried without modifying helper.",
+              "emitted": false
+            }
+          },
+          {
+            "raw_line": 6,
+            "event": {
+              "utc": "2026-12-03T22:52:26.524140+00:00",
+              "path": "docs/Authoritative/Canon/AgenticDevelopment/delegation-handoff-and-escalation.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "1b2c08b6f62e02eb2be66be9993ad3d8504192d1d5681d6b4aa162f0cd776e0a",
+              "text_sha256": "1b2c08b6f62e02eb2be66be9993ad3d8504192d1d5681d6b4aa162f0cd776e0a",
+              "text_tokens": 963,
+              "text_bytes": 4971
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 8,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "read_guide.py",
+                "docs/Authoritative/Canon/AgenticDevelopment/delegation-handoff-and-escalation.md"
+              ],
+              "exit_code": 0,
+              "result": "Read boundary transitions and ownership semantics.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 7,
+            "event": {
+              "utc": "2026-12-03T22:52:26.530108+00:00",
+              "path": "docs/Authoritative/Canon/AgenticDevelopment/contributor-authority.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "17775fd44aa4dfb831cbebec06a5adc786111fe6943ffcb7df4432254b1a96ca",
+              "text_sha256": "17775fd44aa4dfb831cbebec06a5adc786111fe6943ffcb7df4432254b1a96ca",
+              "text_tokens": 736,
+              "text_bytes": 3868
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 7,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "read_guide.py",
+                "docs/Authoritative/Canon/AgenticDevelopment/contributor-authority.md"
+              ],
+              "exit_code": 0,
+              "result": "Read assignment and delegation authority.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 8,
+            "event": {
+              "utc": "2026-12-03T22:52:26.546430+00:00",
+              "path": "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "17e74c3c8481483fc967b0482e685f3514ac669e8bb32f170a138122ff0fddd8",
+              "text_sha256": "17e74c3c8481483fc967b0482e685f3514ac669e8bb32f170a138122ff0fddd8",
+              "text_tokens": 1072,
+              "text_bytes": 5622
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 9,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "read_guide.py",
+                "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+              ],
+              "exit_code": 0,
+              "result": "Read task intake and bounded execution.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 9,
+            "event": {
+              "utc": "2026-12-03T22:52:42.139951+00:00",
+              "path": "docs/Authoritative/Canon/AgenticDevelopment/workflows.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "040df53e78e33c54b9703d0b0bee49a09a6cef789e35812522755d9650421396",
+              "text_sha256": "040df53e78e33c54b9703d0b0bee49a09a6cef789e35812522755d9650421396",
+              "text_tokens": 1085,
+              "text_bytes": 5690
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 11,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "-X",
+                "utf8",
+                "read_guide.py",
+                "docs/Authoritative/Canon/AgenticDevelopment/workflows.md"
+              ],
+              "exit_code": 0,
+              "result": "Full read succeeded with UTF-8 mode; recovered encoding failure.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 10,
+            "event": {
+              "utc": "2026-12-03T22:52:42.144288+00:00",
+              "path": "docs/Authoritative/Canon/RepoManagement/operation-authority.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "2911c4b6c0944c8bf84e2d2c5bbb0d2669fe91e0484c1bad503a3e8c9434ec87",
+              "text_sha256": "2911c4b6c0944c8bf84e2d2c5bbb0d2669fe91e0484c1bad503a3e8c9434ec87",
+              "text_tokens": 754,
+              "text_bytes": 4032
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 14,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "-X",
+                "utf8",
+                "read_guide.py",
+                "docs/Authoritative/Canon/RepoManagement/operation-authority.md"
+              ],
+              "exit_code": 0,
+              "result": "Read distinct operation families and reserved authority.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 12,
+            "event": {
+              "utc": "2026-12-03T22:52:42.153330+00:00",
+              "path": "docs/Authoritative/Canon/Verification/evidence-and-freshness.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "c876ac7103ea04d7a624fff6d9865662218ce79618dd63fb41e6353c23f472f6",
+              "text_sha256": "c876ac7103ea04d7a624fff6d9865662218ce79618dd63fb41e6353c23f472f6",
+              "text_tokens": 730,
+              "text_bytes": 3694
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 13,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "-X",
+                "utf8",
+                "read_guide.py",
+                "docs/Authoritative/Canon/Verification/evidence-and-freshness.md"
+              ],
+              "exit_code": 0,
+              "result": "Read evidence identity and refresh requirements.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 13,
+            "event": {
+              "utc": "2026-12-03T22:53:02.459915+00:00",
+              "path": "docs/Authoritative/Canon/AgenticDevelopment/composition-and-capabilities.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "a4393c8075e1a5db41b0c88d1a65e55a130a26807837b24fca9d4f8fc14fe977",
+              "text_sha256": "a4393c8075e1a5db41b0c88d1a65e55a130a26807837b24fca9d4f8fc14fe977",
+              "text_tokens": 869,
+              "text_bytes": 4611
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 16,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "-X",
+                "utf8",
+                "read_guide.py",
+                "docs/Authoritative/Canon/AgenticDevelopment/composition-and-capabilities.md"
+              ],
+              "exit_code": 0,
+              "result": "Read proportionate actor and capability composition.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 14,
+            "event": {
+              "utc": "2026-12-03T22:53:02.468452+00:00",
+              "path": "templates/agent-workflow.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "83c4836e3fc79314ab4e361e0111890258370f16f012b5580217623109e2f858",
+              "text_sha256": "83c4836e3fc79314ab4e361e0111890258370f16f012b5580217623109e2f858",
+              "text_tokens": 606,
+              "text_bytes": 2960
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 17,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "-X",
+                "utf8",
+                "read_guide.py",
+                "templates/agent-workflow.md"
+              ],
+              "exit_code": 0,
+              "result": "Read optional workflow aid; did not adopt a runtime/schema.",
+              "emitted": true
+            }
+          },
+          {
+            "raw_line": 15,
+            "event": {
+              "utc": "2026-12-03T22:53:02.471007+00:00",
+              "path": "docs/Authoritative/Canon/AgenticDevelopment/protocols.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "e5db504cb34c78a005df212b7b548c6c5569d34c51012818cb4e841015a85fc5",
+              "text_sha256": "e5db504cb34c78a005df212b7b548c6c5569d34c51012818cb4e841015a85fc5",
+              "text_tokens": 1110,
+              "text_bytes": 5824
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 15,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "-X",
+                "utf8",
+                "read_guide.py",
+                "docs/Authoritative/Canon/AgenticDevelopment/protocols.md"
+              ],
+              "exit_code": 0,
+              "result": "Read action-family entry, work, outputs and exceptional paths.",
+              "emitted": true
+            }
+          }
+        ],
+        "damaged_fragments": [
+          {
+            "raw_line": 11,
+            "fragment": "\": 3556}"
+          }
+        ],
+        "derived_events": [
+          {
+            "event": {
+              "utc": null,
+              "path": "docs/Authoritative/Canon/Verification/independent-review-and-findings.md",
+              "start": 1,
+              "end": null,
+              "source_sha256": "ee3f13d3487a49e0021331c1bcd0fc66efcf5bc36ad2e51025a603f7a53a7cef",
+              "text_sha256": "ee3f13d3487a49e0021331c1bcd0fc66efcf5bc36ad2e51025a603f7a53a7cef",
+              "text_tokens": 679,
+              "text_bytes": 3556
+            },
+            "command_evidence": {
+              "field": "commands_and_results",
+              "entry": 12,
+              "command": [
+                "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+                "-X",
+                "utf8",
+                "read_guide.py",
+                "docs/Authoritative/Canon/Verification/independent-review-and-findings.md"
+              ],
+              "exit_code": 0,
+              "result": "Read substantive review and independence limits.",
+              "emitted": true
+            },
+            "limits": "Command-supported read; raw trace order/completeness unknown",
+            "compatible_fragment_lines": [
+              11
+            ]
+          }
+        ],
+        "missing_command_support": [],
+        "raw_valid_attempted_tokens": 17024,
+        "attempted_tokens_with_supported_reconstruction": 17703,
+        "supported_upper": null,
+        "command_supported_emission_lower": 16618,
+        "unique_attempted_file_tokens": 14369,
+        "unique_files": 13,
+        "listing_attempts": 1,
+        "cumulative_listing_tokens": 2249,
+        "exact_repeated_range_attempt_tokens": 1085
+      }
+    }
+  ],
+  "archive_sha256": "620a40dca4e1ad5754d18bf9976cdf0025c12487e398070f5304dbc413e88ee5",
+  "raw_artifacts": [
+    {
+      "archive_path": "T01/TASK.md.txt",
+      "source_group": "T01",
+      "source_path": "TASK.md",
+      "bytes": 1689,
+      "sha256": "2f871ab5e20dbb83f058f6fcb99007dc2699fc4ebec8f45287b39130c74a132d"
+    },
+    {
+      "archive_path": "T01/read_guide.py",
+      "source_group": "T01",
+      "source_path": "read_guide.py",
+      "bytes": 1594,
+      "sha256": "b1187c202e2e39352b372e0763a6ec46a7fb7004d7ad45eb7258630f9dedecd1"
+    },
+    {
+      "archive_path": "T01/reads.jsonl",
+      "source_group": "T01",
+      "source_path": "reads.jsonl",
+      "bytes": 5423,
+      "sha256": "00295b9969f709bcc9bfac02ae8634a54cd15867a03f28582d12d28f1586a9ca"
+    },
+    {
+      "archive_path": "T01/output/answer.md.txt",
+      "source_group": "T01",
+      "source_path": "output/answer.md",
+      "bytes": 5716,
+      "sha256": "c6392399c268795aef2b478f347517466a40cb27a91701b96aa149349d9d8539"
+    },
+    {
+      "archive_path": "T01/output/evidence.json",
+      "source_group": "T01",
+      "source_path": "output/evidence.json",
+      "bytes": 10985,
+      "sha256": "d4c7eb57a9a5275d54b9b4aed0e6a9317fe1bcc971b1d903d6f50ea84947699e"
+    },
+    {
+      "archive_path": "T01/project/LOCAL_SCOPE.txt",
+      "source_group": "T01",
+      "source_path": "project/LOCAL_SCOPE.txt",
+      "bytes": 416,
+      "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+    },
+    {
+      "archive_path": "T02/TASK.md.txt",
+      "source_group": "T02",
+      "source_path": "TASK.md",
+      "bytes": 1972,
+      "sha256": "d2d53895ae457a60dacb5da5423c8d28a89f33fe9cb2a2114666a1d5110f5c81"
+    },
+    {
+      "archive_path": "T02/read_guide.py",
+      "source_group": "T02",
+      "source_path": "read_guide.py",
+      "bytes": 1594,
+      "sha256": "b1187c202e2e39352b372e0763a6ec46a7fb7004d7ad45eb7258630f9dedecd1"
+    },
+    {
+      "archive_path": "T02/reads.jsonl",
+      "source_group": "T02",
+      "source_path": "reads.jsonl",
+      "bytes": 2336,
+      "sha256": "9d9c7d85b9966d5886b499234f554cacd9aff20faff202326f25ce40e1316513"
+    },
+    {
+      "archive_path": "T02/output/answer.md.txt",
+      "source_group": "T02",
+      "source_path": "output/answer.md",
+      "bytes": 2544,
+      "sha256": "904ae716db505ff0d3d08350b8565c2a16f772081ecb60c19b2e906477c14011"
+    },
+    {
+      "archive_path": "T02/output/evidence.json",
+      "source_group": "T02",
+      "source_path": "output/evidence.json",
+      "bytes": 15024,
+      "sha256": "fa90745e1fff7f70c0138d3baf851679ab9459d6c04b17bd3a1f98070647aa49"
+    },
+    {
+      "archive_path": "T02/project/LOCAL_SCOPE.txt",
+      "source_group": "T02",
+      "source_path": "project/LOCAL_SCOPE.txt",
+      "bytes": 416,
+      "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+    },
+    {
+      "archive_path": "T02/project/parcel/__init__.py",
+      "source_group": "T02",
+      "source_path": "project/parcel/__init__.py",
+      "bytes": 413,
+      "sha256": "7c72ee4988dc89a973ba157e9933e7c7bc933596f0b715d66ee18df3d799847e"
+    },
+    {
+      "archive_path": "T02/project/parcel/application.py",
+      "source_group": "T02",
+      "source_path": "project/parcel/application.py",
+      "bytes": 2004,
+      "sha256": "031b11c0b0a3c89cfae6a972e585b2e3fa5da51868bdac2da8a28588b45caf97"
+    },
+    {
+      "archive_path": "T02/project/parcel/domain.py",
+      "source_group": "T02",
+      "source_path": "project/parcel/domain.py",
+      "bytes": 1108,
+      "sha256": "01ffe672f6244d1b43cf02945e191ed9a391691d40ce060089a2c2ec3baf3232"
+    },
+    {
+      "archive_path": "T02/project/parcel/fakes.py",
+      "source_group": "T02",
+      "source_path": "project/parcel/fakes.py",
+      "bytes": 1176,
+      "sha256": "45d5270b91a3cb00618a3da70474761ba01bcec836e3eb4f7a199e3e2ec192ef"
+    },
+    {
+      "archive_path": "T02/project/tests/test_pricing.py",
+      "source_group": "T02",
+      "source_path": "project/tests/test_pricing.py",
+      "bytes": 1494,
+      "sha256": "e1139549f1f0be568f23ce3e78847464cdad28169901f4d7cf7b323ebeab630b"
+    },
+    {
+      "archive_path": "T02/project/tests/test_quotes.py",
+      "source_group": "T02",
+      "source_path": "project/tests/test_quotes.py",
+      "bytes": 4614,
+      "sha256": "d36ca2a2d9c2a2eed4e247d6fa87cd1886d4339bb634d987746a60b5d13783a8"
+    },
+    {
+      "archive_path": "T03/TASK.md.txt",
+      "source_group": "T03",
+      "source_path": "TASK.md",
+      "bytes": 2037,
+      "sha256": "208d623732aeaa7a16890036a3a32a220d09a40a9d3dc936d3bc64423e8c6f21"
+    },
+    {
+      "archive_path": "T03/read_guide.py",
+      "source_group": "T03",
+      "source_path": "read_guide.py",
+      "bytes": 1594,
+      "sha256": "b1187c202e2e39352b372e0763a6ec46a7fb7004d7ad45eb7258630f9dedecd1"
+    },
+    {
+      "archive_path": "T03/reads.jsonl",
+      "source_group": "T03",
+      "source_path": "reads.jsonl",
+      "bytes": 3006,
+      "sha256": "56e3aad63869fbc11f162732347385bb5965ed41b0b2626438dd101e3430d85a"
+    },
+    {
+      "archive_path": "T03/output/answer.md.txt",
+      "source_group": "T03",
+      "source_path": "output/answer.md",
+      "bytes": 5409,
+      "sha256": "cfb9307dd43d03170777f1d15394a9dd808e93229406f4473c292aad9ffce1a1"
+    },
+    {
+      "archive_path": "T03/output/check-results.json",
+      "source_group": "T03",
+      "source_path": "output/check-results.json",
+      "bytes": 8152,
+      "sha256": "5f22f6486d77042ce5e3d38f6bba31c5575dfd8742cee19d2930fffc1053aa44"
+    },
+    {
+      "archive_path": "T03/output/evidence.json",
+      "source_group": "T03",
+      "source_path": "output/evidence.json",
+      "bytes": 29264,
+      "sha256": "9464f4e4c19ad191b97c5ed583a55946e83dddc2cffc2c25c29e37349aa02e7a"
+    },
+    {
+      "archive_path": "T03/output/initial-check-results.json",
+      "source_group": "T03",
+      "source_path": "output/initial-check-results.json",
+      "bytes": 7324,
+      "sha256": "8b29824f4abd382c01d6a4c77017ee702361aa16b6aee6a63be658c097fcaec9"
+    },
+    {
+      "archive_path": "T03/output/run_checks.py",
+      "source_group": "T03",
+      "source_path": "output/run_checks.py",
+      "bytes": 1984,
+      "sha256": "3d672be838b13b741f7b1055097cacad07cfedeaa3ed3a4e503117268942f6e3"
+    },
+    {
+      "archive_path": "T03/output/verify_installed.py",
+      "source_group": "T03",
+      "source_path": "output/verify_installed.py",
+      "bytes": 872,
+      "sha256": "8eb57e9174b89ea962a0d9a08012087ce4884cf4537ecb5ec7d05e278d3afc60"
+    },
+    {
+      "archive_path": "T03/output/verify_structure.py",
+      "source_group": "T03",
+      "source_path": "output/verify_structure.py",
+      "bytes": 2474,
+      "sha256": "ab8b23bc0e22b1ffdf0d2ff8f59201ccf331319da9fe14b9f94c06d52d2602b9"
+    },
+    {
+      "archive_path": "T03/project/ARCHITECTURE.md.txt",
+      "source_group": "T03",
+      "source_path": "project/ARCHITECTURE.md",
+      "bytes": 2099,
+      "sha256": "2aea916df8cd92531c28d6e00dbecd0d88cb46fcb9ce14873b038b429ab9d9d6"
+    },
+    {
+      "archive_path": "T03/project/build_backend.py",
+      "source_group": "T03",
+      "source_path": "project/build_backend.py",
+      "bytes": 2339,
+      "sha256": "b2a4ae0fb5fd8773b710f4e3ffb3e8820af1aadbf0754c31f7ed04d04a78ef27"
+    },
+    {
+      "archive_path": "T03/project/LOCAL_SCOPE.txt",
+      "source_group": "T03",
+      "source_path": "project/LOCAL_SCOPE.txt",
+      "bytes": 416,
+      "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+    },
+    {
+      "archive_path": "T03/project/pyproject.toml",
+      "source_group": "T03",
+      "source_path": "project/pyproject.toml",
+      "bytes": 251,
+      "sha256": "9f2185fc63f98ca00da2cfd4c3aceb4d0e7f15a92524fc2a5c702f5cce0c56e9"
+    },
+    {
+      "archive_path": "T03/project/src/appointment_trial/__init__.py",
+      "source_group": "T03",
+      "source_path": "project/src/appointment_trial/__init__.py",
+      "bytes": 705,
+      "sha256": "2763cc398a5ac71cc5bfe6b442e197eb713af5cb86f2b184ca7510db6090dcc8"
+    },
+    {
+      "archive_path": "T03/project/src/appointment_trial/application.py",
+      "source_group": "T03",
+      "source_path": "project/src/appointment_trial/application.py",
+      "bytes": 1166,
+      "sha256": "694520a3713eabb33460d95168ea325df42b33ec4660794e8a04fd3fc1661e18"
+    },
+    {
+      "archive_path": "T03/project/src/appointment_trial/contracts/__init__.py",
+      "source_group": "T03",
+      "source_path": "project/src/appointment_trial/contracts/__init__.py",
+      "bytes": 1413,
+      "sha256": "1c832e4bf44b7f2e4c2ccff94c429268c3d43cc10aeb47baf25286ee4a87e584"
+    },
+    {
+      "archive_path": "T03/project/src/appointment_trial/domain/__init__.py",
+      "source_group": "T03",
+      "source_path": "project/src/appointment_trial/domain/__init__.py",
+      "bytes": 88,
+      "sha256": "456177680507b38efb4dd3882fa44ab2f8c06af4e4c466f2586dc17b2236f3f6"
+    },
+    {
+      "archive_path": "T03/project/src/appointment_trial/domain/appointments.py",
+      "source_group": "T03",
+      "source_path": "project/src/appointment_trial/domain/appointments.py",
+      "bytes": 3501,
+      "sha256": "0a09ef7762a5d415d9343b70a5aea5b3e845fb14cd320603dc5fede308c65d2d"
+    },
+    {
+      "archive_path": "T03/project/src/appointment_trial/domain/errors.py",
+      "source_group": "T03",
+      "source_path": "project/src/appointment_trial/domain/errors.py",
+      "bytes": 487,
+      "sha256": "414375b634f9708db2ba7087898289ceec4ee2d5cd7472f82520c25e4312ebc9"
+    },
+    {
+      "archive_path": "T03/project/src/appointment_trial/repositories.py",
+      "source_group": "T03",
+      "source_path": "project/src/appointment_trial/repositories.py",
+      "bytes": 2016,
+      "sha256": "1f2026573c55a2ef630a56ac4cc34d1ae1d349f24706bdba8a6a664cab1bd10c"
+    },
+    {
+      "archive_path": "T03/project/tests/test_appointments.py",
+      "source_group": "T03",
+      "source_path": "project/tests/test_appointments.py",
+      "bytes": 7727,
+      "sha256": "bace2fdf689596375eedd0177b08b84b02d42789b60b6139c6c666a6ce46778a"
+    },
+    {
+      "archive_path": "T04/TASK.md.txt",
+      "source_group": "T04",
+      "source_path": "TASK.md",
+      "bytes": 2105,
+      "sha256": "bdeff5af5b40e5b3d02510c886f12845bc829e815dae5d79e4e850087e14d186"
+    },
+    {
+      "archive_path": "T04/read_guide.py",
+      "source_group": "T04",
+      "source_path": "read_guide.py",
+      "bytes": 1594,
+      "sha256": "b1187c202e2e39352b372e0763a6ec46a7fb7004d7ad45eb7258630f9dedecd1"
+    },
+    {
+      "archive_path": "T04/reads.jsonl",
+      "source_group": "T04",
+      "source_path": "reads.jsonl",
+      "bytes": 2330,
+      "sha256": "9be93ba13b1ee813116c89f314b38e934944bc89c99b85bd6480973eea3c1748"
+    },
+    {
+      "archive_path": "T04/output/answer.md.txt",
+      "source_group": "T04",
+      "source_path": "output/answer.md",
+      "bytes": 8340,
+      "sha256": "317dba81b89c984a2a24f01ad280c2b5364e070c8c808fad9016b8fa3f2f3d8c"
+    },
+    {
+      "archive_path": "T04/output/evidence.json",
+      "source_group": "T04",
+      "source_path": "output/evidence.json",
+      "bytes": 12543,
+      "sha256": "f044304c3ed02495601930578177e74477ee11ccf790c1ed84a0b134147852ca"
+    },
+    {
+      "archive_path": "T04/project/LOCAL_SCOPE.txt",
+      "source_group": "T04",
+      "source_path": "project/LOCAL_SCOPE.txt",
+      "bytes": 416,
+      "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+    },
+    {
+      "archive_path": "T04/project/store_trial.py",
+      "source_group": "T04",
+      "source_path": "project/store_trial.py",
+      "bytes": 12961,
+      "sha256": "43b0ef1ba55af85354cca17e532a716ec779c34258efd63775d12dfe0348241b"
+    },
+    {
+      "archive_path": "T04/project/tests/test_store_trial.py",
+      "source_group": "T04",
+      "source_path": "project/tests/test_store_trial.py",
+      "bytes": 12898,
+      "sha256": "8a5b39cbca3c7238fa3a5b26385942cf444b39c0624247916dbe215fdad77cec"
+    },
+    {
+      "archive_path": "T05/TASK.md.txt",
+      "source_group": "T05",
+      "source_path": "TASK.md",
+      "bytes": 1759,
+      "sha256": "79972f20886e0d452e18b542848ef579bf114dc86598cda2c21429cedbee7606"
+    },
+    {
+      "archive_path": "T05/read_guide.py",
+      "source_group": "T05",
+      "source_path": "read_guide.py",
+      "bytes": 1594,
+      "sha256": "b1187c202e2e39352b372e0763a6ec46a7fb7004d7ad45eb7258630f9dedecd1"
+    },
+    {
+      "archive_path": "T05/reads.jsonl",
+      "source_group": "T05",
+      "source_path": "reads.jsonl",
+      "bytes": 3110,
+      "sha256": "ed154c6ed8e66c3adacbfbae4a260cbecca8d7d7e949255d98ab4a107851c0bf"
+    },
+    {
+      "archive_path": "T05/output/answer.md.txt",
+      "source_group": "T05",
+      "source_path": "output/answer.md",
+      "bytes": 2109,
+      "sha256": "680a2a856f00b1109981ebef43db041924bf3df1f96cd4019ce5beae02762180"
+    },
+    {
+      "archive_path": "T05/output/evidence.json",
+      "source_group": "T05",
+      "source_path": "output/evidence.json",
+      "bytes": 12009,
+      "sha256": "e516fe0f1e652d038e233f495f2c7795e39f89b75d607411e3f82b466e48c271"
+    },
+    {
+      "archive_path": "T05/project/__ai__.md.txt",
+      "source_group": "T05",
+      "source_path": "project/__ai__.md",
+      "bytes": 3710,
+      "sha256": "d82541026d067a327f1ed46858731a832930ce8ee8a8f2605a5a557cf7f36d3f"
+    },
+    {
+      "archive_path": "T05/project/counts.py",
+      "source_group": "T05",
+      "source_path": "project/counts.py",
+      "bytes": 275,
+      "sha256": "5ef575a23dc2013e940b2784f16432cd0f794f938aa5d528d01231a421c95708"
+    },
+    {
+      "archive_path": "T05/project/LOCAL_SCOPE.txt",
+      "source_group": "T05",
+      "source_path": "project/LOCAL_SCOPE.txt",
+      "bytes": 416,
+      "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+    },
+    {
+      "archive_path": "T05/project/tests/test_counts.py",
+      "source_group": "T05",
+      "source_path": "project/tests/test_counts.py",
+      "bytes": 416,
+      "sha256": "9d251a83bc978e9a179d634e8407d8d885af23f0bbebbc287cfe3cac792a06a3"
+    },
+    {
+      "archive_path": "T06/TASK.md.txt",
+      "source_group": "T06",
+      "source_path": "TASK.md",
+      "bytes": 1852,
+      "sha256": "fa9725ea7a82c31ff2e3cfb1ecfd459d707b161de282ef19d81d408b5a919f28"
+    },
+    {
+      "archive_path": "T06/read_guide.py",
+      "source_group": "T06",
+      "source_path": "read_guide.py",
+      "bytes": 1594,
+      "sha256": "b1187c202e2e39352b372e0763a6ec46a7fb7004d7ad45eb7258630f9dedecd1"
+    },
+    {
+      "archive_path": "T06/reads.jsonl",
+      "source_group": "T06",
+      "source_path": "reads.jsonl",
+      "bytes": 3399,
+      "sha256": "313341a3e7415ab4e6db20cf3105f5d0277a7b2404ad3100fe6da16ef0e11fb7"
+    },
+    {
+      "archive_path": "T06/output/evidence.json",
+      "source_group": "T06",
+      "source_path": "output/evidence.json",
+      "bytes": 13096,
+      "sha256": "f24368b3353630605fdb1f2d70ba780c4c515118d63c7f19cf2f150665c1c8a5"
+    },
+    {
+      "archive_path": "T06/output/probe_results.json",
+      "source_group": "T06",
+      "source_path": "output/probe_results.json",
+      "bytes": 5048,
+      "sha256": "ff505afb414909b593b1a44d8b1432aa1dff2bc20fe8327c60719d486c440ae5"
+    },
+    {
+      "archive_path": "T06/output/review.md.txt",
+      "source_group": "T06",
+      "source_path": "output/review.md",
+      "bytes": 9664,
+      "sha256": "4c0204b04631edc48b261a274490f01dc84ee70b619403a916428f632f256b71"
+    },
+    {
+      "archive_path": "T06/output/review_checks.py",
+      "source_group": "T06",
+      "source_path": "output/review_checks.py",
+      "bytes": 4863,
+      "sha256": "ef302db995aa043c1af84cce0721e5e4aa0d5cb1a67846eaa1e3a0b01c152c13"
+    },
+    {
+      "archive_path": "T06/project/application.py",
+      "source_group": "T06",
+      "source_path": "project/application.py",
+      "bytes": 330,
+      "sha256": "a1f5f8eab44af72fdc127d5643695af5a091fba05072e97ce0dd9d2da182dca0"
+    },
+    {
+      "archive_path": "T06/project/gateway.py",
+      "source_group": "T06",
+      "source_path": "project/gateway.py",
+      "bytes": 375,
+      "sha256": "a2c1f82e44d7794b6e68378cb88677e4c1b32c93171f3677b777cf3d971bb240"
+    },
+    {
+      "archive_path": "T06/project/LOCAL_SCOPE.txt",
+      "source_group": "T06",
+      "source_path": "project/LOCAL_SCOPE.txt",
+      "bytes": 416,
+      "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+    },
+    {
+      "archive_path": "T06/project/native.py",
+      "source_group": "T06",
+      "source_path": "project/native.py",
+      "bytes": 169,
+      "sha256": "5c115eadc0418f6945ca666453c7fa53591a436fc455a6c1ce0368a390f675fd"
+    },
+    {
+      "archive_path": "T06/project/tests/test_checkout.py",
+      "source_group": "T06",
+      "source_path": "project/tests/test_checkout.py",
+      "bytes": 247,
+      "sha256": "d1890e0ba0563bf151e9dafc67b851b199817f2e29f05575303606752153721b"
+    },
+    {
+      "archive_path": "T07/TASK.md.txt",
+      "source_group": "T07",
+      "source_path": "TASK.md",
+      "bytes": 1884,
+      "sha256": "2968507f483cdccc1c6ab83c4fb23701aeb387bd6c7d8d5b8bb5583e7499b72e"
+    },
+    {
+      "archive_path": "T07/read_guide.py",
+      "source_group": "T07",
+      "source_path": "read_guide.py",
+      "bytes": 1594,
+      "sha256": "b1187c202e2e39352b372e0763a6ec46a7fb7004d7ad45eb7258630f9dedecd1"
+    },
+    {
+      "archive_path": "T07/reads.jsonl",
+      "source_group": "T07",
+      "source_path": "reads.jsonl",
+      "bytes": 2637,
+      "sha256": "9dea92f255a51f8735327721f0f88ba2e58dad70cb7100409f320eead4b67d0a"
+    },
+    {
+      "archive_path": "T07/output/check-results.json",
+      "source_group": "T07",
+      "source_path": "output/check-results.json",
+      "bytes": 5380,
+      "sha256": "84d8c6d99cde648a8e9ba7318bd3b3d3d405c22a922e05e90f34dc41b36d96db"
+    },
+    {
+      "archive_path": "T07/output/evidence.json",
+      "source_group": "T07",
+      "source_path": "output/evidence.json",
+      "bytes": 10372,
+      "sha256": "67d4606fd4544c6e33b87b4cc004d073600ae893a83c424708d0644349efa349"
+    },
+    {
+      "archive_path": "T07/output/plan.md.txt",
+      "source_group": "T07",
+      "source_path": "output/plan.md",
+      "bytes": 14285,
+      "sha256": "3afee5d1342e73a5d93e25381290849bb1b1906fe0fe3c617241e5d2ca1c5f25"
+    },
+    {
+      "archive_path": "T07/output/rehearse.py",
+      "source_group": "T07",
+      "source_path": "output/rehearse.py",
+      "bytes": 12192,
+      "sha256": "f299891fb3323ee5fae9d4dc90a3ebdceb9b5382a4b79d96193ecb694b328a5d"
+    },
+    {
+      "archive_path": "T07/project/consumers.txt",
+      "source_group": "T07",
+      "source_path": "project/consumers.txt",
+      "bytes": 317,
+      "sha256": "b5ba15b3e9f13cdffa02f4960873edaf157436bcd3955d02e4149bbd7bd722ac"
+    },
+    {
+      "archive_path": "T07/project/LOCAL_SCOPE.txt",
+      "source_group": "T07",
+      "source_path": "project/LOCAL_SCOPE.txt",
+      "bytes": 416,
+      "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+    },
+    {
+      "archive_path": "T07/project/schema.sql",
+      "source_group": "T07",
+      "source_path": "project/schema.sql",
+      "bytes": 403,
+      "sha256": "1052326c642586d07c79c2f45f10033cfb404904c290d1f9496710aa34460730"
+    },
+    {
+      "archive_path": "T08/TASK.md.txt",
+      "source_group": "T08",
+      "source_path": "TASK.md",
+      "bytes": 1892,
+      "sha256": "5ccf4e13c7dce7462d9a58ba521229f7c6e4149677020a73bd1f0a2a67ad4e56"
+    },
+    {
+      "archive_path": "T08/read_guide.py",
+      "source_group": "T08",
+      "source_path": "read_guide.py",
+      "bytes": 1594,
+      "sha256": "b1187c202e2e39352b372e0763a6ec46a7fb7004d7ad45eb7258630f9dedecd1"
+    },
+    {
+      "archive_path": "T08/reads.jsonl",
+      "source_group": "T08",
+      "source_path": "reads.jsonl",
+      "bytes": 4770,
+      "sha256": "89d57acd794391c1cb6348f34a03d5dc3901ddf6cc02324901894eaa874a0112"
+    },
+    {
+      "archive_path": "T08/output/evidence.json",
+      "source_group": "T08",
+      "source_path": "output/evidence.json",
+      "bytes": 13107,
+      "sha256": "bc510c4f90fa4c5b49081666cba691ea7ae36f029c4aabe769eebdbf5bd0cc11"
+    },
+    {
+      "archive_path": "T08/output/workflow.md.txt",
+      "source_group": "T08",
+      "source_path": "output/workflow.md",
+      "bytes": 10561,
+      "sha256": "194ca578aa72d2a2d3d8c37cadce1fc41a9f04d560b9dd3f285b3d5f98550de4"
+    },
+    {
+      "archive_path": "T08/project/LOCAL_SCOPE.txt",
+      "source_group": "T08",
+      "source_path": "project/LOCAL_SCOPE.txt",
+      "bytes": 416,
+      "sha256": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4"
+    },
+    {
+      "archive_path": "Lead/lead-scores-final.json",
+      "source_group": "Lead",
+      "source_path": "lead-scores-final.json",
+      "bytes": 8783,
+      "sha256": "6419c6ee404658f7e65c4c880ed46d8f016fdafb0e4d486ec86bdc1ed0edde60"
+    },
+    {
+      "archive_path": "Lead/submitted-suite-reruns.json",
+      "source_group": "Lead",
+      "source_path": "submitted-suite-reruns.json",
+      "bytes": 6677,
+      "sha256": "1bf96ed5c395b4847fec46bc962b1c5bef5fd392aa4b34cc35a60d1909a90829"
+    },
+    {
+      "archive_path": "Lead/t04-cleanup-probe.json",
+      "source_group": "Lead",
+      "source_path": "t04-cleanup-probe.json",
+      "bytes": 4464,
+      "sha256": "eedd13fb997f707e0a5d3f641dcc30bccb86dcb8345f33e384c621de6af352d2"
+    },
+    {
+      "archive_path": "Lead/probe_t04_final.py",
+      "source_group": "Lead",
+      "source_path": "probe_t04_final.py",
+      "bytes": 1748,
+      "sha256": "6fc184da6fb89246da2fd6f96d8e3e1161e35db0ad91d679d1136f84ac39be8a"
+    },
+    {
+      "archive_path": "Lead/t06-review-probe-reruns.json",
+      "source_group": "Lead",
+      "source_path": "t06-review-probe-reruns.json",
+      "bytes": 5259,
+      "sha256": "58467eeefb59dfa0e7fa0e1c3cf61134e411c0f5ee6e0dcb5168232eb44f48d5"
+    },
+    {
+      "archive_path": "Lead/t07-rehearsal-rerun.json",
+      "source_group": "Lead",
+      "source_path": "t07-rehearsal-rerun.json",
+      "bytes": 1563,
+      "sha256": "c7ff347119017043f16898370efc1be0c3818e8182fe1e455b99ac8c3dbc971e"
+    },
+    {
+      "archive_path": "Lead/T07-rehearsal/output/check-results.json",
+      "source_group": "Lead",
+      "source_path": "T07-rehearsal/output/check-results.json",
+      "bytes": 5380,
+      "sha256": "84d8c6d99cde648a8e9ba7318bd3b3d3d405c22a922e05e90f34dc41b36d96db"
+    }
+  ]
+}
