@@ -38,6 +38,7 @@ Execute Craig's explicit G2 approval of **Option A: logical reorganization at ex
 - [Approved design](dace-02-information-architecture.md), [296-path map](dace-02-path-map.json), [issue structure](dace-execution-plan.md) and [historical registration snapshot](dace-issue-register.md).
 - [Frozen trial protocol](../Reviews/dace-assets/dace-11a-protocol.json) and [initial fixture hashes](../Reviews/dace-assets/dace-11a-fixtures.json), frozen in commit `f86531e`. Protocol SHA-256: `5062889df7c66e2e74e2863673917ea5f573462083278000c1c51101c71cc710`.
 - During execution, Craig merged PR #20 to main `588d7c60d70429e3d11e403100da1e221c585b18`; it adds only issue-register review annotations. The publication branch is rebased onto that main without changing its annotations. Original pre-dispatch commit `f86531e` is retained on `dace/11a-frozen-protocol`; rebasing the publication branch does not retroactively change the freeze subject.
+- [Eight-attempt assessment](../Reviews/dace-11a-baseline-trials.md), [separate-context review](../Reviews/dace-g2-independent-review.md), [preservation checkpoint](../Reviews/dace-g2-preservation.md) and [integration checks](../Reviews/dace-assets/g2-integration-checks.json) are published in PR #22. All 201 Markdown checks, source/example/adoption/catalog checks and 71 tooling tests pass; that does not erase T04's critical task failure.
 
 ## Proposed Work
 
@@ -46,7 +47,7 @@ Execute Craig's explicit G2 approval of **Option A: logical reorganization at ex
 | Work | Current release and exclusive ownership |
 | --- | --- |
 | DACE-02 #4 | Complete: Craig approved Option A. Codex records the decision; the comparison remains available with its original simulated alternatives. |
-| DACE-11A #7 | Active: Codex owns protocol/integration/scoring; eight fresh actors each own one separate temporary capsule/output. No actor owns guide content. |
+| DACE-11A #7 | Eight attempts/lead assessment complete: 7/8 adequate, T04 critical failure. Evidence PR #22 awaits review/integration; #7 remains open for that boundary. No actor owns guide content. |
 | DACE-09 #6 | Active throughout: Codex owns additive preservation records, not edits to audited documents. |
 | DACE-07 #5 | Dot delivered analysis-only PR #21 at `058041ed2c307c960e6f69c6ae4bedb99861073e`; Codex reviewed it and requested a bounded hash-provenance correction. No canonical content edits are assigned. |
 | Subsequent content/correction/integration | Prepare scoped designs and material G3 choices. No content implementation or C01/C02/C03 correction is released by this record. |
@@ -63,7 +64,7 @@ Record actual artifacts, tests, read traces/repeats, local fixture/contract cost
 
 Craig initially clarified that Dot had worked on Lighthouse and Koios but had no Craig Architecture context yet. A Lighthouse Project record, a repository checkout, a working conversation and a delivery channel are separate concerns. The checked local Lighthouse Add Project code documents repository registration, not automatic Dot dispatch. At that point no Craig Architecture receiver was verified. Craig subsequently reported Dot's PR #21; its verified GitHub author and analysis-only output establish delivery of this assignment. No claim is made about automatic multi-project dispatch or runtime isolation.
 
-Issue #5 is the durable assignment/reply surface and PR #21 now carries direct two-way review. Dot used the dedicated `dot/dace-07-consolidation-analysis` branch. The assignment requires a fresh project context/dedicated checkout; the exact execution context is not independently observed here. Do not reuse a Lighthouse/Koios working directory or conversational instructions. Identify repository, pinned inputs, task issue, permitted outputs, verification and PR target. A GitHub comment alone is not worker receipt; here the submitted work supplies delivery evidence. No new runtime, provider credential, account permission, installed receiver or live Lighthouse registration is required by DACE.
+Issue #5 is the durable assignment/reply surface and PR #21 now carries direct review feedback. Dot used the dedicated `dot/dace-07-consolidation-analysis` branch. The assignment requires a fresh project context/dedicated checkout; the exact execution context is not independently observed here. Do not reuse a Lighthouse/Koios working directory or conversational instructions. Identify repository, pinned inputs, task issue, permitted outputs, verification and PR target. A GitHub comment alone is not worker receipt; the submitted work supplies initial assignment-delivery evidence, while receipt of the later correction request is still unverified. No new runtime, provider credential, account permission, installed receiver or live Lighthouse registration is required by DACE.
 
 Dot's permitted deliverable is a new review-class consolidation analysis and optional supporting native evidence. It may classify useful versus redundant repetition, recommend concise conventions and map proposed edits to existing owners. It may not edit canon, navigation, templates, profiles, tools, contracts or historical reviews, decide applicability, move files, fix C01–C03, merge or release. Codex reviews the analysis PR before content owners apply accepted recommendations under their gates.
 
@@ -83,7 +84,7 @@ Dot's permitted deliverable is a new review-class consolidation analysis and opt
 
 ## Exit Criteria
 
-G2 is accurately recorded; eight fresh baseline attempts and their honest results are preserved; prior evidence/source identities are unchanged; analysis ownership and Dot receipt status are explicit; subsequent material decisions are reviewable before implementation. This increment does not claim completion of DACE-09, DACE-07 or the initiative.
+G2 is accurately recorded; all eight fresh baseline attempts and their honest results are preserved in PR #22; prior evidence/source identities are unchanged; analysis ownership and Dot delivery/revision status are explicit. Root-only G3-A, bounded G3-D correction release and the explicit comparison-target agreement are ready for Craig's decisions. Practice/canon implementation retains its analysis, correction and source-design dependencies. This increment does not claim completion of DACE-09, DACE-07 or the initiative.
 
 ## Related Artifacts
 
