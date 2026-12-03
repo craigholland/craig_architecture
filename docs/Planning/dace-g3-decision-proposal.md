@@ -40,7 +40,7 @@ Make the next reserved decisions concrete before changing consumer instructions.
 - Root README Scope currently says: “Adoption starts with the active core profile” (links omitted here). Adoption/README currently says to read the ontology before interpreting a document as binding. LocalContracts/adoption-and-automation currently frames itself as implementation choices for the approved core and directs consumers to adopted ontology/binding conventions.
 - Existing [core obligations](../Authoritative/Identity/core-profile-obligations.md), selected-standard owners, ontology and approval policy remain unchanged.
 - [Preserved R01–R06](../Reviews/post-pass-a-independent-review.md) and [H01–H14 continuity](../Reviews/dace-g2-preservation.md). Discovery is not activation of a recovered rule.
-- [Fresh DACE-11A assessment](../Reviews/dace-11a-baseline-trials.md): eight attempts, seven adequate results and one critical persistence failure. Separate-context design review and the [pre-intervention comparison addendum](dace-comparison-addendum.md) accompany ready subsets. Dot delivered DACE-07 PR #21; its analysis review requests a provenance correction before acceptance. Dependent canon/practice consolidation is not ready merely because the introduction is ready.
+- [Fresh DACE-11A assessment](../Reviews/dace-11a-baseline-trials.md): eight attempts, seven adequate results and one critical persistence failure. Separate-context design review and the [pre-intervention comparison addendum](dace-comparison-addendum.md) accompany ready subsets. Dot's corrected DACE-07 PR #21 is technically approved after provenance recheck; merge/integration remains pending. Dependent canon/practice consolidation is not ready merely because the introduction is ready.
 
 ## Proposed Work
 
@@ -106,7 +106,7 @@ H09–H14 require source-level asset/requirement reconciliation under the existi
 - A friendly introductory sentence can still alter apparent applicability. Preserve exact owner meaning and explicitly distinguish selective practice use from formal conformance.
 - An omnibus G3 approval would obscure incomplete historical recovery or pending consolidation analysis. Stage decisions rather than infer blanket authority.
 - Baseline reading includes discovery overhead and failed reads; literal tokens are not provider totals. Do not claim measured improvement before comparable final trials.
-- Dot's PR #21 proves bounded-work delivery; its requested evidence correction and actual acceptance remain separate. A submitted PR alone does not close a review/dependency prerequisite.
+- Dot's corrected PR #21 is technically approved; actual merge/integration and remaining C03/source-design dependencies are separate. Technical approval alone does not release dependent content implementation.
 
 ## Exit Criteria
 

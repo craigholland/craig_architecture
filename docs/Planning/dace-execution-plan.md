@@ -100,7 +100,7 @@ Quality and efficiency remain separate: completion/pass/fail and severity-weight
 - If fixture corrections affect the same project inputs used in baseline/final trials, separate the correction effect or retain a compatible fixed task fixture; do not credit code fixes as documentation efficiency.
 - Original full ChatGPT review execution/severity is not available in the recovered recap; later author probes and recommendations are labeled separately.
 - New shared prescriptions recovered from H01/H09–H14 may need G3 decisions. A historical source assessment does not activate them.
-- Dot delivered PR #21 for #5; Codex's review requests a bounded provenance correction before acceptance. That delivery is distinct from the eight fresh Codex trial actors and does not establish a general dispatch capability. Subsequent content/corrective execution and approvals remain explicit.
+- Dot's corrected PR #21 for #5 is technically approved after provenance recheck; Owner-authorized merge/integration remains pending. That analysis is distinct from the eight fresh Codex trial actors and does not establish a general dispatch capability. Subsequent content/corrective execution and approvals remain explicit.
 
 ## Exit Criteria
 
