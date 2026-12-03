@@ -58,17 +58,20 @@ class SqlAlchemyRequestStore:
 
         Raises:
             RequestNotFound: No matching request exists.
-            PersistenceFailure: An operational read failed.
+            PersistenceFailure: The read failed or stored request state is invalid.
             TransactionScopeError: No owning-worker transaction is active.
         """
         _check_scope(self._session)
         try:
             row = self._session.get(RequestRow, uid)
-            if row is None:
-                raise RequestNotFound("request not found")
-            return Request(row.uid, row.reference, RequestStatus(row.status))
         except SQLAlchemyError as exc:
             raise PersistenceFailure("request read failed") from exc
+        if row is None:
+            raise RequestNotFound("request not found")
+        try:
+            return Request(row.uid, row.reference, RequestStatus(row.status))
+        except ValueError:
+            raise PersistenceFailure("stored request state is invalid") from None
 
     def save(self, request: Request) -> None:
         """Stage create/update with supplied identity; flush is not a commit.

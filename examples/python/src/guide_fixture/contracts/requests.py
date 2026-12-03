@@ -11,7 +11,9 @@ class RequestStore(Protocol):
 
     Implementations preserve supplied UUIDs and do not commit shared work. ORM
     implementations require an explicit active scope and return detached native
-    values. Memory implementations promise only their documented local behavior.
+    values. All implementations reject a reference held by a different uid;
+    writing the same uid retains identity. Memory storage provides no shared
+    transaction across repositories.
     """
 
     def load(self, uid: UUID) -> Request:
@@ -25,7 +27,7 @@ class RequestStore(Protocol):
 
         Raises:
             RequestNotFound: No request has this uid.
-            PersistenceFailure: Operational storage failed.
+            PersistenceFailure: Storage failed or stored request state is invalid.
             TransactionScopeError: A transaction-bound adapter has no valid scope.
         """
         ...

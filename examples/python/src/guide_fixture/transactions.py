@@ -41,6 +41,7 @@ class SqliteTransaction:
         self._depth = 0
         self._read_only = False
         self._rollback_only = False
+        self._unusable = False
         session.info["fixture_owner"] = self._owner
 
     @property
@@ -53,81 +54,123 @@ class SqliteTransaction:
         """Join or begin a scope, then release outer resources on every outcome.
 
         Args:
-            read_only: Enforce no writes through repository guards and SQLite itself.
-
+            read_only: Enforce read-only operation through the guards and SQLite.
         Yields:
-            None; repositories already hold the explicitly injected shared Session.
-
+            None; repositories already hold the shared Session.
         Raises:
-            TransactionScopeError: Wrong worker, unsupported engine or external scope.
-            ReadOnlyViolation: A joined scope attempts to change the read-only mode.
-            TransactionRollbackOnly: A caught inner failure prevents outer commit.
+            TransactionScopeError: The worker, bind or resource is unsuitable.
+            ReadOnlyViolation: A joined scope attempts to change mode.
+            TransactionRollbackOnly: A caught inner failure prevents commit.
             PersistenceFailure: Storage failed; a commit exception is outcome_unknown.
         """
         if get_ident() != self._owner:
             raise TransactionScopeError("a mutable Session cannot cross workers")
-        outer = self._depth == 0
-        if not outer and read_only != self._read_only:
+        if self._unusable:
+            raise TransactionScopeError("resource invalidation failed; supply a fresh Session")
+        if not self.active:
+            with self._outer_transaction(read_only):
+                yield
+            return
+        if read_only != self._read_only:
             self._rollback_only = True
             raise ReadOnlyViolation("joined scopes must retain the outer mode")
-        connection = None
-        if outer:
-            if self._session.in_transaction():
-                raise TransactionScopeError("a different transaction already owns the Session")
+        self._depth += 1
+        try:
+            yield
+        except BaseException:
+            self._rollback_only = True
+            raise
+        finally:
+            self._depth -= 1
+
+    @contextmanager
+    def _outer_transaction(self, read_only: bool) -> Iterator[None]:
+        """Own setup, one commit decision and cleanup for this outer scope."""
+        if self._session.in_transaction():
+            raise TransactionScopeError("a different transaction already owns the Session")
+        try:
             if self._session.get_bind().dialect.name != "sqlite":
                 raise TransactionScopeError("this fixture's read-only enforcement is SQLite-specific")
-            self._read_only, self._rollback_only = read_only, False
-            self._session.info["fixture_read_only"] = read_only
+        except SQLAlchemyError as exc:
+            raise PersistenceFailure("transaction bind lookup failed") from exc
+        self._read_only, self._rollback_only = read_only, False
+        connection = None
+        read_mode_set = False
+        committed = False
+        primary = None
+        try:
             try:
+                self._session.info["fixture_read_only"] = read_only
                 self._session.begin()
                 if read_only:
                     connection = self._session.connection()
                     connection.exec_driver_sql("PRAGMA query_only=ON")
+                    read_mode_set = True
             except SQLAlchemyError as exc:
-                if connection is not None:
-                    connection.invalidate()
-                self._session.close()
-                self._session.info.pop("fixture_read_only", None)
                 raise PersistenceFailure("transaction setup failed") from exc
+
             self._session.info["fixture_scope_active"] = True
-        self._depth += 1
-        failed = False
-        try:
+            self._depth = 1
             yield
-        except BaseException:
-            failed = self._rollback_only = True
+            if self._rollback_only or not self._session.is_active:
+                raise TransactionRollbackOnly("joined operation must roll back")
+            if not read_only:
+                try:
+                    self._session.commit()
+                except SQLAlchemyError as exc:
+                    raise PersistenceFailure(
+                        "commit outcome requires reconciliation", outcome_unknown=True,
+                    ) from exc
+                committed = True
+        except BaseException as exc:
+            primary = exc
             raise
         finally:
-            self._depth -= 1
-            if outer:
+            self._depth = 0
+            self._session.info.pop("fixture_scope_active", None)
+            self._session.info.pop("fixture_read_only", None)
+            self._release(connection, read_mode_set, primary, committed)
+
+    def _release(self, connection, read_mode_set, primary, committed):
+        """Reset and release resources without replacing a primary outcome.
+
+        A failed reset, rollback or close calls Session.invalidate rather than
+        trusting another normal pool return. If even invalidation fails, this
+        adapter refuses further scopes.
+        """
+        phase = "read-only reset"
+        try:
+            if connection is not None:
+                if not read_mode_set:
+                    # The setup call may have enabled the setting before failing.
+                    phase = "read-only setup discard"
+                    self._session.invalidate()
+                    return
+                connection.exec_driver_sql("PRAGMA query_only=OFF")
+            phase = "rollback"
+            if self._session.in_transaction():
+                self._session.rollback()
+            phase = "close"
+            self._session.close()
+        except BaseException as error:
+            invalidation_failed = phase == "read-only setup discard"
+            if not invalidation_failed:
                 try:
-                    # query_only is connection-local. Reset before releasing the
-                    # connection; if reset fails, discard it rather than pool it.
-                    if connection is not None:
-                        try:
-                            connection.exec_driver_sql("PRAGMA query_only=OFF")
-                        except SQLAlchemyError:
-                            connection.invalidate()
-                            raise PersistenceFailure("read-only resource cleanup failed") from None
-                    if failed:
-                        self._session.rollback()
-                    elif self._rollback_only or not self._session.is_active:
-                        self._session.rollback()
-                        raise TransactionRollbackOnly("joined operation must roll back")
-                    elif read_only:
-                        self._session.rollback()
-                    else:
-                        try:
-                            self._session.commit()
-                        except SQLAlchemyError as exc:
-                            # Even a later rollback/close cannot prove that a
-                            # previous commit did not reach the database.
-                            raise PersistenceFailure("commit outcome requires reconciliation", outcome_unknown=True) from exc
-                except SQLAlchemyError as exc:
-                    raise PersistenceFailure("transaction completion failed") from exc
-                finally:
-                    try:
-                        self._session.close()
-                    finally:
-                        self._session.info.pop("fixture_read_only", None)
-                        self._session.info.pop("fixture_scope_active", None)
+                    self._session.invalidate()
+                except BaseException:
+                    invalidation_failed = True
+            self._unusable = invalidation_failed
+            detail = f"transaction cleanup failed during {phase}"
+            if committed:
+                detail += "; commit already succeeded"
+            if invalidation_failed:
+                detail += "; resource invalidation also failed"
+            if primary is not None:
+                # Exception notes are available on Python 3.11 and later.
+                add_note = getattr(primary, "add_note", None)
+                if add_note is not None:
+                    add_note(detail)
+            elif isinstance(error, SQLAlchemyError):
+                raise PersistenceFailure(detail) from error
+            else:
+                raise
