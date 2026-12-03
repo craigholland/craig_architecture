@@ -51,7 +51,7 @@ Simplify finding, understanding and correctly applying Craig Architecture. Craig
 
 ### Current execution boundary
 
-The [dated delivery checkpoint](dace-g2-execution.md#verified-delivery-and-authority-checkpoint--2026-12-03) records PRs #21–25, the accepted frozen-baseline comparison and receipt evidence for direct dispatch. Craig's standing delegation lets Codex dispatch, review, request revisions and merge passing exact-head DACE PRs until the initiative is complete. No reserved approval or collection release transfers. G3 review is effect-based: bounded explanation implementing approved G2 proceeds on assignment; material normative changes still go to their existing owner. Deferred H01/H09–H14 decisions and other workstream dependencies are not released here.
+The [dated delivery checkpoint](dace-g2-execution.md#verified-delivery-and-authority-checkpoint--2026-12-03) records PRs #21–25, the accepted frozen-baseline comparison and receipt evidence for direct dispatch. Craig's standing delegation lets Codex dispatch, review, request revisions and merge passing exact-head DACE PRs until the initiative is complete. No reserved approval or collection release transfers. G3 review is effect-based: bounded explanation implementing approved G2 proceeds on assignment; material normative changes still go to their existing owner. A/H01 and B/H13 were separately approved and implemented in PRs #27 and #28; see the [current disposition](dace-g3-decision-proposal.md#deferred-decisions--exact-source-evidence-and-designs-still-required). PRs #26–30 are merged. [DACE-10](https://github.com/craigholland/craig_architecture/issues/16) is the current bounded integration assignment; independent review and a freeze of the merged guide and preparation precede final trial actors. The accepted [frozen comparison](dace-comparison-addendum.md) distinguishes corrective fixture/tool effects from guide-reading effects.
 
 ### Common child-issue contract
 
@@ -103,7 +103,7 @@ Quality and efficiency remain separate: completion/pass/fail and severity-weight
 - The frozen protocol supplies local fixtures/contracts and observed read logging; actual trial results and model-version exposure limits must be reported separately from the static estimates.
 - If fixture corrections affect the same project inputs used in baseline/final trials, separate the correction effect or retain a compatible fixed task fixture; do not credit code fixes as documentation efficiency.
 - Original full ChatGPT review execution/severity is not available in the recovered recap; later author probes and recommendations are labeled separately.
-- New shared prescriptions recovered from H01/H09–H14 may need G3 decisions. A historical source assessment does not activate them.
+- New shared prescriptions still need their owning decisions. Neither a historical source assessment nor the two scoped H01/H13 approvals activates other recovered prescriptions.
 - PR #21's analysis is merged and distinct from the eight fresh trial actors' work. Verified direct assignments and replies do not establish a general dispatch capability. Later owners and scope still come from actual bounded assignments.
 
 ## Exit Criteria

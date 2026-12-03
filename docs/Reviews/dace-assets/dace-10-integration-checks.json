@@ -1,0 +1,183 @@
+{
+  "checked_subject": "78350d7f863f2280e5b87b4e5b07fb2d2c90f07a",
+  "integrated_main_base": "3da0f7bfef58995f17ce3502d154a1491f976e05",
+  "subjects": {
+    "original_guide": "210a98b3eb50a3675b4005881c3825835dcdc905",
+    "previous_g2_review": "d3b35c5ae08ba291e064c56b957e67be12c685df",
+    "frozen_trials": "504c5a799099bd6ff293ee232a60400f8faa47cd",
+    "independent_semantic_audit": "e7499b3f5af3d33b05888c67aff783cf6e2c6935"
+  },
+  "environment": {
+    "host": "KEVEN",
+    "platform": "Windows",
+    "python": "3.14.2",
+    "PyYAML": "6.0.4",
+    "jsonschema": "4.26.0",
+    "SQLite": "3.50.4",
+    "SQLAlchemy": "2.1.9",
+    "Alembic": "1.20.1",
+    "pip": "25.3",
+    "setuptools": "82.0.1",
+    "Mako": "1.4.3",
+    "MarkupSafe": "3.0.4",
+    "typing_extensions": "4.16.0",
+    "fixture": "0.0.0",
+    "fixture_install": "Editable from exact committed examples/python copy with local cached wheels, no index or PYTHONPATH."
+  },
+  "offline_wheel_sha256": {
+    "alembic-1.20.1": "9970712cfb81ea26c8658d378aaa5b8f6ff9146e5bb111d70497c164016cf598",
+    "mako-1.4.3": "723296007c870bfd6b3f0c3230dba7198096e5269297ebf5e4eff9e7ffa39d4f",
+    "markupsafe-3.0.4": "c1bc67752d5f21013cfe430df4062441714eab79f65a6a05e01505957e9c35fe",
+    "setuptools-82.0.1": "a59e362652f08dcd477c78bb6e7bd9d80a7995bc73ce773050228a348ce2e5bb",
+    "sqlalchemy-2.1.9": "4790b72d53f7e38465d27733e33136cf63c5e68c6b3d2b231c771f4bbd0f4cef",
+    "typing_extensions-4.16.0": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+  },
+  "preservation": {
+    "original_paths_retained": 296,
+    "original_review_blobs_retained": 87,
+    "g2_review_blobs_retained": 100,
+    "trial_prefixed_blobs_retained": 106,
+    "source_dispositions": 395,
+    "original_changed_markdown_ids_and_classes_checked": 43,
+    "metadata_only_date_updates": 29,
+    "consumer_pages_reviewed_from_prs_26_to_30": 38,
+    "catalog_blob": "4da745851b4d49664869b3617d2ee5103bbe7991",
+    "c03_metadata_only_date_updates": 2
+  },
+  "checks": [
+    {
+      "cwd": "repo",
+      "command": "python -B tools/docs.py check",
+      "result": "pass",
+      "observation": "207 Markdown artifacts"
+    },
+    {
+      "cwd": "repo",
+      "command": "python -B tools/docs.py catalog --check",
+      "result": "pass",
+      "observation": "fresh; deterministic regeneration did not change canonical bytes"
+    },
+    {
+      "cwd": "repo",
+      "command": "python -B tools/docs.py sources",
+      "result": "pass",
+      "observation": "395 dispositions: 379 revised, 11 excluded, 5 split"
+    },
+    {
+      "cwd": "repo",
+      "command": "python -B tools/check_examples.py",
+      "result": "pass",
+      "observation": "illustrative schema and consistency only"
+    },
+    {
+      "cwd": "repo",
+      "command": "python -B tools/adoption.py check",
+      "result": "pass",
+      "observation": "exact core/profile and closure"
+    },
+    {
+      "cwd": "repo",
+      "command": "git -c core.whitespace=cr-at-eol diff HEAD^ HEAD --check",
+      "result": "pass",
+      "observation": "no whitespace errors"
+    },
+    {
+      "cwd": "repo",
+      "command": "python -B -m unittest discover -s tools -p \"test_*.py\"",
+      "result": "pass",
+      "observation": "75 passed; 0 failed or skipped"
+    },
+    {
+      "cwd": "repo",
+      "command": "python -B -m unittest discover -s examples/local-contract-diagnostics -p \"test_*.py\" -v",
+      "result": "pass",
+      "observation": "7 passed; 0 failed or skipped"
+    },
+    {
+      "cwd": "temporary fixture copy",
+      "command": "python -B -m venv TEMP_VENV",
+      "result": "pass",
+      "observation": "fresh environment"
+    },
+    {
+      "cwd": "temporary fixture copy",
+      "command": "python -B -m pip install --no-index --find-links LOCAL_WHEELS setuptools==82.0.1",
+      "result": "pass",
+      "observation": "declared build dependency, offline"
+    },
+    {
+      "cwd": "temporary fixture copy",
+      "command": "python -B -m pip install --no-index --find-links LOCAL_WHEELS --no-build-isolation -e \"examples/python[orm]\"",
+      "result": "pass",
+      "observation": "editable import verified from the copied Git subject"
+    },
+    {
+      "cwd": "temporary fixture copy",
+      "command": "python -B -m unittest discover -s examples/python/tests -p \"test_*.py\" -v",
+      "result": "pass",
+      "observation": "30 passed; 0 failed or skipped"
+    },
+    {
+      "cwd": "temporary fixture copy",
+      "command": "python -B examples/python/migration_demo.py",
+      "result": "pass",
+      "observation": "generated b4287e6fc497 in a disposable SQLite verification, retained UUIDs across rename, passed drift/reset"
+    },
+    {
+      "cwd": "repo",
+      "command": "python -B tools/adoption.py export --revision 78350d7f863f2280e5b87b4e5b07fb2d2c90f07a --output NEW_CONSUMER_DIRECTORY",
+      "result": "pass",
+      "observation": "187 manifest entries; no Git or authoring research in spec"
+    },
+    {
+      "cwd": "generated project",
+      "command": "python -B spec/tools/adoption.py verify --snapshot spec",
+      "result": "pass",
+      "observation": "passed before and after example commands"
+    },
+    {
+      "cwd": "generated project",
+      "command": "python -B -m unittest discover -s tests -v",
+      "result": "pass",
+      "observation": "3 passed; 0 failed or skipped"
+    },
+    {
+      "cwd": "exported spec",
+      "command": "python -B -m unittest discover -s examples/local-contract-diagnostics -p \"test_*.py\" -v",
+      "result": "pass",
+      "observation": "7 passed; copied diagnostics README/code/test bytes match the Git subject"
+    }
+  ],
+  "limits": [
+    "Author checks only; no final actors, new comparative data, production/hosted/provider execution, release or conformance claim.",
+    "The initial evidence-only commit excluded review files from the consumer export. The later C03 review-date correction changes exactly two exported digests; behavioral checks are still tied to checked_subject."
+  ],
+  "c03_structural_recheck": {
+    "prior_evidence_head": "369b12a67005230fb1895bf97a8a8d9b64cbd193",
+    "prior_behavior_subject": "78350d7f863f2280e5b87b4e5b07fb2d2c90f07a",
+    "review_date_before": "2026-12-02",
+    "review_date_after": "2026-12-03",
+    "manifest_entries": 187,
+    "unchanged_entries": 185,
+    "changed_digests": {
+      "examples/compact-adoption-record.md": {
+        "before_sha256": "3f5c00511d43d47a5bfe5545acbb40f4c9d6b6359c6d1d73959216fd4128bde7",
+        "after_sha256": "17f892d12c6ce83ff187497cf1ef2dbeca6f5be7c055c229f32608ac880da43d"
+      },
+      "templates/project-binding.md": {
+        "before_sha256": "759a64643894164963a9d4ed3e9632d25988383e7ff5d4d3f2cf513bc99c0bff",
+        "after_sha256": "5e6036f4eede61dc5dedfcc9b97ca8fe036c3a730a280bf8d83a28f1e9731d13"
+      }
+    },
+    "checks": [
+      "tools/docs.py check",
+      "tools/docs.py catalog --check",
+      "tools/docs.py sources",
+      "tools/check_examples.py",
+      "tools/adoption.py check",
+      "git diff --check",
+      "committed consumer export and verify"
+    ],
+    "behavior_rerun": false
+  }
+}

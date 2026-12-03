@@ -54,22 +54,22 @@ Reader guidance may depend on local canon, approved decisions, and self-containe
 
 ### Public API / Key Exports
 
-`AGENTS.md` routes contributors. `docs/README.md` routes readers. `profiles/core.json` is the active lookup of the existing approved obligations; `catalog.json` is derived lookup. `tools/docs.py` supplies check/catalog/source operations, not architectural approval.
+`AGENTS.md` routes contributors. `docs/README.md` routes readers by engineering objective; the Adoption bridge routes independent practices and formal binding. `profiles/core.json` is the active lookup of the existing approved obligations; `catalog.json` is derived lookup. `tools/docs.py` supplies check/catalog/source operations, not architectural approval.
 
 ### File Index
 
 - `README.md`: purpose, authority, current scope.
 - `docs/Authoritative/Identity/`: approved decisions and repository bindings.
 - `docs/Authoritative/Canon/`: local ontology, focused architecture guidance and explicitly selected engineering standards; selection does not expand the approved core.
-- `docs/Planning/`: execution intent and source coverage.
+- `docs/Planning/`: maintainer entry, current execution and retained planning subjects; not required adopter reading.
 - `tools/`: checker implementation and regressions.
 - `templates/`: contextual authoring aids, including adoption/deviation/upgrade records.
 - `profiles/`: active core mapping and native lookup format.
-- `examples/`: self-contained architecture, domain, state, authority, approval, local-contract, agentic-development, grounded planning, operation and verification cases. It also owns evidence schemas/packets and the optional installed Python/ORM fixture. Root coverage includes that fixture's domain/errors, consuming contracts, use cases, repositories, transaction adapter, migration command and tests under the declared `guide_fixture` namespace.
+- `examples/`: self-contained architecture, domain, state, authority, approval, local-contract, agentic-development, grounded planning, operation and verification cases. It also owns evidence schemas/packets and the optional read-only local-contract diagnostics and installed Python/ORM fixture. Root coverage includes that fixture's domain/errors, consuming contracts, use cases, repositories, transaction adapter, migration command and tests under the declared `guide_fixture` namespace.
 
 ### Known Gaps / Future-State Notes
 
-The integrated first-edition readiness assessment and trial evidence are recorded. The core profile and compatibility policy are approved; the collection version and formal shipment remain unassigned. Selected technology guidance and local fixtures exist; cross-platform/frontend/provider/runtime execution is not established. Source hosting is established through the initial authorized push; hosted CI and a formal versioned release are not established.
+The first-edition readiness assessment records its earlier subject. Integrated guide checks do not establish the pending matched comparison. The core profile and compatibility policy are approved; the collection version and formal shipment remain unassigned. Selected technology guidance and local fixtures exist; cross-platform/frontend/provider/runtime execution is not established. Source hosting is established through the initial authorized push; hosted CI and a formal versioned release are not established.
 
 ### Cross-Folder Contracts
 

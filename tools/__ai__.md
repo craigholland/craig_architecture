@@ -49,14 +49,14 @@ Python standard library plus pinned PyYAML and jsonschema development dependenci
 
 ### Public API / Key Exports
 
-`python tools/docs.py check` checks Markdown and catalog. `catalog` regenerates navigation; `catalog --check` checks freshness. `sources` checks whole-source dispositions, source-set pin agreement, and optional package coverage without contacting source repositories. `check_examples.py --root PATH` validates the fixed illustrative packet/schema set and consistency only. `adoption.py check` validates the exact core mapping, active selection-policy owner and local closure. `export --revision FULL_40_HEX_COMMIT --output NEW_DIRECTORY` reads local Git objects without fetch, validates a closed consumer selection and writes a diagnostic example/snapshot. It refuses existing output. `verify --snapshot PATH` checks local inventory/integrity, binding and closure without Git/source research. `--root PATH` selects a snapshot for applicable checks. Library functions are internal CLI/test support, not a published consumer API.
+`python tools/docs.py check` checks Markdown and catalog. `catalog` regenerates navigation; `catalog --check` checks freshness. `sources` checks whole-source dispositions, source-set pin agreement, and optional package coverage without contacting source repositories. `check_examples.py --root PATH` validates the fixed illustrative packet/schema set and consistency only. `adoption.py check` validates the exact core mapping, active selection-policy owner and local closure. `export --revision FULL_40_HEX_COMMIT --output NEW_DIRECTORY` reads local Git objects without fetch, validates a closed consumer selection and writes a diagnostic example with the guide under `spec/`. It refuses existing output. `verify --snapshot PATH` takes the exported `spec/` directory and checks inventory/integrity, binding and closure without Git/source research. The generated counting checks and optional local-contract diagnostic commands run separately; they are not executed by export or verify. `--root PATH` selects a snapshot for applicable checks. Library functions are internal CLI/test support, not a published consumer API.
 
 ### File Index
 
 - `docs.py`: command routing and output/exit status.
-- `doclib.py`: safe metadata, Markdown structure/references, class agreement at declared `docs/<class>` regions, and catalog validation. Deeper topic names do not create another class region.
+- `doclib.py`: safe metadata, Markdown structure/references, class agreement at declared `docs/<class>` regions, and catalog validation, including native template identities. Deeper topic names do not create another class region.
 - `source_ledger.py`: local source identity/count/pin agreement, package coverage, and completed-disposition guards.
-- `test_docs.py`: behavioral regressions using temporary fixtures, including class-region versus nested-topic collisions and retained rejection of wrong regional classes.
+- `test_docs.py`: behavioral regressions using temporary fixtures, including regional class acceptance/rejection and controlled malformed/absent/wrong-type native-template ID diagnostics.
 - `test_source_ledger.py`: regressions for partial coverage, evidence, pin agreement, and false completion.
 - `check_examples.py`: read-only local example JSON Schema and cross-record consistency validation; no packet command execution or reference fetching.
 - `test_examples.py`: regressions for misleading result/freshness/digest claims and example markers.
