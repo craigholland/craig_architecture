@@ -3,6 +3,9 @@
 from pathlib import Path
 from contextlib import redirect_stderr, redirect_stdout
 import io
+import json
+import subprocess
+import sys
 import tempfile
 import unittest
 
@@ -53,6 +56,89 @@ related: []
 supersedes: []
 ---
 """
+
+
+class NativeTemplateIds(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name).resolve()
+        self.template = self.root / "bad-template.md"
+        self.catalog = self.root / "catalog.json"
+
+    def write_template(self, id_line):
+        self.template.write_text(
+            "---\n" + id_line
+            + "template_kind: metadata\ntemplate_version: 1.0.0\n"
+            "status: active\nsupersedes: []\n---\n# Invalid native identity\n",
+            encoding="utf-8",
+        )
+
+    def test_validator_and_direct_catalog_share_native_id_diagnostic(self):
+        cases = (
+            ("", "missing native template ID"),
+            ("template_id: invalid-template-id\n", "must match"),
+            ("template_id: ''\n", "must match"),
+            ("template_id: 42\n", "must be text"),
+            ("template_id: true\n", "must be text"),
+            ("template_id: [invalid]\n", "must be text"),
+            ("template_id: {invalid: id}\n", "must be text"),
+            ("template_id: null\n", "must be text"),
+        )
+        for id_line, diagnostic in cases:
+            with self.subTest(id_line=id_line):
+                self.write_template(id_line)
+                docs, errors = validate(self.root, check_catalog=False)
+                self.assertEqual(1, len(errors))
+                self.assertTrue(errors[0].startswith("bad-template.md: "))
+                self.assertIn(diagnostic, errors[0])
+                with self.assertRaises(DocumentError) as caught:
+                    catalog_text(docs, self.root)
+                self.assertEqual(errors[0], str(caught.exception))
+                self.assertFalse(self.catalog.exists())
+
+    def test_cli_rejects_invalid_native_id_with_or_without_existing_catalog(self):
+        cases = (
+            ("", "missing native template ID"),
+            ("template_id: invalid-template-id\n", "invalid native template ID"),
+            ("template_id: [invalid]\n", "invalid native template ID"),
+        )
+        cli = Path(__file__).with_name("docs.py")
+        for existing in (False, True):
+            if existing:
+                self.catalog.write_bytes(b"{}\n")
+            for id_line, diagnostic in cases:
+                self.write_template(id_line)
+                for command in (("check",), ("catalog", "--check"), ("catalog",)):
+                    with self.subTest(existing=existing, id_line=id_line, command=command):
+                        before = {path.name: path.read_bytes() for path in self.root.iterdir()}
+                        result = subprocess.run(
+                            [sys.executable, "-B", str(cli), *command, "--root", str(self.root)],
+                            capture_output=True, text=True, timeout=15, check=False,
+                        )
+                        self.assertEqual(1, result.returncode, result.stderr)
+                        self.assertIn("bad-template.md: " + diagnostic, result.stderr)
+                        self.assertNotIn("Traceback", result.stderr)
+                        self.assertNotIn("Wrote", result.stdout)
+                        self.assertEqual(before, {path.name: path.read_bytes() for path in self.root.iterdir()})
+
+    def test_invalid_id_cannot_satisfy_template_reference(self):
+        self.write_template("template_id: invalid-template-id\n")
+        (self.root / "README.md").write_text(
+            HEADER.replace("base_metadata@1.0.0", "invalid-template-id@1.0.0") + BODY,
+            encoding="utf-8",
+        )
+        _, errors = validate(self.root, check_catalog=False)
+        self.assertIn("README.md: unresolved metadata template: invalid-template-id@1.0.0", errors)
+
+    def test_valid_native_id_keeps_catalog_representation(self):
+        self.write_template("template_id: valid_template42\n")
+        docs, errors = validate(self.root, check_catalog=False)
+        self.assertEqual([], errors)
+        self.assertEqual(
+            [{"id": "valid_template42", "version": "1.0.0", "kind": "metadata", "path": "bad-template.md"}],
+            json.loads(catalog_text(docs, self.root))["templates"],
+        )
 
 
 class DocumentationChecks(unittest.TestCase):

@@ -59,7 +59,8 @@ class Document:
 
     @property
     def native(self):
-        return "template_id" in self.meta
+        # An incomplete template still belongs to the native validation path.
+        return any(field in self.meta for field in ("template_id", "template_kind", "template_version"))
 
 
 def visible_markdown(body: str) -> str:
@@ -150,15 +151,26 @@ def link_targets(visible: str) -> list[str]:
     return [t.strip("<>") for t in targets]
 
 
+def _native_template_id(doc: Document, relative_path: str) -> str:
+    """Return a valid native ID or a path-specific format diagnostic."""
+    if "template_id" not in doc.meta:
+        raise DocumentError(f"{relative_path}: missing native template ID (template_id)")
+    value = doc.meta["template_id"]
+    if not isinstance(value, str):
+        raise DocumentError(f"{relative_path}: invalid native template ID; template_id must be text")
+    if not re.fullmatch(r"[a-z][a-z0-9_]*", value):
+        raise DocumentError(f"{relative_path}: invalid native template ID; template_id must match [a-z][a-z0-9_]*")
+    return value
+
+
 def catalog(documents: list[Document], root: Path) -> dict:
     rows, templates = [], []
     for doc in documents:
         m = doc.meta
         path = doc.path.relative_to(root).as_posix()
         if doc.native:
-            if not isinstance(m.get("template_id"), str) or not re.fullmatch(r"[a-z][a-z0-9_]*", m["template_id"]):
-                issue(p, "invalid native template ID")
-            templates.append({"id": m.get("template_id"), "version": m.get("template_version"), "kind": m.get("template_kind"), "path": path})
+            identity = _native_template_id(doc, path)
+            templates.append({"id": identity, "version": m.get("template_version"), "kind": m.get("template_kind"), "path": path})
         elif m.get("doc_class") == "authoritative" and m.get("status") == "active":
             rows.append({k: m.get(k) for k in ("id", "title", "summary", "doc_class", "status", "tags", "template_refs")} | {"path": path})
     return {"artifact_schema": "craig-architecture-catalog-v1", "governing_document": "docs/Authoritative/Canon/Adoption/catalog-and-resolution.md", "purpose": "Navigation to active authoritative documents and local templates; scope and approval still govern. This catalog is not an adoption profile.", "documents": sorted(rows, key=lambda r: r["id"]), "templates": sorted(templates, key=lambda r: (r["id"], r["version"]))}
@@ -184,14 +196,19 @@ def validate(root: Path, *, check_catalog=True, allow_catalog_output=False) -> t
     for doc in docs:
         m, p = doc.meta, doc.path
         if doc.native:
-            if not {"template_id", "template_kind", "template_version", "status", "supersedes"} <= m.keys():
+            if not {"template_kind", "template_version", "status", "supersedes"} <= m.keys():
                 issue(p, "incomplete native template metadata")
             if not isinstance(m.get("template_kind"), str) or m["template_kind"] not in {"metadata", "content"} or not re.fullmatch(r"\d+\.\d+\.\d+", str(m.get("template_version", ""))):
                 issue(p, "invalid template kind/version")
-            key = f"{m.get('template_id')}@{m.get('template_version')}"
-            if key in templates:
-                issue(p, f"duplicate template identity: {key}")
-            templates[key] = doc
+            try:
+                identity = _native_template_id(doc, p.relative_to(root).as_posix())
+            except DocumentError as exc:
+                errors.append(str(exc))
+            else:
+                key = f"{identity}@{m.get('template_version')}"
+                if key in templates:
+                    issue(p, f"duplicate template identity: {key}")
+                templates[key] = doc
             if m.get("template_kind") == "content" and (not isinstance(m.get("applies_to"), list) or not m["applies_to"] or any(not isinstance(c, str) or c not in CLASSES for c in m["applies_to"])):
                 issue(p, "invalid template applies_to")
         else:
