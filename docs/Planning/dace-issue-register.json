@@ -1,0 +1,770 @@
+{
+  "artifact_schema": "dace-issue-registration-v1",
+  "governing_document": "dace-issue-register.md",
+  "repository": "craigholland/craig_architecture",
+  "source_revision": "210a98b3eb50a3675b4005881c3825835dcdc905",
+  "approved_preparation_local_commit": "9a5ea9f68c693e7d2683c8a5ca22b4d3e8098b9d",
+  "approval": {
+    "client_date": "2026-12-03",
+    "owner": "Craig Holland",
+    "scope": "Baseline/issue structure accepted; create umbrella and 16 children; begin DACE-02 design. Substantive restructuring remains behind defined gates."
+  },
+  "approved_preparation_identities": [
+    {
+      "path": "docs/Planning/DACE-master-specification.md",
+      "sha256": "0cfb227bef0d9aadb917cd5db80b37dfa5842d8c6d6730f5c127244bc8bdbb8d"
+    },
+    {
+      "path": "docs/Planning/dace-execution-plan.md",
+      "sha256": "d319432608239d02ec09e9bcc4e760159d4e6d8fe4bfec392cb7d04dc4c8fc0d"
+    },
+    {
+      "path": "docs/Reviews/dace-01-baseline.md",
+      "sha256": "0518ee9e7d39f078aee7b23d3f174cce0b9e4081bd55e86c535203aa13bc2d25"
+    },
+    {
+      "path": "docs/Reviews/post-pass-a-independent-review.md",
+      "sha256": "c4bd8a7267316b04c9336b80331fb8129d2faae98f26acb9baf79ccc9d6c4565"
+    }
+  ],
+  "parent": {
+    "number": 2,
+    "id": 6775704731,
+    "url": "https://github.com/craigholland/craig_architecture/issues/2"
+  },
+  "children": [
+    {
+      "code": "DACE-01",
+      "number": 3,
+      "id": 6775718996,
+      "url": "https://github.com/craigholland/craig_architecture/issues/3",
+      "state": "closed",
+      "dependencies": [],
+      "body_sha256_at_creation": "359b16a95a9f4b0f2199348e5ab0bb76c2be21bf1155fc028d67d9c80e8e9f2a",
+      "execution_status": "accepted complete"
+    },
+    {
+      "code": "DACE-02",
+      "number": 4,
+      "id": 6775719290,
+      "url": "https://github.com/craigholland/craig_architecture/issues/4",
+      "state": "open",
+      "dependencies": [
+        "DACE-01"
+      ],
+      "body_sha256_at_creation": "9e1ae92668150561ee1794421c09bf2d2c8b91ea0eb211927ed68c97f87218d7",
+      "execution_status": "active design; G2 not approved"
+    },
+    {
+      "code": "DACE-07",
+      "number": 5,
+      "id": 6775719582,
+      "url": "https://github.com/craigholland/craig_architecture/issues/5",
+      "state": "open",
+      "dependencies": [
+        "DACE-01"
+      ],
+      "body_sha256_at_creation": "e1b9645d2ee0e52913d8db5a7dd16f1e3227d19129dfde1c5d9e020a2279b9bb",
+      "execution_status": "gated backlog; not dispatched"
+    },
+    {
+      "code": "DACE-09",
+      "number": 6,
+      "id": 6775719922,
+      "url": "https://github.com/craigholland/craig_architecture/issues/6",
+      "state": "open",
+      "dependencies": [
+        "DACE-01"
+      ],
+      "body_sha256_at_creation": "b1d2251066a3e5e914ce5d1f670ec3888857bcf7959ccb90a170015a18118983",
+      "execution_status": "gated backlog; not dispatched"
+    },
+    {
+      "code": "DACE-11A",
+      "number": 7,
+      "id": 6775720264,
+      "url": "https://github.com/craigholland/craig_architecture/issues/7",
+      "state": "open",
+      "dependencies": [
+        "DACE-01"
+      ],
+      "body_sha256_at_creation": "2c4909fda6df51bd091b264b9a55027b5d9bc246155c8bfee79dcde0db34b77b",
+      "execution_status": "gated backlog; not dispatched"
+    },
+    {
+      "code": "DACE-C01",
+      "number": 8,
+      "id": 6775720632,
+      "url": "https://github.com/craigholland/craig_architecture/issues/8",
+      "state": "open",
+      "dependencies": [
+        "DACE-11A"
+      ],
+      "body_sha256_at_creation": "ab42877e53b1b85436898956be9b0005a68570a722edf3be6bc5b25f568e9a86",
+      "execution_status": "gated backlog; not dispatched"
+    },
+    {
+      "code": "DACE-C02",
+      "number": 9,
+      "id": 6775721032,
+      "url": "https://github.com/craigholland/craig_architecture/issues/9",
+      "state": "open",
+      "dependencies": [
+        "DACE-11A"
+      ],
+      "body_sha256_at_creation": "113534356e6bf7ce58bd19a194efd0daf68642756b658dd3763dba475f6f756b",
+      "execution_status": "gated backlog; not dispatched"
+    },
+    {
+      "code": "DACE-C03",
+      "number": 10,
+      "id": 6775721380,
+      "url": "https://github.com/craigholland/craig_architecture/issues/10",
+      "state": "open",
+      "dependencies": [
+        "DACE-11A"
+      ],
+      "body_sha256_at_creation": "5b0d803e8b3da5d5ae0f2f8fa15e865bc67d60baa3842633211589cb38d19c16",
+      "execution_status": "gated backlog; not dispatched"
+    },
+    {
+      "code": "DACE-03",
+      "number": 11,
+      "id": 6775721839,
+      "url": "https://github.com/craigholland/craig_architecture/issues/11",
+      "state": "open",
+      "dependencies": [
+        "DACE-02",
+        "DACE-11A"
+      ],
+      "body_sha256_at_creation": "c12781b40504aa69be9fcd267ee323fd0acd002f087732250981a166225815a2",
+      "execution_status": "gated backlog; not dispatched"
+    },
+    {
+      "code": "DACE-04",
+      "number": 12,
+      "id": 6775722180,
+      "url": "https://github.com/craigholland/craig_architecture/issues/12",
+      "state": "open",
+      "dependencies": [
+        "DACE-02",
+        "DACE-07",
+        "DACE-C01",
+        "DACE-11A"
+      ],
+      "body_sha256_at_creation": "3df5de3974f12316db23c150ca20706a15d522d57dbfc47d495676800616a3bb",
+      "execution_status": "gated backlog; not dispatched"
+    },
+    {
+      "code": "DACE-05",
+      "number": 13,
+      "id": 6775722587,
+      "url": "https://github.com/craigholland/craig_architecture/issues/13",
+      "state": "open",
+      "dependencies": [
+        "DACE-02",
+        "DACE-07",
+        "DACE-C03",
+        "DACE-11A"
+      ],
+      "body_sha256_at_creation": "4832e512d698d360335eeeaae7dcd0d8be7c1041e4806f52fb0fcc4903804ebd",
+      "execution_status": "gated backlog; not dispatched"
+    },
+    {
+      "code": "DACE-06",
+      "number": 14,
+      "id": 6775722920,
+      "url": "https://github.com/craigholland/craig_architecture/issues/14",
+      "state": "open",
+      "dependencies": [
+        "DACE-02",
+        "DACE-11A"
+      ],
+      "body_sha256_at_creation": "1ef681cf267043be6fe6dd4bd46b5d606f08235b99ff72a4e5c03e0c0bf939fe",
+      "execution_status": "gated backlog; not dispatched"
+    },
+    {
+      "code": "DACE-08",
+      "number": 15,
+      "id": 6775723287,
+      "url": "https://github.com/craigholland/craig_architecture/issues/15",
+      "state": "open",
+      "dependencies": [
+        "DACE-02",
+        "DACE-03"
+      ],
+      "body_sha256_at_creation": "e956fe5e2b02b2ee61ff162ad90413e52200ffa66096870262dddb384bb978de",
+      "execution_status": "gated backlog; not dispatched"
+    },
+    {
+      "code": "DACE-10",
+      "number": 16,
+      "id": 6775723630,
+      "url": "https://github.com/craigholland/craig_architecture/issues/16",
+      "state": "open",
+      "dependencies": [
+        "DACE-04",
+        "DACE-05",
+        "DACE-06",
+        "DACE-08",
+        "DACE-C02"
+      ],
+      "body_sha256_at_creation": "b82c1166c211bbfc29807d6469e69cdd4e506620d0fa59276264f99d3fd9913c",
+      "execution_status": "gated backlog; not dispatched"
+    },
+    {
+      "code": "DACE-11B",
+      "number": 17,
+      "id": 6775723992,
+      "url": "https://github.com/craigholland/craig_architecture/issues/17",
+      "state": "open",
+      "dependencies": [
+        "DACE-10"
+      ],
+      "body_sha256_at_creation": "49f92748417a066b8d0525241d5910c2ccd4a9a80a87f340f14f61ccdf4a64bb",
+      "execution_status": "gated backlog; not dispatched"
+    },
+    {
+      "code": "DACE-12",
+      "number": 18,
+      "id": 6775724317,
+      "url": "https://github.com/craigholland/craig_architecture/issues/18",
+      "state": "open",
+      "dependencies": [
+        "DACE-11B",
+        "DACE-09"
+      ],
+      "body_sha256_at_creation": "c44a4969b4d7901649ffa16fab10084c15662b0eeb5a4a43c900d4a23941ae61",
+      "execution_status": "gated backlog; not dispatched"
+    }
+  ],
+  "native_hierarchy_verified": {
+    "parent": {
+      "number": 2,
+      "id": 6775704731,
+      "url": "https://github.com/craigholland/craig_architecture/issues/2"
+    },
+    "children": [
+      {
+        "code": "DACE-01",
+        "number": 3,
+        "blocker_numbers": []
+      },
+      {
+        "code": "DACE-02",
+        "number": 4,
+        "blocker_numbers": [
+          3
+        ]
+      },
+      {
+        "code": "DACE-07",
+        "number": 5,
+        "blocker_numbers": [
+          3
+        ]
+      },
+      {
+        "code": "DACE-09",
+        "number": 6,
+        "blocker_numbers": [
+          3
+        ]
+      },
+      {
+        "code": "DACE-11A",
+        "number": 7,
+        "blocker_numbers": [
+          3
+        ]
+      },
+      {
+        "code": "DACE-C01",
+        "number": 8,
+        "blocker_numbers": [
+          7
+        ]
+      },
+      {
+        "code": "DACE-C02",
+        "number": 9,
+        "blocker_numbers": [
+          7
+        ]
+      },
+      {
+        "code": "DACE-C03",
+        "number": 10,
+        "blocker_numbers": [
+          7
+        ]
+      },
+      {
+        "code": "DACE-03",
+        "number": 11,
+        "blocker_numbers": [
+          4,
+          7
+        ]
+      },
+      {
+        "code": "DACE-04",
+        "number": 12,
+        "blocker_numbers": [
+          4,
+          5,
+          7,
+          8
+        ]
+      },
+      {
+        "code": "DACE-05",
+        "number": 13,
+        "blocker_numbers": [
+          4,
+          5,
+          7,
+          10
+        ]
+      },
+      {
+        "code": "DACE-06",
+        "number": 14,
+        "blocker_numbers": [
+          4,
+          7
+        ]
+      },
+      {
+        "code": "DACE-08",
+        "number": 15,
+        "blocker_numbers": [
+          4,
+          11
+        ]
+      },
+      {
+        "code": "DACE-10",
+        "number": 16,
+        "blocker_numbers": [
+          9,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "code": "DACE-11B",
+        "number": 17,
+        "blocker_numbers": [
+          16
+        ]
+      },
+      {
+        "code": "DACE-12",
+        "number": 18,
+        "blocker_numbers": [
+          6,
+          17
+        ]
+      }
+    ],
+    "operations": [
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/2/sub_issues",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/2/sub_issues",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/2/sub_issues",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/2/sub_issues",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/2/sub_issues",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/2/sub_issues",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/2/sub_issues",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/2/sub_issues",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/2/sub_issues",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/2/sub_issues",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/2/sub_issues",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/2/sub_issues",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/2/sub_issues",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/2/sub_issues",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/2/sub_issues",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/2/sub_issues",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/2/sub_issues",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/4/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/4/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/5/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/5/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/6/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/6/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/7/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/7/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/8/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/8/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/9/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/9/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/10/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/10/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/11/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/11/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/11/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/12/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/12/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/12/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/12/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/12/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/13/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/13/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/13/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/13/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/13/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/14/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/14/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/14/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/15/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/15/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/15/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/16/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/16/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/16/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/16/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/16/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/16/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/17/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/17/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/18/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/18/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "POST",
+        "endpoint": "repos/craigholland/craig_architecture/issues/18/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/2/sub_issues",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/3/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/4/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/5/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/6/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/7/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/8/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/9/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/10/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/11/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/12/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/13/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/14/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/15/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/16/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/17/dependencies/blocked_by",
+        "exit_code": 0
+      },
+      {
+        "method": "GET",
+        "endpoint": "repos/craigholland/craig_architecture/issues/18/dependencies/blocked_by",
+        "exit_code": 0
+      }
+    ]
+  },
+  "limits": [
+    "Creating issues does not dispatch other workstreams or grant normative/G2/merge/release authority.",
+    "Approved preparation is preserved in a local Git commit; no Git push or collection publication occurred. Parent carries a self-contained execution brief and input hashes, not broken remote links to unpublished files."
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "artifact_schema": "dace-g0-checks-v1",
+  "governing_document": "../dace-01-baseline.md",
+  "subject": "G0 corrected specification and new planning/review/evidence outputs plus unchanged baseline implementation",
+  "base_revision": "210a98b3eb50a3675b4005881c3825835dcdc905",
+  "commands": [
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/docs.py",
+        "check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "Checked 191 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/docs.py",
+        "sources"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "Source dispositions: excluded=11, revised=379, split=5\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/check_examples.py"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "PASS (illustrative schemas/consistency only; no commands executed)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/adoption.py",
+        "check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "PASS (local structure/integrity only; no approval, conformance or independent trial)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_*.py"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ".......................................................................\n----------------------------------------------------------------------\nRan 71 tests in 30.581s\n\nOK\n"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/docs.py",
+        "catalog",
+        "--check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "Checked 191 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.autocrlf=false",
+        "diff",
+        "--check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "preservation": {
+    "all_296_baseline_working_hashes_unchanged": true,
+    "all_87_prior_review_artifacts_unchanged": true,
+    "source_ledger_395_rows_unchanged": true,
+    "core_profile_policy_and_catalog_unchanged": true
+  },
+  "scope_note": "No implementation changes, issue creation, live agent dispatch, commit, push or publication in G0. Test results are author observations; no DACE behavioral trial has run.",
+  "initial_commands": [
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/docs.py",
+        "check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 1,
+      "stdout": "Checked 191 Markdown artifacts\n",
+      "stderr": "docs/Planning/DACE-master-specification.md: skipped heading level\n"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/docs.py",
+        "sources"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "Source dispositions: excluded=11, revised=379, split=5\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/check_examples.py"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "PASS (illustrative schemas/consistency only; no commands executed)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/adoption.py",
+        "check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 1,
+      "stdout": "FAIL: document/catalog closure failed: docs/Planning/DACE-master-specification.md: skipped heading level\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_*.py"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ".......................................................................\n----------------------------------------------------------------------\nRan 71 tests in 30.581s\n\nOK\n"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/docs.py",
+        "catalog",
+        "--check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 1,
+      "stdout": "Checked 191 Markdown artifacts\n",
+      "stderr": "docs/Planning/DACE-master-specification.md: skipped heading level\n"
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.autocrlf=false",
+        "diff",
+        "--check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "authoring_correction": "Initial working document/adoption/catalog checks failed on skipped heading levels introduced while fitting the supplied draft to the planning template. Heading depth was corrected without changing substance. Baseline code/tests were unchanged.",
+  "followup_commands": [
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/docs.py",
+        "check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "Checked 191 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/adoption.py",
+        "check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "PASS (local structure/integrity only; no approval, conformance or independent trial)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/docs.py",
+        "catalog",
+        "--check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "Checked 191 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.autocrlf=false",
+        "diff",
+        "--check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "final_document_followup": [
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/docs.py",
+        "check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "Checked 191 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/adoption.py",
+        "check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "PASS (local structure/integrity only; no approval, conformance or independent trial)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/docs.py",
+        "catalog",
+        "--check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "Checked 191 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    }
+  ],
+  "final_output_inventory_excluding_this_evidence_file": [
+    {
+      "path": "docs/Planning/DACE-master-specification.md",
+      "bytes": 56250,
+      "sha256": "0cfb227bef0d9aadb917cd5db80b37dfa5842d8c6d6730f5c127244bc8bdbb8d"
+    },
+    {
+      "path": "docs/Planning/dace-execution-plan.md",
+      "bytes": 17130,
+      "sha256": "d319432608239d02ec09e9bcc4e760159d4e6d8fe4bfec392cb7d04dc4c8fc0d"
+    },
+    {
+      "path": "docs/Reviews/dace-01-baseline.md",
+      "bytes": 16260,
+      "sha256": "0518ee9e7d39f078aee7b23d3f174cce0b9e4081bd55e86c535203aa13bc2d25"
+    },
+    {
+      "path": "docs/Reviews/dace-assets/baseline-checks.json",
+      "bytes": 5296,
+      "sha256": "fbd6a29e2b373251da6c375bdb2e5554790c2c53d5770501652aa4c033a0a41e"
+    },
+    {
+      "path": "docs/Reviews/dace-assets/baseline.json",
+      "bytes": 259825,
+      "sha256": "56e8817df9d877496c7cd648ca4d2afa07bde27f4f07bbf493222f1ae990e845"
+    },
+    {
+      "path": "docs/Reviews/dace-assets/findings-evidence.json",
+      "bytes": 10136,
+      "sha256": "c39116a6420c7fd2a842a9753d061755115ff3a26b7e1c1e2f004e7cc0c14a48"
+    },
+    {
+      "path": "docs/Reviews/dace-assets/measure_inventory.py",
+      "bytes": 14720,
+      "sha256": "cfce8a62ab132c68490aa09997c9d2f6709526d9e5a3f117b9c1a55f660401c3"
+    },
+    {
+      "path": "docs/Reviews/dace-assets/original-master-specification.txt",
+      "bytes": 46152,
+      "sha256": "848cf0b1ff88310a2c98784ccbebc2d374084b06092e7f5ac09c161ee1eadfb5"
+    },
+    {
+      "path": "docs/Reviews/dace-assets/preservation.json",
+      "bytes": 95152,
+      "sha256": "7218bdc0bc9d5a5ad430cf0f99f7b3f53e1ee47ec22cc9bd2fdb3609883e0efe"
+    },
+    {
+      "path": "docs/Reviews/dace-assets/reproduce_findings.py",
+      "bytes": 7040,
+      "sha256": "39a6e7a430007b9bb1a709c385b5831a1b18fbb8229b028d925673f8c9119c4f"
+    },
+    {
+      "path": "docs/Reviews/post-pass-a-independent-review.md",
+      "bytes": 11056,
+      "sha256": "c4bd8a7267316b04c9336b80331fb8129d2faae98f26acb9baf79ccc9d6c4565"
+    }
+  ],
+  "final_author_review": [
+    "All seven approved refinements are represented in the master and proposed execution plan; all 19 original numbered subjects remain.",
+    "G0 covers the corrected planning/review outputs and immutable-source inventory, not correction implementation, dispatch, backlog creation or G2 restructuring.",
+    "Each proposed workstream has a bounded responsibility, prerequisites, acceptance/checks and PR boundary; 16 proposed children include C01/C02/C03 and split DACE-11A/11B.",
+    "Three practice dimensions and four navigation layers remain distinct from five existing ontology classes; no authoritatively binding standard, metadata schema, core/profile/version or catalog changed.",
+    "Original supplied draft, recovered ChatGPT recap, new author probes and baseline/final measurement limits have distinct provenance.",
+    "R06 exact malformed-input mechanism includes the existing-catalog condition and initial non-reproducing probe; R02 explicitly preserves the observed lost-uncertainty risk as open corrective work.",
+    "Baseline counts exclude all DACE outputs. Static routes are not live agent trials, API usage or a complete project-local reading set.",
+    "All 296 baseline working hashes, all 87 prior review artifacts and the 395 source entries remain unchanged.",
+    "No GitHub issues, implementation assignments, commits, push, PR, release or publication was performed; handoff is local G1-review material."
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "artifact_schema": "dace-g1-design-checks-v1",
+  "governing_document": "../dace-g1-design-assessment.md",
+  "base_revision": "210a98b3eb50a3675b4005881c3825835dcdc905",
+  "approved_preparation_local_commit": "9a5ea9f68c693e7d2683c8a5ca22b4d3e8098b9d",
+  "commands": [
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/docs.py",
+        "check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "Checked 194 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/docs.py",
+        "sources"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "Source dispositions: excluded=11, revised=379, split=5\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/check_examples.py"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "PASS (illustrative schemas/consistency only; no commands executed)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/adoption.py",
+        "check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "PASS (local structure/integrity only; no approval, conformance or independent trial)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_*.py"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ".......................................................................\n----------------------------------------------------------------------\nRan 71 tests in 30.269s\n\nOK\n"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/docs.py",
+        "catalog",
+        "--check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "Checked 194 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.autocrlf=false",
+        "diff",
+        "--check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "preservation": {
+    "all_296_baseline_working_hashes_unchanged": true,
+    "all_87_prior_review_artifacts_unchanged": true,
+    "accepted_g0_review_paths_unchanged": 97,
+    "source_ledger_395_rows_and_core_profile_policy_catalog_unchanged": true
+  },
+  "remote_issues_readback": [
+    {
+      "number": 2,
+      "id": 6775704731,
+      "url": "https://github.com/craigholland/craig_architecture/issues/2",
+      "state": "open",
+      "title": "DACE \u00e2\u20ac\u201d Simplify architecture consumption while preserving knowledge and compatibility",
+      "body_sha256": "a3cec34d3eaafa4aebfc2909aaf825a6cb14893a4fcc6e046f23eb2604528588"
+    },
+    {
+      "number": 3,
+      "id": 6775718996,
+      "url": "https://github.com/craigholland/craig_architecture/issues/3",
+      "state": "closed",
+      "title": "DACE-01 \u00e2\u20ac\u201d Inventory and baseline",
+      "body_sha256": "90db750c69aeeac9e1e033fa5f823305dd08fbb53352824fd9c2552a733d1f6e"
+    },
+    {
+      "number": 4,
+      "id": 6775719290,
+      "url": "https://github.com/craigholland/craig_architecture/issues/4",
+      "state": "open",
+      "title": "DACE-02 \u00e2\u20ac\u201d Information architecture comparison",
+      "body_sha256": "c42b376e3e934aa4ab3422d4d6ec0ce36e50efb0a36508ff195bbf6ba54589b6"
+    },
+    {
+      "number": 5,
+      "id": 6775719582,
+      "url": "https://github.com/craigholland/craig_architecture/issues/5",
+      "state": "open",
+      "title": "DACE-07 \u00e2\u20ac\u201d Consolidation analysis and conventions",
+      "body_sha256": "10a9ab62232a6138d806fe1225b30ab20a291d11a4e0dcfbef0550c0b198781a"
+    },
+    {
+      "number": 6,
+      "id": 6775719922,
+      "url": "https://github.com/craigholland/craig_architecture/issues/6",
+      "state": "open",
+      "title": "DACE-09 \u00e2\u20ac\u201d Preservation and historical traceability",
+      "body_sha256": "f756a96b736c3c38680ddcb5178fda229ed7aca1ac27ae7b165bfba07dd3704a"
+    },
+    {
+      "number": 7,
+      "id": 6775720264,
+      "url": "https://github.com/craigholland/craig_architecture/issues/7",
+      "state": "open",
+      "title": "DACE-11A \u00e2\u20ac\u201d Fresh baseline trials",
+      "body_sha256": "877bccd2fe9a2f8b41187405342da103e722fe021a740c16803c8c5249485d27"
+    },
+    {
+      "number": 8,
+      "id": 6775720632,
+      "url": "https://github.com/craigholland/craig_architecture/issues/8",
+      "state": "open",
+      "title": "DACE-C01 \u00e2\u20ac\u201d Fixture corrections, R01\u00e2\u20ac\u201cR04",
+      "body_sha256": "b36345afe807ef95bdcb3cb005a435824fc5ed34a8f25c3566bb4c00464e08da"
+    },
+    {
+      "number": 9,
+      "id": 6775721032,
+      "url": "https://github.com/craigholland/craig_architecture/issues/9",
+      "state": "open",
+      "title": "DACE-C02 \u00e2\u20ac\u201d Catalog validation, R06",
+      "body_sha256": "0fa6b55ca0f6099ed7348498c90c8b342fda559f05d366d3d12760d7d8e1d99d"
+    },
+    {
+      "number": 10,
+      "id": 6775721380,
+      "url": "https://github.com/craigholland/craig_architecture/issues/10",
+      "state": "open",
+      "title": "DACE-C03 \u00e2\u20ac\u201d Selected-standard binding prompts, R05",
+      "body_sha256": "e4f0662ef5e74b4219b42df80c51b193fc1870180bfbb4ac19f8296a3c178893"
+    },
+    {
+      "number": 11,
+      "id": 6775721839,
+      "url": "https://github.com/craigholland/craig_architecture/issues/11",
+      "state": "open",
+      "title": "DACE-03 \u00e2\u20ac\u201d Architecture at a glance",
+      "body_sha256": "7b3963d94dec35c60c74e65209ff7faf2eb108dbf3838fbcf955a0ea2b7b03aa"
+    },
+    {
+      "number": 12,
+      "id": 6775722180,
+      "url": "https://github.com/craigholland/craig_architecture/issues/12",
+      "state": "open",
+      "title": "DACE-04 \u00e2\u20ac\u201d Canon content",
+      "body_sha256": "a91104fa0bc2c998b89e5f5118c5860aa6cf51c11d8c8c93abcde2f3170154ff"
+    },
+    {
+      "number": 13,
+      "id": 6775722587,
+      "url": "https://github.com/craigholland/craig_architecture/issues/13",
+      "state": "open",
+      "title": "DACE-05 \u00e2\u20ac\u201d Modular practice library",
+      "body_sha256": "025a54f886bcb00751df928ba5eb1c93dedb8832c2610119e32faa41de26923f"
+    },
+    {
+      "number": 14,
+      "id": 6775722920,
+      "url": "https://github.com/craigholland/craig_architecture/issues/14",
+      "state": "open",
+      "title": "DACE-06 \u00e2\u20ac\u201d Governance accessibility",
+      "body_sha256": "27fa00597b846ace24139967dd761d49e8593ba0e9c21f29d5671e772056c3c3"
+    },
+    {
+      "number": 15,
+      "id": 6775723287,
+      "url": "https://github.com/craigholland/craig_architecture/issues/15",
+      "state": "open",
+      "title": "DACE-08 \u00e2\u20ac\u201d Task navigation and reading routes",
+      "body_sha256": "3181754f8b516a303f31ff4e633d9b5e9966ebb35174b7a840365698431081de"
+    },
+    {
+      "number": 16,
+      "id": 6775723630,
+      "url": "https://github.com/craigholland/craig_architecture/issues/16",
+      "state": "open",
+      "title": "DACE-10 \u00e2\u20ac\u201d Migration and integration",
+      "body_sha256": "5f62d32ac010cd74b83994fdc67afe44054980970d8499acfa6e0be07d900643"
+    },
+    {
+      "number": 17,
+      "id": 6775723992,
+      "url": "https://github.com/craigholland/craig_architecture/issues/17",
+      "state": "open",
+      "title": "DACE-11B \u00e2\u20ac\u201d Matched final trials",
+      "body_sha256": "9004357a09e61893d2ef2b4d5c78d793959d050f765c43846975da4ad42fe3e1"
+    },
+    {
+      "number": 18,
+      "id": 6775724317,
+      "url": "https://github.com/craigholland/craig_architecture/issues/18",
+      "state": "open",
+      "title": "DACE-12 \u00e2\u20ac\u201d Integrated assessment",
+      "body_sha256": "260385a22d8011c1afac3a97627f0a432461b73c7187929598fd768ca0724528"
+    }
+  ],
+  "native_child_count_verified": 16,
+  "native_blocker_readback_record": "../../Planning/dace-issue-register.json",
+  "analysis_repeat": {
+    "byte_identical": true,
+    "sha256": "a3d2b411f2b2c8435f59a561fa6aed6889e7990df3b00f682b076f0bb6852df2",
+    "file_count": 296,
+    "retained_target_paths": 296,
+    "script_identity_verified": true
+  },
+  "g0_formatting_qualification": {
+    "command": {
+      "command": [
+        "git",
+        "-c",
+        "core.autocrlf=false",
+        "-c",
+        "core.whitespace=cr-at-eol",
+        "diff",
+        "--check",
+        "210a98b3eb50a3675b4005881c3825835dcdc905",
+        "9a5ea9f68c693e7d2683c8a5ca22b4d3e8098b9d"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 2,
+      "stdout": "docs/Planning/DACE-master-specification.md:948: trailing whitespace.\n+**Priority:** First  \ndocs/Reviews/dace-assets/original-master-specification.txt:4: trailing whitespace.\n+**Project:** Craig Architecture  \ndocs/Reviews/dace-assets/original-master-specification.txt:5: trailing whitespace.\n+**Specification ID:** DACE-MASTER-001  \ndocs/Reviews/dace-assets/original-master-specification.txt:6: trailing whitespace.\n+**Status:** Proposed \u00e2\u20ac\u201d Owner approval required  \ndocs/Reviews/dace-assets/original-master-specification.txt:7: trailing whitespace.\n+**Target repository:** `craigholland/craig_architecture`  \ndocs/Reviews/dace-assets/original-master-specification.txt:8: trailing whitespace.\n+**Document owner:** Craig Holland  \ndocs/Reviews/dace-assets/original-master-specification.txt:9: trailing whitespace.\n+**Engineering lead:** Codex  \ndocs/Reviews/dace-assets/original-master-specification.txt:10: trailing whitespace.\n+**Implementation engineer:** Dot  \ndocs/Reviews/dace-assets/original-master-specification.txt:901: trailing whitespace.\n+**Priority:** First  \n",
+      "stderr": ""
+    },
+    "note": "G0 snapshot preserves the raw original CRLF input and nine existing Markdown hard-break locations; this diagnostic is expected retained formatting, not reported as a strict staged-whitespace pass. No baseline formatting/configuration is changed."
+  },
+  "limits": [
+    "Author checks and read-only source analysis, not independent review or fresh DACE trials.",
+    "Hypothetical reference comparisons omit other native/code/external consumers.",
+    "Issue publication is authorized; no remote Git push, merge, normative change or collection publication."
+  ],
+  "approved_input_hashes_match_preserved_local_commit": true,
+  "final_output_inventory_excluding_this_evidence_file": [
+    {
+      "path": "docs/Planning/DACE-master-specification.md",
+      "bytes": 57179,
+      "sha256": "3b9e86ca5a98daad8900c8e5ee8e133e108d9a06c7f1888fb85bd7c9565b544a"
+    },
+    {
+      "path": "docs/Planning/dace-02-information-architecture.md",
+      "bytes": 24992,
+      "sha256": "5ce2d1acf2300077fe9053e5183f037774ca4717b730a57fa987259d2d9ce9cb"
+    },
+    {
+      "path": "docs/Planning/dace-02-path-map.json",
+      "bytes": 637210,
+      "sha256": "a3d2b411f2b2c8435f59a561fa6aed6889e7990df3b00f682b076f0bb6852df2"
+    },
+    {
+      "path": "docs/Planning/dace-execution-plan.md",
+      "bytes": 17896,
+      "sha256": "eb54aef32db97128b6700f5449272b3d8951ded91755d1fc28ac8ac238d17ec9"
+    },
+    {
+      "path": "docs/Planning/dace-issue-register.json",
+      "bytes": 22729,
+      "sha256": "e4b3ecc3c40b724ff599160357f70a564aeb799803ce8c2636cf7728e59d02e1"
+    },
+    {
+      "path": "docs/Planning/dace-issue-register.md",
+      "bytes": 6460,
+      "sha256": "b7acb83e4a5e1c794e118d8c37a13ff5d5b4ab8247ed8809f85487b3a75e6474"
+    },
+    {
+      "path": "docs/Reviews/dace-assets/analyze_information_architecture.py",
+      "bytes": 10606,
+      "sha256": "2d419f5efead31458e48ea1baffd54b4bb329c3f625e129e469c15a7c96d6348"
+    },
+    {
+      "path": "docs/Reviews/dace-g1-design-assessment.md",
+      "bytes": 6866,
+      "sha256": "82caeb15628be64f003aaf08efb2443a0293d2116321facd72a6dceff6244b0c"
+    }
+  ],
+  "assembled_author_review": [
+    "Current master/plan reconcile the exact G1 scope rather than leave G0-only execution claims current; accepted G0 subjects are preserved in the local commit.",
+    "Umbrella/16 native sub-issues are real and verified; only accepted DACE-01 is closed, and only DACE-02 design is active. Other candidate owners/trials/corrections are not dispatched.",
+    "The G2 proposal keeps all baseline targets/IDs and named requirement owners; three reader dimensions/four views do not become ontology axes or new profiles.",
+    "Physical alternatives are explicitly simulated scenarios. Counts are limited to supported Markdown/related references and existing export selector behavior; native/code/external impacts are not falsely claimed covered.",
+    "Canonical/executable/profile/catalog/source-ledger/history bytes remain unchanged; 296 baseline paths and accepted review preservation were checked.",
+    "The local per-path map gives one coordinator rather than an unrestricted edit mandate; reserved policy/ontology/evidence stays frozen.",
+    "No live DACE trials, before/after context savings, independent review or implemented restructuring is claimed.",
+    "GitHub issue publication is within explicit authorization. No Git push, merge, release or collection publication occurred.",
+    "The G0 staged-whitespace qualification is recorded honestly; raw archived evidence and intentional Markdown hard breaks were retained. G1 receives its own strict diff check."
+  ],
+  "staged_g1_whitespace_check": {
+    "command": [
+      "git",
+      "-c",
+      "core.autocrlf=false",
+      "diff",
+      "--cached",
+      "--check"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "",
+    "scope": "Current G1 delta against the preserved G0 preparation; retained G0 formatting is qualified separately."
+  }
+}

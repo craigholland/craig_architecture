@@ -1,0 +1,161 @@
+{
+  "artifact_schema": "dace-post-pass-a-findings-v1",
+  "governing_document": "../post-pass-a-independent-review.md",
+  "source_revision": "210a98b3eb50a3675b4005881c3825835dcdc905",
+  "environment": {
+    "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "SQLAlchemy": "2.1.9",
+      "alembic": "1.20.1",
+      "PyYAML": "6.0.4",
+      "jsonschema": "4.26.0"
+    }
+  },
+  "source_identities": [
+    {
+      "path": "examples/python/src/guide_fixture/adapters.py",
+      "git_blob": "f0f4a0cb6128aec7053e1142ec8876e72a8fee8b",
+      "sha256": "f5fd650a08b2e582a1f88545d3a9ea0f6fcbc88e9637726b01ad9ce5a31aef1b"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/transactions.py",
+      "git_blob": "8bbba7306bcb2a4a756e0878bd21a41d89a4053c",
+      "sha256": "ebaac9307aa2c5891e1bf8794a12684cebcb708078e51845e3547d4655e0c1e9"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/domain/requests.py",
+      "git_blob": "d99d8fda8a17476253663af6916830b48f511798",
+      "sha256": "c019e29b78f43758b754c8ab56086b839f42e14f8caa5b78f8a5cd36ec8eeea8"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/orm.py",
+      "git_blob": "70abe88acedb63c1a7c3348f911d5b3d39e78468",
+      "sha256": "800866c64316ac65cde5047cc33afebcc65ebf8def553adadf85630a1f360de3"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/repositories.py",
+      "git_blob": "9e5749d1c5c905807ea5658fefbeacf24ea751e7",
+      "sha256": "c8ee14e79c60610222983f42174fc86633e8194d632a70190f1a3b9928e3a672"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/contracts/requests.py",
+      "git_blob": "4b92f7b7c710cc00eb1e5b64e97738ed31caeb10",
+      "sha256": "7f24f300941900c4c3b1549be3bad16e9d70ee7a4ff6ee12179bf580c90aaac9"
+    },
+    {
+      "path": "templates/project-binding.md",
+      "git_blob": "3a1a0646247b8ac2c7509500cc568e0f9574a5c1",
+      "sha256": "87fc63534f4db7e26f95af758dedba7be755d8304d6af772d63c0d44cbc3d1db"
+    },
+    {
+      "path": "tools/doclib.py",
+      "git_blob": "246845f779ce7eca99ce2bff1fc104b189517bbc",
+      "sha256": "5db2dddef58ba22d793f3c2f68f963506ff68970178b83c6f9d4b23753703495"
+    },
+    {
+      "path": "tools/docs.py",
+      "git_blob": "157d2459727ff405e040975e7c1dfa157063bfac",
+      "sha256": "e8149760e035adaad91fdd5023bac3538117ae2b045734ff5e6e46c7ab6ccbcd"
+    }
+  ],
+  "recovered_chatgpt": {
+    "title": "Review Craig Architecture Repository",
+    "conversation_id": "6b108fb0-3f20-83e8-8447-f6dfe0b4adc5",
+    "turn_id": "8b39f360-3fa0-43ac-8404-6b4378b31338",
+    "message_id": "86f9d5d6-c653-4361-86b7-39f080d9a44b",
+    "excerpt": "## 2\\. The R01\u2013R06 review needs to become durable\n\nCodex is correct about this.\n\nThe detailed findings came from my independent post-Pass-A review in this conversation. I did not create a corresponding review artifact in the repository.\n\nWe should correct that before DACE begins.\n\nThe six findings were\\:\n\n| ID | Subject | Relevant location |\n|--------|--------|--------|\n| R01 | MemoryStore behavioral contract mismatch | `examples/python/src/guide_fixture/adapters.py` |\n| R02 | Transaction cleanup failure handling | `examples/python/src/guide_fixture/transactions.py` |\n| R03 | Domain and persistence constraints differ | `domain/requests.py`, `orm.py` |\n| R04 | Invalid stored status leaks ValueError | `repositories.py` |\n| R05 | Project-binding template lacks explicit practice-selection fields | `templates/project-binding.md` |\n| R06 | Catalog validation references undefined `issue()` and `p` | `tools/doclib.py` |\n\nI recommend creating\\:\n\n`docs/Reviews/post-pass-a-independent-review.md`\n\nIt should contain the findings, rationale, severity, relevant source locations, recommended remediation, and evidence limitations.\n\nIn particular, R06 should include the precise failure mechanism: `catalog()` references `issue(p, ...)`, but neither identifier is defined in that function's scope.\n\nThese findings should then be linked from the DACE parent issue.\n\n\n",
+    "limits": "Recovered later recap, not a verbatim full original review or its execution logs. Triage priorities are new author recommendations."
+  },
+  "commands": [
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "docs/Reviews/dace-assets/reproduce_findings.py",
+        "--root",
+        ".",
+        "--output",
+        "C:/Users/craig/AppData/Local/Temp/dace-g0-ervdk8m3/findings.json"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0
+    }
+  ],
+  "initial_probe": {
+    "command": [
+      "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+      "K:\\keven\\codex_repo\\craig_architecture\\tools\\docs.py",
+      "check",
+      "--root",
+      "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-r06-ao8mx1uv"
+    ],
+    "input": "---\ntemplate_id: invalid-template-id\ntemplate_kind: metadata\ntemplate_version: 1.0.0\nstatus: active\nsupersedes: []\n---\n# Invalid native identity\n",
+    "exit_code": 1,
+    "stdout": "Checked 1 Markdown artifacts\n",
+    "stderr": "catalog.json: missing or stale; run tools/docs.py catalog\n",
+    "mechanism": "validate() does not reject the malformed native template_id. Catalog freshness then calls catalog(); its invalid-ID branch invokes issue(p, ...), but neither name exists in catalog scope. Python raises NameError for issue before it can evaluate p.",
+    "expected_failure_observed": false
+  },
+  "final_probe": {
+    "subject": "210a98b3eb50a3675b4005881c3825835dcdc905",
+    "observations": {
+      "R01": {
+        "memory_accepts_duplicate_natural_reference": true,
+        "meaning": "MemoryStore permits duplicate business references while ORM storage has a separate uniqueness constraint; the shared capability wording is insufficiently precise about the substitution boundary."
+      },
+      "R03": {
+        "native_reference_length_accepted": 81,
+        "mapped_reference_length": 80,
+        "native_note_length_accepted": 201,
+        "mapped_note_length": 200,
+        "meaning": "Native validation accepts values beyond the mapping lengths; SQLite does not establish enforcement of VARCHAR lengths on other dialects."
+      },
+      "R04": {
+        "raised_type": "ValueError",
+        "is_application_persistence_failure": false,
+        "message": "'unexpected' is not a valid RequestStatus"
+      },
+      "R02": {
+        "raised_type": "OperationalError",
+        "is_application_persistence_failure": false,
+        "raised_outcome_unknown": null,
+        "exception_context_chain": [
+          {
+            "type": "OperationalError",
+            "outcome_unknown": null
+          },
+          {
+            "type": "PersistenceFailure",
+            "outcome_unknown": true
+          },
+          {
+            "type": "OperationalError",
+            "outcome_unknown": null
+          }
+        ],
+        "record_committed_despite_failure": true,
+        "meaning": "The close exception supersedes the outcome-unknown PersistenceFailure at the public boundary; context retains it but the raised type/flag contract no longer does."
+      },
+      "R06": {
+        "command": [
+          "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+          "K:\\keven\\codex_repo\\craig_architecture\\tools\\docs.py",
+          "check",
+          "--root",
+          "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-r06-bfci2970"
+        ],
+        "input": "---\ntemplate_id: invalid-template-id\ntemplate_kind: metadata\ntemplate_version: 1.0.0\nstatus: active\nsupersedes: []\n---\n# Invalid native identity\n",
+        "existing_catalog_input": "{}\n",
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"K:\\keven\\codex_repo\\craig_architecture\\tools\\docs.py\", line 38, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"K:\\keven\\codex_repo\\craig_architecture\\tools\\docs.py\", line 24, in main\n    docs, errors = validate(root, check_catalog=args.command == \"check\" or args.check,\n                   ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                            allow_catalog_output=args.command == \"catalog\" and not args.check)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"K:\\keven\\codex_repo\\craig_architecture\\tools\\doclib.py\", line 306, in validate\n    if not path.exists() or path.read_text(encoding=\"utf-8\") != catalog_text(docs, root):\n                                                                ~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"K:\\keven\\codex_repo\\craig_architecture\\tools\\doclib.py\", line 168, in catalog_text\n    return json.dumps(catalog(documents, root), ensure_ascii=False, indent=2) + \"\\n\"\n                      ~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"K:\\keven\\codex_repo\\craig_architecture\\tools\\doclib.py\", line 160, in catalog\n    issue(p, \"invalid native template ID\")\n    ^^^^^\nNameError: name 'issue' is not defined\n",
+        "mechanism": "validate() does not reject the malformed native template_id. Catalog freshness then calls catalog(); its invalid-ID branch invokes issue(p, ...), but neither name exists in catalog scope. Python raises NameError for issue before it can evaluate p.",
+        "expected_failure_observed": true
+      },
+      "R05": {
+        "inspection": "templates/project-binding.md: Record the needed facts names selected supplements but has no explicit prompts for separately selected standards, their IDs/revisions, covered record/source scope or deviations. This is a documentation completeness finding, not a reproduced runtime exception."
+      }
+    }
+  },
+  "authoring_probe_note": "The first harness assertion failed because no catalog file was supplied; the next recorded probe exposed the normal stale-catalog diagnostic. Adding an existing catalog reaches and reproduces the latent NameError. Both observations are retained; no source fix applied."
+}
