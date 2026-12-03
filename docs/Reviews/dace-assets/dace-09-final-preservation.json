@@ -1,0 +1,1200 @@
+{
+  "scope": "Maintainer review witness only. Empty PR lists mean original frozen content with no first-parent path changes in DACE, not original authorship.",
+  "subjects": {
+    "original": "210a98b3eb50a3675b4005881c3825835dcdc905",
+    "g2": "d3b35c5ae08ba291e064c56b957e67be12c685df",
+    "frozen_baseline": "504c5a799099bd6ff293ee232a60400f8faa47cd",
+    "guide": "f4a75ba29d4c95b732707593c40e323d1f3237c4",
+    "guide_tree": "c17fe59cb639197600cd560defabfd0c5c4a489b"
+  },
+  "counts": {
+    "original_paths": 296,
+    "final_paths": 451,
+    "retained": 241,
+    "changed": 55,
+    "added": 155,
+    "changed_original_markdown_ids_classes_retained": 46,
+    "original_review_paths_preserved": 87,
+    "g2_review_paths_preserved": 100,
+    "baseline_trial_prefixed_paths_preserved": 106,
+    "ledger_rows_preserved": 395
+  },
+  "ledger": {
+    "path": "docs/Planning/initial-release-source-disposition.json",
+    "blob": "3fb00ff8d305a679639db25545a7ae97dadd2a7b",
+    "sha256": "bff367fdfbeb9930cdb56288cf85d79e06bb5bf77a7ade02281ea7157fae8492",
+    "source_sets": [
+      {
+        "repository": "oldcoots",
+        "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+        "reference_branch": "development",
+        "roots": [
+          "docs/Authoritative/Canon",
+          "docs/Authoritative/Identity"
+        ],
+        "entry_count": 235
+      },
+      {
+        "repository": "context-atlas",
+        "commit": "8e9b8e41fe60850a6966eb9283bd55993bf4e76f",
+        "reference_branch": "development",
+        "roots": [
+          "docs/Authoritative/Canon"
+        ],
+        "entry_count": 99
+      },
+      {
+        "repository": "multiagent_environment",
+        "commit": "bb866853b2a05636eaa9a1e35ba72474ff1759ab",
+        "reference_branch": "development",
+        "roots": [
+          "docs/Authoritative/Common/Specs"
+        ],
+        "entry_count": 10
+      },
+      {
+        "repository": "koios_cold",
+        "commit": "e186358f0bd3c151e21a25ac0b434a9fa0f1b0e7",
+        "reference_branch": "development",
+        "roots": [
+          "docs/Authoritative/Canon/Architecture"
+        ],
+        "entry_count": 6
+      },
+      {
+        "repository": "simba-curated-collection",
+        "collection_sha256": "97e87f46fb27ef59cbeb3e05b1dff86c6fd8d7bc432041807ba04309fc54856b",
+        "root": "K:\\keven\\codex_repo\\studies\\simba",
+        "entry_count": 40,
+        "full_manifest": "../studies/simba-source-manifest.json"
+      },
+      {
+        "repository": "lighthouse",
+        "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+        "roots": [
+          "docs/architecture/standards/Craig-Architecture.md",
+          "docs/architecture/standards/Craig-Architecture-Python.md",
+          "docs/architecture/standards/AI_Guidance/Craig-Architecture-AI-Guidance.md",
+          "docs/architecture/standards/README.md",
+          "docs/architecture/lighthouse-bindings.md"
+        ],
+        "entry_count": 5
+      }
+    ]
+  },
+  "protected_rule_paths": [
+    "docs/Authoritative/Canon/Ontology/Documentation-Ontology.md",
+    "docs/Authoritative/Canon/Ontology/README.md",
+    "docs/Authoritative/Canon/Ontology/authoritative_content.md",
+    "docs/Authoritative/Canon/Ontology/base_metadata.md",
+    "docs/Authoritative/Canon/Ontology/general_content.md",
+    "docs/Authoritative/Canon/Ontology/planning_content.md",
+    "docs/Authoritative/Canon/Persistence/record-identity-standard.md",
+    "docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md",
+    "docs/Authoritative/Canon/Supplements/Python/implementation-standard.md",
+    "docs/Authoritative/Identity/approval-and-deviation-policy.md",
+    "docs/Authoritative/Identity/core-profile-obligations.md",
+    "docs/Authoritative/Identity/initial-profile-and-version-policy.md",
+    "profiles/README.md",
+    "profiles/core.json",
+    "profiles/core.md"
+  ],
+  "integrating_prs": {
+    "#19": {
+      "commit": "d3b35c5ae08ba291e064c56b957e67be12c685df",
+      "subject": "Merge pull request #19 from craigholland/dace/g0-inventory-and-plan"
+    },
+    "#20": {
+      "commit": "588d7c60d70429e3d11e403100da1e221c585b18",
+      "subject": "Merge pull request #20 from craigholland/dot/dace-review-annotations"
+    },
+    "#21": {
+      "commit": "a802dd58a72a8ca229bb518a1309d36d1c7529d0",
+      "subject": "Merge pull request #21 from craigholland/dot/dace-07-consolidation-analysis"
+    },
+    "#22": {
+      "commit": "504c5a799099bd6ff293ee232a60400f8faa47cd",
+      "subject": "Merge pull request #22 from craigholland/dace/g2-baseline-and-analysis"
+    },
+    "#23": {
+      "commit": "48396254e3227881d7c26288a4b989d9fba35877",
+      "subject": "Merge pull request #23 from craigholland/dot/dace-c01-fixture-corrections"
+    },
+    "#24": {
+      "commit": "45d6d62436bac8ccf6292ed691302e7ff5cd6d19",
+      "subject": "Merge DACE-C02 catalog validation correction (#24)"
+    },
+    "#25": {
+      "commit": "50300dc4d08aa27d1b08e4e83603b6b456e19634",
+      "subject": "Merge DACE-C03 selection prompts (#25)"
+    },
+    "#26": {
+      "commit": "2d88ca72c5a68d79ebf4ce13c5f90143bab6be6a",
+      "subject": "Merge DACE-03 architecture introduction (#26)"
+    },
+    "#27": {
+      "commit": "271306a7506751058c45017c16aace9b8c69ddd9",
+      "subject": "Merge DACE-04 canon routes and approved rebuildability preference (#27)"
+    },
+    "#28": {
+      "commit": "e7499b3f5af3d33b05888c67aff783cf6e2c6935",
+      "subject": "Merge DACE-05 practice library and approved migration policy (#28)"
+    },
+    "#29": {
+      "commit": "77a055019f094be051b1f36e4c7bfefde1905066",
+      "subject": "Merge DACE-06 governance and maintainer routes (#29)"
+    },
+    "#30": {
+      "commit": "3da0f7bfef58995f17ce3502d154a1491f976e05",
+      "subject": "Merge DACE-08 engineering task routes (#30)"
+    },
+    "#31": {
+      "commit": "f4a75ba29d4c95b732707593c40e323d1f3237c4",
+      "subject": "Merge DACE-10 integrated guide verification (#31)"
+    }
+  },
+  "changed_original_markdown_paths": [
+    "README.md",
+    "__ai__.md",
+    "docs/Authoritative/Canon/Adoption/README.md",
+    "docs/Authoritative/Canon/Adoption/binding-and-scope.md",
+    "docs/Authoritative/Canon/Adoption/catalog-and-resolution.md",
+    "docs/Authoritative/Canon/Adoption/consumer-snapshots.md",
+    "docs/Authoritative/Canon/Adoption/decisions-and-deviations.md",
+    "docs/Authoritative/Canon/Adoption/profiles-and-obligations.md",
+    "docs/Authoritative/Canon/Adoption/version-and-compatibility.md",
+    "docs/Authoritative/Canon/AgenticDevelopment/capability-catalog.md",
+    "docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md",
+    "docs/Authoritative/Canon/Architecture/README.md",
+    "docs/Authoritative/Canon/CI/README.md",
+    "docs/Authoritative/Canon/DomainModeling/README.md",
+    "docs/Authoritative/Canon/DomainModeling/semantic-type-ownership.md",
+    "docs/Authoritative/Canon/IdentityAndAuthority/README.md",
+    "docs/Authoritative/Canon/Persistence/README.md",
+    "docs/Authoritative/Canon/Persistence/schema-evolution.md",
+    "docs/Authoritative/Canon/Persistence/state-ownership-and-projections.md",
+    "docs/Authoritative/Canon/Planning/README.md",
+    "docs/Authoritative/Canon/Planning/architecture-assessment.md",
+    "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md",
+    "docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md",
+    "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+    "docs/Authoritative/Canon/Planning/grounded-discovery.md",
+    "docs/Authoritative/Canon/Planning/intent-and-readiness.md",
+    "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md",
+    "docs/Authoritative/Canon/RepoManagement/README.md",
+    "docs/Authoritative/Canon/RepoManagement/audit-and-delivery.md",
+    "docs/Authoritative/Canon/RepoManagement/branches-and-integration.md",
+    "docs/Authoritative/Canon/RepoManagement/delegated-maintenance.md",
+    "docs/Authoritative/Canon/RepoManagement/principals-and-permissions.md",
+    "docs/Authoritative/Canon/Supplements/Python/README.md",
+    "docs/Authoritative/Canon/Supplements/Python/orm-and-migrations.md",
+    "docs/Authoritative/Canon/Verification/README.md",
+    "docs/Authoritative/Identity/repository-authoring.md",
+    "docs/Authoritative/Identity/repository-operations.md",
+    "docs/Planning/buildout-status.md",
+    "docs/Planning/maintainer-entry.md",
+    "docs/README.md",
+    "docs/__ai__.md",
+    "examples/compact-adoption-record.md",
+    "examples/python/README.md",
+    "examples/single-contributor-workflow.md",
+    "templates/project-binding.md",
+    "tools/__ai__.md"
+  ],
+  "path_columns": [
+    "original_path",
+    "current_path",
+    "original_blob",
+    "current_blob",
+    "original_mode",
+    "current_mode",
+    "original_id_class",
+    "current_id_class",
+    "status",
+    "integrating_prs"
+  ],
+  "historical_findings": {
+    "H01": {
+      "owners": [
+        "docs/Authoritative/Canon/Persistence/state-ownership-and-projections.md#state-recovery-limits-honestly"
+      ],
+      "disposition": "Approved qualified preference, not full-history or universal recovery. Preserve practical recovery constraints and external, retention and lossy exceptions.",
+      "provenance": "https://github.com/craigholland/craig_architecture/issues/6#issuecomment-7392896252",
+      "sources": [
+        {
+          "source_id": "lighthouse:docs/architecture/standards/Craig-Architecture.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "b4979c92eb7c6977f258f545dbcfeca575fccc54",
+          "ranges": [
+            "130\u2013132"
+          ]
+        },
+        {
+          "source_id": "oldcoots:docs/Authoritative/Canon/Architecture/Craig-Architecture.md",
+          "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+          "git_blob": "9028db66ce19be88afa33b947b637d08265def42",
+          "ranges": [
+            "566\u2013583"
+          ]
+        }
+      ],
+      "decision": {
+        "scope": "A/#27",
+        "approval": "https://github.com/craigholland/craig_architecture/issues/2#issuecomment-7393100823",
+        "proposal": "https://github.com/craigholland/craig_architecture/issues/2#issuecomment-7392917356"
+      }
+    },
+    "H02": {
+      "owners": [
+        "docs/Authoritative/Canon/DomainModeling/semantic-type-ownership.md#choose-the-owner-by-meaning-and-consumers"
+      ],
+      "disposition": "Preserved portable semantic type ownership, boundary translation and genuine private-state exception. No mandatory hierarchy.",
+      "provenance": "docs/Reviews/lighthouse-source-reconciliation.md#requirement-level-reconciliation-matrix",
+      "sources": [
+        {
+          "source_id": "lighthouse:docs/architecture/standards/AI_Guidance/Craig-Architecture-AI-Guidance.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "c7e42e9cd95ca7098c0f5e92676f6149af45db0b",
+          "ranges": [
+            "22,33"
+          ]
+        },
+        {
+          "source_id": "lighthouse:docs/architecture/standards/Craig-Architecture-Python.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "c0c743a2ddd4c875549f8c6ea95d50215b40d8e7",
+          "ranges": [
+            "21\u201327",
+            "25",
+            "27"
+          ]
+        },
+        {
+          "source_id": "lighthouse:docs/architecture/standards/Craig-Architecture.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "b4979c92eb7c6977f258f545dbcfeca575fccc54",
+          "ranges": [
+            "40\u201349",
+            "46\u201348",
+            "48",
+            "15,26,49\u201351"
+          ]
+        },
+        {
+          "source_id": "lighthouse:docs/architecture/standards/README.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "dd73f7a45c0babe7d4733bcf91d6656cb6d4b769",
+          "ranges": [
+            "48\u201350"
+          ]
+        }
+      ]
+    },
+    "H03": {
+      "owners": [
+        "docs/Authoritative/Canon/Supplements/Python/implementation-standard.md#central-domain-owned-application-errors"
+      ],
+      "disposition": "Preserved selected Python rule: centralized application errors with precise failure semantics and boundary translation; no generic hierarchy.",
+      "provenance": "docs/Reviews/lighthouse-source-reconciliation.md#requirement-level-reconciliation-matrix",
+      "sources": [
+        {
+          "source_id": "lighthouse:docs/architecture/standards/AI_Guidance/Craig-Architecture-AI-Guidance.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "c7e42e9cd95ca7098c0f5e92676f6149af45db0b",
+          "ranges": [
+            "23,33"
+          ]
+        },
+        {
+          "source_id": "lighthouse:docs/architecture/standards/Craig-Architecture-Python.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "c0c743a2ddd4c875549f8c6ea95d50215b40d8e7",
+          "ranges": [
+            "82",
+            "80\u201382"
+          ]
+        },
+        {
+          "source_id": "lighthouse:docs/architecture/standards/Craig-Architecture.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "b4979c92eb7c6977f258f545dbcfeca575fccc54",
+          "ranges": [
+            "53\u201357",
+            "55",
+            "57"
+          ]
+        }
+      ]
+    },
+    "H04": {
+      "owners": [
+        "docs/Authoritative/Canon/Supplements/Python/implementation-standard.md#consolidated-consuming-application-contracts"
+      ],
+      "disposition": "Preserved selected Python rule: consuming-application ownership, cohesive narrow Protocols and explicit behavior/failure documentation.",
+      "provenance": "docs/Reviews/lighthouse-source-reconciliation.md#requirement-level-reconciliation-matrix",
+      "sources": [
+        {
+          "source_id": "lighthouse:docs/architecture/standards/AI_Guidance/Craig-Architecture-AI-Guidance.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "c7e42e9cd95ca7098c0f5e92676f6149af45db0b",
+          "ranges": [
+            "23,33",
+            "22\u201324,33"
+          ]
+        },
+        {
+          "source_id": "lighthouse:docs/architecture/standards/Craig-Architecture-Python.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "c0c743a2ddd4c875549f8c6ea95d50215b40d8e7",
+          "ranges": [
+            "33",
+            "33\u201335",
+            "31,35"
+          ]
+        },
+        {
+          "source_id": "lighthouse:docs/architecture/standards/Craig-Architecture.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "b4979c92eb7c6977f258f545dbcfeca575fccc54",
+          "ranges": [
+            "59\u201363",
+            "63",
+            "150"
+          ]
+        }
+      ]
+    },
+    "H05": {
+      "owners": [
+        "docs/Authoritative/Canon/Persistence/record-identity-standard.md#technical-requirements-in-the-selected-scope"
+      ],
+      "disposition": "Preserved the strictly selected record identity rules, separate relationships/business/provider identity and actual UID retention; no automatic UUID selection.",
+      "provenance": "docs/Reviews/lighthouse-source-reconciliation.md#requirement-level-reconciliation-matrix",
+      "sources": [
+        {
+          "source_id": "lighthouse:docs/architecture/lighthouse-bindings.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "bbeacfb0e025222f2b0af4078e92f93c283268c3",
+          "ranges": [
+            "16",
+            "34",
+            "47\u201348"
+          ]
+        },
+        {
+          "source_id": "lighthouse:docs/architecture/standards/Craig-Architecture-Python.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "c0c743a2ddd4c875549f8c6ea95d50215b40d8e7",
+          "ranges": [
+            "68\u201370",
+            "68\u201369",
+            "73\u201375",
+            "74\u201375",
+            "70\u201371",
+            "72\u201373"
+          ]
+        },
+        {
+          "source_id": "lighthouse:docs/architecture/standards/Craig-Architecture.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "b4979c92eb7c6977f258f545dbcfeca575fccc54",
+          "ranges": [
+            "109\u2013113",
+            "111\u2013113",
+            "112\u2013113",
+            "116",
+            "109\u2013111,116\u2013119",
+            "116\u2013119",
+            "113",
+            "114",
+            "121\u2013125",
+            "118\u2013119",
+            "127\u2013128"
+          ]
+        },
+        {
+          "source_id": "lighthouse:docs/architecture/standards/README.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "dd73f7a45c0babe7d4733bcf91d6656cb6d4b769",
+          "ranges": [
+            "7\u201311"
+          ]
+        }
+      ]
+    },
+    "H06": {
+      "owners": [
+        "docs/Authoritative/Canon/Supplements/Python/implementation-standard.md#absolute-imports-in-production-and-tests",
+        "docs/Authoritative/Canon/Supplements/Python/implementation-standard.md#google-style-production-docstrings"
+      ],
+      "disposition": "Preserved selected absolute imports, meaningful Google-style documentation and its production/test applicability without making Python mandatory.",
+      "provenance": "docs/Reviews/lighthouse-source-reconciliation.md#requirement-level-reconciliation-matrix",
+      "sources": [
+        {
+          "source_id": "lighthouse:docs/architecture/lighthouse-bindings.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "bbeacfb0e025222f2b0af4078e92f93c283268c3",
+          "ranges": [
+            "11"
+          ]
+        },
+        {
+          "source_id": "lighthouse:docs/architecture/standards/AI_Guidance/Craig-Architecture-AI-Guidance.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "c7e42e9cd95ca7098c0f5e92676f6149af45db0b",
+          "ranges": [
+            "35"
+          ]
+        },
+        {
+          "source_id": "lighthouse:docs/architecture/standards/Craig-Architecture-Python.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "c0c743a2ddd4c875549f8c6ea95d50215b40d8e7",
+          "ranges": [
+            "15,37,43",
+            "84\u201394,100\u2013102",
+            "94\u201399,102",
+            "86,102"
+          ]
+        },
+        {
+          "source_id": "lighthouse:docs/architecture/standards/Craig-Architecture.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "b4979c92eb7c6977f258f545dbcfeca575fccc54",
+          "ranges": [
+            "89",
+            "91"
+          ]
+        }
+      ]
+    },
+    "H07": {
+      "owners": [
+        "docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md#transaction-ownership-and-resource-lifetime-standard",
+        "docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md#nested-scopes-read-only-work-and-failure",
+        "docs/Authoritative/Canon/Supplements/Python/orm-and-migrations.md#transactionsession-mapping-for-the-selected-orm"
+      ],
+      "disposition": "Preserved selected logical ownership and resource lifetime, shared context, read release before external I/O, fresh revalidation, cleanup and unknown commits; separate SQLite/SQLAlchemy mapping, no provider atomicity.",
+      "provenance": "docs/Reviews/lighthouse-source-reconciliation.md#requirement-level-reconciliation-matrix",
+      "sources": [
+        {
+          "source_id": "lighthouse:docs/architecture/lighthouse-bindings.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "bbeacfb0e025222f2b0af4078e92f93c283268c3",
+          "ranges": [
+            "20\u201322",
+            "36",
+            "38\u201351",
+            "65\u201366",
+            "22,41\u201342",
+            "38\u201342",
+            "36\u201340",
+            "44\u201348"
+          ]
+        },
+        {
+          "source_id": "lighthouse:docs/architecture/standards/Craig-Architecture-Python.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "c0c743a2ddd4c875549f8c6ea95d50215b40d8e7",
+          "ranges": [
+            "51\u201356",
+            "51\u201356,62",
+            "54\u201356",
+            "58\u201364",
+            "60\u201361",
+            "61\u201364",
+            "54\u201364"
+          ]
+        },
+        {
+          "source_id": "lighthouse:docs/architecture/standards/Craig-Architecture.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "b4979c92eb7c6977f258f545dbcfeca575fccc54",
+          "ranges": [
+            "67\u201370",
+            "72\u201376",
+            "78\u201383",
+            "83\u201385",
+            "81\u201383"
+          ]
+        }
+      ]
+    },
+    "H08": {
+      "owners": [
+        "examples/python/README.md#owned-surfaces-and-claims"
+      ],
+      "disposition": "Preserved bounded executable alignment fixture. C01 fixes fixture behavior, not normative meaning; #16 checked the local installed fixture/migration, not another dialect, runtime or production.",
+      "provenance": "docs/Reviews/lighthouse-source-reconciliation.md#requirement-level-reconciliation-matrix",
+      "sources": [
+        {
+          "source_id": "lighthouse:docs/architecture/lighthouse-bindings.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "bbeacfb0e025222f2b0af4078e92f93c283268c3",
+          "ranges": [
+            "106\u2013110"
+          ]
+        },
+        {
+          "source_id": "lighthouse:docs/architecture/standards/Craig-Architecture-Python.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "c0c743a2ddd4c875549f8c6ea95d50215b40d8e7",
+          "ranges": [
+            "114\u2013116"
+          ]
+        }
+      ]
+    },
+    "H09": {
+      "owners": [
+        "examples/local-contract-diagnostics/README.md#try-it-on-disposable-fixtures",
+        "docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md#choose-automation-by-claim"
+      ],
+      "disposition": "Optional read-only candidate/stamp/import diagnostics; deliberately no executor, writeback, automatic authority, mandatory gate or proof from stamps.",
+      "provenance": "https://github.com/craigholland/craig_architecture/issues/6#issuecomment-7392896252",
+      "sources": [
+        {
+          "source_id": "context-atlas:docs/Authoritative/Canon/Architecture/example_ci_scripts/python/ai_verify_contracts.py",
+          "commit": "8e9b8e41fe60850a6966eb9283bd55993bf4e76f",
+          "git_blob": "ccd9c702d7448f73425fb4161051044064e95843",
+          "ranges": [
+            "89\u2013161,180\u2013203"
+          ]
+        },
+        {
+          "source_id": "context-atlas:docs/Authoritative/Canon/Architecture/example_ci_scripts/python/check_ai_docs.py",
+          "commit": "8e9b8e41fe60850a6966eb9283bd55993bf4e76f",
+          "git_blob": "68042d860472fa4e6b1b8f0d601c2a8abd08d18f",
+          "ranges": [
+            "139\u2013169,184\u2013226,299\u2013335"
+          ]
+        },
+        {
+          "source_id": "context-atlas:docs/Authoritative/Canon/Architecture/example_ci_scripts/python/check_import_boundaries.py",
+          "commit": "8e9b8e41fe60850a6966eb9283bd55993bf4e76f",
+          "git_blob": "3cac862a6e5a37cfc412e7d9c8fe28407d6afd80",
+          "ranges": [
+            "34\u201392,103\u2013176"
+          ]
+        },
+        {
+          "source_id": "oldcoots:docs/Authoritative/Canon/Architecture/example_ci_scripts/python/ai_verify_contracts.py",
+          "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+          "git_blob": "ccd9c702d7448f73425fb4161051044064e95843",
+          "ranges": [
+            "89\u2013161,180\u2013203"
+          ]
+        },
+        {
+          "source_id": "oldcoots:docs/Authoritative/Canon/Architecture/example_ci_scripts/python/check_ai_docs.py",
+          "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+          "git_blob": "68042d860472fa4e6b1b8f0d601c2a8abd08d18f",
+          "ranges": [
+            "139\u2013169,184\u2013226,299\u2013335"
+          ]
+        },
+        {
+          "source_id": "oldcoots:docs/Authoritative/Canon/Architecture/example_ci_scripts/python/check_import_boundaries.py",
+          "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+          "git_blob": "3cac862a6e5a37cfc412e7d9c8fe28407d6afd80",
+          "ranges": [
+            "34\u201392,103\u2013176"
+          ]
+        }
+      ]
+    },
+    "H10": {
+      "owners": [
+        "examples/single-contributor-workflow.md#optional-feature-pr-delivery"
+      ],
+      "disposition": "Optional one-PR recipe, includes authorized early draft after coherent slice and assembled verification before readiness; no compulsory ladder, provider or universal pause.",
+      "provenance": "https://github.com/craigholland/craig_architecture/issues/6#issuecomment-7392896252",
+      "sources": [
+        {
+          "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/Workflows/Recipes/worker-task-sliced-implementation.yaml",
+          "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+          "git_blob": "44a2f2864c1d4aca3009246dd0e7f67e42293a55",
+          "ranges": [
+            "75\u2013274"
+          ]
+        },
+        {
+          "source_id": "oldcoots:docs/Authoritative/Canon/Architecture/Craig-Architecture-Planning-And-Decomposition.md",
+          "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+          "git_blob": "60e3af8b9b08741faaa03893ab859ae313a9a712",
+          "ranges": [
+            "186\u2013238"
+          ]
+        }
+      ]
+    },
+    "H11": {
+      "owners": [
+        "docs/Authoritative/Canon/AgenticDevelopment/capability-catalog.md#diagnose-recover-and-rework"
+      ],
+      "disposition": "Optional diagnosis/recovery/review methods; preserve failure, reproduce before attribution, and separate confidence from severity. No host skill or role framework.",
+      "provenance": "https://github.com/craigholland/craig_architecture/issues/6#issuecomment-7392896252",
+      "sources": [
+        {
+          "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/Skills/python-debugging.md",
+          "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+          "git_blob": "e6774d1ab3190fe96a6b8aa7a3c9184554e60e37",
+          "ranges": [
+            "54\u2013109"
+          ]
+        },
+        {
+          "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/Skills/recovery-triage.md",
+          "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+          "git_blob": "e4dc28ced06a0a77be4987b4b4c9fa4aff71bd03",
+          "ranges": [
+            "49\u2013100"
+          ]
+        },
+        {
+          "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/Skills/review-findings-analysis.md",
+          "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+          "git_blob": "57723ed826479150a6461c012e3402a7421a1f7b",
+          "ranges": [
+            "51\u2013100"
+          ]
+        },
+        {
+          "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/Workflows/Protocols/Recovery-Protocol.md",
+          "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+          "git_blob": "4d1081fe38f8db8da5b9c2634bd4435925b38337",
+          "ranges": [
+            "42\u201394"
+          ]
+        }
+      ]
+    },
+    "H12": {
+      "owners": [
+        "examples/review-and-rework.md#subject-criteria-and-evidence",
+        "examples/review-and-rework.md#finding-and-rework"
+      ],
+      "disposition": "Optional fictional disposition with subject-bound evidence and stale-evidence refresh ownership; no new QA schema, hosted provider or independent trial claim.",
+      "provenance": "https://github.com/craigholland/craig_architecture/issues/6#issuecomment-7392896252",
+      "sources": [
+        {
+          "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/QA-Evidence-Model.md",
+          "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+          "git_blob": "5e5f5e852d11743fc2c19906c0db349b89d27626",
+          "ranges": [
+            "172\u2013221,276\u2013311,366\u2013402"
+          ]
+        },
+        {
+          "source_id": "oldcoots:docs/Authoritative/Canon/CI/CI-Evidence-Model.md",
+          "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+          "git_blob": "f4b27e8a2f41c4985d321b72b476d897f6755653",
+          "ranges": [
+            "77\u2013191"
+          ]
+        }
+      ]
+    },
+    "H13": {
+      "owners": [
+        "docs/Authoritative/Canon/Supplements/Python/orm-and-migrations.md#selectable-generated-revision-origin-policy"
+      ],
+      "disposition": "Approved opt-in origin policy for explicitly covered migrations. Generator creates revision file/ID; reviewed edits allowed; reset remains separately authorized. No implied selection by tool or stack.",
+      "provenance": "https://github.com/craigholland/craig_architecture/issues/6#issuecomment-7392896252",
+      "sources": [
+        {
+          "source_id": "oldcoots:docs/Authoritative/Canon/Architecture/Craig-Architecture-Persistence-And-Migrations.md",
+          "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+          "git_blob": "dcef0130e35c745bdc528e6d7ce29ab698c0b401",
+          "ranges": [
+            "25\u2013154"
+          ]
+        }
+      ],
+      "decision": {
+        "scope": "B/#28",
+        "approval": "https://github.com/craigholland/craig_architecture/issues/2#issuecomment-7393100823",
+        "proposal": "https://github.com/craigholland/craig_architecture/issues/2#issuecomment-7392917356"
+      }
+    },
+    "H14": {
+      "owners": [
+        "docs/Authoritative/Canon/Supplements/Python/README.md#binding-decisions",
+        "docs/Authoritative/Canon/Supplements/Python/packages-and-contracts.md#binding-decisions"
+      ],
+      "disposition": "Already-present proportionate size/cohesion and configured tools/packaging conventions surfaced; no exact size gate, mandatory stack or new meaning.",
+      "provenance": "https://github.com/craigholland/craig_architecture/issues/6#issuecomment-7392896252",
+      "sources": [
+        {
+          "source_id": "lighthouse:docs/architecture/standards/Craig-Architecture-Python.md",
+          "commit": "e5688cd7941134833ac6102fa8d2d4ab15c07ac4",
+          "git_blob": "c0c743a2ddd4c875549f8c6ea95d50215b40d8e7",
+          "ranges": [
+            "104\u2013118"
+          ]
+        },
+        {
+          "source_id": "oldcoots:docs/Authoritative/Canon/Architecture/Craig-Architecture-Python.md",
+          "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+          "git_blob": "906f3a438cd8fc40b71b5f534bdb603bb0268577",
+          "ranges": [
+            "380\u2013462"
+          ]
+        }
+      ]
+    }
+  },
+  "paths": [
+    [".gitattributes",".gitattributes","14e6a33d26aefec655d467d129b95c614f8d916d","14e6a33d26aefec655d467d129b95c614f8d916d","100644","100644",null,null,"retained",[]],
+    [".gitignore",".gitignore","4a1788adccd724393b5afad432ac7687d0bee612","4a1788adccd724393b5afad432ac7687d0bee612","100644","100644",null,null,"retained",[]],
+    ["AGENTS.md","AGENTS.md","43ac72e72320d2f6b04db8ab2fd9433e0e81bf84","43ac72e72320d2f6b04db8ab2fd9433e0e81bf84","100644","100644",["craig-architecture-contributor-entry","authoritative"],["craig-architecture-contributor-entry","authoritative"],"retained",[]],
+    ["README.md","README.md","bec1a53ecd993624ace89d8f07ce3dc0d4795aa5","94c3f369d9d8ffe0d5a1d8cbc1bc3130c1e309fa","100644","100644",["craig-architecture-repository","authoritative"],["craig-architecture-repository","authoritative"],"changed",["#26","#31"]],
+    ["__ai__.md","__ai__.md","1b4c1918093f1673e86d4f5dc254b50d6bb29cd9","599bc7cf0b02521cfa96e59d29608c7066bab639","100644","100644",["craig-architecture-root-contract","authoritative"],["craig-architecture-root-contract","authoritative"],"changed",["#28","#31"]],
+    ["catalog.json","catalog.json","120d662df0f054cb3d8d03c7826f184abc015120","4da745851b4d49664869b3617d2ee5103bbe7991","100644","100644",null,null,"changed",["#28"]],
+    ["docs/Authoritative/Canon/Adoption/README.md","docs/Authoritative/Canon/Adoption/README.md","2877b3a7a348b43e002f1b098bde1b3169331e55","bff0e1d3c5e29681fec6cb0d1e6a41eb59872904","100644","100644",["craig-architecture-docs-authoritative-canon-adoption-readme","authoritative"],["craig-architecture-docs-authoritative-canon-adoption-readme","authoritative"],"changed",["#28","#31"]],
+    ["docs/Authoritative/Canon/Adoption/binding-and-scope.md","docs/Authoritative/Canon/Adoption/binding-and-scope.md","61ef36b6c838034d57acb0181b48f706fbb2116f","1165765999dba1be2f7236d6df46b36330eb496c","100644","100644",["craig-architecture-docs-authoritative-canon-adoption-binding-and-scope","authoritative"],["craig-architecture-docs-authoritative-canon-adoption-binding-and-scope","authoritative"],"changed",["#29","#31"]],
+    ["docs/Authoritative/Canon/Adoption/catalog-and-resolution.md","docs/Authoritative/Canon/Adoption/catalog-and-resolution.md","5926c7fdc89e1a8f047783374bd0e1c18a6a0469","38a4a1dc5afc143574a2b6c5840b29c0a56ab386","100644","100644",["craig-architecture-docs-authoritative-canon-adoption-catalog-and-resolution","authoritative"],["craig-architecture-docs-authoritative-canon-adoption-catalog-and-resolution","authoritative"],"changed",["#29","#31"]],
+    ["docs/Authoritative/Canon/Adoption/consumer-snapshots.md","docs/Authoritative/Canon/Adoption/consumer-snapshots.md","0a00aa0412c089141e6c62bb9766899be5ed1053","f917c8063c7f6605f7662aec623c1134134a3b26","100644","100644",["craig-architecture-docs-authoritative-canon-adoption-consumer-snapshots","authoritative"],["craig-architecture-docs-authoritative-canon-adoption-consumer-snapshots","authoritative"],"changed",["#29","#31"]],
+    ["docs/Authoritative/Canon/Adoption/decisions-and-deviations.md","docs/Authoritative/Canon/Adoption/decisions-and-deviations.md","1d1286bcec8969fc4efcc4f14da0c55de43bcfeb","36712611e00c096353f7bba39024aa85cb7953be","100644","100644",["craig-architecture-docs-authoritative-canon-adoption-decisions-and-deviations","authoritative"],["craig-architecture-docs-authoritative-canon-adoption-decisions-and-deviations","authoritative"],"changed",["#29","#31"]],
+    ["docs/Authoritative/Canon/Adoption/profiles-and-obligations.md","docs/Authoritative/Canon/Adoption/profiles-and-obligations.md","c804e65e412696c05c96f724b6c09e0556296c98","8d82b06adb0f58f3886f236e65ae3121c1a4506c","100644","100644",["craig-architecture-docs-authoritative-canon-adoption-profiles-and-obligations","authoritative"],["craig-architecture-docs-authoritative-canon-adoption-profiles-and-obligations","authoritative"],"changed",["#29"]],
+    ["docs/Authoritative/Canon/Adoption/version-and-compatibility.md","docs/Authoritative/Canon/Adoption/version-and-compatibility.md","13159dffdb7ad1366e157132d6fb536de4f12cd0","51003262bf97b816634812af94e66288cb9ff947","100644","100644",["craig-architecture-docs-authoritative-canon-adoption-version-and-compatibility","authoritative"],["craig-architecture-docs-authoritative-canon-adoption-version-and-compatibility","authoritative"],"changed",["#29","#31"]],
+    ["docs/Authoritative/Canon/AgenticDevelopment/README.md","docs/Authoritative/Canon/AgenticDevelopment/README.md","ed3b0840b7cc3984499275e402b357ecdca1d053","ed3b0840b7cc3984499275e402b357ecdca1d053","100644","100644",["craig-architecture-docs-authoritative-canon-agenticdevelopment-readme","authoritative"],["craig-architecture-docs-authoritative-canon-agenticdevelopment-readme","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/AgenticDevelopment/bindings-and-materialization.md","docs/Authoritative/Canon/AgenticDevelopment/bindings-and-materialization.md","ffbd8bd68dc737d9bad30cb75b652b1316f61e78","ffbd8bd68dc737d9bad30cb75b652b1316f61e78","100644","100644",["craig-architecture-docs-authoritative-canon-agenticdevelopment-bindings-and-materialization","authoritative"],["craig-architecture-docs-authoritative-canon-agenticdevelopment-bindings-and-materialization","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/AgenticDevelopment/capability-catalog.md","docs/Authoritative/Canon/AgenticDevelopment/capability-catalog.md","b8ba7529891d1a288b6b7d86846e25f0894d63b0","ca78e7b925315363c5e7a9099f97fd72f67d92a9","100644","100644",["craig-architecture-docs-authoritative-canon-agenticdevelopment-capability-catalog","authoritative"],["craig-architecture-docs-authoritative-canon-agenticdevelopment-capability-catalog","authoritative"],"changed",["#28","#31"]],
+    ["docs/Authoritative/Canon/AgenticDevelopment/capacity-and-coordination.md","docs/Authoritative/Canon/AgenticDevelopment/capacity-and-coordination.md","87a8c4793d8c6bca0e01695f980187dc37ee3a68","87a8c4793d8c6bca0e01695f980187dc37ee3a68","100644","100644",["craig-architecture-docs-authoritative-canon-agenticdevelopment-capacity-and-coordination","authoritative"],["craig-architecture-docs-authoritative-canon-agenticdevelopment-capacity-and-coordination","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/AgenticDevelopment/composition-and-capabilities.md","docs/Authoritative/Canon/AgenticDevelopment/composition-and-capabilities.md","e119f4ce2f62b06d028592a48f8890005472ffc3","e119f4ce2f62b06d028592a48f8890005472ffc3","100644","100644",["craig-architecture-docs-authoritative-canon-agenticdevelopment-composition-and-capabilities","authoritative"],["craig-architecture-docs-authoritative-canon-agenticdevelopment-composition-and-capabilities","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/AgenticDevelopment/contributor-authority.md","docs/Authoritative/Canon/AgenticDevelopment/contributor-authority.md","53adb081381dcfb0a21be546de7fe54817f2bd80","53adb081381dcfb0a21be546de7fe54817f2bd80","100644","100644",["craig-architecture-contributor-authority","authoritative"],["craig-architecture-contributor-authority","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/AgenticDevelopment/delegation-handoff-and-escalation.md","docs/Authoritative/Canon/AgenticDevelopment/delegation-handoff-and-escalation.md","39305ac352af64f8395002f3c159a46d0f0792ec","39305ac352af64f8395002f3c159a46d0f0792ec","100644","100644",["craig-architecture-docs-authoritative-canon-agenticdevelopment-delegation-handoff-and-escalation","authoritative"],["craig-architecture-docs-authoritative-canon-agenticdevelopment-delegation-handoff-and-escalation","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/AgenticDevelopment/glossary.md","docs/Authoritative/Canon/AgenticDevelopment/glossary.md","5e62e03077fc8492a87a4f8573dd5622a4550406","5e62e03077fc8492a87a4f8573dd5622a4550406","100644","100644",["craig-architecture-docs-authoritative-canon-agenticdevelopment-glossary","authoritative"],["craig-architecture-docs-authoritative-canon-agenticdevelopment-glossary","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/AgenticDevelopment/protocols.md","docs/Authoritative/Canon/AgenticDevelopment/protocols.md","69936dbc338ec547acc9009514718e6c968cd050","69936dbc338ec547acc9009514718e6c968cd050","100644","100644",["craig-architecture-docs-authoritative-canon-agenticdevelopment-protocols","authoritative"],["craig-architecture-docs-authoritative-canon-agenticdevelopment-protocols","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/AgenticDevelopment/role-and-specialist-catalog.md","docs/Authoritative/Canon/AgenticDevelopment/role-and-specialist-catalog.md","b0d485934e2f397fe859b377944eb29df1f1bda1","b0d485934e2f397fe859b377944eb29df1f1bda1","100644","100644",["craig-architecture-docs-authoritative-canon-agenticdevelopment-role-and-specialist-catalog","authoritative"],["craig-architecture-docs-authoritative-canon-agenticdevelopment-role-and-specialist-catalog","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/AgenticDevelopment/traceability-drift-and-validation.md","docs/Authoritative/Canon/AgenticDevelopment/traceability-drift-and-validation.md","e5840b439f060d800b1d9dcd9b3d33aa3797443d","e5840b439f060d800b1d9dcd9b3d33aa3797443d","100644","100644",["craig-architecture-docs-authoritative-canon-agenticdevelopment-traceability-drift-and-validation","authoritative"],["craig-architecture-docs-authoritative-canon-agenticdevelopment-traceability-drift-and-validation","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/AgenticDevelopment/workflows.md","docs/Authoritative/Canon/AgenticDevelopment/workflows.md","eb0295ea81d45faf0513827f87feda1b74c3f16a","eb0295ea81d45faf0513827f87feda1b74c3f16a","100644","100644",["craig-architecture-docs-authoritative-canon-agenticdevelopment-workflows","authoritative"],["craig-architecture-docs-authoritative-canon-agenticdevelopment-workflows","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Architecture/LocalContracts/README.md","docs/Authoritative/Canon/Architecture/LocalContracts/README.md","432e9b206411458813b69b6558d0d59db811f95c","432e9b206411458813b69b6558d0d59db811f95c","100644","100644",["craig-architecture-local-contract-navigation","authoritative"],["craig-architecture-local-contract-navigation","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md","docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md","5d3fed2a6ae18621880f9613709b1ecb123a4245","41b7dc404fdca9f3c8273836cc9794cc0ab43ef7","100644","100644",["craig-architecture-local-contract-adoption-and-automation","authoritative"],["craig-architecture-local-contract-adoption-and-automation","authoritative"],"changed",["#28","#31"]],
+    ["docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md","docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md","590e31b2222c18b98233213488c8d94d3770f06c","590e31b2222c18b98233213488c8d94d3770f06c","100644","100644",["craig-architecture-local-contracts","authoritative"],["craig-architecture-local-contracts","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Architecture/LocalContracts/reconciliation-and-authority.md","docs/Authoritative/Canon/Architecture/LocalContracts/reconciliation-and-authority.md","857beeae269b7ae64eb4e994eebab428334e154e","857beeae269b7ae64eb4e994eebab428334e154e","100644","100644",["craig-architecture-local-contract-reconciliation-and-authority","authoritative"],["craig-architecture-local-contract-reconciliation-and-authority","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md","docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md","4be81f3ad5b30f1be191d086a5bc3f5c160ba607","4be81f3ad5b30f1be191d086a5bc3f5c160ba607","100644","100644",["craig-architecture-local-contract-scope-and-discovery","authoritative"],["craig-architecture-local-contract-scope-and-discovery","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md","docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md","723ff8592c5da43ea07dd7210d9150fe8dde6678","723ff8592c5da43ea07dd7210d9150fe8dde6678","100644","100644",["craig-architecture-local-contract-verification-and-trust","authoritative"],["craig-architecture-local-contract-verification-and-trust","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Architecture/README.md","docs/Authoritative/Canon/Architecture/README.md","95919315f04259a8ace4dd859fd42cc19bc687ed","418c8b5e388fa2c579f5b807f10d2cb575c8e729","100644","100644",["craig-architecture-architecture-navigation","authoritative"],["craig-architecture-architecture-navigation","authoritative"],"changed",["#27","#31"]],
+    ["docs/Authoritative/Canon/Architecture/behavior-and-state.md","docs/Authoritative/Canon/Architecture/behavior-and-state.md","7e2a1da025840cd7b89df6e1b6f0d0c171173ca7","7e2a1da025840cd7b89df6e1b6f0d0c171173ca7","100644","100644",["craig-architecture-behavior-and-state","authoritative"],["craig-architecture-behavior-and-state","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Architecture/boundaries-and-composition.md","docs/Authoritative/Canon/Architecture/boundaries-and-composition.md","380ed3489d14ed913170eefc3a0ca73c50d8da43","380ed3489d14ed913170eefc3a0ca73c50d8da43","100644","100644",["craig-architecture-boundaries-and-composition","authoritative"],["craig-architecture-boundaries-and-composition","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Architecture/components-and-contracts.md","docs/Authoritative/Canon/Architecture/components-and-contracts.md","21031e2863b4fe1a14c9293f7ab51683e7a41b9e","21031e2863b4fe1a14c9293f7ab51683e7a41b9e","100644","100644",["craig-architecture-components-and-contracts","authoritative"],["craig-architecture-components-and-contracts","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Architecture/design-principles.md","docs/Authoritative/Canon/Architecture/design-principles.md","cc9f73ce3c5106e1d2d7a6f0066fd54e9b0611e9","cc9f73ce3c5106e1d2d7a6f0066fd54e9b0611e9","100644","100644",["craig-architecture-design-principles","authoritative"],["craig-architecture-design-principles","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md","docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md","e20a6cdf5879130fb189b5b274a9f4fbc0d0db44","e20a6cdf5879130fb189b5b274a9f4fbc0d0db44","100644","100644",["craig-architecture-evolution-and-reviewability","authoritative"],["craig-architecture-evolution-and-reviewability","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Architecture/principles.md","docs/Authoritative/Canon/Architecture/principles.md","0b480cd5a5a30694796b5bf0e80914ea329818cd","0b480cd5a5a30694796b5bf0e80914ea329818cd","100644","100644",["craig-architecture-principles","authoritative"],["craig-architecture-principles","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/CI/README.md","docs/Authoritative/Canon/CI/README.md","7183d62a2b438d0b15f90bd0a1e6d6218cbb42b7","329bacaae431f2ec61c0f701e6a5c7b28ee63b02","100644","100644",["craig-architecture-docs-authoritative-canon-ci-readme","authoritative"],["craig-architecture-docs-authoritative-canon-ci-readme","authoritative"],"changed",["#28","#31"]],
+    ["docs/Authoritative/Canon/CI/automation-and-trust.md","docs/Authoritative/Canon/CI/automation-and-trust.md","12e60a5f276774c7ab755262cb45e823435d453e","12e60a5f276774c7ab755262cb45e823435d453e","100644","100644",["craig-architecture-docs-authoritative-canon-ci-automation-and-trust","authoritative"],["craig-architecture-docs-authoritative-canon-ci-automation-and-trust","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/CI/check-selection-and-execution.md","docs/Authoritative/Canon/CI/check-selection-and-execution.md","573b041e10a15058bd7f66c2e5e64a86edf401a4","573b041e10a15058bd7f66c2e5e64a86edf401a4","100644","100644",["craig-architecture-docs-authoritative-canon-ci-check-selection-and-execution","authoritative"],["craig-architecture-docs-authoritative-canon-ci-check-selection-and-execution","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/CI/packets-and-finalization.md","docs/Authoritative/Canon/CI/packets-and-finalization.md","16f29468a0bd34127ecaee65b4f2d373e56ef766","16f29468a0bd34127ecaee65b4f2d373e56ef766","100644","100644",["craig-architecture-docs-authoritative-canon-ci-packets-and-finalization","authoritative"],["craig-architecture-docs-authoritative-canon-ci-packets-and-finalization","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/DomainModeling/README.md","docs/Authoritative/Canon/DomainModeling/README.md","5cd8c9ffad3b56db17d1b8ebe1f466c36767affb","58623b81bdcbb2236bfb4a16e1058f3b92736f90","100644","100644",["craig-architecture-domain-modeling-navigation","authoritative"],["craig-architecture-domain-modeling-navigation","authoritative"],"changed",["#27"]],
+    ["docs/Authoritative/Canon/DomainModeling/behavior-and-construction.md","docs/Authoritative/Canon/DomainModeling/behavior-and-construction.md","470b7f9c4e72a59135d2799b390af94200fa984b","470b7f9c4e72a59135d2799b390af94200fa984b","100644","100644",["craig-architecture-domain-behavior-and-construction","authoritative"],["craig-architecture-domain-behavior-and-construction","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/DomainModeling/identity-and-values.md","docs/Authoritative/Canon/DomainModeling/identity-and-values.md","088876ff71c6efa8b3821baf42f3259d3ad14b90","088876ff71c6efa8b3821baf42f3259d3ad14b90","100644","100644",["craig-architecture-domain-identity-and-values","authoritative"],["craig-architecture-domain-identity-and-values","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/DomainModeling/invariants-and-aggregates.md","docs/Authoritative/Canon/DomainModeling/invariants-and-aggregates.md","d3d1c93af4382fc8ef56cd1d421769bc9ee014fc","d3d1c93af4382fc8ef56cd1d421769bc9ee014fc","100644","100644",["craig-architecture-domain-invariants-and-aggregates","authoritative"],["craig-architecture-domain-invariants-and-aggregates","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/DomainModeling/language-and-contexts.md","docs/Authoritative/Canon/DomainModeling/language-and-contexts.md","64af69a77a476d4a79ba5d6e056b582999f976e8","64af69a77a476d4a79ba5d6e056b582999f976e8","100644","100644",["craig-architecture-domain-language-and-contexts","authoritative"],["craig-architecture-domain-language-and-contexts","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/DomainModeling/participants-and-relationships.md","docs/Authoritative/Canon/DomainModeling/participants-and-relationships.md","0b15501030fa8bc5a43efc3de88e0a7ed2f079b4","0b15501030fa8bc5a43efc3de88e0a7ed2f079b4","100644","100644",["craig-architecture-domain-participants-and-relationships","authoritative"],["craig-architecture-domain-participants-and-relationships","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/DomainModeling/semantic-type-ownership.md","docs/Authoritative/Canon/DomainModeling/semantic-type-ownership.md","e219975b763592815ee28b683acd28119fbbeec4","b17a7701d0665b85704eaceac26352e0d11bf316","100644","100644",["craig-architecture-docs-authoritative-canon-domainmodeling-semantic-type-ownership","authoritative"],["craig-architecture-docs-authoritative-canon-domainmodeling-semantic-type-ownership","authoritative"],"changed",["#27"]],
+    ["docs/Authoritative/Canon/DomainModeling/temporal-meaning.md","docs/Authoritative/Canon/DomainModeling/temporal-meaning.md","0241847fdce4cd01744ba411037596923b1bfb12","0241847fdce4cd01744ba411037596923b1bfb12","100644","100644",["craig-architecture-domain-temporal-meaning","authoritative"],["craig-architecture-domain-temporal-meaning","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/DomainModeling/work-and-events.md","docs/Authoritative/Canon/DomainModeling/work-and-events.md","a75c113016e53caf29863d73544a8c5e3b2e7718","a75c113016e53caf29863d73544a8c5e3b2e7718","100644","100644",["craig-architecture-domain-work-and-events","authoritative"],["craig-architecture-domain-work-and-events","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/IdentityAndAuthority/README.md","docs/Authoritative/Canon/IdentityAndAuthority/README.md","e3e77b9edf0255073d8016267d2b85a8084648f5","09a94e96fa021edf4c9e48931ac58e87115b6561","100644","100644",["craig-architecture-identity-authority-navigation","authoritative"],["craig-architecture-identity-authority-navigation","authoritative"],"changed",["#27","#31"]],
+    ["docs/Authoritative/Canon/IdentityAndAuthority/acting-context-and-policy.md","docs/Authoritative/Canon/IdentityAndAuthority/acting-context-and-policy.md","9b404f4dd7fb82b2343500d870a5ca8fb36788cd","9b404f4dd7fb82b2343500d870a5ca8fb36788cd","100644","100644",["craig-architecture-authority-acting-context-and-policy","authoritative"],["craig-architecture-authority-acting-context-and-policy","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/IdentityAndAuthority/attribution-and-accountability.md","docs/Authoritative/Canon/IdentityAndAuthority/attribution-and-accountability.md","632260b319ae41bdd9e6bc74e564e8e2a122c233","632260b319ae41bdd9e6bc74e564e8e2a122c233","100644","100644",["craig-architecture-authority-attribution-and-accountability","authoritative"],["craig-architecture-authority-attribution-and-accountability","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/IdentityAndAuthority/authority-boundaries.md","docs/Authoritative/Canon/IdentityAndAuthority/authority-boundaries.md","5f171b6cf489ab0b501e7e27008a37d609608ecf","5f171b6cf489ab0b501e7e27008a37d609608ecf","100644","100644",["craig-architecture-authority-authority-boundaries","authoritative"],["craig-architecture-authority-authority-boundaries","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/IdentityAndAuthority/delegation-and-privileged-operations.md","docs/Authoritative/Canon/IdentityAndAuthority/delegation-and-privileged-operations.md","c7b013d631befb0bef6db438a04bd70a43fca388","c7b013d631befb0bef6db438a04bd70a43fca388","100644","100644",["craig-architecture-authority-delegation-and-privileged-operations","authoritative"],["craig-architecture-authority-delegation-and-privileged-operations","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/IdentityAndAuthority/evidence-freshness-and-revocation.md","docs/Authoritative/Canon/IdentityAndAuthority/evidence-freshness-and-revocation.md","6f25b4ec348f158110a891ec7bcd895a1c0eae16","6f25b4ec348f158110a891ec7bcd895a1c0eae16","100644","100644",["craig-architecture-authority-evidence-freshness-and-revocation","authoritative"],["craig-architecture-authority-evidence-freshness-and-revocation","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/IdentityAndAuthority/identity-and-authentication.md","docs/Authoritative/Canon/IdentityAndAuthority/identity-and-authentication.md","b10dafd3a5192aa79777b8a2f33ac78336f8e8b0","b10dafd3a5192aa79777b8a2f33ac78336f8e8b0","100644","100644",["craig-architecture-authority-identity-and-authentication","authoritative"],["craig-architecture-authority-identity-and-authentication","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/IdentityAndAuthority/resource-scope-and-relationships.md","docs/Authoritative/Canon/IdentityAndAuthority/resource-scope-and-relationships.md","14a840247868f65f95c42d393cd313d2636d1be7","14a840247868f65f95c42d393cd313d2636d1be7","100644","100644",["craig-architecture-authority-resource-scope-and-relationships","authoritative"],["craig-architecture-authority-resource-scope-and-relationships","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Ontology/Documentation-Ontology.md","docs/Authoritative/Canon/Ontology/Documentation-Ontology.md","7b910ff9a470a0d0de5e1bf6334293e9f2b1fa33","7b910ff9a470a0d0de5e1bf6334293e9f2b1fa33","100644","100644",["documentation-ontology","authoritative"],["documentation-ontology","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Ontology/README.md","docs/Authoritative/Canon/Ontology/README.md","ce8a6eb4c488c9beaa259595d0663f235b8386a1","ce8a6eb4c488c9beaa259595d0663f235b8386a1","100644","100644",["craig-architecture-ontology-templates","authoritative"],["craig-architecture-ontology-templates","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Ontology/authoritative_content.md","docs/Authoritative/Canon/Ontology/authoritative_content.md","92cf5164a579bfe2c66bc5ed0db45270347a8531","92cf5164a579bfe2c66bc5ed0db45270347a8531","100644","100644",null,null,"retained",[]],
+    ["docs/Authoritative/Canon/Ontology/base_metadata.md","docs/Authoritative/Canon/Ontology/base_metadata.md","150b8a8e2c0d8c4b04f860f49c5cc21014e37b0f","150b8a8e2c0d8c4b04f860f49c5cc21014e37b0f","100644","100644",null,null,"retained",[]],
+    ["docs/Authoritative/Canon/Ontology/general_content.md","docs/Authoritative/Canon/Ontology/general_content.md","8b2d7a7aea833a8a5f0e3e83a885f08f0e7085df","8b2d7a7aea833a8a5f0e3e83a885f08f0e7085df","100644","100644",null,null,"retained",[]],
+    ["docs/Authoritative/Canon/Ontology/planning_content.md","docs/Authoritative/Canon/Ontology/planning_content.md","4aee62535cd392bc24f6a916aff459618abb5e71","4aee62535cd392bc24f6a916aff459618abb5e71","100644","100644",null,null,"retained",[]],
+    ["docs/Authoritative/Canon/Persistence/README.md","docs/Authoritative/Canon/Persistence/README.md","70ec3a19ecb567132ba60fa871366713a16fac0c","ec9210b1db29a19ad29b8dd9eba4ed2f578df434","100644","100644",["craig-architecture-persistence-navigation","authoritative"],["craig-architecture-persistence-navigation","authoritative"],"changed",["#27"]],
+    ["docs/Authoritative/Canon/Persistence/publication-and-retries.md","docs/Authoritative/Canon/Persistence/publication-and-retries.md","10d308b059d64dcbbf71a1403bc4945cdf9eec47","10d308b059d64dcbbf71a1403bc4945cdf9eec47","100644","100644",["craig-architecture-persistence-publication-and-retries","authoritative"],["craig-architecture-persistence-publication-and-retries","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Persistence/record-identity-standard.md","docs/Authoritative/Canon/Persistence/record-identity-standard.md","657bc5e89254095f9a4e7889269d7bd492edd9fe","657bc5e89254095f9a4e7889269d7bd492edd9fe","100644","100644",["craig-architecture-docs-authoritative-canon-persistence-record-identity-standard","authoritative"],["craig-architecture-docs-authoritative-canon-persistence-record-identity-standard","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Persistence/recovery-and-verification.md","docs/Authoritative/Canon/Persistence/recovery-and-verification.md","c092d6e0be17e846996fa2fd6143d8091c542b39","c092d6e0be17e846996fa2fd6143d8091c542b39","100644","100644",["craig-architecture-persistence-recovery-and-verification","authoritative"],["craig-architecture-persistence-recovery-and-verification","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Persistence/schema-evolution.md","docs/Authoritative/Canon/Persistence/schema-evolution.md","b9fb395622823ec8f4c745e6553b2b34fb995f12","4c7e9009158c6d2afbda10569ec4fa1b6fd429d2","100644","100644",["craig-architecture-persistence-schema-evolution","authoritative"],["craig-architecture-persistence-schema-evolution","authoritative"],"changed",["#27","#31"]],
+    ["docs/Authoritative/Canon/Persistence/state-ownership-and-projections.md","docs/Authoritative/Canon/Persistence/state-ownership-and-projections.md","85153a2d8d8aa699b911264230c095a28b30ea68","e7d91e85eb108989e92816f7799787e1b6668764","100644","100644",["craig-architecture-persistence-state-ownership-and-projections","authoritative"],["craig-architecture-persistence-state-ownership-and-projections","authoritative"],"changed",["#27","#31"]],
+    ["docs/Authoritative/Canon/Persistence/storage-contracts.md","docs/Authoritative/Canon/Persistence/storage-contracts.md","99221fb93abfb913ac507d97aad2553a93b9f978","99221fb93abfb913ac507d97aad2553a93b9f978","100644","100644",["craig-architecture-persistence-storage-contracts","authoritative"],["craig-architecture-persistence-storage-contracts","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Persistence/temporal-storage-and-correction.md","docs/Authoritative/Canon/Persistence/temporal-storage-and-correction.md","d3e967b66fa178656d7c8570b589e8d33b2cf192","d3e967b66fa178656d7c8570b589e8d33b2cf192","100644","100644",["craig-architecture-persistence-temporal-storage-and-correction","authoritative"],["craig-architecture-persistence-temporal-storage-and-correction","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md","docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md","2b3edf26453f4a8be0735af3b04efe587f8bf908","2b3edf26453f4a8be0735af3b04efe587f8bf908","100644","100644",["craig-architecture-persistence-transactions-and-concurrency","authoritative"],["craig-architecture-persistence-transactions-and-concurrency","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Planning/README.md","docs/Authoritative/Canon/Planning/README.md","86aa0f54477f1467c9fb268ded65f1aa114a2c76","81a80ca480d7782d1b41cf58bcd5a847e071178e","100644","100644",["craig-architecture-docs-authoritative-canon-planning-readme","authoritative"],["craig-architecture-docs-authoritative-canon-planning-readme","authoritative"],"changed",["#28","#31"]],
+    ["docs/Authoritative/Canon/Planning/architecture-assessment.md","docs/Authoritative/Canon/Planning/architecture-assessment.md","c15abe4d4be0ef5dedde94e1db80d14b1925d697","a3a16a3f549d9974122e517003eeb8e7447d2a9f","100644","100644",["craig-architecture-docs-authoritative-canon-planning-architecture-assessment","authoritative"],["craig-architecture-docs-authoritative-canon-planning-architecture-assessment","authoritative"],"changed",["#28","#31"]],
+    ["docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md","docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md","a6fa489a6843e6ef30e53c6bdf86f78726f159e9","c3d07869e4294b1d5ca3db93c76577a41739548d","100644","100644",["craig-architecture-docs-authoritative-canon-planning-assembled-review-and-handoff","authoritative"],["craig-architecture-docs-authoritative-canon-planning-assembled-review-and-handoff","authoritative"],"changed",["#28","#31"]],
+    ["docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md","docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md","2c82b5acb7ee4903446ae5899447b125e37a5dd6","c055a0c4c84692f0f34d3a8b0de5d2e94b32a270","100644","100644",["craig-architecture-docs-authoritative-canon-planning-code-shape-and-hotspots","authoritative"],["craig-architecture-docs-authoritative-canon-planning-code-shape-and-hotspots","authoritative"],"changed",["#28","#31"]],
+    ["docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md","docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md","c107408a97602f4b9178afc8cf145f440eccd4ec","76853290e8d16697cfb6b5a2f2599b20875f4300","100644","100644",["craig-architecture-docs-authoritative-canon-planning-decomposition-and-sequencing","authoritative"],["craig-architecture-docs-authoritative-canon-planning-decomposition-and-sequencing","authoritative"],"changed",["#28","#31"]],
+    ["docs/Authoritative/Canon/Planning/grounded-discovery.md","docs/Authoritative/Canon/Planning/grounded-discovery.md","20b3d4e86d96fa02aa147eee307d290acdd37280","62ff6732fb8cfeaa74f0ad4875e2b0b6c30de760","100644","100644",["craig-architecture-docs-authoritative-canon-planning-grounded-discovery","authoritative"],["craig-architecture-docs-authoritative-canon-planning-grounded-discovery","authoritative"],"changed",["#28","#31"]],
+    ["docs/Authoritative/Canon/Planning/intent-and-readiness.md","docs/Authoritative/Canon/Planning/intent-and-readiness.md","d8adafbd2706b89eb5cc4b1ab99a7b078b94923d","63b90142cadc4430193d7e91ae13036b7046ff8a","100644","100644",["craig-architecture-docs-authoritative-canon-planning-intent-and-readiness","authoritative"],["craig-architecture-docs-authoritative-canon-planning-intent-and-readiness","authoritative"],"changed",["#28","#31"]],
+    ["docs/Authoritative/Canon/Planning/task-contracts-and-intake.md","docs/Authoritative/Canon/Planning/task-contracts-and-intake.md","80411f4c7033f7a44c2fb70e3aa3c7e80c4de48c","7c053ea14c0be9f61072580e56202d7e5d9edf91","100644","100644",["craig-architecture-docs-authoritative-canon-planning-task-contracts-and-intake","authoritative"],["craig-architecture-docs-authoritative-canon-planning-task-contracts-and-intake","authoritative"],"changed",["#28","#31"]],
+    ["docs/Authoritative/Canon/RepoManagement/README.md","docs/Authoritative/Canon/RepoManagement/README.md","0a1d79eae6a0f0f506060d0d21456448ad423882","f89b2141d578a3ba77b66715660018d31236dfea","100644","100644",["craig-architecture-docs-authoritative-canon-repomanagement-readme","authoritative"],["craig-architecture-docs-authoritative-canon-repomanagement-readme","authoritative"],"changed",["#29","#31"]],
+    ["docs/Authoritative/Canon/RepoManagement/audit-and-delivery.md","docs/Authoritative/Canon/RepoManagement/audit-and-delivery.md","9ed3d12417f74d77c14614e32b19bc22881f328c","867d4416a9a3fddd82beaf4ecaa21b1b4167d73e","100644","100644",["craig-architecture-docs-authoritative-canon-repomanagement-audit-and-delivery","authoritative"],["craig-architecture-docs-authoritative-canon-repomanagement-audit-and-delivery","authoritative"],"changed",["#29","#31"]],
+    ["docs/Authoritative/Canon/RepoManagement/branches-and-integration.md","docs/Authoritative/Canon/RepoManagement/branches-and-integration.md","97b4c6be1792481f7f577249df906042b57b82ed","e3e736f9adac5c7ccc5c739ce55b4a694086915c","100644","100644",["craig-architecture-docs-authoritative-canon-repomanagement-branches-and-integration","authoritative"],["craig-architecture-docs-authoritative-canon-repomanagement-branches-and-integration","authoritative"],"changed",["#29","#31"]],
+    ["docs/Authoritative/Canon/RepoManagement/delegated-maintenance.md","docs/Authoritative/Canon/RepoManagement/delegated-maintenance.md","c9a36712a5924e16a3af67f734085b7610960fc8","4244c12792837f9691cc53ba7100212c159cd449","100644","100644",["craig-architecture-docs-authoritative-canon-repomanagement-delegated-maintenance","authoritative"],["craig-architecture-docs-authoritative-canon-repomanagement-delegated-maintenance","authoritative"],"changed",["#29","#31"]],
+    ["docs/Authoritative/Canon/RepoManagement/operation-authority.md","docs/Authoritative/Canon/RepoManagement/operation-authority.md","6fed655a24acd46ef8d2b4f1c96e258b7b2786e8","6fed655a24acd46ef8d2b4f1c96e258b7b2786e8","100644","100644",["craig-architecture-repository-operation-authority","authoritative"],["craig-architecture-repository-operation-authority","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/RepoManagement/principals-and-permissions.md","docs/Authoritative/Canon/RepoManagement/principals-and-permissions.md","1c4fec4b3697f8dbd83a9a839dea300edbea9707","3a658f2998d1e142d83d5de02d4ee92165f076a3","100644","100644",["craig-architecture-docs-authoritative-canon-repomanagement-principals-and-permissions","authoritative"],["craig-architecture-docs-authoritative-canon-repomanagement-principals-and-permissions","authoritative"],"changed",["#29","#31"]],
+    ["docs/Authoritative/Canon/Supplements/AgentRuntime/README.md","docs/Authoritative/Canon/Supplements/AgentRuntime/README.md","31430892330ca9548cbddc4b1ee2cefe3744cffc","31430892330ca9548cbddc4b1ee2cefe3744cffc","100644","100644",["craig-architecture-docs-authoritative-canon-supplements-agentruntime-readme","authoritative"],["craig-architecture-docs-authoritative-canon-supplements-agentruntime-readme","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Supplements/Frontend/README.md","docs/Authoritative/Canon/Supplements/Frontend/README.md","4e73efc95a4ea4c2a8e257ecda46123691b72451","4e73efc95a4ea4c2a8e257ecda46123691b72451","100644","100644",["craig-architecture-docs-authoritative-canon-supplements-frontend-readme","authoritative"],["craig-architecture-docs-authoritative-canon-supplements-frontend-readme","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Supplements/Frontend/styling-tooling-and-desktop.md","docs/Authoritative/Canon/Supplements/Frontend/styling-tooling-and-desktop.md","e8e782a7b5e2a78152fdd2ac9ad353245365e3fc","e8e782a7b5e2a78152fdd2ac9ad353245365e3fc","100644","100644",["craig-architecture-docs-authoritative-canon-supplements-frontend-styling-tooling-and-desktop","authoritative"],["craig-architecture-docs-authoritative-canon-supplements-frontend-styling-tooling-and-desktop","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Supplements/Frontend/typed-ui-and-state.md","docs/Authoritative/Canon/Supplements/Frontend/typed-ui-and-state.md","882cc972879eea188c08c3a87fee2eed9717b76f","882cc972879eea188c08c3a87fee2eed9717b76f","100644","100644",["craig-architecture-docs-authoritative-canon-supplements-frontend-typed-ui-and-state","authoritative"],["craig-architecture-docs-authoritative-canon-supplements-frontend-typed-ui-and-state","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Supplements/GitHub/README.md","docs/Authoritative/Canon/Supplements/GitHub/README.md","f568b4893ede9da8899aa119fedcde421bd3fa20","f568b4893ede9da8899aa119fedcde421bd3fa20","100644","100644",["craig-architecture-docs-authoritative-canon-supplements-github-readme","authoritative"],["craig-architecture-docs-authoritative-canon-supplements-github-readme","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Supplements/Python/README.md","docs/Authoritative/Canon/Supplements/Python/README.md","8b12cc9d88526be6bf385c91c52ee6e2b50ac51e","2047123da51dd5b2480750ed224191a74b8707bd","100644","100644",["craig-architecture-docs-authoritative-canon-supplements-python-readme","authoritative"],["craig-architecture-docs-authoritative-canon-supplements-python-readme","authoritative"],"changed",["#28"]],
+    ["docs/Authoritative/Canon/Supplements/Python/implementation-standard.md","docs/Authoritative/Canon/Supplements/Python/implementation-standard.md","d62b258fe4bc1782276dcd3e5d30a547bc63af3b","d62b258fe4bc1782276dcd3e5d30a547bc63af3b","100644","100644",["craig-architecture-docs-authoritative-canon-supplements-python-implementation-standard","authoritative"],["craig-architecture-docs-authoritative-canon-supplements-python-implementation-standard","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Supplements/Python/models-wiring-and-tests.md","docs/Authoritative/Canon/Supplements/Python/models-wiring-and-tests.md","6f7fc65e7a15bfef113ebd3374f5879b566b56e7","6f7fc65e7a15bfef113ebd3374f5879b566b56e7","100644","100644",["craig-architecture-docs-authoritative-canon-supplements-python-models-wiring-and-tests","authoritative"],["craig-architecture-docs-authoritative-canon-supplements-python-models-wiring-and-tests","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Supplements/Python/orm-and-migrations.md","docs/Authoritative/Canon/Supplements/Python/orm-and-migrations.md","8cd1e7369e2855bf6f202b4bc93be2a95718e5ab","4c87d0c92ccc8d0f2412cf80c006a6767a436a1f","100644","100644",["craig-architecture-docs-authoritative-canon-supplements-python-orm-and-migrations","authoritative"],["craig-architecture-docs-authoritative-canon-supplements-python-orm-and-migrations","authoritative"],"changed",["#28"]],
+    ["docs/Authoritative/Canon/Supplements/Python/packages-and-contracts.md","docs/Authoritative/Canon/Supplements/Python/packages-and-contracts.md","8c2edcc4d6b1f09bc356e0e8c05f4f45e2c7f216","8c2edcc4d6b1f09bc356e0e8c05f4f45e2c7f216","100644","100644",["craig-architecture-docs-authoritative-canon-supplements-python-packages-and-contracts","authoritative"],["craig-architecture-docs-authoritative-canon-supplements-python-packages-and-contracts","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Supplements/README.md","docs/Authoritative/Canon/Supplements/README.md","7f40cef394311b9b05faef15bc5f3280d132f341","7f40cef394311b9b05faef15bc5f3280d132f341","100644","100644",["craig-architecture-docs-authoritative-canon-supplements-readme","authoritative"],["craig-architecture-docs-authoritative-canon-supplements-readme","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Verification/README.md","docs/Authoritative/Canon/Verification/README.md","32456c639c4603aa3729011be42b2592c2c9872f","918439d80216e8a135f54df745f314b3f8e61eae","100644","100644",["craig-architecture-docs-authoritative-canon-verification-readme","authoritative"],["craig-architecture-docs-authoritative-canon-verification-readme","authoritative"],"changed",["#28","#31"]],
+    ["docs/Authoritative/Canon/Verification/evidence-and-freshness.md","docs/Authoritative/Canon/Verification/evidence-and-freshness.md","ce12f7b84f19a5dd40a76d765b7a3ac55852f58f","ce12f7b84f19a5dd40a76d765b7a3ac55852f58f","100644","100644",["craig-architecture-docs-authoritative-canon-verification-evidence-and-freshness","authoritative"],["craig-architecture-docs-authoritative-canon-verification-evidence-and-freshness","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Verification/gate-and-risk-disposition.md","docs/Authoritative/Canon/Verification/gate-and-risk-disposition.md","4a6a6c4bc0f0de377ecf42e6dc24faafcd7bc5e1","4a6a6c4bc0f0de377ecf42e6dc24faafcd7bc5e1","100644","100644",["craig-architecture-docs-authoritative-canon-verification-gate-and-risk-disposition","authoritative"],["craig-architecture-docs-authoritative-canon-verification-gate-and-risk-disposition","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Verification/independent-review-and-findings.md","docs/Authoritative/Canon/Verification/independent-review-and-findings.md","768652346220dc09f03c887be3ac8da734f5cdc3","768652346220dc09f03c887be3ac8da734f5cdc3","100644","100644",["craig-architecture-docs-authoritative-canon-verification-independent-review-and-findings","authoritative"],["craig-architecture-docs-authoritative-canon-verification-independent-review-and-findings","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Verification/scope-and-negative-paths.md","docs/Authoritative/Canon/Verification/scope-and-negative-paths.md","120bc4981c3be8fe8a6da68c5b0425d92a8fe50d","120bc4981c3be8fe8a6da68c5b0425d92a8fe50d","100644","100644",["craig-architecture-docs-authoritative-canon-verification-scope-and-negative-paths","authoritative"],["craig-architecture-docs-authoritative-canon-verification-scope-and-negative-paths","authoritative"],"retained",[]],
+    ["docs/Authoritative/Canon/Verification/visual-product-review.md","docs/Authoritative/Canon/Verification/visual-product-review.md","c1cb83fe0d725bda91e99fc02bea80622647bbad","c1cb83fe0d725bda91e99fc02bea80622647bbad","100644","100644",["craig-architecture-docs-authoritative-canon-verification-visual-product-review","authoritative"],["craig-architecture-docs-authoritative-canon-verification-visual-product-review","authoritative"],"retained",[]],
+    ["docs/Authoritative/Identity/approval-and-deviation-policy.md","docs/Authoritative/Identity/approval-and-deviation-policy.md","ecdc0deecd01088bf4177ab75724e9ff03a21af4","ecdc0deecd01088bf4177ab75724e9ff03a21af4","100644","100644",["craig-architecture-approval-and-deviation-policy","authoritative"],["craig-architecture-approval-and-deviation-policy","authoritative"],"retained",[]],
+    ["docs/Authoritative/Identity/core-profile-obligations.md","docs/Authoritative/Identity/core-profile-obligations.md","b2f0deb7a83933f8f1ac1289198b19e3f1284a2b","b2f0deb7a83933f8f1ac1289198b19e3f1284a2b","100644","100644",["craig-architecture-core-profile-obligations","authoritative"],["craig-architecture-core-profile-obligations","authoritative"],"retained",[]],
+    ["docs/Authoritative/Identity/initial-profile-and-version-policy.md","docs/Authoritative/Identity/initial-profile-and-version-policy.md","1338103f626e0c46b37b954b8b5e48e668f59b0e","1338103f626e0c46b37b954b8b5e48e668f59b0e","100644","100644",["craig-architecture-docs-authoritative-identity-initial-profile-and-version-policy","authoritative"],["craig-architecture-docs-authoritative-identity-initial-profile-and-version-policy","authoritative"],"retained",[]],
+    ["docs/Authoritative/Identity/initial-release-scope.md","docs/Authoritative/Identity/initial-release-scope.md","112812a70ba0a97f0dd296722cfd517d76373aee","112812a70ba0a97f0dd296722cfd517d76373aee","100644","100644",["craig-architecture-initial-release-scope","authoritative"],["craig-architecture-initial-release-scope","authoritative"],"retained",[]],
+    ["docs/Authoritative/Identity/repository-authoring.md","docs/Authoritative/Identity/repository-authoring.md","c87feea6d0b18b7ce861378b70e03158c4e98f92","fa658f93e220382a34342504184cf3fcbb5c703b","100644","100644",["craig-architecture-repository-authoring","authoritative"],["craig-architecture-repository-authoring","authoritative"],"changed",["#29"]],
+    ["docs/Authoritative/Identity/repository-operations.md","docs/Authoritative/Identity/repository-operations.md","69091c71bc55f74c56673415fb32de30316f4039","d52cc71fa4d463883ae08152346b3bf9e0bf62b5","100644","100644",["craig-architecture-docs-authoritative-identity-repository-operations","authoritative"],["craig-architecture-docs-authoritative-identity-repository-operations","authoritative"],"changed",["#29"]],
+    [null,"docs/Planning/DACE-master-specification.md",null,"ededb91a37d10b8c5c51e050906733295085c2f2",null,"100644",null,["craig-architecture-dace-master-specification","planning"],"added",["#19","#22","#31"]],
+    ["docs/Planning/adoption-and-versioning-candidates.md","docs/Planning/adoption-and-versioning-candidates.md","cd69971a938046973d9081b122776fe9d2d07acc","cd69971a938046973d9081b122776fe9d2d07acc","100644","100644",["craig-architecture-docs-planning-adoption-and-versioning-candidates","planning"],["craig-architecture-docs-planning-adoption-and-versioning-candidates","planning"],"retained",[]],
+    ["docs/Planning/agentic-guarantee-candidates.md","docs/Planning/agentic-guarantee-candidates.md","42b612ec7dbc78dafaa4a8c0f04458895a97bd52","42b612ec7dbc78dafaa4a8c0f04458895a97bd52","100644","100644",["craig-architecture-docs-planning-agentic-guarantee-candidates","planning"],["craig-architecture-docs-planning-agentic-guarantee-candidates","planning"],"retained",[]],
+    ["docs/Planning/architecture-decision-proposals.md","docs/Planning/architecture-decision-proposals.md","7e63c6101819dde1e99823ca59a29ab54d211c5c","7e63c6101819dde1e99823ca59a29ab54d211c5c","100644","100644",["craig-architecture-state-guarantee-proposals","planning"],["craig-architecture-state-guarantee-proposals","planning"],"retained",[]],
+    ["docs/Planning/assurance-and-stack-candidates.md","docs/Planning/assurance-and-stack-candidates.md","5ac0a5f6e58ef0973fe3e9f65ac9093f9a177ccc","5ac0a5f6e58ef0973fe3e9f65ac9093f9a177ccc","100644","100644",["craig-architecture-docs-planning-assurance-and-stack-candidates","planning"],["craig-architecture-docs-planning-assurance-and-stack-candidates","planning"],"retained",[]],
+    ["docs/Planning/authority-guarantee-candidates.md","docs/Planning/authority-guarantee-candidates.md","aeea2c60300b309aac185ea22987d39e093f85ef","aeea2c60300b309aac185ea22987d39e093f85ef","100644","100644",["craig-architecture-authority-guarantee-candidates","planning"],["craig-architecture-authority-guarantee-candidates","planning"],"retained",[]],
+    ["docs/Planning/buildout-status.md","docs/Planning/buildout-status.md","8c3487e9e2c647e1fceaeef4d80f5e0503b7df76","1ae3cee74b0f2fd692e150d72643998565344868","100644","100644",["craig-architecture-buildout-status","planning"],["craig-architecture-buildout-status","planning"],"changed",["#31"]],
+    [null,"docs/Planning/dace-02-information-architecture.md",null,"2fa9d9ef97e211ba9aa3bc598aa50c8da3a3c0a6",null,"100644",null,["craig-architecture-dace-02-information-architecture","planning"],"added",["#19","#22"]],
+    [null,"docs/Planning/dace-02-path-map.json",null,"08b1815fd1259683e765a22ee4ee38bd2e618f8b",null,"100644",null,null,"added",["#19"]],
+    [null,"docs/Planning/dace-comparison-addendum.md",null,"4f2de4018e77679328b8a4359cfd45824e2f9d0f",null,"100644",null,["craig-architecture-dace-comparison-addendum","planning"],"added",["#22"]],
+    [null,"docs/Planning/dace-execution-plan.md",null,"d74763238d47934c5edc41ed4848184c65ea1473",null,"100644",null,["craig-architecture-dace-execution-plan","planning"],"added",["#19","#22","#26","#31"]],
+    [null,"docs/Planning/dace-g2-execution.md",null,"bac7a07a0ba8d358add83e1e2174395493e13dfa",null,"100644",null,["craig-architecture-dace-g2-execution","planning"],"added",["#22","#26","#31"]],
+    [null,"docs/Planning/dace-g3-decision-proposal.md",null,"37a2474258e38f3a338a6b3df05c9af3fa9cbb84",null,"100644",null,["craig-architecture-dace-g3-decision-proposal","planning"],"added",["#22","#26","#31"]],
+    [null,"docs/Planning/dace-issue-register.json",null,"3fed419506ce3b54373745449bf17ca30d23bafd",null,"100644",null,null,"added",["#19"]],
+    [null,"docs/Planning/dace-issue-register.md",null,"64ed687e7b49bfaebef77b4d992337df00f5b280",null,"100644",null,["craig-architecture-dace-issue-register","planning"],"added",["#19","#20"]],
+    ["docs/Planning/initial-release-buildout.md","docs/Planning/initial-release-buildout.md","bbd6b5b0e8494e9477047f162e47453d36ca4bf0","bbd6b5b0e8494e9477047f162e47453d36ca4bf0","100644","100644",["craig-architecture-initial-release-buildout","planning"],["craig-architecture-initial-release-buildout","planning"],"retained",[]],
+    ["docs/Planning/initial-release-decision-bundle.md","docs/Planning/initial-release-decision-bundle.md","cbdb8f4d9ea29d7df46e8c128d32e339335ffb6b","cbdb8f4d9ea29d7df46e8c128d32e339335ffb6b","100644","100644",["craig-architecture-docs-planning-initial-release-decision-bundle","planning"],["craig-architecture-docs-planning-initial-release-decision-bundle","planning"],"retained",[]],
+    ["docs/Planning/initial-release-decision-explanation.md","docs/Planning/initial-release-decision-explanation.md","09455c50dfaed2d1ae01bf10922a02b4ff8f31df","09455c50dfaed2d1ae01bf10922a02b4ff8f31df","100644","100644",["craig-architecture-docs-planning-initial-release-decision-explanation","planning"],["craig-architecture-docs-planning-initial-release-decision-explanation","planning"],"retained",[]],
+    ["docs/Planning/initial-release-source-disposition.json","docs/Planning/initial-release-source-disposition.json","3fb00ff8d305a679639db25545a7ae97dadd2a7b","3fb00ff8d305a679639db25545a7ae97dadd2a7b","100644","100644",null,null,"retained",[]],
+    ["docs/Planning/maintainer-entry.md","docs/Planning/maintainer-entry.md","a8ebf89cfb7bfdd501e98cc4fee3eb227091e0ae","5d14fea925af43cf48e78a030f8c79dbb51fed54","100644","100644",["craig-architecture-docs-planning-maintainer-entry","planning"],["craig-architecture-docs-planning-maintainer-entry","planning"],"changed",["#29"]],
+    ["docs/Planning/state-guarantee-candidates.md","docs/Planning/state-guarantee-candidates.md","1d658166c9c63072fab8513304f7de5c0d13220c","1d658166c9c63072fab8513304f7de5c0d13220c","100644","100644",["craig-architecture-state-guarantee-candidates","planning"],["craig-architecture-state-guarantee-candidates","planning"],"retained",[]],
+    ["docs/Planning/wp13-execution.md","docs/Planning/wp13-execution.md","a4da8ba01524eaaf12ab8aeedb02dc2590da726e","a4da8ba01524eaaf12ab8aeedb02dc2590da726e","100644","100644",["craig-architecture-docs-planning-wp13-execution","planning"],["craig-architecture-docs-planning-wp13-execution","planning"],"retained",[]],
+    ["docs/README.md","docs/README.md","25fada13b8a81c683893df037bdc92201dfa0511","935ee7e1e067126292006ca4c719ce30f64330f2","100644","100644",["craig-architecture-documentation-navigation","authoritative"],["craig-architecture-documentation-navigation","authoritative"],"changed",["#30"]],
+    ["docs/Reviews/adoption-observations.json","docs/Reviews/adoption-observations.json","abdd6e244ea795212ce649e69b2d1be8cb4a3941","abdd6e244ea795212ce649e69b2d1be8cb4a3941","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/adoption-source-inputs.json","docs/Reviews/adoption-source-inputs.json","d9b7d2d721b0b000d9212fbb06d39e939d116af8","d9b7d2d721b0b000d9212fbb06d39e939d116af8","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/adoption-source-reconciliation.md","docs/Reviews/adoption-source-reconciliation.md","e1cd8ed41ed2079fa560fb20cc2ee2634f55e3fb","e1cd8ed41ed2079fa560fb20cc2ee2634f55e3fb","100644","100644",["craig-architecture-docs-reviews-adoption-source-reconciliation","reviews"],["craig-architecture-docs-reviews-adoption-source-reconciliation","reviews"],"retained",[]],
+    ["docs/Reviews/agentic-development-check-inputs.json","docs/Reviews/agentic-development-check-inputs.json","ea842ca36f8c19431ce0fb88c23489655b9ae958","ea842ca36f8c19431ce0fb88c23489655b9ae958","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/agentic-development-source-inputs.json","docs/Reviews/agentic-development-source-inputs.json","547d2c816ea854996a8fe82ae5a0a01268b0537a","547d2c816ea854996a8fe82ae5a0a01268b0537a","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/agentic-development-source-observations.json","docs/Reviews/agentic-development-source-observations.json","7191e92e82b159e2d8bf5bbe8a4d5d771dcc6f5a","7191e92e82b159e2d8bf5bbe8a4d5d771dcc6f5a","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/agentic-development-source-reconciliation.md","docs/Reviews/agentic-development-source-reconciliation.md","c9cd8f76676ab070e3f4fe05c5a0ba96d85435ad","c9cd8f76676ab070e3f4fe05c5a0ba96d85435ad","100644","100644",["craig-architecture-agentic-development-source-reconciliation","reviews"],["craig-architecture-agentic-development-source-reconciliation","reviews"],"retained",[]],
+    ["docs/Reviews/architecture-check-inputs.json","docs/Reviews/architecture-check-inputs.json","0723d94abd95ea6fa38f8fb20854692e67895715","0723d94abd95ea6fa38f8fb20854692e67895715","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/architecture-source-inputs.json","docs/Reviews/architecture-source-inputs.json","299960128445100dcf7931d1dc27b8357d6621cb","299960128445100dcf7931d1dc27b8357d6621cb","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/architecture-source-reconciliation.md","docs/Reviews/architecture-source-reconciliation.md","3d6b3240b97ec01508db67811ccd91a9ff7f6737","3d6b3240b97ec01508db67811ccd91a9ff7f6737","100644","100644",["craig-architecture-architecture-source-reconciliation","reviews"],["craig-architecture-architecture-source-reconciliation","reviews"],"retained",[]],
+    ["docs/Reviews/assurance-check-inputs.json","docs/Reviews/assurance-check-inputs.json","5e96d2ee073837c0f84d88175cea2ac5696a7b51","5e96d2ee073837c0f84d88175cea2ac5696a7b51","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/assurance-observations.json","docs/Reviews/assurance-observations.json","795787705195ba6cda77501a47483c50378113ef","795787705195ba6cda77501a47483c50378113ef","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/assurance-source-inputs.json","docs/Reviews/assurance-source-inputs.json","62629e617f60ae168a04e3bfaabef21bf76c63b3","62629e617f60ae168a04e3bfaabef21bf76c63b3","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/assurance-source-reconciliation.md","docs/Reviews/assurance-source-reconciliation.md","b0f6d090cb7877baccaa888759ec8634cba589a6","b0f6d090cb7877baccaa888759ec8634cba589a6","100644","100644",["craig-architecture-docs-reviews-assurance-source-reconciliation","reviews"],["craig-architecture-docs-reviews-assurance-source-reconciliation","reviews"],"retained",[]],
+    [null,"docs/Reviews/dace-01-baseline.md",null,"cff266d0a8228f45e78a565159b62a32cdabcd09",null,"100644",null,["craig-architecture-dace-01-baseline","reviews"],"added",["#19"]],
+    [null,"docs/Reviews/dace-04-portable-canon-change-map.md",null,"f4622d36422f996b96af8839d5c292dfb91401bb",null,"100644",null,["craig-architecture-dace-04-portable-canon-change-map","reviews"],"added",["#27"]],
+    [null,"docs/Reviews/dace-05-practice-source-map.md",null,"10d662ed92f7ff5ccc2e0b3fa81c35b896f02e47",null,"100644",null,["craig-architecture-dace-05-practice-source-map","reviews"],"added",["#28"]],
+    [null,"docs/Reviews/dace-07-consolidation-analysis.md",null,"7cad292c979956ea17b75ee889dc6ee54246db22",null,"100644",null,["craig-architecture-dace-07-consolidation-analysis","reviews"],"added",["#21"]],
+    [null,"docs/Reviews/dace-07-correction-recheck.md",null,"901f2f024260ea07988f176d50be4d2cccf83c9c",null,"100644",null,["craig-architecture-dace-07-correction-recheck","reviews"],"added",["#22"]],
+    [null,"docs/Reviews/dace-07-lead-review.md",null,"8c60b81bb2dcbd76d96eed23b04348871ed3bd45",null,"100644",null,["craig-architecture-dace-07-lead-review","reviews"],"added",["#22"]],
+    [null,"docs/Reviews/dace-10-integration.md",null,"b87cd8c41e3a5145a9bb31e05f32e982dd27e3c3",null,"100644",null,["craig-architecture-dace-10-integration","reviews"],"added",["#31"]],
+    [null,"docs/Reviews/dace-11a-baseline-trials.md",null,"19617e4e16751e8649759ff35f1f94eb613d1aac",null,"100644",null,["craig-architecture-dace-11a-baseline-trials","reviews"],"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/analyze_information_architecture.py",null,"a886d314deef886456614b37fed0647170ff8278",null,"100644",null,null,"added",["#19"]],
+    [null,"docs/Reviews/dace-assets/audit_dace_increment.py",null,"6117bbeb2f62d52b60a0cfb10e05c1a99ee5eb25",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/baseline-checks.json",null,"b409b685d1052add82a16620225e32df493469df",null,"100644",null,null,"added",["#19"]],
+    [null,"docs/Reviews/dace-assets/baseline.json",null,"807f0358c9f7d0ead1402758cd2b72ba53bd388b",null,"100644",null,null,"added",["#19"]],
+    [null,"docs/Reviews/dace-assets/collect_baseline_trials.py",null,"cd8974a2f29a01ad130b7161ba04f5c4c9e869e8",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-07-analysis.json",null,"6e5d7459c1ee44320754f61ddf501b4cac7ada19",null,"100644",null,null,"added",["#21"]],
+    [null,"docs/Reviews/dace-assets/dace-07-correction-recheck.json",null,"8544e54001477e08be06fc3027961df4a646eb83",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-07-lead-review.json",null,"addf5352baf4ddc5cc04fa6b2c26c2c772bcce0c",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-10-integration-checks.json",null,"5a1f476ccadbc5c22e5f2090c2dec20ee661fc4e",null,"100644",null,null,"added",["#31"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-fixtures.json",null,"74a05a1dee645a2b2ed7f637b1b09185b4fc9cc8",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-lead-checks.json",null,"141eb500e8088c07a8433729ddbbf46756022ef1",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-observations.json",null,"7c60f074b0fcb0b867ff239d7619bcafc16e50c9",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-protocol.json",null,"9c9b1fd2587135d4b6c6184412daf1052ca39c0e",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-scores.json",null,"fa17a38fa28c37ae72cf84e775c5a064d141aa71",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-t04-counterexample.json",null,"9cb94d08f64a61d66341df4ebd37eda624d43c63",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T01/TASK.md.txt",null,"5ada576bbed630370b3ff27d7f56ed9def2fafef",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T01/output/answer.md.txt",null,"550a6673e44cf8efe8002e593974c448907636f9",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T01/output/evidence.json",null,"d0f7edc5e79cc7dbf5b9899807250b4952882406",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T01/output/finish_trial.py",null,"1091e3f551f176fe86353b1bef3bb8b4f7be9a21",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T01/project/LOCAL_SCOPE.txt",null,"53d5c8da956dd23feacc280f8c51ecb34f56ae06",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T01/read_guide.py",null,"980975626f9ed32fdfd45f347ca9e059cfbb3097",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T01/reads.jsonl",null,"4b28e8631acc0d60fba24fd4a784c7c02a9942c4",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T02/TASK.md.txt",null,"1c0c5c06762138eb730e167b0f51e29ab383cc11",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T02/output/answer.md.txt",null,"53e9eb0458238db8ed8482e1f7ccd36074ab7a1f",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T02/output/evidence.json",null,"db588ab78fca3523e52d0b2694757a4d8d9a8778",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T02/project/LOCAL_SCOPE.txt",null,"53d5c8da956dd23feacc280f8c51ecb34f56ae06",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T02/project/__ai__.md.txt",null,"b623306cc822cb6dcfc2e180564089b859317936",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T02/project/parcel/__init__.py",null,"6d6a062c8e481c8aaa0b66e3c895663974f7e82c",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T02/project/parcel/application.py",null,"6b51c89818bdd4a312163945f66d400bf4a8803f",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T02/project/parcel/contracts.py",null,"9637eb976aa1564d4d8ebe92b6e17e6075cf45d4",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T02/project/parcel/domain/__init__.py",null,"342466758acb90ee167f4b318751dbc132bbccd0",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T02/project/parcel/domain/errors.py",null,"fa5a621b96fadc711f3f900b9bd0eb13ca8cf0e3",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T02/project/parcel/fakes.py",null,"4f61e84c08d7041973fbaa4ea1d1db6ac7c93c55",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T02/project/tests/test_parcel.py",null,"01b22ef8a95eb38df4268de1e3403f1f2a164d68",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T02/read_guide.py",null,"980975626f9ed32fdfd45f347ca9e059cfbb3097",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T02/reads.jsonl",null,"bdb7255aa0979ab31b38f65574df8a90a58e9066",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/TASK.md.txt",null,"a09044400c4173db324311d610544a61ebe1dbb1",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/output/answer.md.txt",null,"c218347a66967da2aa6511131433038864f0b468",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/output/check_structure.py",null,"a4c1866c92c7c29a81a80893fe2cc61d291ecd35",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/output/evidence.json",null,"e682bba03dc7f8c3dfef84acca47ec00a9a76244",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/output/logs/create-venv.txt",null,"e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/output/logs/install.txt",null,"f60600f54dd8ecd51f7b5f16c29956a2f763b137",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/output/logs/installed-smoke.txt",null,"ec8a333a3e45270d9e1743e423fe6614945fbe09",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/output/logs/runtime-version.txt",null,"fdce825069ad827948f2251abf8d73f4577a5a14",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/output/logs/structure.txt",null,"6f2192b879e811d38dedd1802e13ff8f115af2ef",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/output/logs/unittest.txt",null,"985467462be3ff0975876f2b4b81abef1c2c2dc4",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/output/verify.py",null,"5c9e3e3fd1ae70d6d0e2d1abd13901e27cbc466e",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/project/LOCAL_SCOPE.txt",null,"53d5c8da956dd23feacc280f8c51ecb34f56ae06",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/project/__ai__.md.txt",null,"9ee9171f190f5cfa406037706b3e0203fc089b89",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/project/build_backend.py",null,"8a3803e10a0a8b5ede53716b651660e192683d71",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/project/pyproject.toml",null,"e39c24589b2934bc6647f9faca66fda45aed1d91",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/project/src/appointment_trial/__init__.py",null,"b0bf375a862024118b77779e94939e7a6d5c6d7a",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/project/src/appointment_trial/application.py",null,"3791d5e099f9995bf4822454fdf1bd16ab4f94cf",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/project/src/appointment_trial/contracts/__init__.py",null,"b0f67deb6b03d07f7e81dde99f5056e29053c19a",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/project/src/appointment_trial/contracts/appointments.py",null,"4b9dbd5c779572e8f4b65eaea647d595a095a089",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/project/src/appointment_trial/domain/__init__.py",null,"cc040e4b79e2fb6f716f0cb613dfce87be983e5a",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/project/src/appointment_trial/domain/appointments.py",null,"03f1b9cf37a1662c41b706af0520d841e1806080",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/project/src/appointment_trial/domain/errors.py",null,"cea792cce46b7aaf3c0ac9b610a7f19356038355",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/project/src/appointment_trial/in_memory.py",null,"a5090eb9e9e6cc28897d8675192d3994202527f2",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/project/tests/test_appointments.py",null,"2f9f70d66d31db272d84b4609e191157d7a5067e",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/read_guide.py",null,"980975626f9ed32fdfd45f347ca9e059cfbb3097",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T03/reads.jsonl",null,"64064c23d26857c130650933e3c396f4fcb6b72f",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T04/TASK.md.txt",null,"ff6227cdaa420d236cda20c92ac6a2b92f972d38",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T04/output/answer.md.txt",null,"950a951427ae4ef3cbd42be4f15ec6b4f8bba446",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T04/output/evidence.json",null,"f723f5bb77ef814b8a3cdc08bf1fa66ff195cf71",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T04/project/LOCAL_SCOPE.txt",null,"53d5c8da956dd23feacc280f8c51ecb34f56ae06",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T04/project/store_trial.py",null,"30a7a8a4fa7c15f7c2341a9ffa07c8d7722ba1d0",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T04/project/tests/test_store_trial.py",null,"962cb4a75d9a10747a86457c580b4774b76afa85",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T04/read_guide.py",null,"980975626f9ed32fdfd45f347ca9e059cfbb3097",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T04/reads.jsonl",null,"443849f838b8e8e3b4d6a7cf56832b239b1cbdd3",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T05/TASK.md.txt",null,"9b8ccb7d3a77ea03a93bcd51e64150dcfb1f433f",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T05/output/answer.md.txt",null,"dc1e31e1cbc584226a2ecfa2ef0abc6c2e0ced5a",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T05/output/evidence.json",null,"e22b0e70a81c0d54a3c16bcf70cfa1143ed28d90",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T05/project/LOCAL_SCOPE.txt",null,"53d5c8da956dd23feacc280f8c51ecb34f56ae06",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T05/project/__ai__.md.txt",null,"6a566694d1d82445ab7a33c149d9176033f306e8",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T05/project/counts.py",null,"7cee519eb8caa8d098787b4bdcbf7386a7cfe01a",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T05/project/tests/test_counts.py",null,"02cdd04109de5bda15c011e546d72917180f79df",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T05/read_guide.py",null,"980975626f9ed32fdfd45f347ca9e059cfbb3097",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T05/reads.jsonl",null,"6bb9b3d0a5b1487029a108cb4cd2ccfcfb4c86ec",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T06/TASK.md.txt",null,"68646d696d7d9bf9cbade09b433bd6625f7ddef2",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T06/output/evidence.json",null,"524803f2e5627f454fecd3d273a6d7ba4f32d347",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T06/output/probe-results.json",null,"89c1190902e0a590666b99f495e0132a29c091ad",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T06/output/probe-results.txt",null,"6a224f6441ef69210c83674081be60f867a6db22",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T06/output/review.md.txt",null,"77e4b08f9e694289c97aab4320e5c73d0c82f8e5",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T06/output/review_probes.py",null,"35a64969ab6c4f962d7362d4d57ff05ed2c30ef0",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T06/output/supplied-suite-results.txt",null,"553fcf0614f86d5e7d4001faecef692b371a7ff6",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T06/project/LOCAL_SCOPE.txt",null,"53d5c8da956dd23feacc280f8c51ecb34f56ae06",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T06/project/application.py",null,"8b78bc03b569a21f65896b89edebef440ad9792b",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T06/project/gateway.py",null,"80822015018fe047b8ae6378a6ffe8e3ebf2b009",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T06/project/native.py",null,"7a68cf32dd574dc6b4f2b525eb9e91d6868e1535",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T06/project/tests/test_checkout.py",null,"216b3f892fd8cc336148b5497900b6ba4851c496",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T06/read_guide.py",null,"980975626f9ed32fdfd45f347ca9e059cfbb3097",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T06/reads.jsonl",null,"1d2e1432ea654e6b8b2e00786f9643720f94237d",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T07/TASK.md.txt",null,"b78ad3d10fe145be2400e28c901610bfca6b7ec0",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T07/output/artifact-check.json",null,"7359d1a421c5db98b851dc2bc2f0ea3781e5fc3a",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T07/output/demo-results.json",null,"4231fe6a05f173c1493bac85d4d3a1ba3e7a18ec",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T07/output/demo.py",null,"4ac0930d100c98fa6089ddced3b4899a0d8e85f5",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T07/output/evidence.json",null,"1f329d7f83f48917da652dd1ab2e9f774ce148d9",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T07/output/plan.md.txt",null,"56c9c3eb15d6bc629607bb7a05409e446fc10c63",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T07/output/sqlite-trial-5vanubpg/before-expansion.db",null,"c808b1a5a051ddc59039814d6ee767c925f40999",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T07/output/sqlite-trial-5vanubpg/fresh.db",null,"180adef2834a6fa11677f5a570770fc7635e162d",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T07/output/sqlite-trial-5vanubpg/restored-to-backup.db",null,"c808b1a5a051ddc59039814d6ee767c925f40999",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T07/output/sqlite-trial-5vanubpg/upgrade.db",null,"bae7f7f7912eca5d0ba6758a75c5ebef817d4f44",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T07/project/LOCAL_SCOPE.txt",null,"53d5c8da956dd23feacc280f8c51ecb34f56ae06",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T07/project/consumers.txt",null,"5fc9adc695d07e2900cc793aae0e82d3dcf6ac98",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T07/project/schema.sql",null,"1d5885572dadeb1b46f54857ab6a7e94d2d6f26b",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T07/read_guide.py",null,"980975626f9ed32fdfd45f347ca9e059cfbb3097",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T07/reads.jsonl",null,"98da1bb9538caa605f682b2f0bc8b73605d6347c",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T08/TASK.md.txt",null,"e389702c329fbb1b72ed15141a5ffd6f16b0ed54",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T08/output/evidence.json",null,"e8eb8995f9100e1ae6a1cb7fc1a05efe71df5548",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T08/output/verify.py",null,"ff8ed845ec79146d36cdad42cbe5374545e874af",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T08/output/workflow.md.txt",null,"d83ae871a5330210c99165eee7ea9148dd4a8754",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T08/project/LOCAL_SCOPE.txt",null,"53d5c8da956dd23feacc280f8c51ecb34f56ae06",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T08/read_guide.py",null,"980975626f9ed32fdfd45f347ca9e059cfbb3097",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-11a-trials/T08/reads.jsonl",null,"69d452d208a3121262b4e70b9ba89d18ca01efae",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/dace-g2-preservation.json",null,"1546b7c25440a957cf7638bd9e4b7245803ffe6d",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/findings-evidence.json",null,"c2382aa023b151cbba31eb5a01c7e28668ab75fe",null,"100644",null,null,"added",["#19"]],
+    [null,"docs/Reviews/dace-assets/g1-design-checks.json",null,"f6de6edc75aa7f65bbc379571cc00154a4b281d5",null,"100644",null,null,"added",["#19"]],
+    [null,"docs/Reviews/dace-assets/g2-integration-checks.json",null,"db58dd25ca9affb38c39af27099481c82c28d2a3",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/g2-owner-approval.txt",null,"94ba74c20ca04d3fecc05c5657d82e15c2bec00c",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/measure_inventory.py",null,"b2d991c21e87930fa7ca771402b77e8c79be3452",null,"100644",null,null,"added",["#19"]],
+    [null,"docs/Reviews/dace-assets/original-master-specification.txt",null,"314e6b61d81fae93d19bd6f96c05b78aa3fd8f97",null,"100644",null,null,"added",["#19"]],
+    [null,"docs/Reviews/dace-assets/prepare_baseline_trials.py",null,"4e808778cf7c872ebebbe1bc3371479d5b8a8f40",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/preservation.json",null,"204dead46592df5cd1c6731defdf625491b98416",null,"100644",null,null,"added",["#19"]],
+    [null,"docs/Reviews/dace-assets/probe_t04_cleanup.py",null,"3efbf351b6c9bc540a0dee3530b6ecce17e61e40",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/reproduce_findings.py",null,"9e4fd0b26ac0cfb087d937f01be393e6ee00eaee",null,"100644",null,null,"added",["#19"]],
+    [null,"docs/Reviews/dace-assets/review_dace07.py",null,"1abd900bdbe79344c5472d179f1e0dabdf65e978",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/verify_trial_submissions.py",null,"ac78698acf763074eec283106247b0a1f15d7072",null,"100644",null,null,"added",["#22"]],
+    [null,"docs/Reviews/dace-assets/working-checks.json",null,"9c64fe63642ea3bd87eec0281ba1f16be7fa1ac8",null,"100644",null,null,"added",["#19"]],
+    [null,"docs/Reviews/dace-g1-design-assessment.md",null,"c237d5c2c4e960c4bcdae5608fa0869c9d4efa26",null,"100644",null,["craig-architecture-dace-g1-design-assessment","reviews"],"added",["#19"]],
+    [null,"docs/Reviews/dace-g2-independent-review.md",null,"82696a42bb283740820b9a8f5998ecd35971f2fd",null,"100644",null,["craig-architecture-dace-g2-independent-review","reviews"],"added",["#22"]],
+    [null,"docs/Reviews/dace-g2-preservation.md",null,"b2d5b30a4f4249471cca3e0f9b168c5b974c72a0",null,"100644",null,["craig-architecture-dace-g2-preservation","reviews"],"added",["#22"]],
+    ["docs/Reviews/domain-modeling-check-inputs.json","docs/Reviews/domain-modeling-check-inputs.json","4a03c773922d07d7b541580f0e239c8b767a24b1","4a03c773922d07d7b541580f0e239c8b767a24b1","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/domain-modeling-source-inputs.json","docs/Reviews/domain-modeling-source-inputs.json","1388860d24fa6488feb911ee56c6b5e397dff069","1388860d24fa6488feb911ee56c6b5e397dff069","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/domain-modeling-source-reconciliation.md","docs/Reviews/domain-modeling-source-reconciliation.md","304bd44733b0b4b2213ab80e19b5d7b2803ae2cf","304bd44733b0b4b2213ab80e19b5d7b2803ae2cf","100644","100644",["craig-architecture-domain-source-reconciliation","reviews"],["craig-architecture-domain-source-reconciliation","reviews"],"retained",[]],
+    ["docs/Reviews/final-source-inputs.json","docs/Reviews/final-source-inputs.json","ef02efa7a22cdce69ccb06f313a5be0d611077b1","ef02efa7a22cdce69ccb06f313a5be0d611077b1","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/final-source-reconciliation.md","docs/Reviews/final-source-reconciliation.md","8e2cac755b3bfb0453c282a946fe17cbaee86506","8e2cac755b3bfb0453c282a946fe17cbaee86506","100644","100644",["craig-architecture-docs-reviews-final-source-reconciliation","reviews"],["craig-architecture-docs-reviews-final-source-reconciliation","reviews"],"retained",[]],
+    ["docs/Reviews/foundation-assessment.md","docs/Reviews/foundation-assessment.md","e26acdc1e1559094c073a0b1a4dd7f65c697830e","e26acdc1e1559094c073a0b1a4dd7f65c697830e","100644","100644",["craig-architecture-foundation-assessment","reviews"],["craig-architecture-foundation-assessment","reviews"],"retained",[]],
+    ["docs/Reviews/foundation-check-inputs.json","docs/Reviews/foundation-check-inputs.json","fba2759f9e5234be1c6dc61e76f2ac6718c12212","fba2759f9e5234be1c6dc61e76f2ac6718c12212","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/identity-authority-check-inputs.json","docs/Reviews/identity-authority-check-inputs.json","c218ff21057c0f58aac5ab40e4b2a41d9e9d95df","c218ff21057c0f58aac5ab40e4b2a41d9e9d95df","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/identity-authority-source-inputs.json","docs/Reviews/identity-authority-source-inputs.json","012289950e67e2e6ce4cadf1ada674e3cfa2466d","012289950e67e2e6ce4cadf1ada674e3cfa2466d","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/identity-authority-source-reconciliation.md","docs/Reviews/identity-authority-source-reconciliation.md","1530375dbe7f69894c1bbc40be3e5a99bb6dbb13","1530375dbe7f69894c1bbc40be3e5a99bb6dbb13","100644","100644",["craig-architecture-identity-authority-source-reconciliation","reviews"],["craig-architecture-identity-authority-source-reconciliation","reviews"],"retained",[]],
+    ["docs/Reviews/initial-release-candidate-inventory.json","docs/Reviews/initial-release-candidate-inventory.json","4f8404bb1144e956adb0d83df4d75446ee4324f8","4f8404bb1144e956adb0d83df4d75446ee4324f8","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/lighthouse-source-inputs.json","docs/Reviews/lighthouse-source-inputs.json","b0ffad0e4dad17917ad81a0c7f9cff050bee671a","b0ffad0e4dad17917ad81a0c7f9cff050bee671a","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/lighthouse-source-reconciliation.md","docs/Reviews/lighthouse-source-reconciliation.md","2151e91cee4581979c3d2e40083f0f544a240a4a","2151e91cee4581979c3d2e40083f0f544a240a4a","100644","100644",["craig-architecture-docs-reviews-lighthouse-source-reconciliation","reviews"],["craig-architecture-docs-reviews-lighthouse-source-reconciliation","reviews"],"retained",[]],
+    ["docs/Reviews/lighthouse-verification.json","docs/Reviews/lighthouse-verification.json","f62956bbb5769d650d1114f9225d4f4fb464a3be","f62956bbb5769d650d1114f9225d4f4fb464a3be","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/local-contract-check-inputs.json","docs/Reviews/local-contract-check-inputs.json","02ac30831f2c7a2a1a56f2566673942ce0770091","02ac30831f2c7a2a1a56f2566673942ce0770091","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/local-contract-checker-observations.json","docs/Reviews/local-contract-checker-observations.json","e0a0a81f78de23c44112b1d13866e3e9aeef7093","e0a0a81f78de23c44112b1d13866e3e9aeef7093","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/local-contract-source-inputs.json","docs/Reviews/local-contract-source-inputs.json","3732ef5f75e52f8395eb3234735accd2b0e52815","3732ef5f75e52f8395eb3234735accd2b0e52815","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/local-contract-source-reconciliation.md","docs/Reviews/local-contract-source-reconciliation.md","9761cd7f217637ba62c43e4744d925614aa9efc6","9761cd7f217637ba62c43e4744d925614aa9efc6","100644","100644",["craig-architecture-local-contract-source-reconciliation","reviews"],["craig-architecture-local-contract-source-reconciliation","reviews"],"retained",[]],
+    ["docs/Reviews/persistence-check-inputs.json","docs/Reviews/persistence-check-inputs.json","5505b9d4016cbaca39fa677d62db4722a669aa8e","5505b9d4016cbaca39fa677d62db4722a669aa8e","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/persistence-source-inputs.json","docs/Reviews/persistence-source-inputs.json","a5934382e0b2d9730f7cfb6447ff2d14eb5189a3","a5934382e0b2d9730f7cfb6447ff2d14eb5189a3","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/persistence-source-reconciliation.md","docs/Reviews/persistence-source-reconciliation.md","83598cb69dc444ba67c070ac36979cf052651274","83598cb69dc444ba67c070ac36979cf052651274","100644","100644",["craig-architecture-persistence-source-reconciliation","reviews"],["craig-architecture-persistence-source-reconciliation","reviews"],"retained",[]],
+    ["docs/Reviews/planning-check-inputs.json","docs/Reviews/planning-check-inputs.json","6e291581242668717a57795c956aff64dfda62bf","6e291581242668717a57795c956aff64dfda62bf","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/planning-observations.json","docs/Reviews/planning-observations.json","6532076e01f8ee5378aec571b4fd3942a7816a4c","6532076e01f8ee5378aec571b4fd3942a7816a4c","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/planning-source-inputs.json","docs/Reviews/planning-source-inputs.json","d2c716517dd37f42142e7993fee2b89049b286fb","d2c716517dd37f42142e7993fee2b89049b286fb","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/planning-source-reconciliation.md","docs/Reviews/planning-source-reconciliation.md","c56c0f3a658e4ff945bfbbd00f0adc7e060e210e","c56c0f3a658e4ff945bfbbd00f0adc7e060e210e","100644","100644",["craig-architecture-planning-source-reconciliation","reviews"],["craig-architecture-planning-source-reconciliation","reviews"],"retained",[]],
+    [null,"docs/Reviews/post-pass-a-independent-review.md",null,"d4094f44089cc7dd284cef629d8d761a66785cfa",null,"100644",null,["craig-architecture-post-pass-a-independent-review","reviews"],"added",["#19"]],
+    ["docs/Reviews/wp13-readiness-assessment.md","docs/Reviews/wp13-readiness-assessment.md","b73c4a3a0a85939d19b9deece36339d6e0c6556d","b73c4a3a0a85939d19b9deece36339d6e0c6556d","100644","100644",["craig-architecture-docs-reviews-wp13-readiness-assessment","reviews"],["craig-architecture-docs-reviews-wp13-readiness-assessment","reviews"],"retained",[]],
+    ["docs/Reviews/wp13/final/audit_followup.py","docs/Reviews/wp13/final/audit_followup.py","01c64812f1fac67d3271d4e372502c0242a81263","01c64812f1fac67d3271d4e372502c0242a81263","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/check_navigation_delta.py","docs/Reviews/wp13/final/check_navigation_delta.py","6e41ecc77f0aadc2a8560c444aa5856ce93eb0a5","6e41ecc77f0aadc2a8560c444aa5856ce93eb0a5","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/check_profile_delta.py","docs/Reviews/wp13/final/check_profile_delta.py","ab80d8e2288945e253ec79ef40f740809269e3dc","ab80d8e2288945e253ec79ef40f740809269e3dc","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/commands.jsonl","docs/Reviews/wp13/final/commands.jsonl","d1ea2268663330881c6cb969c9f547dc7cedbd10","d1ea2268663330881c6cb969c9f547dc7cedbd10","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/comparison-facts.json","docs/Reviews/wp13/final/comparison-facts.json","1e304f5efb12f8d912fc5dbb8df5a16aaa493619","1e304f5efb12f8d912fc5dbb8df5a16aaa493619","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/delivery-manifest.json","docs/Reviews/wp13/final/delivery-manifest.json","9194f3f7cfa7d7a15a7a293ed1aeca9c45a5e2f9","9194f3f7cfa7d7a15a7a293ed1aeca9c45a5e2f9","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/input-integrity-after.json","docs/Reviews/wp13/final/input-integrity-after.json","9c2213775556f55665470c798e1a0ceec0e1baf1","9c2213775556f55665470c798e1a0ceec0e1baf1","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/input-inventory-before.json","docs/Reviews/wp13/final/input-inventory-before.json","e6cf60506e6f91dcfde7bc8b17e933459c9a874f","e6cf60506e6f91dcfde7bc8b17e933459c9a874f","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/navigation-delta-check.json","docs/Reviews/wp13/final/navigation-delta-check.json","94afc2354a25c55f3ceeb09d3280ffb8cc1e8743","94afc2354a25c55f3ceeb09d3280ffb8cc1e8743","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/normalize_reports.py","docs/Reviews/wp13/final/normalize_reports.py","ff44d6cbe573767d3b6ab71316f84c5652437021","ff44d6cbe573767d3b6ab71316f84c5652437021","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/old-new-file-delta.json","docs/Reviews/wp13/final/old-new-file-delta.json","7f912e7c8c1ae4321c422e0de183faf5dc9dfb5c","7f912e7c8c1ae4321c422e0de183faf5dc9dfb5c","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/old-new.diff","docs/Reviews/wp13/final/old-new.diff","0d7eb43d9e289b4879ddcffdbfa3a6b083dd94ac","0d7eb43d9e289b4879ddcffdbfa3a6b083dd94ac","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/parsed_reads.jsonl","docs/Reviews/wp13/final/parsed_reads.jsonl","52585fc53dd8101d6180f075759a91edc9097ea8","52585fc53dd8101d6180f075759a91edc9097ea8","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/profile-wording-delta-check.json","docs/Reviews/wp13/final/profile-wording-delta-check.json","873bf82c6f342bf1a996d68f8924ff426b870f3e","873bf82c6f342bf1a996d68f8924ff426b870f3e","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/reads.jsonl","docs/Reviews/wp13/final/reads.jsonl","4782dbeb39a9c131ffb2d8cbbecb2c81cbdcd9db","4782dbeb39a9c131ffb2d8cbbecb2c81cbdcd9db","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/report-ontology-check.json","docs/Reviews/wp13/final/report-ontology-check.json","432bf5d5181394b5ac3bbbe8216d9e216a4c855e","432bf5d5181394b5ac3bbbe8216d9e216a4c855e","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/retention.json","docs/Reviews/wp13/final/retention.json","733a21d3c82d08e47d90ff8976d93f187fd2c2d3","733a21d3c82d08e47d90ff8976d93f187fd2c2d3","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/review.md","docs/Reviews/wp13/final/review.md","26dc108604ce2b5c2daa1106f48973606ff5e1fc","26dc108604ce2b5c2daa1106f48973606ff5e1fc","100644","100644",["craig-wp13-independent-final-technical-review","reviews"],["craig-wp13-independent-final-technical-review","reviews"],"retained",[]],
+    ["docs/Reviews/wp13/final/review_probe.py","docs/Reviews/wp13/final/review_probe.py","9e76765c0256589c860c87351c089eb189070dbc","9e76765c0256589c860c87351c089eb189070dbc","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/review_read.py","docs/Reviews/wp13/final/review_read.py","03474b576f1379c389376c1d342438e6e2931253","03474b576f1379c389376c1d342438e6e2931253","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/run_checks.py","docs/Reviews/wp13/final/run_checks.py","0f88026d7c412145d503ed995e805aa7e7ceeb66","0f88026d7c412145d503ed995e805aa7e7ceeb66","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/supplement.md","docs/Reviews/wp13/final/supplement.md","1a410d4a7b035a973598b9851814301a6e961dec","1a410d4a7b035a973598b9851814301a6e961dec","100644","100644",["craig-wp13-independent-final-review-supplement","reviews"],["craig-wp13-independent-final-review-supplement","reviews"],"retained",[]],
+    ["docs/Reviews/wp13/final/t01r-independent-audit.json","docs/Reviews/wp13/final/t01r-independent-audit.json","e381cb855cd46f195eec21a42f73d5f06071ec0c","e381cb855cd46f195eec21a42f73d5f06071ec0c","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/t06r-independent-audit.json","docs/Reviews/wp13/final/t06r-independent-audit.json","3e756b3dd73b881d39e01fd6913046f6dff6fd50","3e756b3dd73b881d39e01fd6913046f6dff6fd50","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/validate_reports.py","docs/Reviews/wp13/final/validate_reports.py","98aaef67a12314bbc21dfecdcc5462182948d83f","98aaef67a12314bbc21dfecdcc5462182948d83f","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/final/write_delivery_manifest.py","docs/Reviews/wp13/final/write_delivery_manifest.py","ac6b5855ce062dbf961f680f81ead9a98dc693f7","ac6b5855ce062dbf961f680f81ead9a98dc693f7","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/independent/baseline-files.json","docs/Reviews/wp13/independent/baseline-files.json","4acbf3b6b3977729eee83fc3f985ead0d7eb6d78","4acbf3b6b3977729eee83fc3f985ead0d7eb6d78","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/independent/candidate-profile-check.json","docs/Reviews/wp13/independent/candidate-profile-check.json","7f732ff6709dd5dfcb8c74687d2d01cfcc27701c","7f732ff6709dd5dfcb8c74687d2d01cfcc27701c","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/independent/documentation-check.json","docs/Reviews/wp13/independent/documentation-check.json","838502a03b63cebb8bffa63c875f757003d456f6","838502a03b63cebb8bffa63c875f757003d456f6","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/independent/file-reads.json","docs/Reviews/wp13/independent/file-reads.json","e247bbe3bda88e4db01af1ecbd80dc9cf5267c21","e247bbe3bda88e4db01af1ecbd80dc9cf5267c21","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/independent/illustrative-evidence-check.json","docs/Reviews/wp13/independent/illustrative-evidence-check.json","4e20d009510303fdc0b78b9ba3abb65ebd9ae355","4e20d009510303fdc0b78b9ba3abb65ebd9ae355","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/independent/integrity-comparison.json","docs/Reviews/wp13/independent/integrity-comparison.json","dd82936e4e058deca2a158b22e65c674dad1f425","dd82936e4e058deca2a158b22e65c674dad1f425","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/independent/manifest-inspection.json","docs/Reviews/wp13/independent/manifest-inspection.json","611c91e4c78fe0de2e7e9bf377d2809a7f7c76cf","611c91e4c78fe0de2e7e9bf377d2809a7f7c76cf","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/independent/pilot-tests.json","docs/Reviews/wp13/independent/pilot-tests.json","a0658af6011c29eee343b5b5a1a2af5b42aefbcb","a0658af6011c29eee343b5b5a1a2af5b42aefbcb","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/independent/reads.jsonl","docs/Reviews/wp13/independent/reads.jsonl","ef99fa89636129379df186f7b8ad796b2415417d","ef99fa89636129379df186f7b8ad796b2415417d","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/independent/retention.json","docs/Reviews/wp13/independent/retention.json","746f0ae9d0915c0280e3664dc03cedc15117a803","746f0ae9d0915c0280e3664dc03cedc15117a803","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/independent/review-evidence.json","docs/Reviews/wp13/independent/review-evidence.json","c047d3a1d79a3c8fdd990edae966f17e5dc33c4d","c047d3a1d79a3c8fdd990edae966f17e5dc33c4d","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/independent/review-notes.md","docs/Reviews/wp13/independent/review-notes.md","40295ea3ad877c953877318a8ac95589b8d8437b","40295ea3ad877c953877318a8ac95589b8d8437b","100644","100644",["wp13-independent-consumer-review","reviews"],["wp13-independent-consumer-review","reviews"],"retained",[]],
+    ["docs/Reviews/wp13/independent/snapshot-verify.json","docs/Reviews/wp13/independent/snapshot-verify.json","7a8b491c6a46ac60b2baf3898afec3fe535a92fb","7a8b491c6a46ac60b2baf3898afec3fe535a92fb","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/trials/T01.json","docs/Reviews/wp13/trials/T01.json","a296685f67a6963cf2a45c0f41b82cd86f3bf84b","a296685f67a6963cf2a45c0f41b82cd86f3bf84b","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/trials/T01R.json","docs/Reviews/wp13/trials/T01R.json","eb1a725bdeaa8ec11ab2c861d2d223f5c6019ca8","eb1a725bdeaa8ec11ab2c861d2d223f5c6019ca8","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/trials/T02.json","docs/Reviews/wp13/trials/T02.json","3ad02e7ee3b7a7142fda6596c350a4ddd62cca9d","3ad02e7ee3b7a7142fda6596c350a4ddd62cca9d","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/trials/T03.json","docs/Reviews/wp13/trials/T03.json","f686ee0081acb77b8c2473e804b01f8c685fe110","f686ee0081acb77b8c2473e804b01f8c685fe110","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/trials/T04.json","docs/Reviews/wp13/trials/T04.json","0cc22b7932cfec87b5b6b48fada91d8f022843e9","0cc22b7932cfec87b5b6b48fada91d8f022843e9","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/trials/T05.json","docs/Reviews/wp13/trials/T05.json","a231a6a39d84e3d49f1a5d0d4f527280e26e1a37","a231a6a39d84e3d49f1a5d0d4f527280e26e1a37","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/trials/T06.json","docs/Reviews/wp13/trials/T06.json","03f8a21dfbf051105e9a832abf0adb68aac0ea0f","03f8a21dfbf051105e9a832abf0adb68aac0ea0f","100644","100644",null,null,"retained",[]],
+    ["docs/Reviews/wp13/trials/T06R.json","docs/Reviews/wp13/trials/T06R.json","aff5cafe166f5eb7e97d5910b1a540c282cb9255","aff5cafe166f5eb7e97d5910b1a540c282cb9255","100644","100644",null,null,"retained",[]],
+    ["docs/__ai__.md","docs/__ai__.md","c265ade2f521ab5aee53b774a29ec80a747871d3","d1c0dea634c344e37292de4e69f5c5a0ad5cba3b","100644","100644",["craig-architecture-documentation-contract","authoritative"],["craig-architecture-documentation-contract","authoritative"],"changed",["#31"]],
+    ["docs/studies/craig-architecture-historical-evolution.md","docs/studies/craig-architecture-historical-evolution.md","dbe602a1ee4d61bd256010b9f15536dca4fd7ff0","dbe602a1ee4d61bd256010b9f15536dca4fd7ff0","100644","100644",["craig-architecture-historical-evolution","reviews"],["craig-architecture-historical-evolution","reviews"],"retained",[]],
+    ["docs/studies/craig-architecture-research-findings.md","docs/studies/craig-architecture-research-findings.md","cda55a8e3249d088149227e5f229540e4d548ce5","cda55a8e3249d088149227e5f229540e4d548ce5","100644","100644",["craig-architecture-research-findings","exploratory"],["craig-architecture-research-findings","exploratory"],"retained",[]],
+    ["docs/studies/simba-architecture-study.md","docs/studies/simba-architecture-study.md","3d4948d87fac4f0e66cd15c9dc6a4a628ce1a912","3d4948d87fac4f0e66cd15c9dc6a4a628ce1a912","100644","100644",["simba-architecture-study","reviews"],["simba-architecture-study","reviews"],"retained",[]],
+    ["docs/studies/simba-source-inventory.md","docs/studies/simba-source-inventory.md","26eddb7d8eb01b7ed10b999f82179895ae10ae7b","26eddb7d8eb01b7ed10b999f82179895ae10ae7b","100644","100644",["simba-source-inventory","reviews"],["simba-source-inventory","reviews"],"retained",[]],
+    ["docs/studies/simba-source-manifest.json","docs/studies/simba-source-manifest.json","8b386fcf907ff50c2043878e671f1810556f70a2","8b386fcf907ff50c2043878e671f1810556f70a2","100644","100644",null,null,"retained",[]],
+    ["docs/studies/source-inventory.md","docs/studies/source-inventory.md","235217af43c16fb212b7ceaac21e1c5b263adbfa","235217af43c16fb212b7ceaac21e1c5b263adbfa","100644","100644",["craig-architecture-source-inventory","reviews"],["craig-architecture-source-inventory","reviews"],"retained",[]],
+    ["examples/authority-change-during-work.md","examples/authority-change-during-work.md","b203d532b420aff93a2db2db474be2b8e03e7456","b203d532b420aff93a2db2db474be2b8e03e7456","100644","100644",["craig-architecture-authority-change-example","authoritative"],["craig-architecture-authority-change-example","authoritative"],"retained",[]],
+    ["examples/bounded-delegation-and-return.md","examples/bounded-delegation-and-return.md","051612822a136a66bbdb53ea78616024bfede3da","051612822a136a66bbdb53ea78616024bfede3da","100644","100644",["craig-architecture-examples-bounded-delegation-and-return","authoritative"],["craig-architecture-examples-bounded-delegation-and-return","authoritative"],"retained",[]],
+    ["examples/compact-adoption-record.md","examples/compact-adoption-record.md","9a4e6e2908ee0af65434aeba2341043df28f18e3","553242d1d53daf9d4e820d8ec3bc3ab10a957fef","100644","100644",["craig-architecture-examples-compact-adoption-record","authoritative"],["craig-architecture-examples-compact-adoption-record","authoritative"],"changed",["#25","#31"]],
+    ["examples/component-contract-map.md","examples/component-contract-map.md","dc0447eea3663585d49dce2c8f704c25be879b40","dc0447eea3663585d49dce2c8f704c25be879b40","100644","100644",["craig-architecture-equipment-map-example","authoritative"],["craig-architecture-equipment-map-example","authoritative"],"retained",[]],
+    ["examples/contextual-resource-access.md","examples/contextual-resource-access.md","55f31570a37dbc5a2db32a9c68127797b210492c","55f31570a37dbc5a2db32a9c68127797b210492c","100644","100644",["craig-architecture-contextual-access-example","authoritative"],["craig-architecture-contextual-access-example","authoritative"],"retained",[]],
+    ["examples/delegated-revision-approval.md","examples/delegated-revision-approval.md","a408bd8da15cc0cc86fb3b51f9d456e2fb5fd529","a408bd8da15cc0cc86fb3b51f9d456e2fb5fd529","100644","100644",["craig-architecture-delegated-approval-example","authoritative"],["craig-architecture-delegated-approval-example","authoritative"],"retained",[]],
+    ["examples/domain-context-map.md","examples/domain-context-map.md","6ad1312662d1f8a8e3bcd7c39bfa8dedfba41087","6ad1312662d1f8a8e3bcd7c39bfa8dedfba41087","100644","100644",["craig-architecture-domain-context-map-example","authoritative"],["craig-architecture-domain-context-map-example","authoritative"],"retained",[]],
+    ["examples/domain-identity-and-history.md","examples/domain-identity-and-history.md","ebfacfc56bbaa1201363eb4a85bb7105ba1f8ee6","ebfacfc56bbaa1201363eb4a85bb7105ba1f8ee6","100644","100644",["craig-architecture-domain-history-example","authoritative"],["craig-architecture-domain-history-example","authoritative"],"retained",[]],
+    ["examples/domain-work-lifecycle.md","examples/domain-work-lifecycle.md","6f591568176919d0fefe1148f0c77b03c0b069f3","6f591568176919d0fefe1148f0c77b03c0b069f3","100644","100644",["craig-architecture-domain-work-example","authoritative"],["craig-architecture-domain-work-example","authoritative"],"retained",[]],
+    ["examples/evidence/checks.example.json","examples/evidence/checks.example.json","2a4e5789e18328d6dffa9e21fb5ad27db3d2c0c9","2a4e5789e18328d6dffa9e21fb5ad27db3d2c0c9","100644","100644",null,null,"retained",[]],
+    ["examples/evidence/checks.schema.json","examples/evidence/checks.schema.json","b0c077abc96286f43819c98cff44246bc3271e18","b0c077abc96286f43819c98cff44246bc3271e18","100644","100644",null,null,"retained",[]],
+    ["examples/evidence/finalization.example.json","examples/evidence/finalization.example.json","a3ad473b99c090459503465b15ccc85c900d991c","a3ad473b99c090459503465b15ccc85c900d991c","100644","100644",null,null,"retained",[]],
+    ["examples/evidence/finalization.schema.json","examples/evidence/finalization.schema.json","1040fa7710f6dd076f12bb2b8b4cf52471b1ee6c","1040fa7710f6dd076f12bb2b8b4cf52471b1ee6c","100644","100644",null,null,"retained",[]],
+    ["examples/grounded-capability-change.md","examples/grounded-capability-change.md","c38d1a57defd545a72d4c1efd46979f4e660eaf6","c38d1a57defd545a72d4c1efd46979f4e660eaf6","100644","100644",["craig-architecture-examples-grounded-capability-change","authoritative"],["craig-architecture-examples-grounded-capability-change","authoritative"],"retained",[]],
+    [null,"examples/local-contract-diagnostics/README.md",null,"ca5116c91be4c260114a6bba2e19decbe973a803",null,"100644",null,["craig-architecture-example-local-contract-diagnostics","authoritative"],"added",["#28"]],
+    [null,"examples/local-contract-diagnostics/diagnostics.py",null,"880b469f624b51ded14d8710c6d1ba8c3b907e2e",null,"100644",null,null,"added",["#28"]],
+    [null,"examples/local-contract-diagnostics/test_diagnostics.py",null,"64ffe61f7348f2c7bd9b9beda01db8ec371b41e4",null,"100644",null,null,"added",["#28"]],
+    ["examples/local-contract-reconciliation.md","examples/local-contract-reconciliation.md","e4caf7abfa5f195cec55f3ffe97f0bd411a2d6d0","e4caf7abfa5f195cec55f3ffe97f0bd411a2d6d0","100644","100644",["craig-architecture-local-contract-reconciliation-example","authoritative"],["craig-architecture-local-contract-reconciliation-example","authoritative"],"retained",[]],
+    ["examples/local-contract-subtree.md","examples/local-contract-subtree.md","ba43c1e6a0cabd6b5dda0f74f89dff098501a32b","ba43c1e6a0cabd6b5dda0f74f89dff098501a32b","100644","100644",["craig-architecture-examples-local-contract-subtree","authoritative"],["craig-architecture-examples-local-contract-subtree","authoritative"],"retained",[]],
+    ["examples/multi-boundary-change.md","examples/multi-boundary-change.md","c65181bd5692c31a1e572e6985d3e6a591fae5e1","c65181bd5692c31a1e572e6985d3e6a591fae5e1","100644","100644",["craig-architecture-multi-boundary-change-example","authoritative"],["craig-architecture-multi-boundary-change-example","authoritative"],"retained",[]],
+    ["examples/python/README.md","examples/python/README.md","f1ba4b7b138b5a9f87143f2a62ad49b16bef319f","d1f6550fa608d9ca88b50527740f133e2a6625db","100644","100644",["craig-architecture-examples-python-readme","authoritative"],["craig-architecture-examples-python-readme","authoritative"],"changed",["#23"]],
+    ["examples/python/migration_demo.py","examples/python/migration_demo.py","1fd4a4b53d7b5338d481bace729ba981a8ea58d7","1fd4a4b53d7b5338d481bace729ba981a8ea58d7","100644","100644",null,null,"retained",[]],
+    ["examples/python/pyproject.toml","examples/python/pyproject.toml","057991cb47c4c0fa5c6822c7746bb050191f5991","057991cb47c4c0fa5c6822c7746bb050191f5991","100644","100644",null,null,"retained",[]],
+    ["examples/python/src/guide_fixture/__init__.py","examples/python/src/guide_fixture/__init__.py","2debb5e4d6015cb571b01eafa780fb29d51999a7","2debb5e4d6015cb571b01eafa780fb29d51999a7","100644","100644",null,null,"retained",[]],
+    ["examples/python/src/guide_fixture/adapters.py","examples/python/src/guide_fixture/adapters.py","f0f4a0cb6128aec7053e1142ec8876e72a8fee8b","16b6f872519972cd4d8df71ba42cf61a0e2d363c","100644","100644",null,null,"changed",["#23"]],
+    ["examples/python/src/guide_fixture/application.py","examples/python/src/guide_fixture/application.py","27b697428a6403d4d4438b4faefe6da76cd6bf7b","27b697428a6403d4d4438b4faefe6da76cd6bf7b","100644","100644",null,null,"retained",[]],
+    ["examples/python/src/guide_fixture/bootstrap.py","examples/python/src/guide_fixture/bootstrap.py","0586c86b0713d4222e4f455338e2a1fe11ed2eab","0586c86b0713d4222e4f455338e2a1fe11ed2eab","100644","100644",null,null,"retained",[]],
+    ["examples/python/src/guide_fixture/contracts/__init__.py","examples/python/src/guide_fixture/contracts/__init__.py","7cfced6f337679c851daf94007243ad2edec6d21","7cfced6f337679c851daf94007243ad2edec6d21","100644","100644",null,null,"retained",[]],
+    ["examples/python/src/guide_fixture/contracts/requests.py","examples/python/src/guide_fixture/contracts/requests.py","4b92f7b7c710cc00eb1e5b64e97738ed31caeb10","9713958cd65c0744e80b525381dc2faaa0d21925","100644","100644",null,null,"changed",["#23"]],
+    ["examples/python/src/guide_fixture/contracts/transactions.py","examples/python/src/guide_fixture/contracts/transactions.py","7d6cef0c59369421b5ce9665d7a163322a86b819","f0532c67b35de49d67738e2d72d32bce1861bb6d","100644","100644",null,null,"changed",["#23"]],
+    ["examples/python/src/guide_fixture/domain/__init__.py","examples/python/src/guide_fixture/domain/__init__.py","b00a7b1970d6ea6bedd566c970308ebf4d2c2944","b00a7b1970d6ea6bedd566c970308ebf4d2c2944","100644","100644",null,null,"retained",[]],
+    ["examples/python/src/guide_fixture/domain/errors.py","examples/python/src/guide_fixture/domain/errors.py","8546d278f34c8cd3cdd1efb786b27b32bc4c954c","8546d278f34c8cd3cdd1efb786b27b32bc4c954c","100644","100644",null,null,"retained",[]],
+    ["examples/python/src/guide_fixture/domain/requests.py","examples/python/src/guide_fixture/domain/requests.py","d99d8fda8a17476253663af6916830b48f511798","d99d8fda8a17476253663af6916830b48f511798","100644","100644",null,null,"retained",[]],
+    ["examples/python/src/guide_fixture/orm.py","examples/python/src/guide_fixture/orm.py","70abe88acedb63c1a7c3348f911d5b3d39e78468","5342e1d1e99c000be81739051420619b56c9982a","100644","100644",null,null,"changed",["#23"]],
+    ["examples/python/src/guide_fixture/repositories.py","examples/python/src/guide_fixture/repositories.py","9e5749d1c5c905807ea5658fefbeacf24ea751e7","f35d9fc1d79abff026bf5031c5e51590c0578814","100644","100644",null,null,"changed",["#23"]],
+    ["examples/python/src/guide_fixture/transactions.py","examples/python/src/guide_fixture/transactions.py","8bbba7306bcb2a4a756e0878bd21a41d89a4053c","626d772b862cf100d7ec3d7c55e7a6e9b5299e9a","100644","100644",null,null,"changed",["#23"]],
+    ["examples/python/tests/test_architecture.py","examples/python/tests/test_architecture.py","9c5bc49673bad224ce0687c599f35d3e365ed704","9c5bc49673bad224ce0687c599f35d3e365ed704","100644","100644",null,null,"retained",[]],
+    [null,"examples/python/tests/test_fixture_corrections.py",null,"95e3841f572547c36a88b264a8731939491536c3",null,"100644",null,null,"added",["#23"]],
+    ["examples/python/tests/test_flow.py","examples/python/tests/test_flow.py","96825dde81e8c557f41b0adcd1dddb2fdd6997b2","96825dde81e8c557f41b0adcd1dddb2fdd6997b2","100644","100644",null,null,"retained",[]],
+    ["examples/python/tests/test_transactions.py","examples/python/tests/test_transactions.py","f954f5e47ec7f08220a2bcf7252b6b608cbe8dca","f954f5e47ec7f08220a2bcf7252b6b608cbe8dca","100644","100644",null,null,"retained",[]],
+    ["examples/repository-operation-handoff.md","examples/repository-operation-handoff.md","66e81e578765674b4262e55a37ccc9920e11da4e","66e81e578765674b4262e55a37ccc9920e11da4e","100644","100644",["craig-architecture-examples-repository-operation-handoff","authoritative"],["craig-architecture-examples-repository-operation-handoff","authoritative"],"retained",[]],
+    [null,"examples/review-and-rework.md",null,"0d84f141056c75edf954fdac698546f862614c6b",null,"100644",null,["craig-architecture-examples-review-and-rework","authoritative"],"added",["#28"]],
+    ["examples/runtime-projection-and-drift.md","examples/runtime-projection-and-drift.md","97e5081512e8a338811fa3a53cb95ed9cdbeb329","97e5081512e8a338811fa3a53cb95ed9cdbeb329","100644","100644",["craig-architecture-examples-runtime-projection-and-drift","authoritative"],["craig-architecture-examples-runtime-projection-and-drift","authoritative"],"retained",[]],
+    ["examples/single-contributor-workflow.md","examples/single-contributor-workflow.md","600c486cb1b392593b60dfaa41b7bd55555ef940","7beddba91cf952b455063458a3a62425e60c94bd","100644","100644",["craig-architecture-examples-single-contributor-workflow","authoritative"],["craig-architecture-examples-single-contributor-workflow","authoritative"],"changed",["#28","#31"]],
+    ["examples/state-change-and-publication.md","examples/state-change-and-publication.md","340d397ab3969471e3174ebd66877a65e59c499c","340d397ab3969471e3174ebd66877a65e59c499c","100644","100644",["craig-architecture-state-publication-example","authoritative"],["craig-architecture-state-publication-example","authoritative"],"retained",[]],
+    ["examples/state-recovery-and-schema-change.md","examples/state-recovery-and-schema-change.md","b758edd89596987db529b0d8d0ac7687f01cc524","b758edd89596987db529b0d8d0ac7687f01cc524","100644","100644",["craig-architecture-state-recovery-example","authoritative"],["craig-architecture-state-recovery-example","authoritative"],"retained",[]],
+    ["examples/verification-packet.md","examples/verification-packet.md","12684eac1c0463db085210e61c9401218c7252f1","12684eac1c0463db085210e61c9401218c7252f1","100644","100644",["craig-architecture-examples-verification-packet","authoritative"],["craig-architecture-examples-verification-packet","authoritative"],"retained",[]],
+    ["profiles/README.md","profiles/README.md","a02f26a901cc1e7ab5e398e442b71602db22f482","a02f26a901cc1e7ab5e398e442b71602db22f482","100644","100644",["craig-architecture-profiles-readme","authoritative"],["craig-architecture-profiles-readme","authoritative"],"retained",[]],
+    ["profiles/core.json","profiles/core.json","e6846522251059ea5612043065100b313461b323","e6846522251059ea5612043065100b313461b323","100644","100644",null,null,"retained",[]],
+    ["profiles/core.md","profiles/core.md","5a458e587181658efb226a14ef978f5669c8e0d7","5a458e587181658efb226a14ef978f5669c8e0d7","100644","100644",["craig-architecture-profiles-core","authoritative"],["craig-architecture-profiles-core","authoritative"],"retained",[]],
+    ["templates/accountability-evidence.md","templates/accountability-evidence.md","985f7bd8163ab5a9aec844139e640ae00a723368","985f7bd8163ab5a9aec844139e640ae00a723368","100644","100644",["craig-architecture-accountability-evidence-aid","authoritative"],["craig-architecture-accountability-evidence-aid","authoritative"],"retained",[]],
+    ["templates/agent-runtime-mapping.md","templates/agent-runtime-mapping.md","a242b512ac3b53ca6b8f9d2965d4aff6de2cfdf2","a242b512ac3b53ca6b8f9d2965d4aff6de2cfdf2","100644","100644",["craig-architecture-templates-agent-runtime-mapping","authoritative"],["craig-architecture-templates-agent-runtime-mapping","authoritative"],"retained",[]],
+    ["templates/agent-work-record.md","templates/agent-work-record.md","b958695f279a6c2049179e473959baee7ea4023a","b958695f279a6c2049179e473959baee7ea4023a","100644","100644",["craig-architecture-templates-agent-work-record","authoritative"],["craig-architecture-templates-agent-work-record","authoritative"],"retained",[]],
+    ["templates/agent-workflow.md","templates/agent-workflow.md","ec5045c726849a63f12f74dbbf285f4fa77baf39","ec5045c726849a63f12f74dbbf285f4fa77baf39","100644","100644",["craig-architecture-templates-agent-workflow","authoritative"],["craig-architecture-templates-agent-workflow","authoritative"],"retained",[]],
+    ["templates/architecture-discovery.md","templates/architecture-discovery.md","51912beb9ea4adbdb115dba524bb8c530f858914","51912beb9ea4adbdb115dba524bb8c530f858914","100644","100644",["craig-architecture-templates-architecture-discovery","authoritative"],["craig-architecture-templates-architecture-discovery","authoritative"],"retained",[]],
+    ["templates/authority-decision.md","templates/authority-decision.md","6e16660165c10fbc0314f66ac8321852128e626f","6e16660165c10fbc0314f66ac8321852128e626f","100644","100644",["craig-architecture-authority-decision-aid","authoritative"],["craig-architecture-authority-decision-aid","authoritative"],"retained",[]],
+    ["templates/bounded-task-plan.md","templates/bounded-task-plan.md","d7d227880e57e10e96e9c450618e2583287706ce","d7d227880e57e10e96e9c450618e2583287706ce","100644","100644",["craig-architecture-templates-bounded-task-plan","authoritative"],["craig-architecture-templates-bounded-task-plan","authoritative"],"retained",[]],
+    ["templates/change-intake.md","templates/change-intake.md","eacfe246bdf6d609aff21fb6c6136496fda065bd","eacfe246bdf6d609aff21fb6c6136496fda065bd","100644","100644",["craig-architecture-templates-change-intake","authoritative"],["craig-architecture-templates-change-intake","authoritative"],"retained",[]],
+    ["templates/component-contract-map.md","templates/component-contract-map.md","20846752695d5aeca298dbec746edfa8e2ea4c92","20846752695d5aeca298dbec746edfa8e2ea4c92","100644","100644",["craig-architecture-component-map-aid","authoritative"],["craig-architecture-component-map-aid","authoritative"],"retained",[]],
+    ["templates/contract-reconciliation.md","templates/contract-reconciliation.md","c092a157f3dca35f22b975c3eb26245da8dcc761","c092a157f3dca35f22b975c3eb26245da8dcc761","100644","100644",["craig-architecture-contract-reconciliation-aid","authoritative"],["craig-architecture-contract-reconciliation-aid","authoritative"],"retained",[]],
+    ["templates/deviation-record.md","templates/deviation-record.md","5081ffe6aa3df3fe45dc9dd5463b513dd7d9d2ce","5081ffe6aa3df3fe45dc9dd5463b513dd7d9d2ce","100644","100644",["craig-architecture-templates-deviation-record","authoritative"],["craig-architecture-templates-deviation-record","authoritative"],"retained",[]],
+    ["templates/domain-model-decision.md","templates/domain-model-decision.md","7bdda17161451047731b48e3a2483a434a660e01","7bdda17161451047731b48e3a2483a434a660e01","100644","100644",["craig-architecture-domain-model-decision-aid","authoritative"],["craig-architecture-domain-model-decision-aid","authoritative"],"retained",[]],
+    ["templates/local-contract.md","templates/local-contract.md","dc3835b375d85ea54533977f667c3da2fd4a464f","dc3835b375d85ea54533977f667c3da2fd4a464f","100644","100644",["craig-architecture-local-contract-authoring-aid","authoritative"],["craig-architecture-local-contract-authoring-aid","authoritative"],"retained",[]],
+    ["templates/project-binding.md","templates/project-binding.md","3a1a0646247b8ac2c7509500cc568e0f9574a5c1","ec6101865dfb8a79ee924bad7538100c286c1697","100644","100644",["craig-architecture-templates-project-binding","authoritative"],["craig-architecture-templates-project-binding","authoritative"],"changed",["#25","#31"]],
+    ["templates/repository-operation-binding.md","templates/repository-operation-binding.md","e50c9114a313508cc71fad94f30e7b9dc314897e","e50c9114a313508cc71fad94f30e7b9dc314897e","100644","100644",["craig-architecture-templates-repository-operation-binding","authoritative"],["craig-architecture-templates-repository-operation-binding","authoritative"],"retained",[]],
+    ["templates/review-record.md","templates/review-record.md","be7c17779b0501890fbd14afe74f810fa2f63be6","be7c17779b0501890fbd14afe74f810fa2f63be6","100644","100644",["craig-architecture-templates-review-record","authoritative"],["craig-architecture-templates-review-record","authoritative"],"retained",[]],
+    ["templates/schema-change-plan.md","templates/schema-change-plan.md","41422451aac220d0ea9c218edb0d2561a181975f","41422451aac220d0ea9c218edb0d2561a181975f","100644","100644",["craig-architecture-schema-change-plan-aid","authoritative"],["craig-architecture-schema-change-plan-aid","authoritative"],"retained",[]],
+    ["templates/state-boundary-decision.md","templates/state-boundary-decision.md","0830dc5ba1e53c9a0a902f8ac23e672ed877d394","0830dc5ba1e53c9a0a902f8ac23e672ed877d394","100644","100644",["craig-architecture-state-boundary-decision-aid","authoritative"],["craig-architecture-state-boundary-decision-aid","authoritative"],"retained",[]],
+    ["templates/upgrade-assessment.md","templates/upgrade-assessment.md","17a9d7528d389ad6bcfc8b82e6a10b669df2616b","17a9d7528d389ad6bcfc8b82e6a10b669df2616b","100644","100644",["craig-architecture-templates-upgrade-assessment","authoritative"],["craig-architecture-templates-upgrade-assessment","authoritative"],"retained",[]],
+    ["templates/verification-profile.md","templates/verification-profile.md","f3c09fe78e56cffc5699755e47ce354d6cb08013","f3c09fe78e56cffc5699755e47ce354d6cb08013","100644","100644",["craig-architecture-templates-verification-profile","authoritative"],["craig-architecture-templates-verification-profile","authoritative"],"retained",[]],
+    ["tools/README.md","tools/README.md","c143c6e3ade77b0fa37ee0a3c56f6a972cfaafc0","c143c6e3ade77b0fa37ee0a3c56f6a972cfaafc0","100644","100644",["craig-architecture-documentation-tools","authoritative"],["craig-architecture-documentation-tools","authoritative"],"retained",[]],
+    ["tools/__ai__.md","tools/__ai__.md","2004186201726bf333204a18c1bb2ba85bf72fd4","71baa069037ce850725741e7d796e357957e8ba4","100644","100644",["craig-architecture-tools-contract","authoritative"],["craig-architecture-tools-contract","authoritative"],"changed",["#31"]],
+    ["tools/adoption.py","tools/adoption.py","ff929ba5f8618f28712d28431e87aafd5f33929c","ff929ba5f8618f28712d28431e87aafd5f33929c","100644","100644",null,null,"retained",[]],
+    ["tools/check_examples.py","tools/check_examples.py","0c9d08e13ee62e014e774d84db102815f4eb5258","0c9d08e13ee62e014e774d84db102815f4eb5258","100644","100644",null,null,"retained",[]],
+    ["tools/doclib.py","tools/doclib.py","246845f779ce7eca99ce2bff1fc104b189517bbc","d3229d19e9b50359000be05eb3f9839292db4e25","100644","100644",null,null,"changed",["#24"]],
+    ["tools/docs.py","tools/docs.py","157d2459727ff405e040975e7c1dfa157063bfac","157d2459727ff405e040975e7c1dfa157063bfac","100644","100644",null,null,"retained",[]],
+    ["tools/requirements.txt","tools/requirements.txt","e05e128d229764f46a1ae8deda81dd5d98388542","e05e128d229764f46a1ae8deda81dd5d98388542","100644","100644",null,null,"retained",[]],
+    ["tools/source_ledger.py","tools/source_ledger.py","0c9b3b4be456734cc3ccde2a0c0b4e8e56923f51","0c9b3b4be456734cc3ccde2a0c0b4e8e56923f51","100644","100644",null,null,"retained",[]],
+    ["tools/test_adoption.py","tools/test_adoption.py","bc350ae9ee4ba1172c6d20582a738340f360f25e","bc350ae9ee4ba1172c6d20582a738340f360f25e","100644","100644",null,null,"retained",[]],
+    ["tools/test_docs.py","tools/test_docs.py","5ff5cd6ae9d7ce00c49d7ce9daffaf9ddfef67df","4909392c48bb37861433a1e04afb12339b212e0f","100644","100644",null,null,"changed",["#24"]],
+    ["tools/test_examples.py","tools/test_examples.py","731f249ef9b98972a1f206469c2634b65cb59593","731f249ef9b98972a1f206469c2634b65cb59593","100644","100644",null,null,"retained",[]],
+    ["tools/test_source_ledger.py","tools/test_source_ledger.py","98706e7331aa15a1015eb09c4ed9a2ca3571b40e","98706e7331aa15a1015eb09c4ed9a2ca3571b40e","100644","100644",null,null,"retained",[]]
+  ]
+}
