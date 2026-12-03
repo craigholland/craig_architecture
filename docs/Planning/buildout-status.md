@@ -80,7 +80,7 @@ The [final source assessment](../Reviews/final-source-reconciliation.md) complet
 
 ### Next bounded work
 
-The [integrated readiness assessment](../Reviews/wp13-readiness-assessment.md) and its candidate inventory describe the earlier buildout subject, not DACE acceptance. The [current DACE execution record](dace-g2-execution.md) tracks the merged root, canon, practice, governance and task routes, the two separately approved additions, and the frozen comparison. DACE-10 integration is in review scope; G6 final trials and G7 assessment/acceptance are pending. A separate release task would settle the exact version, destination, included artifacts and authorized publication operations. The collection release remains unassigned.
+The [initial integrated readiness assessment](../Reviews/wp13-readiness-assessment.md) and candidate inventory keep their earlier buildout subject. DACE-10's reviewed merge froze the guide at `f4a75ba29d4c95b732707593c40e323d1f3237c4`. Preservation and final trials are collected; the [current DACE assessment](../Reviews/dace-12-integrated-assessment.md) reports architectural quality, protocol limits and the unproven reading target. Craig's G7 decision is pending. Collection version, destination, exact release artifacts and publication authority remain separate and unassigned.
 
 ## Sequencing
 

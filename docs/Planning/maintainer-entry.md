@@ -38,8 +38,8 @@ Route authorized contributors to live repository instructions and buildout evide
 
 ### Current maintenance
 
-- [DACE G2 execution and scoped authority](dace-g2-execution.md) gives the current gate, assignments and temporary delegation; use the [issue register](dace-issue-register.md) and [live DACE issue](https://github.com/craigholland/craig_architecture/issues/2) for the bounded work and handoffs.
-- [Frozen comparison](dace-comparison-addendum.md), [baseline trials](../Reviews/dace-11a-baseline-trials.md), and [preservation checkpoint](../Reviews/dace-g2-preservation.md#per-increment-review-rule) explain the comparison subjects and what each increment must preserve. Keep different subjects and fixture corrections distinct; prior evidence is not a fresh final trial.
+- [DACE G2 execution and scoped authority](dace-g2-execution.md) records current status and delegation. [The integrated assessment](../Reviews/dace-12-integrated-assessment.md) is the next read for Craig's pending G7 decision. The [live DACE issue](https://github.com/craigholland/craig_architecture/issues/2) holds bounded assignments and handoffs; the [issue register](dace-issue-register.md) is the original registration.
+- [Frozen comparison](dace-comparison-addendum.md), [baseline trials](../Reviews/dace-11a-baseline-trials.md), [final trials](../Reviews/dace-11b-final-trials.md) and [preservation witness](../Reviews/dace-09-preservation-and-source-reconciliation.md) retain distinct pins, failures and source identities. Fixture/tool corrections are not measured reading improvements.
 - [Repository checks](../../tools/README.md) supplies setup and exact commands. Use the relevant local contract, run the declared document/catalog, source, example, adoption and tool checks, and report their actual scope. `python tools/docs.py sources` checks the disposition ledger; it does not establish semantic approval.
 
 ### Earlier buildout and research
