@@ -23,6 +23,7 @@ related:
 - dace-execution-plan.md
 - dace-issue-register.md
 - dace-02-information-architecture.md
+- dace-g2-execution.md
 supersedes: []
 ---
 
@@ -37,6 +38,8 @@ G0 is approved for specification corrections, the read-only inventory and the pr
 Craig subsequently approved the baseline and proposed issue structure on 2026-12-03 and authorized creation of the umbrella/child issues and beginning DACE-02. The [issue register](dace-issue-register.md) records that G1 authorization and actual issue relationships. DACE-02 is design-only; substantive restructuring remains behind G2 and later applicable gates. Other workstreams, corrective implementation and live trials are not dispatched by issue creation.
 
 Craig then explicitly authorized pushing all unpublished work and presenting it in a pull request on 2026-12-03. That authorization covers Git/PR publication of this preparation and design package; it does not approve G2, merge, substantive restructuring, corrective implementation or a collection release. Earlier review and registration records retain their pre-publication subjects.
+
+Craig subsequently merged PR #19 and formally approved **G2 Option A: logical reorganization at existing paths**. The [G2 execution record](dace-g2-execution.md) records the exact approval and current scope: complete DACE-02, execute fresh DACE-11A before intervention, begin continuous DACE-09, permit DACE-07 analysis and prepare material G3 decisions. Existing paths/IDs, core, ontology, policy and historical evidence remain unchanged. Earlier authorization paragraphs describe their original stage; this paragraph and the final execution statement describe current authority.
 
 The original nineteen numbered subjects are retained for traceability; their order now follows the seven ontology planning sections rather than their former top-level numbering.
 
@@ -1145,7 +1148,7 @@ The work must be divided into explicit gates.
 |---|---|---|
 | G0 | Specification corrections, read-only DACE-01 inventory and proposed issue decomposition | Approved by Craig on 2026-12-03 for this bounded scope only; no substantive restructuring |
 | G1 | Inventory and issue structure accepted on 2026-12-03 | Create the approved backlog and begin DACE-02 design only; G2 restructuring remains unapproved |
-| G2 | Target information architecture | Approve organization and migration approach |
+| G2 | Approved Option A on 2026-12-03 | Four logical layers at existing paths/IDs; baseline trials, continuous preservation and bounded consolidation analysis released; physical movement not approved |
 | G3 | Layer and practice design | Review material normative decisions |
 | G4 | Initial restructuring increments | Review coherent PRs and consequential changes |
 | G5 | Integrated documentation migration | Review integration and preservation |
@@ -1351,7 +1354,7 @@ It should make good engineering easier, not make developers work harder to satis
 
 That philosophy applies not only to the software we build, but also to the architecture and documentation we create to help others build software.
 
-**Execution authorization:** G0 preparation is complete. Craig's G1 approval on 2026-12-03 authorizes creation of the approved issue backlog and DACE-02 design. His subsequent explicit request authorizes pushing unpublished work in a pull request. No substantive restructuring, normative change, corrective implementation, live trial dispatch, merge, release assignment or collection publication is authorized at this stage.
+**Execution authorization:** G0/G1 preparation is complete. Craig approved G2 Option A on 2026-12-03 and authorized DACE-11A baseline execution before intervention, continuous DACE-09, bounded DACE-07 analysis and preparation of material G3 decisions. DACE-02 is complete. Git/PR publication remains authorized; PR #19 was merged by Craig. Substantive content/corrective implementation follows its remaining prerequisites and approvals. No physical movement, changed core/ontology/normative applicability, later merge, collection version, release or deployment is authorized by G2. See the [current execution record](dace-g2-execution.md).
 
 ## Related Artifacts
 

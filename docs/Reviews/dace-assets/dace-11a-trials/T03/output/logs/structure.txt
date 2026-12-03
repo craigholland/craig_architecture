@@ -1,0 +1,3 @@
+PASS: 9 production modules and 10 total Python files checked.
+Scope: absolute imports, direct error/Protocol placement, production docstring presence, selected domain imports.
+Limit: AST shape does not prove documentation meaning or arbitrary dependency semantics.

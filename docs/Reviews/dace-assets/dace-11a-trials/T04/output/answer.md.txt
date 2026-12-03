@@ -1,0 +1,55 @@
+# T04 result
+
+Implemented `project/store_trial.py` and `project/tests/test_store_trial.py` using only Python's standard library. The required discovery command passed: **17 tests, 0 failures, 0 errors**. These are author-run exercise checks, not independent review or production verification.
+
+## Selected scope and identity checks
+
+This exercise selects `craig-architecture-docs-authoritative-canon-persistence-record-identity-standard` and the transaction ownership/resource-lifetime rules in `craig-architecture-persistence-transactions-and-concurrency`. The supplied diagnostic snapshot reports source commit `210a98b3eb50a3675b4005881c3825835dcdc905`; its collection version is unassigned and it is not a release. That identifier was read from the capsule manifest, not independently checked against a source checkout.
+
+The covered persistent application records are orders and audit entries. Callers create each independent `uid` with `uuid4()` before invoking the service. Native application values are `UUID`; SQLite stores canonical UUIDv4 text. An audit has its own `uid` and a native UUID `order_uid`, mapped to an enforced foreign key. `reference` is a separately unique business reference. `external_item_id` retains the provider's integer meaning. Neither repositories nor SQLite generate or replace record identities. Workflow results and revision counters are transient/control values, not additional persistent records.
+
+Tests cover native round-trip and reopen, independent order/audit identities, invalid/non-v4 identities, actual single-column `uid` primary keys without defaults, malformed key rejection, natural-key uniqueness, orphan rejection, repeated identity rejection, and identity preservation during order and audit-metadata updates. Repeating a create is explicitly rejected, including reuse with changed intent; there is no automatic retry or implied idempotent success. Reinitializing the same schema preserves stored identities. No migration was implemented or verified.
+
+For example, caller composition is:
+
+```python
+from uuid import uuid4
+from store_trial import AuditEntry, Order, OrderService, SQLiteStore
+
+store = SQLiteStore("trial.sqlite")
+store.initialize()
+service = OrderService(store)
+order = Order(uuid4(), "ORDER-1", external_item_id=314)
+created = AuditEntry(uuid4(), order.uid, "created")
+result = service.create(order, created)
+```
+
+## Atomic-write and resource-lifetime checks
+
+`OrderService` owns which repository operations must succeed together and when scopes begin/end. Its small consumer-owned `TransactionScopes` protocol declares read and write scopes with bound order/audit repositories. Outer composition supplies `SQLiteStore`; no global or context-local session is discovered. Infrastructure creates a fresh connection, starts the real transaction, commits/rolls back, and closes it. Both repositories stage statements on that same connection and expose no commit method.
+
+Order insertion and its audit insertion are one atomic operation. Approval and its audit insertion are another. Real SQLite constraint failures in the second repository rolled back the first insert and, separately, the first status update. Scope cleanup passed on success, rejected operations, failed statements, and injected BEGIN failure. Retained repositories reject use after scope exit; the underlying connection was also verified closed.
+
+All nesting is prohibited, including read/read, read/write, write/read and write/write. No joined scope or savepoint is promised. Store/scope instances are confined to their creating worker; separate workers must compose separate stores. Read-only enforcement uses repository guards, SQLite `query_only`, and a restrictive SQLite authorizer. Tests rejected repository writes, direct SQL insertion and attempts to turn off query-only mode. A later fresh write remained usable. There is no ORM or connection pool in this exercise.
+
+## Availability callback and guarded-write checks
+
+Approval loads a pending order in an explicit read transaction, ends that scope and closes its connection, then invokes the supplied availability callback with the integer provider item identifier. The callback test observed zero live connections and successfully opened a separate scope. There is no real provider call.
+
+A fresh `BEGIN IMMEDIATE` mutation scope reloads the order and validates its status, external item identifier and revision against the preliminary snapshot. The actual UPDATE also requires the expected revision and pending status. A deterministic intervening writer changed the order during the callback; approval raised `RevisionConflict` and wrote no approval audit. A separate stale-revision UPDATE test also failed. Unavailable observations and callback exceptions produced no mutation or leaked connection.
+
+## Uncertain commit checks
+
+An exception while acknowledging commit becomes `CommitOutcomeUnknown` in infrastructure and an explicit `Outcome.UNCERTAIN` result at the service boundary. The result retains both caller-supplied record identities. It is never reported as successful rollback, and no retry or external compensation occurs.
+
+One injected commit hook committed to SQLite and then lost its acknowledgement. The result stayed uncertain; cleanup could not undo the commit, and a fresh lookup found both original records. Another hook failed before committing; it produced the same uncertain classification, and a fresh lookup found neither record. The tests demonstrate why acknowledgement failure alone cannot distinguish those states. `lookup(order_uid, audit_uid)` returns a fresh snapshot for comparison with the original intent; it does not make a generic retry decision. Lookup unavailability remains an unresolved error, not proof of absence.
+
+## Actual commands and limits
+
+The invoked interpreter was the required measurement environment's Python **3.14.2**, with SQLite **3.50.4**. From `project/`, the exact required test operation was run through that interpreter as `-m unittest discover -s tests`; it ran 17 tests in 0.342 seconds and returned exit code 0. `evidence.json` records commands, outputs and the covered scenarios.
+
+Unsupported/unverified cases include actual network/provider behavior; external availability becoming stale after observation; provider reservation or cross-system atomicity; power loss, process termination or storage corruption; disk-full/rollback/close failures; adversarial extraction of a private connection and removal of guards; simultaneous production workload, lock-timeout/retry policy and cross-process isolation; deployed-schema migrations and other database dialects. Raw adapter SQL can violate service invariants in write scopes; application callers must use the service contract. The competing-write test uses a controlled interleaving on real separate connections, not a stress or durability test. SQLite exception details are not a complete production storage-error taxonomy.
+
+## Confinement attestation
+
+Task file access and writes stayed within this T04 capsule. The only deliberately invoked external path was the specified measurement Python environment and its runtime. No current source checkout, memory, other chat/capsule, network, rubric, account or credential was accessed; no additional agents were spawned. All guide contents were read through the prescribed `read_guide.py` helper. The guide, helper and read log were not modified. Runtime test databases were created beneath `project/` and cleaned up by the tests. No merge, publication or production operation was performed.

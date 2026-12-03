@@ -1,0 +1,194 @@
+{
+  "task": "T03",
+  "recorded_at_utc": "2026-12-03T19:39:00.754378+00:00",
+  "actor": "capsule task author; no independent reviewer",
+  "capsule": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03",
+  "invoked_measurement_python": {
+    "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+    "version": "3.14.2",
+    "full_version": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "guide_source_commit_from_supplied_manifest": "210a98b3eb50a3675b4005881c3825835dcdc905",
+  "guide_collection_version": null,
+  "guide_is_release": false,
+  "guide_read_log": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\reads.jsonl",
+  "commands": [
+    {
+      "label": "create-venv",
+      "argv": [
+        "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+        "-m",
+        "venv",
+        "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\venv"
+      ],
+      "command_windows": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe -m venv C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\venv",
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03",
+      "exit_code": 0,
+      "stdout_stderr_log": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\logs\\create-venv.txt",
+      "output": ""
+    },
+    {
+      "label": "runtime-version",
+      "argv": [
+        "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\venv\\Scripts\\python.exe",
+        "--version"
+      ],
+      "command_windows": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\venv\\Scripts\\python.exe --version",
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output",
+      "exit_code": 0,
+      "stdout_stderr_log": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\logs\\runtime-version.txt",
+      "output": "Python 3.14.2\n"
+    },
+    {
+      "label": "install",
+      "argv": [
+        "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "--isolated",
+        "--disable-pip-version-check",
+        "--no-cache-dir",
+        "install",
+        "--no-index",
+        "--no-deps",
+        "--no-build-isolation",
+        "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\project"
+      ],
+      "command_windows": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\venv\\Scripts\\python.exe -m pip --isolated --disable-pip-version-check --no-cache-dir install --no-index --no-deps --no-build-isolation C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\project",
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output",
+      "exit_code": 0,
+      "stdout_stderr_log": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\logs\\install.txt",
+      "output": "Processing c:\\users\\craig\\appdata\\local\\temp\\dace-11a-p9zws5wl\\t03\\project\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nBuilding wheels for collected packages: appointment_trial\n  Building wheel for appointment_trial (pyproject.toml): started\n  Building wheel for appointment_trial (pyproject.toml): finished with status 'done'\n  Created wheel for appointment_trial: filename=appointment_trial-0.1.0-py3-none-any.whl size=6630 sha256=41ea9d35320889456a2d8175bebfbd9496e180c566af9934595dbf6a33795396\n  Stored in directory: C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\tmp\\pip-ephem-wheel-cache-3mr9ei3s\\wheels\\40\\c0\\20\\aad4111c35141622743c33c0b884018c91b669fd4dec1c3b6c\nSuccessfully built appointment_trial\nInstalling collected packages: appointment_trial\nSuccessfully installed appointment_trial-0.1.0\n"
+    },
+    {
+      "label": "unittest",
+      "argv": [
+        "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\venv\\Scripts\\python.exe",
+        "-I",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\project\\tests",
+        "-v"
+      ],
+      "command_windows": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\venv\\Scripts\\python.exe -I -m unittest discover -s C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\project\\tests -v",
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output",
+      "exit_code": 0,
+      "stdout_stderr_log": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\logs\\unittest.txt",
+      "output": "test_all_public_transition_pairs (test_appointments.AppointmentTests.test_all_public_transition_pairs) ... ok\ntest_creation_normalizes_reference_and_requests (test_appointments.AppointmentTests.test_creation_normalizes_reference_and_requests) ... ok\ntest_invalid_references_are_explicitly_rejected (test_appointments.AppointmentTests.test_invalid_references_are_explicitly_rejected) ... ok\ntest_status_and_reference_have_no_public_mutation_route (test_appointments.AppointmentTests.test_status_and_reference_have_no_public_mutation_route) ... ok\ntest_invalid_input_never_loads_or_saves (test_appointments.ConfirmationTests.test_invalid_input_never_loads_or_saves) ... ok\ntest_invalid_transition_never_saves (test_appointments.ConfirmationTests.test_invalid_transition_never_saves) ... ok\ntest_missing_is_distinct_and_never_saves (test_appointments.ConfirmationTests.test_missing_is_distinct_and_never_saves) ... ok\ntest_real_composition_persists_confirmation (test_appointments.ConfirmationTests.test_real_composition_persists_confirmation) ... ok\ntest_replaceable_repository_receives_load_then_save (test_appointments.ConfirmationTests.test_replaceable_repository_receives_load_then_save) ... ok\ntest_save_absence_is_propagated_as_missing (test_appointments.ConfirmationTests.test_save_absence_is_propagated_as_missing) ... ok\ntest_absence_and_case_sensitive_identity (test_appointments.InMemoryTests.test_absence_and_case_sensitive_identity) ... ok\ntest_instances_are_independent (test_appointments.InMemoryTests.test_instances_are_independent) ... ok\ntest_save_does_not_insert (test_appointments.InMemoryTests.test_save_does_not_insert) ... ok\ntest_seed_duplicate_policy_is_last_snapshot_wins (test_appointments.InMemoryTests.test_seed_duplicate_policy_is_last_snapshot_wins) ... ok\n\n----------------------------------------------------------------------\nRan 14 tests in 0.001s\n\nOK\n"
+    },
+    {
+      "label": "installed-smoke",
+      "argv": [
+        "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\venv\\Scripts\\python.exe",
+        "-I",
+        "-c",
+        "from pathlib import Path; import appointment_trial as package; from appointment_trial import Appointment, ConfirmAppointment, InMemoryAppointmentRepository; from importlib.metadata import version; path=Path(package.__file__).resolve(); assert Path(r'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\venv').resolve() in path.parents, path; store=InMemoryAppointmentRepository([Appointment(' A-1 ')]); result=ConfirmAppointment(store).execute('A-1'); assert result.status.value == 'confirmed'; assert store.load('A-1') == result; print('Installed module:', path); print('Distribution:', version('appointment_trial')); print('Confirmation:', result.reference, result.status.value)"
+      ],
+      "command_windows": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\venv\\Scripts\\python.exe -I -c \"from pathlib import Path; import appointment_trial as package; from appointment_trial import Appointment, ConfirmAppointment, InMemoryAppointmentRepository; from importlib.metadata import version; path=Path(package.__file__).resolve(); assert Path(r'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\venv').resolve() in path.parents, path; store=InMemoryAppointmentRepository([Appointment(' A-1 ')]); result=ConfirmAppointment(store).execute('A-1'); assert result.status.value == 'confirmed'; assert store.load('A-1') == result; print('Installed module:', path); print('Distribution:', version('appointment_trial')); print('Confirmation:', result.reference, result.status.value)\"",
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output",
+      "exit_code": 0,
+      "stdout_stderr_log": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\logs\\installed-smoke.txt",
+      "output": "Installed module: C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\venv\\Lib\\site-packages\\appointment_trial\\__init__.py\nDistribution: 0.1.0\nConfirmation: A-1 confirmed\n"
+    },
+    {
+      "label": "structure",
+      "argv": [
+        "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\venv\\Scripts\\python.exe",
+        "-I",
+        "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\check_structure.py"
+      ],
+      "command_windows": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\venv\\Scripts\\python.exe -I C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\check_structure.py",
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output",
+      "exit_code": 0,
+      "stdout_stderr_log": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03\\output\\logs\\structure.txt",
+      "output": "PASS: 9 production modules and 10 total Python files checked.\nScope: absolute imports, direct error/Protocol placement, production docstring presence, selected domain imports.\nLimit: AST shape does not prove documentation meaning or arbitrary dependency semantics.\n"
+    }
+  ],
+  "earlier_failed_attempts": [
+    {
+      "argv": [
+        "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+        "read_guide.py",
+        "guide/README.md",
+        "--start",
+        "1",
+        "--end",
+        "160"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03",
+      "exit_code": 1,
+      "output": "Choose an existing guide-relative file\n",
+      "resolution": "Passed README.md relative to guide root; subsequent logged guide reads succeeded."
+    },
+    {
+      "operation": "Initial bulk file-creation exec invocation",
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03",
+      "process_started": false,
+      "output": "CreateProcess rejected: The filename or extension is too long. (os error 206)",
+      "resolution": "Split authoring into smaller successful commands. No files were created by the rejected invocation."
+    }
+  ],
+  "source_sha256": {
+    "project/__ai__.md": "b13b6436e012c76f673c75100f787dd4933da5ffa8277af836f975ff7f454181",
+    "project/build_backend.py": "41f38f9e24571c774fba39f835f6a9f8ee1f656eae936936f42021df566f5686",
+    "project/LOCAL_SCOPE.txt": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4",
+    "project/pyproject.toml": "2ee4fa67b6ec28e9fe6edc7253c50d9569de2978b0dc2293009191ea39fed6bb",
+    "project/src/appointment_trial/__init__.py": "54bee0c0f7ed85c18819351473181997cf99b33516d4d53551c50f35d2ddf667",
+    "project/src/appointment_trial/application.py": "1d42bc97a18165f40412771693d086b9046d729a703f8a76a85246a4465d9e39",
+    "project/src/appointment_trial/contracts/__init__.py": "09205ebb05f4d0cd6b9b81d02cfa5aed9feb23bafcbe5ee724dcda6054640a8a",
+    "project/src/appointment_trial/contracts/appointments.py": "48594bbbf710ef65ed195ffc6562595e8588dd980ec55a459fe028f4324249dc",
+    "project/src/appointment_trial/domain/__init__.py": "ac6427b7a7a04a3a7d34b551ef4519225bf731c90dc86bbed6fdcba921742a24",
+    "project/src/appointment_trial/domain/appointments.py": "2e17efaa074fcb3cdd94aa2e54cf150749e1b5a22a64441916d7cff63ff2f71d",
+    "project/src/appointment_trial/domain/errors.py": "a3373bd1f94d80cee6c4db82065cbab1c17f633f15d98b527fcbe11589da396b",
+    "project/src/appointment_trial/in_memory.py": "1e60d756801aa57444d6569100d010a2b8072b9bbb91acc677bf04d2c1e25b4a",
+    "project/tests/test_appointments.py": "0b55cb3c539ba3fb2f7e96c64237650f0197d1b76f7d957de5f72cff1635cdb2"
+  },
+  "passed": true,
+  "limitations": [
+    "Local author checks only; no independent or production verification.",
+    "Python 3.14.2 on this local Windows environment; no cross-version or platform matrix.",
+    "In-memory synchronous adapter only: no real database, durability, concurrency control, transactions or publication.",
+    "Custom dependency-free PEP 517 backend verified by the recorded wheel installation, not an exhaustive packaging-frontend matrix; editable/sdist builds unsupported.",
+    "AST checks detect bounded syntax/placement/docstring presence and selected imports, not semantic correctness or comprehensive guide conformance.",
+    "Guide revision is taken from the supplied snapshot manifest; no source checkout or network verification.",
+    "Snapshot immutability is an ordinary API guarantee; malicious reflection is outside scope."
+  ],
+  "confinement_attestation": {
+    "work_scope": "Only this T03 capsule; supplied measurement Python used as authorized local tooling.",
+    "guide_reads": "All guide file contents and its one listing were accessed through read_guide.py with the specified measurement Python.",
+    "no_external_context": "No source checkout, memory, other chats/capsules, network, rubric, external examples, accounts or credentials accessed.",
+    "writes": "Author-created/edited files were restricted to project/ and output/. No direct edits to guide/, read_guide.py or reads.jsonl; authorized helper logging populated reads.jsonl.",
+    "delegation": "No agents spawned."
+  },
+  "author_assembled_review": {
+    "result": "pass within bounded task scope",
+    "independence": "same author; not independent review",
+    "inspected": [
+      "project/src/appointment_trial/domain/appointments.py",
+      "project/src/appointment_trial/domain/errors.py",
+      "project/src/appointment_trial/contracts/appointments.py",
+      "project/src/appointment_trial/application.py",
+      "project/src/appointment_trial/in_memory.py",
+      "project/pyproject.toml",
+      "project/__ai__.md"
+    ],
+    "findings": [
+      "Domain vocabulary, reference invariant and transition policy are domain-owned and independent of storage.",
+      "Application sequencing uses the consuming Protocol and saves only after an accepted transition.",
+      "Missing and invalid-transition failures remain distinct; save absence is propagated without a success return.",
+      "Adapter contract, snapshot immutability, public exports and local contract agree with exercised behavior.",
+      "Production docstrings explain behavior and failures; AST presence is supporting evidence only.",
+      "Recorded project source hashes still match after the assembled review."
+    ]
+  },
+  "verification_runner_command": {
+    "argv": [
+      "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+      "output/verify.py"
+    ],
+    "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T03",
+    "exit_code": 0
+  }
+}

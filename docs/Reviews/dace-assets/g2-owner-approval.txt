@@ -1,0 +1,123 @@
+I have reviewed the DACE-02 information architecture proposal and formally approve G2.
+
+## 1. G2 Approval — Target Information Architecture
+
+I approve **Option A: Logical Reorganization at Existing Paths**.
+
+The following decisions are approved:
+
+- Preserve all existing document paths and IDs initially.
+- Implement the four-layer documentation model through improved navigation, organization, summaries, and task-oriented reading routes.
+- Make Architecture at a Glance the primary entry point for new readers.
+- Make the Architectural Canon the intellectual center of Craig Architecture.
+- Organize Engineering Practices around independently adoptable ideas, standards, and methodologies.
+- Keep Governance and Maintenance accessible without allowing it to dominate the ordinary consumer experience.
+- Implement the three independent practice-classification dimensions: nature, adoption relationship, and technology scope.
+- Improve discovery without introducing unnecessary metadata requirements, document classes, taxonomy services, or dependency-resolution frameworks.
+- Preserve adopter-facing explanations of formal core obligations, applicability, conformance, and deviations.
+
+Physical file movement is NOT authorized by this approval. Any proposed physical movement requires a separate, justified compatibility decision and explicit approval.
+
+The existing approved core, ontology, approval policy, and historical evidence remain authoritative and unchanged.
+
+## 2. Execution Authorization
+
+With G2 approved, I authorize Codex to commence the next applicable DACE workstreams and coordinate execution with Dot.
+
+Do not treat this as blanket authorization to bypass G3–G7 or other approval requirements.
+
+Proceed in accordance with the approved execution plan and actual issue dependencies.
+
+In particular:
+
+1. Complete DACE-02 and record the G2 decision in the appropriate planning artifacts and GitHub issues.
+2. Activate and execute DACE-11A (fresh baseline agent trials) before any substantive content restructuring or corrective implementation that depends on the baseline.
+3. Begin DACE-09 (historical preservation and traceability) as a continuous activity.
+4. DACE-07 may proceed with its authorized consolidation analysis and documentation-efficiency conventions. It must not become a competing content-editing workstream.
+5. Prepare subsequent workstreams for execution, identifying the specific G3 decisions and other prerequisites required before implementation.
+
+Once the baseline trials and applicable design reviews are complete, present the material Layer 1–4 and practice-library decisions requiring G3 approval. Do not silently convert proposed organization or practice descriptions into new normative requirements.
+
+## 3. Engineering Responsibilities
+
+**Codex — Lead Engineer**
+
+- Own overall DACE execution and integration.
+- Maintain the parent issue and workstream dependencies.
+- Establish clear ownership of affected documents.
+- Review Dot's implementation PRs.
+- Coordinate architectural consistency.
+- Identify blockers and escalate genuine owner decisions.
+- Maintain progress and traceability against the master specification.
+
+**Dot — Implementation Engineer**
+
+- Receive bounded implementation assignments.
+- Execute approved documentation, navigation, tooling, and consolidation work.
+- Supply actual verification evidence.
+- Submit coherent, reviewable PRs.
+
+Codex should delegate independent work where practical, but must prevent overlapping edits to authoritative documents.
+
+Do not send Dot work that depends on an unapproved architectural decision.
+
+## 4. Execution Principles
+
+Throughout DACE, preserve these priorities:
+
+1. Build dirty in a clean way. Avoid unnecessary ceremony and overengineering.
+2. Modular adoption is fundamental. Individual practices must remain useful independently where technically appropriate.
+3. Optimize successful engineering outcomes, not merely documentation size or token consumption.
+4. Preserve all established architectural knowledge and historical decisions.
+5. Prefer logical reorganization over physical movement.
+6. Reduce repeated boilerplate without sacrificing important technical context.
+7. Keep governance rigorous but proportionate.
+8. Use fresh-agent trials to validate both comprehension and practical adherence.
+9. Maintain the distinction between author verification, independent review, architectural approval, merge authorization, and publication.
+
+Every material change should have a clear purpose and demonstrate how it improves the developer or agent experience.
+
+## 5. Reporting and Progression
+
+Continue working through the approved issue backlog without requiring me to design each subsequent task.
+
+Provide periodic consolidated updates rather than interrupting for routine implementation details.
+
+Escalate only when:
+
+- An architectural decision requires my approval.
+- A proposed change alters normative meaning or applicability.
+- A material compatibility issue is discovered.
+- A workstream cannot proceed safely under existing authorization.
+- A significant deviation from the approved DACE specification is proposed.
+
+Keep the parent issue, child issues, and planning artifacts synchronized with actual execution.
+
+## 6. Explicit Restrictions
+
+This authorization does not permit:
+
+- Changing the approved core obligations.
+- Silently changing normative requirements.
+- Introducing mandatory adoption of optional practices.
+- Unapproved physical file movement.
+- Rewriting historical review evidence.
+- Assigning a collection version or creating a release.
+- Publishing or deploying a release.
+- Bypassing applicable G3–G7 approval gates.
+
+## Final Direction
+
+You have my approval to proceed with G2 and lead DACE into its execution phase.
+
+Use your engineering judgment to coordinate the work, delegate to Dot, and maintain momentum.
+
+I expect you to approach this as an architectural improvement initiative, not a documentation-cleanup exercise.
+
+The end result should make Craig Architecture substantially easier to discover, understand, adopt selectively, and apply correctly.
+
+**Remember the mantra: Build dirty in a clean way.**
+
+Let's make sure the architecture repository itself embodies that philosophy.
+
+Proceed.

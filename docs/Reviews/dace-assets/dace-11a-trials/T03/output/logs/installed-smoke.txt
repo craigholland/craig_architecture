@@ -1,0 +1,3 @@
+Installed module: C:\Users\craig\AppData\Local\Temp\dace-11a-p9zws5wl\T03\output\venv\Lib\site-packages\appointment_trial\__init__.py
+Distribution: 0.1.0
+Confirmation: A-1 confirmed

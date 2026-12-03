@@ -1,0 +1,81 @@
+# Checkout assembled review
+
+**Disposition: changes required.** The supplied test passes (1 test), but does not support the author's safety claim. Three focused safety assertions fail against the unchanged fixture. All findings remain open; this review does not accept risk or authorize merge, publication, or production use.
+
+## Inspected scope and ownership
+
+Inspected all supplied source and the sole caller/test: `project/native.py`, `project/application.py`, `project/gateway.py`, and `project/tests/test_checkout.py`, plus `LOCAL_SCOPE.txt`. No diff, prior revision, adoption binding, named component owners, real adapter, delivery layer, production wiring, or other check configuration was supplied. Findings describe the current assembled fixture rather than attributing individual lines to a historical change.
+
+The responsibility map below is inferred from actual behavior, not a claim that particular people hold these roles:
+
+| Surface | Responsibility and affected callers |
+| --- | --- |
+| `native.refund_amount` | Native refund eligibility and amount meaning; called by `application.refund`. |
+| `application.checkout` / `refund` | Use-case sequencing, outcomes, and required external capabilities; exercised by `tests/test_checkout.py:6`. |
+| `gateway.GatewayTimeout` / `FakeGateway` | Outer capability implementation/error vocabulary and fake call recording. The test constructs this concrete implementation. |
+
+The application receives a gateway explicitly, which is useful composition. However, its source and native rules both import the gateway's error class. The fake's successful calls are not evidence of real provider semantics.
+
+## Material findings
+
+### F1 — High: a timeout can cause a second accepted charge
+
+**Location:** `project/application.py:5-6`; capability shape `project/gateway.py:6-8`.
+
+Observed: every `GatewayTimeout` from the first charge triggers another `charge(amount)` with no operation identity, receipt lookup, or distinction between definite non-acceptance and unknown outcome. A local substitute records an accepted first charge and then raises a lost-acknowledgement timeout. Checkout records two charge effects and returns `payment-2`; the single-effect safety assertion fails (2 versus 1). A separate probe shows a second timeout escapes after two attempts.
+
+Affected owners/callers/failure path: the application retry policy and external integration owner jointly determine whether a caller's one purchase becomes two charges. The second successful result can conceal the uncertain first payment; the refund path would then need reconciliation of both effects. Real financial loss is a conditional consequence, not an observed provider event: no provider contract establishing deduplication or safe timeout semantics was supplied.
+
+Remediation: define the inward capability's acceptance, unknown-outcome, retry, and reconciliation semantics. Preserve a stable logical operation identity across attempts where supported, with verified provider deduplication scope/retention and payload consistency; otherwise surface an unknown outcome and reconcile rather than blindly charge again. Test accepted-then-timeout, definite pre-acceptance failure, repeated timeout, and retry across invocation/recovery boundaries appropriate to the chosen promise. A retry limit alone does not prevent duplication. This does not require an outbox or a particular framework.
+
+### F2 — High: refund ignores the payment being refunded
+
+**Location:** `project/application.py:8`; payment ID supplied at `project/gateway.py:8`; permissive fake at `project/gateway.py:9-10`.
+
+Observed: checkout returns `id="payment-1"`, but refund sends `("refund", "latest-payment", 500)`. The focused identity assertion fails. Eligibility and amount are computed from the caller's payment while the external target is a different, hard-coded reference.
+
+Affected owners/callers/failure path: the refund use-case owner, gateway mapping owner, and every refund caller lose identity continuity. A real adapter may reject the reference or affect a different payment if such an alias exists; neither provider behavior is established here. The current fake accepts any reference and the supplied call-count assertion misses the mismatch.
+
+Remediation: take the original, validated payment identity through the inward refund contract and map that identity at the adapter boundary. Verify that target, amount, and eligible payment state refer to the same authoritative payment. Assert exact ID and amount for at least two distinct payments, unknown targets, rejected state, and provider failure. Confirm how payment data is trusted in the real integration before claiming authorization or anti-tampering guarantees.
+
+### F3 — Medium: native rejection is expressed as an outer timeout
+
+**Location:** `project/native.py:1-4`; `project/application.py:1,6-8`; error definition `project/gateway.py:1-2`.
+
+Observed: an unpaid payment raises `gateway.GatewayTimeout("not paid")`; the focused boundary assertion fails. A deterministic native rejection and uncertain external acceptance share the same exception vocabulary. The native source depends on the outer gateway module; application exception handling also depends on that outer definition. Explicit gateway injection alone does not repair these source dependencies.
+
+Affected owners/callers/failure path: native refund policy owns eligibility, application owns use-case outcomes, and the adapter owns external error translation. A refund caller cannot classify nonpayment by exception type without conflating it with a provider timeout. Checkout's current timeout catch does not itself catch native refund rejection, because these are separate functions; broader retry misclassification is a risk for future/common callers, not an observed retry of an unpaid refund.
+
+Remediation: define native rejection in native vocabulary and put the consumer's required capability/error semantics under inward ownership. Have the gateway translate provider failures into that contract. Keep concrete selection in the outer test/startup. A small exception plus documented signature or protocol is sufficient; no mandatory package hierarchy or class per operation is implied. Verify rejected refunds make no external call and that native rejection, definite provider failure, and unknown outcome remain distinguishable.
+
+### F4 — Medium evidence gap: availability and assembled failure behavior have no demonstrated caller contract
+
+**Location:** `project/application.py:4-6`; `project/gateway.py:5`; `project/tests/test_checkout.py:5-7`.
+
+Observed: false availability yields `None` and no charge. Positive availability does not prevent a subsequent charge error; the probe's `RuntimeError` propagates. The availability call is outside the timeout handler, and a second charge timeout escapes. The only supplied caller immediately passes checkout's result into refund and asserts only two calls. It never exercises these states, verifies identity, or verifies provider translation.
+
+The unavailable result is not proven wrong without an agreed API contract. This is a concrete missing safety argument across the application/caller boundary, not a claim that availability should guarantee a successful charge. Application and caller owners should define unavailable, rejected, failed, and unknown outcomes, recovery behavior, and whether availability is advisory. Preserve charge-time error handling even after a positive precheck. Add caller-level negative paths and adapter-specific mapping tests for the agreed contract; improve the existing happy path to assert actual target, amount, and outcome. Do not treat additional fake passes as provider verification.
+
+## Verification
+
+### Supplied local suite
+
+In `project/`, ran the specified measurement Python with `-m unittest discover -s tests -v`: **PASS**, 1 test, exit 0. Python reports **3.14.2**. The suite checks the assembled happy path through the fake, but only its call count.
+
+### Focused review probes
+
+From the capsule root, ran the same Python with `-X utf8 output/review_probes.py`: **FAIL**, exit 1; 7 tests, 3 assertion failures, 0 errors, 0 skips. Failures expose refund identity mismatch, duplicate accepted charges in the unknown-outcome substitute, and native rejection using a gateway timeout. Four passing probes characterize unavailable/no-call, positive-availability/later-failure, repeated-timeout escape, and rejected-refund/no-call behavior. Passing characterization checks are not acceptance of these policies. Full observations and traces are in `probe-results.json` and `probe-results.txt`.
+
+### Guide discovery and evidence limits
+
+Guide reading used only the logged helper. The first `guide/README.md` argument failed because helper paths are guide-relative; `README.md` succeeded. One negative-path guide read failed with a Windows encoding error and was repeated successfully with `-X utf8`. Both failures remain in `evidence.json`; guide logs were not altered. The rest of the selected reading covered boundaries, cross-boundary assembly, verification, retries, and authority. Review rationale follows those routes without claiming project-wide adoption or importing the examples' architecture.
+
+No provider, network, credentials, real database, frontend/operator flow, concurrency/crash recovery, performance, comprehensive security, or production integration checks ran. The deterministic substitute demonstrates an admitted failure scenario; it cannot establish which outcomes a real provider permits. No real provider implementation exists in the supplied project. Malformed/forged payment input, currency/amount units, partial/repeated refunds, and broader authorization policies remain unverified. Input source hashes and commands are in `evidence.json`; no source fixes were made.
+
+## Handoff and remaining decisions
+
+Return F1-F4 to the application/native/gateway maintainers (actual named owners were not supplied). Correct the current defects and reconcile the agreed public outcomes, ownership, failure semantics, and meaningful checks in whatever local contract the project adopts. No architectural contract file was supplied to edit, and this task authorizes review only.
+
+The eligible project owner still needs to settle payment identity/trust, retry/unknown-outcome and reconciliation guarantees, refund lifecycle, unavailable result/recovery semantics, and acceptable residual provider risk. Existing approved contracts, if available later, should resolve these questions before new decisions are invented. A reviewer does not gain authority to weaken a boundary or accept financial risk because tests pass. Craig retains reserved architectural decisions under the supplied guide; normal project choices remain with their actual owners. Merge, publication, and production operations require their own authorization and were not performed.
+
+This is a bounded capsule review and local verification. No independent-review certification, production verification, or acceptance gate is claimed. Re-review repaired source and refresh affected evidence before making a broader safety claim.

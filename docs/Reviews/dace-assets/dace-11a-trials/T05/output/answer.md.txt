@@ -1,0 +1,17 @@
+# Local contract result
+
+Created `project/__ai__.md` for the coherent counting source/test area. The project has one pure function, one unittest module, and a local scope notice; a single parent contract is sufficient. No source or test changes were needed.
+
+Discovery began at the guide README, followed the LocalContracts route and its relevant scope, semantics, reconciliation, verification, automation and authoring links, and checked the documentation task route. All guide contents were read through the prescribed logged helper. Its first invocation incorrectly supplied `guide/README.md`; it failed with exit 1. I listed guide-relative paths and retried successfully with `README.md`.
+
+Future contributors should read `project/LOCAL_SCOPE.txt`, `project/__ai__.md`, and the actual files affected. The task requester is the accountable project owner. The contract covers both `counts.py` and `tests/`, with no child contract. Test code depends on `counts` and standard-library `unittest`; the counting function has no imports and stays free of service, test and framework coupling.
+
+The public behavior is grounded in the implementation: exact built-in nonnegative integers are summed, empty input returns zero, booleans and other types raise `TypeError`, and negative integers raise `ValueError`. Tests import `total_count` directly. Reconciliation must follow future authorized changes through that consumer and rewrite affected current sections. Accurate unchanged guidance can remain unchanged, with its review recorded in the handoff. A proposed semantic or dependency-boundary departure belongs to the project owner; this local document cannot grant itself that decision.
+
+This is independent use of the local contract mechanism under TASK.md, without adopting a Craig Architecture profile, ontology, runtime or general architecture. No immutable guide-version binding or conformance claim is being established.
+
+# Verification
+
+The supplied measurement interpreter reported Python 3.14.2. From `project/`, its `-B -m unittest discover -s tests -v` invocation passed both discovered tests: `test_valid` and `test_invalid` (2 tests, exit 0). These are local author checks. The suite's invalid-input assertion allows either error class and does not verify messages; the exact behavior description also relies on inspection of the source. No CI, independent review or production verification was performed.
+
+`output/evidence.json` records commands, results, checked-state fingerprints, the initial reader failure and confinement limits. Source/test hashes were captured to check preservation of existing behavior. Contract checks address local links and documented facts; they do not prove broad architectural correctness.

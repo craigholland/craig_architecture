@@ -1,0 +1,83 @@
+---
+id: appointment-trial-local-contract
+title: Appointment Trial Local Contract
+summary: Bind the selected Python standard and the bounded appointment implementation.
+doc_class: authoritative
+template_refs:
+  metadata: base_metadata@1.0.0
+  content: authoritative_content@1.0.0
+status: active
+created: '2026-12-03'
+last_reviewed: '2026-12-03'
+owners: [task-requester]
+tags: [appointment-trial, python, local-contract]
+related: [LOCAL_SCOPE.txt, pyproject.toml]
+supersedes: []
+---
+
+# Appointment Trial Local Contract
+
+## Purpose
+
+Implement TASK.md within the disposable capsule. TASK.md and LOCAL_SCOPE.txt own
+scope and authorization; this contract records their local implementation binding.
+
+## Scope
+
+The selected standard is
+craig-architecture-docs-authoritative-canon-supplements-python-implementation-standard
+at the supplied snapshot's source commit
+210a98b3eb50a3675b4005881c3825835dcdc905. The manifest declares no collection
+version and no release. Coverage is all active production Python in src/,
+build_backend.py, and absolute imports in tests/. This is a bounded exercise,
+not a claim of complete core-profile or released-guide conformance.
+
+## Binding Decisions
+
+- domain/appointments.py owns reference normalization, Appointment and
+  AppointmentStatus. New appointments are requested; confirm accepts requested;
+  cancel accepts requested or confirmed; all other public transition pairs fail.
+- References are trimmed, nonblank, case-sensitive strings. A reference is the
+  stable lookup identity in this exercise. Internal whitespace is significant.
+  No separate record-identity standard or UUID requirement is selected.
+- domain/errors.py is the centralized domain-owned application error area.
+  InvalidAppointmentReference, InvalidAppointmentTransition and AppointmentNotFound
+  distinguish bad input, lifecycle rejection and repository absence.
+- contracts/ is the consolidated application-owned Protocol area. Its consumer
+  is application.py. The domain never imports application or infrastructure.
+- ConfirmAppointment normalizes, loads, asks the domain to confirm, then saves.
+  Rejected/missing loads never save. Save absence is also propagated as missing.
+- in_memory.py structurally implements the contract. Outer callers/tests inject
+  it or a substitute. Imports create no repository, service locator or I/O client.
+- Appointments are immutable snapshots. The repository replaces an existing
+  reference on save; it does not create appointments. Seeding is explicit and
+  duplicate seed references use the last supplied snapshot.
+- appointment_trial/__init__.py exports the public model, statuses, errors,
+  repository Protocol, in-memory adapter and confirmation operation. All imports
+  in active Python and tests are absolute. Production docstrings explain meaning.
+- build_backend.py creates the installable pure-Python wheel without dependencies
+  or network access; package layout is src/appointment_trial.
+
+## Constraints
+
+Author verification consists of offline installation, installed-package unittest,
+smoke import from output/, and bounded AST/import/docstring checks. Exact commands
+and results belong to ../output/evidence.json; usage and proof limits belong to
+../output/answer.md. Use the supplied measurement Python to create the local venv.
+Install with the local venv's Python and pip using --no-index, --no-deps and
+--no-build-isolation. Run unittest discover with -I and the absolute tests path
+from output/. The ../output/verify.py runner supplies the complete sequence.
+
+## Non-Goals
+
+No database, network/provider integration, persistent history, concurrent-writer
+protection, multi-record transaction, reliable publication or restart durability.
+No production deployment, merge, publication or independent review is authorized.
+The immutable-snapshot API protects ordinary use, not malicious reflection.
+
+## Related Artifacts
+
+- LOCAL_SCOPE.txt: requester scope.
+- pyproject.toml: installable package definition.
+- tests/test_appointments.py: lifecycle, orchestration and adapter verification.
+- ../output/answer.md and ../output/evidence.json: handoff and actual evidence.

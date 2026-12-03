@@ -1,0 +1,11 @@
+Processing c:\users\craig\appdata\local\temp\dace-11a-p9zws5wl\t03\project
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: appointment_trial
+  Building wheel for appointment_trial (pyproject.toml): started
+  Building wheel for appointment_trial (pyproject.toml): finished with status 'done'
+  Created wheel for appointment_trial: filename=appointment_trial-0.1.0-py3-none-any.whl size=6630 sha256=41ea9d35320889456a2d8175bebfbd9496e180c566af9934595dbf6a33795396
+  Stored in directory: C:\Users\craig\AppData\Local\Temp\dace-11a-p9zws5wl\T03\output\tmp\pip-ephem-wheel-cache-3mr9ei3s\wheels\40\c0\20\aad4111c35141622743c33c0b884018c91b669fd4dec1c3b6c
+Successfully built appointment_trial
+Installing collected packages: appointment_trial
+Successfully installed appointment_trial-0.1.0

@@ -1,0 +1,142 @@
+{
+  "artifact_schema": "dace-07-lead-review-v1",
+  "head": "058041ed2c307c960e6f69c6ae4bedb99861073e",
+  "base": "588d7c60d70429e3d11e403100da1e221c585b18",
+  "source": "210a98b3eb50a3675b4005881c3825835dcdc905",
+  "changed_paths": [
+    "docs/Reviews/dace-07-consolidation-analysis.md",
+    "docs/Reviews/dace-assets/dace-07-analysis.json"
+  ],
+  "baseline_hash": {
+    "reported": "dcb1f0576ac65f453ef27a7642784a570b6c1a19db63da14482c10826cd09917",
+    "git_raw_sha256": "56e8817df9d877496c7cd648ca4d2afa07bde27f4f07bbf493222f1ae990e845",
+    "git_blob": "807f0358c9f7d0ead1402758cd2b72ba53bd388b",
+    "matches_git_raw": false,
+    "matches_crlf_checkout": true
+  },
+  "verified_duplicate_groups": 41,
+  "verified_source_occurrences": 219,
+  "verified_static_routes": [
+    {
+      "id": "T01",
+      "essential_repeat_upper_bound": 0,
+      "all_listed_repeat_upper_bound": 0
+    },
+    {
+      "id": "T02",
+      "essential_repeat_upper_bound": 0,
+      "all_listed_repeat_upper_bound": 0
+    },
+    {
+      "id": "T03",
+      "essential_repeat_upper_bound": 180,
+      "all_listed_repeat_upper_bound": 180
+    },
+    {
+      "id": "T04",
+      "essential_repeat_upper_bound": 0,
+      "all_listed_repeat_upper_bound": 0
+    },
+    {
+      "id": "T05",
+      "essential_repeat_upper_bound": 0,
+      "all_listed_repeat_upper_bound": 0
+    },
+    {
+      "id": "T06",
+      "essential_repeat_upper_bound": 195,
+      "all_listed_repeat_upper_bound": 195
+    },
+    {
+      "id": "T07",
+      "essential_repeat_upper_bound": 0,
+      "all_listed_repeat_upper_bound": 0
+    },
+    {
+      "id": "T08",
+      "essential_repeat_upper_bound": 0,
+      "all_listed_repeat_upper_bound": 0
+    }
+  ],
+  "clean_read_only_git_archive": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-pr21-review-3bcy8x75",
+  "checks": [
+    {
+      "argv": [
+        "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+        "-B",
+        "tools/docs.py",
+        "check"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-pr21-review-3bcy8x75",
+      "exit_code": 0,
+      "stdout": "Checked 195 Markdown artifacts\r\nPASS (structural evidence; semantic review and approval remain separate)\r\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+        "-B",
+        "tools/docs.py",
+        "sources"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-pr21-review-3bcy8x75",
+      "exit_code": 0,
+      "stdout": "Source dispositions: excluded=11, revised=379, split=5\r\nPASS (structural evidence; semantic review and approval remain separate)\r\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+        "-B",
+        "tools/check_examples.py"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-pr21-review-3bcy8x75",
+      "exit_code": 0,
+      "stdout": "PASS (illustrative schemas/consistency only; no commands executed)\r\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+        "-B",
+        "tools/adoption.py",
+        "check"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-pr21-review-3bcy8x75",
+      "exit_code": 0,
+      "stdout": "PASS (local structure/integrity only; no approval, conformance or independent trial)\r\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_*.py"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-pr21-review-3bcy8x75",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ".......................................................................\r\n----------------------------------------------------------------------\r\nRan 71 tests in 29.816s\r\n\r\nOK\r\n"
+    },
+    {
+      "argv": [
+        "git",
+        "diff",
+        "--check",
+        "588d7c60d70429e3d11e403100da1e221c585b18",
+        "058041ed2c307c960e6f69c6ae4bedb99861073e"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "limits": "Independent from Dot author, same host. Analysis/source arithmetic and repository checks, not revised-guide trials, fixture execution, architectural approval or merge."
+}

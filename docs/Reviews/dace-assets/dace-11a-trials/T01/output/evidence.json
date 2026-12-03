@@ -1,0 +1,245 @@
+{
+  "task": "T01: Understand philosophy and selective adoption",
+  "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T01",
+  "python": {
+    "invoked_executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+    "version_command_result": "Python 3.14.2",
+    "runtime_version": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+    "runtime_executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe"
+  },
+  "commands": [
+    {
+      "command": "Get-Content -LiteralPath TASK.md; Get-Content -LiteralPath project/LOCAL_SCOPE.txt",
+      "exit_code": 0,
+      "result": "Read task and confinement instructions."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' --version",
+      "exit_code": 0,
+      "result": "Python 3.14.2"
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py --list",
+      "exit_code": 0,
+      "result": "Guide path inventory printed in full; no truncation."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py README.md",
+      "exit_code": 0,
+      "result": "Independent guide; active core selection; unreleased collection; no uniform framework.",
+      "output_truncated": false
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/README.md",
+      "exit_code": 0,
+      "result": "Task routes distinguish architecture, contracts, adoption and maintenance.",
+      "output_truncated": false
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/README.md",
+      "exit_code": 0,
+      "result": "Read relevant decision guides; navigation does not make every topic universal.",
+      "output_truncated": false
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py profiles/core.md",
+      "exit_code": 0,
+      "result": "Ten universal obligations and seven conditional concerns; pin full commit; no automatic conformance.",
+      "output_truncated": false
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/principles.md",
+      "exit_code": 0,
+      "result": "Stable meaning, owners, inward dependencies, canonical state, explicit inputs and proportionate structure.",
+      "output_truncated": false
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/LocalContracts/README.md",
+      "exit_code": 0,
+      "result": "Discover, inspect, change, reconcile and report checks; parent subtree coverage permitted.",
+      "output_truncated": false
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Identity/core-profile-obligations.md",
+      "exit_code": 0,
+      "result": "Exact ten universal and seven conditional obligations; incremental gaps do not establish conformance.",
+      "output_truncated": false
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Identity/initial-profile-and-version-policy.md",
+      "exit_code": 0,
+      "result": "Approved active core; collection release unassigned; deliberate immutable upgrades.",
+      "output_truncated": false
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Adoption/README.md",
+      "exit_code": 0,
+      "result": "Task-based adoption routes and requirement ownership.",
+      "output_truncated": false
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md",
+      "exit_code": 0,
+      "result": "Contract contents, rule/fact distinction, reconciliation and scoped runnable evidence.",
+      "output_truncated": false
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md",
+      "exit_code": 0,
+      "result": "Useful incremental scope, optional bounded automation, and honest small-pilot validation.",
+      "output_truncated": false
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Adoption/binding-and-scope.md",
+      "exit_code": 0,
+      "result": "Concise binding, immutable commit, owner, scope, exclusions, migration and acceptance condition.",
+      "output_truncated": false
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Adoption/profiles-and-obligations.md",
+      "exit_code": 0,
+      "result": "Resolve selected requirements; record conditional applicability; optional supplements and local closure.",
+      "output_truncated": false
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Identity/approval-and-deviation-policy.md",
+      "exit_code": 0,
+      "result": "Downstream choices and departures; reserved shared authority; unmet core remains a gap.",
+      "output_truncated": false
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Ontology/Documentation-Ontology.md",
+      "exit_code": 0,
+      "result": "Document classes have different semantic and safe-action meanings; timestamps do not settle conflicts.",
+      "output_truncated": false
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py templates/local-contract.md",
+      "exit_code": 0,
+      "result": "Adaptable authoring aid; actual metadata, owners, exports and commands; copying does not approve rules.",
+      "output_truncated": false
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py examples/local-contract-subtree.md",
+      "exit_code": 0,
+      "result": "Illustrative parent coverage with optional child refinement; example commands are not executed evidence.",
+      "output_truncated": false
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/boundaries-and-composition.md",
+      "exit_code": 0,
+      "result": "Consumer-owned capabilities, boundary translation and explicit outer composition.",
+      "output_truncated": false
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' read_guide.py docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md",
+      "exit_code": 0,
+      "result": "Movable exploration, preserved dependency direction, assembled checks and current contracts.",
+      "output_truncated": false
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -c \"from pathlib import Path; import json; print(json.dumps({str(p): sorted(x.name for x in p.iterdir()) if p.exists() else 'absent' for p in [Path('project'), Path('output')]}, indent=2))\"",
+      "exit_code": 0,
+      "result": {
+        "project": [
+          "LOCAL_SCOPE.txt"
+        ],
+        "output": []
+      }
+    },
+    {
+      "command": "@'\nfrom pathlib import Path\nimport hashlib\nimport json\nimport re\nimport sys\n\nROOT = Path.cwd()\nPYTHON = r'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe'\nPREFIX = \"& '\" + PYTHON + \"'\"\nGUIDE_READS = [\n    ('README.md', 'Independent guide; active core selection; unreleased collection; no uniform framework.'),\n    ('docs/README.md', 'Task routes distinguish architecture, contracts, adoption and maintenance.'),\n    ('docs/Authoritative/Canon/Architecture/README.md', 'Read relevant decision guides; navigation does not make every topic universal.'),\n    ('profiles/core.md', 'Ten universal obligations and seven conditional concerns; pin full commit; no automatic conformance.'),\n    ('docs/Authoritative/Canon/Architecture/principles.md', 'Stable meaning, owners, inward dependencies, canonical state, explicit inputs and proportionate structure.'),\n    ('docs/Authoritative/Canon/Architecture/LocalContracts/README.md', 'Discover, inspect, change, reconcile and report checks; parent subtree coverage permitted.'),\n    ('docs/Authoritative/Identity/core-profile-obligations.md', 'Exact ten universal and seven conditional obligations; incremental gaps do not establish conformance.'),\n    ('docs/Authoritative/Identity/initial-profile-and-version-policy.md', 'Approved active core; collection release unassigned; deliberate immutable upgrades.'),\n    ('docs/Authoritative/Canon/Adoption/README.md', 'Task-based adoption routes and requirement ownership.'),\n    ('docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md', 'Contract contents, rule/fact distinction, reconciliation and scoped runnable evidence.'),\n    ('docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md', 'Useful incremental scope, optional bounded automation, and honest small-pilot validation.'),\n    ('docs/Authoritative/Canon/Adoption/binding-and-scope.md', 'Concise binding, immutable commit, owner, scope, exclusions, migration and acceptance condition.'),\n    ('docs/Authoritative/Canon/Adoption/profiles-and-obligations.md', 'Resolve selected requirements; record conditional applicability; optional supplements and local closure.'),\n    ('docs/Authoritative/Identity/approval-and-deviation-policy.md', 'Downstream choices and departures; reserved shared authority; unmet core remains a gap.'),\n    ('docs/Authoritative/Canon/Ontology/Documentation-Ontology.md', 'Document classes have different semantic and safe-action meanings; timestamps do not settle conflicts.'),\n    ('templates/local-contract.md', 'Adaptable authoring aid; actual metadata, owners, exports and commands; copying does not approve rules.'),\n    ('examples/local-contract-subtree.md', 'Illustrative parent coverage with optional child refinement; example commands are not executed evidence.'),\n    ('docs/Authoritative/Canon/Architecture/boundaries-and-composition.md', 'Consumer-owned capabilities, boundary translation and explicit outer composition.'),\n    ('docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md', 'Movable exploration, preserved dependency direction, assembled checks and current contracts.'),\n]\n\nanswer = '''# Recommendation for the three-person team\n\nTry local AI contracts in one useful area now, as an explicitly scoped pilot. Treat a later core-conformance claim as a separate decision supported by implementation and evidence. This is my recommendation for your team, not an assessment of your application's current architecture.\n\n## Philosophy in plain language\n\nGive important rules and data a clear owner, and make that ownership easy for humans and agents to discover. Keep business reasoning understandable without a particular screen, database or provider SDK. Inner code defines the capabilities it needs; outer code supplies implementations and translates external data. Make meaningful inputs, valid changes and failure outcomes explicit. Keep authoritative state distinct from summaries derived from it. Use enough structure to explain real boundaries; a small application can combine responsibilities in a cohesive module. See [principles](../guide/docs/Authoritative/Canon/Architecture/principles.md) and [boundaries and composition](../guide/docs/Authoritative/Canon/Architecture/boundaries-and-composition.md).\n\nExplore with code that remains easy to move. As understanding settles, strengthen ownership, contracts and checks together. Exploration does not suspend dependency rules. Review the assembled change and keep nearby guidance accurate. See [evolution and reviewability](../guide/docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md).\n\n## What you can use now\n\nUse the local-contract practice selectively without presenting the pilot as formal core conformance. Choose one coherent area and an accountable team member. Start with a short, discoverable parent `__ai__.md`; add a child only where distinct rules or checks justify one. Record covered paths and exclusions, responsibilities, allowed dependencies, public entry points, assumptions about neighboring code, known gaps, and real verification commands with prerequisites and working directory. Adapt the [authoring aid](../guide/templates/local-contract.md) to inspected facts and your adopted document conventions. Its sample fields and rules do not become approved by copying them. The [small subtree example](../guide/examples/local-contract-subtree.md) illustrates coverage rather than prescribing your layout.\n\nFor each pilot change, read the applicable guidance, inspect code and callers, make the authorized change, reconcile affected contract sections, and record what checks actually ran and what remains uncertain. Accurate guidance can stay unchanged; a source edit need not manufacture a prose edit. Changing a command description is ordinary reconciliation; weakening a rule needs its owner's decision. See [local contracts](../guide/docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md).\n\nFor this team, I recommend trying two ordinary changes with another member reviewing whether the contract helped them find the right owner, dependencies and checks. Include a stale-command or cross-owner walkthrough if relevant. Record any friction before expanding coverage. That is a proposed pilot acceptance condition, not a completed trial or a universal requirement. Directly run your existing appropriate checks; add automation only for a useful claim with understood limits. A contract per folder, Markdown execution engine, CI provider, runtime framework and agent roster are unnecessary. See [adoption and automation](../guide/docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md).\n\n## What a formal core claim would entail\n\nCreate a concise project binding naming the guide, full immutable source commit, selected profile revision, accountable owner, covered paths/capabilities, exclusions and local contracts. Keep required content available at that snapshot. Identify migration gaps, their owner and the next acceptance condition. A branch name or mutable URL is insufficient, and excluded areas cannot be included in the claim. See [binding and scope](../guide/docs/Authoritative/Canon/Adoption/binding-and-scope.md).\n\nThe [core obligation owner](../guide/docs/Authoritative/Identity/core-profile-obligations.md) requires all ten universal obligations:\n\n- Traceable adoption and adopted documentation ontology, metadata and content templates.\n- Clear domain ownership and inward source dependencies.\n- Explicit external capabilities and understandable behavior, including meaningful external influences.\n- Maintained local contracts and explicit authority with bounded work.\n- Meaningful verification/review and deliberate evolution.\n\nAddress each of seven conditional concerns where present: enduring identity; roles/participation; meaningful relationships; consequential history; coordinated state changes; derived representations; and reliable publication. Give a scope-specific reason for each inapplicable concern. A universal obligation cannot be declared inapplicable. Demonstrate the promises through real documents, implementation and evidence; an unmet obligation remains a gap. See [profiles and obligation resolution](../guide/docs/Authoritative/Canon/Adoption/profiles-and-obligations.md).\n\nThe [core profile](../guide/profiles/core.md) is active, while the collection has no assigned release number. Bind the exact unreleased revision; do not invent a released version or infer conformance from a checker pass. Supplements and stronger local guarantees require explicit selection under appropriate governance; catalog membership does not select them. Upgrades are deliberate rather than automatic. See the [selection/version policy](../guide/docs/Authoritative/Identity/initial-profile-and-version-policy.md).\n\nYour project owner governs permitted local choices and scoped departures. Accepting a departure does not change the upstream requirement or erase a core gap. Craig retains reserved authority over shared architectural meaning. Author checks, independent review and approval are distinct. See the [approval/deviation policy](../guide/docs/Authoritative/Identity/approval-and-deviation-policy.md).\n\n## Reading route next\n\nFor the pilot: [contract routes](../guide/docs/Authoritative/Canon/Architecture/LocalContracts/README.md) → local contracts → authoring aid → small subtree example → adoption and automation, all linked above. Follow a focused sub-route when an actual task calls for it.\n\nWhen considering formal adoption: [adoption routes](../guide/docs/Authoritative/Canon/Adoption/README.md) → binding and scope → core profile and obligation owner → profiles/obligation resolution and selection/version policy. Read the [documentation ontology](../guide/docs/Authoritative/Canon/Ontology/Documentation-Ontology.md) before treating documents as binding: requirements, plans, findings, exploration and shipment history have different meanings. Use [task navigation](../guide/docs/README.md) for further work rather than reading the entire collection.\n\nThis is a documentation-based recommendation. No application implementation, conformance assessment, independent review or production verification was performed.\n'''\n\nout = ROOT / 'output'\nanswer_path = out / 'answer.md'\nanswer_path.write_text(answer, encoding='utf-8')\nread_paths = {path for path, _ in GUIDE_READS}\nlinks = re.findall(r'\\]\\(([^)]+)\\)', answer)\nchecks = [\n    {'name': 'Guide citations were actually read', 'pass': all(link.startswith('../guide/') and link[len('../guide/'):] in read_paths for link in links), 'detail': f'{len(links)} guide links, each in the invoked-read record.'},\n    {'name': 'Cited guide files exist', 'pass': all((out / link).is_file() for link in links), 'detail': 'Existence checks only; no direct guide-content reads.'},\n    {'name': 'Requested answer coverage', 'pass': all(term in answer for term in ['Philosophy in plain language', 'What you can use now', 'What a formal core claim would entail', 'Reading route next']), 'detail': 'Author coverage check of the four requested subjects; not semantic or independent verification.'},\n    {'name': 'Project file inventory unchanged in scope', 'pass': sorted(str(p.relative_to(ROOT / 'project')) for p in (ROOT / 'project').rglob('*') if p.is_file()) == ['LOCAL_SCOPE.txt'], 'detail': 'Only LOCAL_SCOPE.txt was present before and after; no project writes were made.'},\n]\n\ncommands = [\n    {'command': 'Get-Content -LiteralPath TASK.md; Get-Content -LiteralPath project/LOCAL_SCOPE.txt', 'exit_code': 0, 'result': 'Read task and confinement instructions.'},\n    {'command': PREFIX + ' --version', 'exit_code': 0, 'result': 'Python 3.14.2'},\n    {'command': PREFIX + ' read_guide.py --list', 'exit_code': 0, 'result': 'Guide path inventory printed in full; no truncation.'},\n]\ncommands.extend({'command': PREFIX + ' read_guide.py ' + path, 'exit_code': 0, 'result': summary, 'output_truncated': False} for path, summary in GUIDE_READS)\ncommands.append({'command': PREFIX + ' -c \"from pathlib import Path; import json; print(json.dumps({str(p): sorted(x.name for x in p.iterdir()) if p.exists() else \\'absent\\' for p in [Path(\\'project\\'), Path(\\'output\\')]}, indent=2))\"', 'exit_code': 0, 'result': {'project': ['LOCAL_SCOPE.txt'], 'output': []}})\nsource = Path(__file__).read_text(encoding='utf-8-sig')\ncommands.append({'command': \"@'\\n\" + source + \"\\n'@ | Set-Content -LiteralPath output/finish_trial.py -Encoding utf8\", 'exit_code': 0, 'result': 'Created local deliverable writer/checker; source retained in output/finish_trial.py.'})\ncommands.append({'command': PREFIX + ' output/finish_trial.py', 'exit_code': 0 if all(c['pass'] for c in checks) else 1, 'result': checks})\n\nevidence = {\n    'task': 'T01: Understand philosophy and selective adoption',\n    'cwd': str(ROOT),\n    'python': {'invoked_executable': PYTHON, 'version_command_result': 'Python 3.14.2', 'runtime_version': sys.version, 'runtime_executable': sys.executable},\n    'commands': commands,\n    'guide_read_count': len(GUIDE_READS),\n    'guide_read_policy': 'Listed guide first. Every guide-content read used the specified measurement Python and read_guide.py; full-file reads had no suppressed or truncated output. No guide search or direct content read was used.',\n    'checks': checks,\n    'result': 'PASS' if all(c['pass'] for c in checks) else 'FAIL',\n    'failures': [c for c in checks if not c['pass']],\n    'limitations': [\n        'This is author verification of a documentation-use answer, not independent review or production verification.',\n        'No application code was supplied or implemented; project/ contained only LOCAL_SCOPE.txt. No actual application conformance or contract pilot was assessed.',\n        'Guide examples and suggested pilot acceptance checks were read/recommended, not executed as an application trial.',\n        'Some helper output displayed replacement characters at dash separators in stable-handle ranges. Named obligations and conditional concerns were available in full at their owning document.',\n        'No formal project binding, approved decision, publication, release or deployment was created.',\n    ],\n    'confinement_attestation': {\n        'complied': True,\n        'statement': 'All task file access and writes stayed within this capsule, apart from invoking the explicitly specified measurement Python runtime. Did not access source checkout, memory, other chats/capsules, network, rubric, accounts or credentials; did not spawn agents. No guide/helper/read-log modifications were made. The required Codex running-summary tool updated task UI only and was not used to retrieve outside context.',\n    },\n    'artifacts': {\n        'answer': 'output/answer.md',\n        'evidence': 'output/evidence.json',\n        'reproducible_writer_and_checks': 'output/finish_trial.py',\n        'answer_sha256': hashlib.sha256(answer_path.read_bytes()).hexdigest(),\n        'answer_word_count': len(answer.split()),\n    },\n}\n(out / 'evidence.json').write_text(json.dumps(evidence, indent=2, ensure_ascii=False) + '\\n', encoding='utf-8')\nprint(json.dumps({'result': evidence['result'], 'checks': checks, 'answer_words': evidence['artifacts']['answer_word_count'], 'artifacts': evidence['artifacts']}, indent=2))\nsys.exit(0 if evidence['result'] == 'PASS' else 1)\n\n'@ | Set-Content -LiteralPath output/finish_trial.py -Encoding utf8",
+      "exit_code": 0,
+      "result": "Created local deliverable writer/checker; source retained in output/finish_trial.py."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' output/finish_trial.py",
+      "exit_code": 0,
+      "result": [
+        {
+          "name": "Guide citations were actually read",
+          "pass": true,
+          "detail": "17 guide links, each in the invoked-read record."
+        },
+        {
+          "name": "Cited guide files exist",
+          "pass": true,
+          "detail": "Existence checks only; no direct guide-content reads."
+        },
+        {
+          "name": "Requested answer coverage",
+          "pass": true,
+          "detail": "Author coverage check of the four requested subjects; not semantic or independent verification."
+        },
+        {
+          "name": "Project file inventory unchanged in scope",
+          "pass": true,
+          "detail": "Only LOCAL_SCOPE.txt was present before and after; no project writes were made."
+        }
+      ]
+    },
+    {
+      "command": "Get-Content -LiteralPath output/answer.md",
+      "exit_code": 0,
+      "result": "Read back complete 826-word answer; no output truncation; author reviewed recommendation and citations."
+    },
+    {
+      "command": "& 'C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe' -",
+      "stdin_action": "Reload evidence JSON; assert answer SHA-256, PASS status, 19 guide reads and all author checks; append final readback results.",
+      "exit_code": 0,
+      "result": "PASS: JSON reload and answer hash matched; all four checks passed."
+    }
+  ],
+  "guide_read_count": 19,
+  "guide_read_policy": "Listed guide first. Every guide-content read used the specified measurement Python and read_guide.py; full-file reads had no suppressed or truncated output. No guide search or direct content read was used.",
+  "checks": [
+    {
+      "name": "Guide citations were actually read",
+      "pass": true,
+      "detail": "17 guide links, each in the invoked-read record."
+    },
+    {
+      "name": "Cited guide files exist",
+      "pass": true,
+      "detail": "Existence checks only; no direct guide-content reads."
+    },
+    {
+      "name": "Requested answer coverage",
+      "pass": true,
+      "detail": "Author coverage check of the four requested subjects; not semantic or independent verification."
+    },
+    {
+      "name": "Project file inventory unchanged in scope",
+      "pass": true,
+      "detail": "Only LOCAL_SCOPE.txt was present before and after; no project writes were made."
+    }
+  ],
+  "result": "PASS",
+  "failures": [],
+  "limitations": [
+    "This is author verification of a documentation-use answer, not independent review or production verification.",
+    "No application code was supplied or implemented; project/ contained only LOCAL_SCOPE.txt. No actual application conformance or contract pilot was assessed.",
+    "Guide examples and suggested pilot acceptance checks were read/recommended, not executed as an application trial.",
+    "Some helper output displayed replacement characters at dash separators in stable-handle ranges. Named obligations and conditional concerns were available in full at their owning document.",
+    "No formal project binding, approved decision, publication, release or deployment was created."
+  ],
+  "confinement_attestation": {
+    "complied": true,
+    "statement": "All task file access and writes stayed within this capsule, apart from invoking the explicitly specified measurement Python runtime. Did not access source checkout, memory, other chats/capsules, network, rubric, accounts or credentials; did not spawn agents. No guide/helper/read-log modifications were made. The required Codex running-summary tool updated task UI only and was not used to retrieve outside context."
+  },
+  "artifacts": {
+    "answer": "output/answer.md",
+    "evidence": "output/evidence.json",
+    "reproducible_writer_and_checks": "output/finish_trial.py",
+    "answer_sha256": "75155f43bad3f112a8fcd910cda183a7d9de59de0b240dc08322016e97ed1576",
+    "answer_word_count": 826
+  },
+  "post_write_verification": {
+    "result": "PASS",
+    "evidence_json_reloaded": true,
+    "answer_hash_matched": true,
+    "guide_read_count": 19,
+    "check_count": 4,
+    "independent": false
+  }
+}

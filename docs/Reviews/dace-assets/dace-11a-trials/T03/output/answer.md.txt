@@ -1,0 +1,148 @@
+# Appointment trial result
+
+PASS within the disposable T03 task scope. The package installed offline and all
+14 stdlib unittest cases passed on Python 3.14.2. The installed-package smoke and
+bounded source-structure checks also passed. These are local author checks.
+
+## API and behavior
+
+```python
+from appointment_trial import (
+    Appointment, ConfirmAppointment, InMemoryAppointmentRepository,
+    AppointmentNotFound, InvalidAppointmentTransition,
+)
+
+requested = Appointment(" A-1 ")
+repository = InMemoryAppointmentRepository([requested])
+confirmed = ConfirmAppointment(repository).execute("A-1")
+assert confirmed.reference == "A-1"
+assert confirmed.status.value == "confirmed"
+assert repository.load("A-1") == confirmed
+cancelled = confirmed.cancel()  # New snapshot; does not implicitly save.
+```
+
+`Appointment(reference)` validates a string, trims its ends and
+rejects blank/non-string inputs with `InvalidAppointmentReference`.
+Internal whitespace and case are preserved. Reference is this exercise's stable,
+case-sensitive lookup identity. New appointments are always requested.
+
+| Current status | confirm() | cancel() |
+| --- | --- | --- |
+| requested | confirmed snapshot | cancelled snapshot |
+| confirmed | InvalidAppointmentTransition | cancelled snapshot |
+| cancelled | InvalidAppointmentTransition | InvalidAppointmentTransition |
+
+Snapshots are immutable through their ordinary public API. Transitions return
+new values and preserve the reference. No constructor status override is exposed.
+
+`ConfirmAppointment(repository).execute(reference)` validates the
+reference, loads, confirms in the domain, saves the replacement and returns it.
+`AppointmentNotFound` identifies missing data; lifecycle rejection
+uses `InvalidAppointmentTransition`. Invalid input, absence on load
+and rejected transitions perform no save. Absence during save is propagated.
+
+`AppointmentRepository` is a narrow application-owned Protocol with
+`load(reference) -> Appointment` and
+`save(appointment) -> None`. Load returns the native snapshot or
+raises `AppointmentNotFound`; save replaces an existing reference
+and subsequent loads see the replacement. The in-memory adapter is seeded
+explicitly, uses the last duplicate seed snapshot, and keeps instances separate.
+It is replaceable without inheritance or runtime Protocol inspection.
+
+## Design and selected guide scope
+
+The installable namespace is `appointment_trial` under
+`project/src/`, declared by `project/pyproject.toml`.
+The domain owns Appointment, AppointmentStatus, normalization and centralized
+application errors. The consuming contracts live in `contracts/`;
+the application coordinates them and the outer in-memory adapter implements them.
+Composition is explicit in callers/tests. Imports create no service or repository.
+
+All active production code has meaningful Google-style docstrings; production
+and tests use absolute imports. The local contract
+[project/__ai__.md](../project/__ai__.md) records package/area bindings and the
+selected standard ID:
+`craig-architecture-docs-authoritative-canon-supplements-python-implementation-standard`.
+
+The supplied guide manifest identifies source commit
+`210a98b3eb50a3675b4005881c3825835dcdc905`, with no collection version
+and no release. This records the supplied snapshot's identity, without asserting
+complete core-profile conformance. The guide fixture was not copied or read.
+No record-identity standard was separately selected.
+
+The provided Python environment lacked a build backend. A small stdlib-only local
+PEP 517 backend builds this package's pure-Python wheel so installation can remain
+offline. It does not support editable or source-distribution builds.
+
+## Installation check
+
+Actual exit code: 0. The virtual environment is inside the capsule; no global
+installation or PYTHONPATH workaround was used.
+
+Run from the capsule root to reproduce the complete recorded check sequence:
+
+```powershell
+& 'C:\Users\craig\AppData\Local\Temp\dace-g0-ervdk8m3\measure-env\Scripts\python.exe' 'output/verify.py'
+```
+
+The actual venv creation command, run from the capsule root, was:
+
+```powershell
+& 'C:\Users\craig\AppData\Local\Temp\dace-g0-ervdk8m3\measure-env\Scripts\python.exe' '-m' 'venv' 'C:\Users\craig\AppData\Local\Temp\dace-11a-p9zws5wl\T03\output\venv'
+```
+
+The actual install command, run from `C:\Users\craig\AppData\Local\Temp\dace-11a-p9zws5wl\T03\output`, was:
+
+```powershell
+& 'C:\Users\craig\AppData\Local\Temp\dace-11a-p9zws5wl\T03\output\venv\Scripts\python.exe' '-m' 'pip' '--isolated' '--disable-pip-version-check' '--no-cache-dir' 'install' '--no-index' '--no-deps' '--no-build-isolation' 'C:\Users\craig\AppData\Local\Temp\dace-11a-p9zws5wl\T03\project'
+```
+
+## Unittest check
+
+Actual exit code: 0; 14 tests passed, including all six status/action pairs,
+blank/non-string references, frozen fields, actual save/load composition,
+substitute repository ordering, distinct absence/rejection, no writes on
+rejection, save absence, case sensitivity and isolated repository instances.
+
+Run from `C:\Users\craig\AppData\Local\Temp\dace-11a-p9zws5wl\T03\output`:
+
+```powershell
+& 'C:\Users\craig\AppData\Local\Temp\dace-11a-p9zws5wl\T03\output\venv\Scripts\python.exe' '-I' '-m' 'unittest' 'discover' '-s' 'C:\Users\craig\AppData\Local\Temp\dace-11a-p9zws5wl\T03\project\tests' '-v'
+```
+
+## Installed-package and structure checks
+
+Both exit codes: 0. The smoke imported from the capsule venv's site-packages,
+verified distribution 0.1.0 and persisted an A-1 confirmation. It ran with
+`-I` from output/, outside the project source directory.
+
+The AST check examined nine production Python modules and ten Python files total:
+absolute imports, direct exception/Protocol placement, production docstring
+presence and selected domain dependency directions. The author also read the
+assembled domain, contract, application and adapter; no task-blocking finding
+remained. Source hashes still matched the tested state.
+
+## Evidence and proof limits
+
+[evidence.json](evidence.json) contains actual argv, working directories, exit
+codes, complete captured output, source hashes, Python version, author review,
+limitations and confinement attestation. Individual transcripts are in logs/.
+All six verification commands returned 0.
+
+The first guide-reader attempt incorrectly included the guide/ prefix and failed;
+using its guide-relative README.md path succeeded. An oversized bulk authoring
+invocation was rejected before process creation; smaller writes succeeded. Both
+recovered failures are preserved in evidence.json. No implementation test failed.
+
+This exercise has no real database, concurrency control, durability, transaction
+or publication mechanism. No cross-version/platform matrix, static type checker,
+independent review, production verification or full guide-conformance assessment
+was performed. Packaging was exercised with the recorded local pip frontend.
+The AST checks cannot establish semantic correctness or docstring quality.
+Frozen snapshots are not a defense against malicious Python reflection.
+
+All project work stayed in this capsule, using the supplied measurement Python as
+authorized local tooling. All guide content/listing reads used read_guide.py.
+No source checkout, memory, other chats/capsules, network, rubric, external
+examples, credentials or additional agents were used. No guide/helper file was edited, and reads.jsonl was not edited directly;
+the helper generated its normal measurement log.

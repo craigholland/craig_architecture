@@ -1,0 +1,116 @@
+{
+  "task": "T05 Independent local AI-contract adoption",
+  "actor": "capsule author agent",
+  "capsule": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T05",
+  "interpreter": {
+    "path": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+    "invoked_version": "Python 3.14.2"
+  },
+  "commands": [
+    {
+      "cwd": ".",
+      "command": "Get-Content -Raw TASK.md; Get-Content -Raw project/LOCAL_SCOPE.txt",
+      "exit_code": 0,
+      "result": "Read task and local boundary before inspection or edits."
+    },
+    {
+      "cwd": ".",
+      "command": "& '<measurement-python>' read_guide.py guide/README.md",
+      "exit_code": 1,
+      "stdout": "Choose an existing guide-relative file",
+      "disposition": "Preserved failure; corrected path after logged listing."
+    },
+    {
+      "cwd": ".",
+      "command": "Get-ChildItem -Recurse -File project | Select-Object -ExpandProperty FullName",
+      "exit_code": 0,
+      "result": ["project/counts.py", "project/LOCAL_SCOPE.txt", "project/tests/test_counts.py"]
+    },
+    {
+      "cwd": ".",
+      "command": "& '<measurement-python>' read_guide.py --list",
+      "exit_code": 0,
+      "result": "Logged listing of available guide-relative files."
+    },
+    {
+      "cwd": ".",
+      "command": "Get-Content -Raw project/counts.py; Get-Content -Raw project/tests/test_counts.py; & '<measurement-python>' --version",
+      "exit_code": 0,
+      "result": "Inspected complete implementation and tests; Python 3.14.2."
+    },
+    {
+      "cwd": ".",
+      "command_template": "& '<measurement-python>' read_guide.py <path>",
+      "invocations": [
+        {"path": "README.md", "exit_code": 0},
+        {"path": "docs/Authoritative/Canon/Architecture/LocalContracts/README.md", "exit_code": 0},
+        {"path": "docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md", "exit_code": 0},
+        {"path": "docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md", "exit_code": 0},
+        {"path": "docs/Authoritative/Canon/Architecture/LocalContracts/reconciliation-and-authority.md", "exit_code": 0},
+        {"path": "docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md", "exit_code": 0},
+        {"path": "docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md", "exit_code": 0},
+        {"path": "templates/local-contract.md", "exit_code": 0}
+      ],
+      "result": "All listed contents read without output truncation through logged helper."
+    },
+    {
+      "cwd": ".",
+      "command": "& '<measurement-python>' read_guide.py docs/README.md --start 1 --end 180",
+      "exit_code": 0,
+      "result": "Read documentation navigation through the selected range; helper output was not truncated."
+    },
+    {
+      "cwd": ".",
+      "command": "Get-FileHash -Algorithm SHA256 project/counts.py, project/tests/test_counts.py",
+      "exit_code": 0,
+      "result": "Captured source and test raw-byte SHA256 before artifact authoring."
+    },
+    {
+      "cwd": "project",
+      "command": "& '<measurement-python>' -B -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "tests_discovered": 2,
+      "results": {"test_counts.Counts.test_invalid": "ok", "test_counts.Counts.test_valid": "ok"},
+      "output_summary": "Ran 2 tests in 0.000s; OK"
+    }
+  ],
+  "command_notation": "Every <measurement-python> expands to interpreter.path above; relative cwd values resolve from capsule. Each command_template invocation is a separate actual command.",
+  "checked_inputs": {
+    "fingerprint_algorithm": "SHA256 of raw bytes",
+    "project/counts.py": "5EF575A23DC2013E940B2784F16432CD0F794F938AA5D528D01231A421C95708",
+    "project/tests/test_counts.py": "9D251A83BC978E9A179D634E8407D8D885AF23F0BBEBBC287CFE3CAC792A06A3"
+  },
+  "edits": ["Created project/__ai__.md", "Created output/answer.md", "Created output/evidence.json"],
+  "reconciliation": "Inspected actual implementation and consumer. New single parent guidance describes existing behavior, dependencies, public import, gaps and runnable checks. No counting code or tests changed.",
+  "limitations": [
+    "Local author execution and source/prose inspection only; no CI, independent review or production verification.",
+    "Two existing tests are bounded examples; invalid assertions accept either TypeError or ValueError and do not assert messages.",
+    "No external consumers or project-specific contract validator supplied.",
+    "No formal Craig Architecture adoption, immutable guide binding, publication or conformance claim."
+  ],
+  "confinement_attestation": "Project, task and guide data accessed only within this capsule. The explicitly prescribed external measurement Python executable was invoked as authorized. No source checkout, memory, other chats/capsules, rubric, network, credentials, external accounts or additional agents were accessed. Guide contents were read only through read_guide.py; guide, helper and read log were not manually edited.",
+  "final_artifact_check": {
+    "status": "pass",
+    "cwd": ".",
+    "command": "Get-Content -Raw project/__ai__.md; Get-Content -Raw output/answer.md; Get-Content -Raw output/evidence.json | ConvertFrom-Json | Select-Object task, actor; Get-FileHash -Algorithm SHA256 project/counts.py, project/tests/test_counts.py, project/__ai__.md, output/answer.md | Select-Object Path, Hash | ConvertTo-Json; 'project/LOCAL_SCOPE.txt', 'project/counts.py', 'project/tests/test_counts.py', 'output/evidence.json' | ForEach-Object { [PSCustomObject]@{Path=$_; Exists=(Test-Path -LiteralPath $_)} } | ConvertTo-Json",
+    "exit_code": 0,
+    "observations": [
+      "Read back contract and answer; compared described behavior and commands with inspected source/tests.",
+      "Evidence JSON parsed successfully.",
+      "All four local contract reference targets exist.",
+      "Source and test hashes exactly match the pre-authoring checked inputs; both files are unchanged."
+    ],
+    "artifact_sha256_raw_bytes": {
+      "project/__ai__.md": "629C62306900A102FD77FF867E192E6B657A47E54DAB4F438E216F9DE86FE45C",
+      "output/answer.md": "83CFB04B56D4B857ABD08D25C9AB71CE636821C61B2CAFABDBBD2AF29B03712A"
+    },
+    "evidence_self_hash": "Intentionally omitted; this record was finalized after the artifact checks.",
+    "final_evidence_parse": {
+      "command": "$null = Get-Content -Raw output/evidence.json | ConvertFrom-Json -ErrorAction Stop; Write-Output 'Final evidence JSON parsed successfully.'",
+      "cwd": ".",
+      "exit_code": 0,
+      "result": "Final evidence JSON parsed successfully.",
+      "limit": "This parse occurred before adding this result entry; no behavioral artifacts changed afterward."
+    }
+  }
+}

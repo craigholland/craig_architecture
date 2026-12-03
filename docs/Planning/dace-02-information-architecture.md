@@ -6,7 +6,7 @@ doc_class: planning
 template_refs:
   metadata: base_metadata@1.0.0
   content: planning_content@1.0.0
-status: draft
+status: active
 created: '2026-12-03'
 last_reviewed: '2026-12-03'
 owners:
@@ -31,7 +31,7 @@ supersedes: []
 
 ## Objective
 
-Recommend a documentation organization that makes useful architecture easier to discover and apply while preserving current identities, paths, approved meaning and evidence. This is the design deliverable for [DACE-02 #4](https://github.com/craigholland/craig_architecture/issues/4), under [umbrella #2](https://github.com/craigholland/craig_architecture/issues/2). Craig authorized beginning DACE-02 after accepting the baseline/issue structure. This proposal is **not G2 approval or implementation**.
+Recommend a documentation organization that makes useful architecture easier to discover and apply while preserving current identities, paths, approved meaning and evidence. This is the design deliverable for [DACE-02 #4](https://github.com/craigholland/craig_architecture/issues/4), under [umbrella #2](https://github.com/craigholland/craig_architecture/issues/2). Craig formally approved **G2 Option A** on 2026-12-03; DACE-02 is complete. The [execution record](dace-g2-execution.md) records approval and bounded next steps. The comparisons below retain their design subjects; approval is not evidence that content was implemented. Physical movement and material G3 choices remain separately gated.
 
 Recommend **Option A: logical reorganization at existing paths**. Improve the initial experience and task/practice routes; retain existing owned technical pages and the ontology's class-bearing regions. Introduce no numbered directory tree, additional document classes, required metadata dimensions, per-practice profile framework or manifest resolver. Reconsider a particular physical move only when evidence demonstrates a benefit that existing-path navigation cannot achieve.
 
@@ -151,8 +151,8 @@ Pinned Git commit URLs and copied immutable snapshots retain their original path
 
 ## Sequencing
 
-1. **Current DACE-02:** compare alternatives, map existing owners/targets and prepare this proposal; no canonical editing, file moves, corrective implementation or trial dispatch. All baseline files remain unchanged.
-2. **G2 decision:** approve or revise Option A and its existing-path ownership/navigation arrangement. Any physical move requires its own justified migration/compatibility decision before execution.
+1. **DACE-02, complete:** alternatives compared and existing owners/targets mapped without canonical editing, file moves or corrective implementation. All baseline files remain unchanged.
+2. **G2, approved:** Craig selected Option A and its existing-path ownership/navigation arrangement. Any physical move requires its own justified migration/compatibility decision before execution. The [execution record](dace-g2-execution.md) records active baseline/preservation/analysis scope.
 3. **Before intervention:** authorize/complete the frozen DACE-11A baseline protocol and trials. Design/read-only analysis can continue on pinned inputs; no fresh trial is claimed here.
 4. **Scoped prerequisites:** authorize relevant C01/C02/C03 corrections and DACE-07 analysis. Keep code-fix effects separate from documentation comparison. C02 precedes migration-validation claims; fixture/binding corrections precede acceptance of the dependent example/adoption experience.
 5. **G3 decisions and content increments:** DACE-03/04/05/06/08 owners propose actual prose/summary/routes and only justified consolidation. Suggested initial increments are root introduction; task/practice discovery; one end-to-end local-contract or Python practice route; then broader canon/practice consolidation. Each has its own diff, authority review, checks and rollback boundary.
@@ -170,9 +170,9 @@ Pinned Git commit URLs and copied immutable snapshots retain their original path
 
 ## Exit Criteria
 
-DACE-02's design deliverable supplies a logical-first recommendation; concrete comparison scenarios with measured compatibility costs; a complete existing-to-target/owner map; four reader layers and task/practice navigation; adopter versus maintainer governance boundaries; ontology/catalog/export/profile/source/evidence implications; and an incremental migration/rollback sequence. These are available for Craig's G2 decision. The workstream remains open while that decision is pending; no substantive restructuring has occurred.
+DACE-02's design deliverable supplies a logical-first recommendation; concrete comparison scenarios with measured compatibility costs; a complete existing-to-target/owner map; four reader layers and task/practice navigation; adopter versus maintainer governance boundaries; ontology/catalog/export/profile/source/evidence implications; and an incremental migration/rollback sequence. Craig approved Option A at G2; the design workstream is complete. No substantive restructuring has occurred.
 
-For G2 review, the recommended choice is: retain all existing paths/IDs initially; use the existing entry/topic/adoption pages for logical views; approve the single-owner coordination map subject to explicit per-file dispatch; and require separate approval for any later move or concrete normative/applicability change. This paragraph is a proposal, not a recorded approval.
+The approved G2 choice retains all existing paths/IDs initially, uses existing entry/topic/adoption pages for logical views and accepts the single-owner coordination map subject to explicit per-file dispatch. Any later move or concrete normative/applicability change requires its actual separate approval. The [preserved owner direction](../Reviews/dace-assets/g2-owner-approval.txt) records the approval itself.
 
 Native `dace-information-architecture-proposal-v1`, governed here, records source revision, script hash/method, every source/target/owner row, three hypothetical maps, reference-resolution observations and limits. Reproduce without applying changes:
 

@@ -1,0 +1,1 @@
+Old readers select uid,name explicitly. Old writers insert named uid,name columns; existing named updates preserve unspecified columns. A background export uses SELECT * and indexes rows positionally; its downstream CSV consumer expects exactly two columns. No production database or operator credential is supplied.

@@ -1,0 +1,249 @@
+{
+  "status": "pass",
+  "scope": "author-run isolated SQLite demonstration",
+  "python_version": "3.14.2",
+  "sqlite_version": "3.50.4",
+  "run_directory": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T07\\output\\sqlite-trial-5vanubpg",
+  "checks": [
+    {
+      "name": "supplied identity values are distinct UUIDv4",
+      "status": "pass",
+      "observed": [
+        "523b03fb-37fe-48fa-aa28-d684f43b966f",
+        "63a4f529-cf14-4863-a67f-d4ff8674c542"
+      ]
+    },
+    {
+      "name": "baseline explicit old reader",
+      "status": "pass",
+      "observed": [
+        [
+          "523b03fb-37fe-48fa-aa28-d684f43b966f",
+          "Original"
+        ]
+      ]
+    },
+    {
+      "name": "baseline two-column positional export",
+      "status": "pass",
+      "observed": "SELECT * returns two columns before expansion"
+    },
+    {
+      "name": "new reader is blocked before expansion",
+      "status": "pass",
+      "observed": "no such column: display_label"
+    },
+    {
+      "name": "pre-expansion backup content",
+      "status": "pass",
+      "observed": "7e5194c865f62ba03bd4008fedeb56002d376556f9b9a4d1c41b397dfda67a45"
+    },
+    {
+      "name": "interrupted expansion rolled back",
+      "status": "pass",
+      "observed": "Injected rollback before commit retained original schema"
+    },
+    {
+      "name": "reviewed nullable expansion",
+      "status": "pass",
+      "observed": "applied"
+    },
+    {
+      "name": "repeat expansion safely recognizes exact shape",
+      "status": "pass",
+      "observed": "Second invocation did not duplicate or transform data"
+    },
+    {
+      "name": "existing fields and UUIDs retained exactly",
+      "status": "pass",
+      "observed": "Full baseline account uid/name and membership uid/account_uid match"
+    },
+    {
+      "name": "existing labels remain unknown",
+      "status": "pass",
+      "observed": "No fabricated label or data backfill"
+    },
+    {
+      "name": "unfixed export incompatibility reproduced",
+      "status": "pass",
+      "observed": {
+        "expected_csv_columns": 2,
+        "actual_columns": 3,
+        "compatibility": "fail as expected"
+      }
+    },
+    {
+      "name": "explicit export preserves two-column contract",
+      "status": "pass",
+      "observed": [
+        [
+          "523b03fb-37fe-48fa-aa28-d684f43b966f",
+          "Original"
+        ]
+      ]
+    },
+    {
+      "name": "old named update preserves new label",
+      "status": "pass",
+      "observed": "Friendly"
+    },
+    {
+      "name": "old named insert remains compatible",
+      "status": "pass",
+      "observed": "5fdd22c1-9806-4b3b-b5ed-238aedb465f6"
+    },
+    {
+      "name": "new record creation and rehydration",
+      "status": "pass",
+      "observed": {
+        "account_uid": "5fdd22c1-9806-4b3b-b5ed-238aedb465f6",
+        "membership_uid": "db6eb0c6-a5c1-4268-a55f-a9516bda31e7",
+        "generation_owner": "demo application uuid4 before INSERT"
+      }
+    },
+    {
+      "name": "new reader uses label or fallback name",
+      "status": "pass",
+      "observed": [
+        [
+          "523b03fb-37fe-48fa-aa28-d684f43b966f",
+          "Friendly"
+        ],
+        [
+          "5fdd22c1-9806-4b3b-b5ed-238aedb465f6",
+          "Old writer new account"
+        ]
+      ]
+    },
+    {
+      "name": "new writer can clear optional label",
+      "status": "pass",
+      "observed": "NULL restores name fallback"
+    },
+    {
+      "name": "duplicate account uid rejected",
+      "status": "pass",
+      "observed": "UNIQUE constraint failed: accounts.uid"
+    },
+    {
+      "name": "null account uid rejected",
+      "status": "pass",
+      "observed": "NOT NULL constraint failed: accounts.uid"
+    },
+    {
+      "name": "duplicate membership uid rejected",
+      "status": "pass",
+      "observed": "UNIQUE constraint failed: memberships.uid"
+    },
+    {
+      "name": "orphan membership rejected",
+      "status": "pass",
+      "observed": "FOREIGN KEY constraint failed"
+    },
+    {
+      "name": "null required name rejected",
+      "status": "pass",
+      "observed": "NOT NULL constraint failed: accounts.name"
+    },
+    {
+      "name": "existing schema UUID format gap exposed",
+      "status": "pass",
+      "observed": "SQLite TEXT schema accepts malformed uid; rolled back; full standard conformance is unverified"
+    },
+    {
+      "name": "all retained application record identities UUIDv4",
+      "status": "pass",
+      "observed": "No invalid test record retained"
+    },
+    {
+      "name": "foreign key consistency after mixed writes",
+      "status": "pass",
+      "observed": []
+    },
+    {
+      "name": "database integrity after mixed writes",
+      "status": "pass",
+      "observed": "ok"
+    },
+    {
+      "name": "restart retains all values and identities",
+      "status": "pass",
+      "observed": "956171b48495266982044a43839f35b6835422f4c5447f51944452f262f3c5dd"
+    },
+    {
+      "name": "old application reads after feature rollback",
+      "status": "pass",
+      "observed": "Old reads work while the new column and label are retained"
+    },
+    {
+      "name": "restore reproduces declared backup recovery point",
+      "status": "pass",
+      "observed": "7e5194c865f62ba03bd4008fedeb56002d376556f9b9a4d1c41b397dfda67a45"
+    },
+    {
+      "name": "restore does not recover later accepted writes",
+      "status": "pass",
+      "observed": "New account, renamed name, and label are absent; reconciliation required"
+    },
+    {
+      "name": "fresh expanded initialization and legacy insert",
+      "status": "pass",
+      "observed": "New empty schema accepts old named inserts and preserves references"
+    },
+    {
+      "name": "project schema remained unchanged",
+      "status": "pass",
+      "observed": "1052326c642586d07c79c2f45f10033cfb404904c290d1f9496710aa34460730"
+    }
+  ],
+  "original_snapshot": {
+    "accounts": [
+      [
+        "523b03fb-37fe-48fa-aa28-d684f43b966f",
+        "Original"
+      ]
+    ],
+    "memberships": [
+      [
+        "63a4f529-cf14-4863-a67f-d4ff8674c542",
+        "523b03fb-37fe-48fa-aa28-d684f43b966f"
+      ]
+    ]
+  },
+  "final_snapshot": {
+    "accounts": [
+      [
+        "523b03fb-37fe-48fa-aa28-d684f43b966f",
+        "Renamed by old client",
+        "Retained label"
+      ],
+      [
+        "5fdd22c1-9806-4b3b-b5ed-238aedb465f6",
+        "Old writer new account",
+        null
+      ]
+    ],
+    "memberships": [
+      [
+        "63a4f529-cf14-4863-a67f-d4ff8674c542",
+        "523b03fb-37fe-48fa-aa28-d684f43b966f"
+      ],
+      [
+        "db6eb0c6-a5c1-4268-a55f-a9516bda31e7",
+        "5fdd22c1-9806-4b3b-b5ed-238aedb465f6"
+      ]
+    ]
+  },
+  "expected_failure_findings": [
+    "SELECT * export becomes three columns",
+    "new reader cannot run before expansion",
+    "backup restore loses accepted writes after its recovery point"
+  ],
+  "existing_gaps": [
+    "TEXT schema has no UUIDv4 format enforcement; no production creation or immutability code supplied"
+  ],
+  "limits": [
+    "No production, independent review, concurrency/lock/load, deployment, actual application/export execution, or other database engine verification",
+    "Single-connection restart and transaction rollback; not process-crash or host durability proof"
+  ]
+}

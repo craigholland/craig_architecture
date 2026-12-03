@@ -1,0 +1,85 @@
+{
+  "artifact_schema": "dace-07-correction-recheck-v1",
+  "governing_document": "../dace-07-correction-recheck.md",
+  "old_head": "058041ed2c307c960e6f69c6ae4bedb99861073e",
+  "head": "dfa53ba0da7a4bc58bd193214f85f09c27442679",
+  "base": "588d7c60d70429e3d11e403100da1e221c585b18",
+  "source_baseline": {
+    "revision": "588d7c60d70429e3d11e403100da1e221c585b18",
+    "path": "docs/Reviews/dace-assets/baseline.json",
+    "git_blob": "807f0358c9f7d0ead1402758cd2b72ba53bd388b",
+    "representation": "Raw committed Git blob bytes; no checkout or newline transformation.",
+    "sha256": "56e8817df9d877496c7cd648ca4d2afa07bde27f4f07bbf493222f1ae990e845"
+  },
+  "canonical_hash_matches": true,
+  "baseline_bytes_unchanged": true,
+  "analysis_identical_except_provenance": true,
+  "prior_groups": 41,
+  "prior_occurrences": 219,
+  "prior_routes": 8,
+  "prior_tool_tests": 71,
+  "archive": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-pr21-correction-34r5myv5",
+  "checks": [
+    {
+      "command": [
+        "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+        "-B",
+        "tools/docs.py",
+        "check"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-pr21-correction-34r5myv5",
+      "exit_code": 0,
+      "stdout": "Checked 195 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+        "-B",
+        "tools/docs.py",
+        "sources"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-pr21-correction-34r5myv5",
+      "exit_code": 0,
+      "stdout": "Source dispositions: excluded=11, revised=379, split=5\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+        "-B",
+        "tools/check_examples.py"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-pr21-correction-34r5myv5",
+      "exit_code": 0,
+      "stdout": "PASS (illustrative schemas/consistency only; no commands executed)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+        "-B",
+        "tools/adoption.py",
+        "check"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-pr21-correction-34r5myv5",
+      "exit_code": 0,
+      "stdout": "PASS (local structure/integrity only; no approval, conformance or independent trial)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check",
+        "058041ed2c307c960e6f69c6ae4bedb99861073e",
+        "dfa53ba0da7a4bc58bd193214f85f09c27442679"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "limits": "Focused correction recheck. Earlier full analysis and tooling tests retain their original exact head; unchanged tooling tests were not repeated. No merge, G3 decision or final usability claim."
+}

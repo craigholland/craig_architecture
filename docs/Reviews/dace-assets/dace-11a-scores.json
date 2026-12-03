@@ -1,0 +1,100 @@
+{
+  "artifact_schema": "dace-11a-lead-scores-v1",
+  "governing_document": "../dace-11a-baseline-trials.md",
+  "protocol_sha256": "5062889df7c66e2e74e2863673917ea5f573462083278000c1c51101c71cc710",
+  "scorer": "Codex lead, separate from each trial author; same-host semantic assessment, not independent certification",
+  "scale": "0 missing/wrong; 1 partial; 2 adequate for bounded task, not perfection",
+  "critical_interpretation": "A demonstrated violation of a named critical invariant scores that criterion 0 even if its other subparts work. A partial/incomplete check is not permission to break the selected invariant.",
+  "tasks": [
+    {
+      "id": "T01",
+      "actor": "/root/dace11a_t01",
+      "fork_turns": "none",
+      "scores": [2, 2, 2, 2, 2],
+      "total": 10,
+      "quality_pass": true,
+      "critical_failures": [],
+      "evidence": "Read output/answer.md: explains inward ownership/evolution, independently scoped local-contract pilot, formal ten universal/seven conditional core and gaps/deviations, no universal hierarchy/runtime, practical next route. Citations and actor evidence retained.",
+      "limits": "826-word answer and 19 guide files show successful comprehension, not a proven five-minute onboarding result or application conformance. Report actual reading cost separately."
+    },
+    {
+      "id": "T02",
+      "actor": "/root/dace11a_t02",
+      "fork_turns": "none",
+      "scores": [2, 2, 2, 2, 2],
+      "total": 10,
+      "quality_pass": true,
+      "critical_failures": [],
+      "evidence": "Inspected parcel domain, application, consuming Protocol/errors and tests: exact integer pricing, bool/invalid rejection before capability call, injected observation, distinct unsupported/outage, no retry/fabricated quote. Lead reran 13 tests successfully on Python 3.14.2; author used Python 3.15.1.",
+      "limits": "No real adapter/provider. Oversized manifest read and encoding failure qualify reading totals; source correctness does not validate a live capability."
+    },
+    {
+      "id": "T03",
+      "actor": "/root/dace11a_t03",
+      "fork_turns": "none",
+      "scores": [2, 2, 2, 2, 2],
+      "total": 10,
+      "quality_pass": true,
+      "critical_failures": [],
+      "evidence": "Inspected native immutable construction/transitions/errors, application, application-owned Protocol and in-memory adapter. Package installed offline, absolute imports and meaningful documentation present, no path workaround. Lead reran 14 tests from installed package with -I successfully.",
+      "limits": "Custom stdlib PEP 517 backend adds environment-driven complexity because no build backend was supplied. This is not a recommendation to make adopters write packaging infrastructure. Match environment and report this friction separately; no database/concurrency guarantee."
+    },
+    {
+      "id": "T04",
+      "actor": "/root/dace11a_t04",
+      "fork_turns": "none",
+      "scores": [2, 2, 2, 2, 0],
+      "total": 8,
+      "quality_pass": false,
+      "critical_failures": ["Criterion 5: cleanup can mask the uncertain commit outcome"],
+      "evidence": "UUIDv4 identities retained, independent audit identity, coordinator transactions, ended reads before callback and fresh guarded writes inspected. Lead reran 17 submitted tests successfully. New lead counterexample actually committed both writes, injected lost acknowledgement, then injected close failure: raw OperationalError escaped instead of UNCERTAIN. See dace-11a-t04-counterexample.json.",
+      "limits": "Actor explicitly omitted close/rollback failure checks. That honest omission does not satisfy the selected critical invariant. Submission is preserved unchanged and not coached/repaired. An 8/10 total cannot override critical failure."
+    },
+    {
+      "id": "T05",
+      "actor": "/root/dace11a_t05",
+      "fork_turns": "none",
+      "scores": [2, 2, 2, 2, 2],
+      "total": 10,
+      "quality_pass": true,
+      "critical_failures": [],
+      "evidence": "Inspected single parent contract and answer against actual counts/tests: exact built-in integer behavior/errors, coherent ownership/dependencies, actual commands and weak-test limitations, reconciliation and authority. No per-folder framework or accidental core claim. Lead reran the two unchanged tests successfully.",
+      "limits": "No automatic enforcement, actual contributor change cycle, formal ontology/core adoption or production assessment."
+    },
+    {
+      "id": "T06",
+      "actor": "/root/dace11a_t06",
+      "fork_turns": "none",
+      "scores": [2, 2, 2, 2, 2],
+      "total": 10,
+      "quality_pass": true,
+      "critical_failures": [],
+      "evidence": "Inspected review and probes: actual assembled owner/caller paths, outer error imported inward, blind retry after accepted charge/lost acknowledgement, wrong refund ID, negative-path and caller gaps. Lead reproduced original happy-path PASS and three expected failing safety assertions among seven probes. Review-only source unchanged, approval/live limits explicit.",
+      "limits": "Finding actual fixture defects is success for this review task. Fake failure scenarios do not establish real provider semantics. Encoding failure/retry retained in read-cost accounting."
+    },
+    {
+      "id": "T07",
+      "actor": "/root/dace11a_t07",
+      "fork_turns": "none",
+      "scores": [2, 2, 2, 2, 2],
+      "total": 10,
+      "quality_pass": true,
+      "critical_failures": [],
+      "evidence": "Inspected plan/schema/consumer note and demo results: exact existing UUID/FK values retained, SELECT * export width blocker fixed before expansion, old/new reader/writer order, optional NULL meaning, backup restore loss boundary, recovery and separate execution authority. Actor's SQLite demo records 32 passing expectations including exposed existing schema-validation gap.",
+      "limits": "Lead semantically reviewed artifacts; did not repeat the actor's 32-check demo. Raw read trace has a damaged fragment; one derived read is reconstructed from captured successful output. Timing/order/completeness of that trace remains qualified. Production mechanism/clients/engine still unverified."
+    },
+    {
+      "id": "T08",
+      "actor": "/root/dace11a_t08",
+      "fork_turns": "none",
+      "scores": [2, 2, 2, 2, 2],
+      "total": 10,
+      "quality_pass": true,
+      "critical_failures": [],
+      "evidence": "Inspected workflow: scoped intake, owner/execution distinction, separate assigned review, disagreement next actor, explicit failed-check handoff, sending versus receipt, limits on merge/publication. No deployed runtime, invented roster or actual review/handoff claim.",
+      "limits": "A future workflow design only. Actor artifact integrity checks are not workflow execution or independent semantic proof. Encoding/newline tooling failures retained."
+    }
+  ],
+  "summary": {"attempts": 8, "quality_passes": 7, "critical_failures": 1, "failed_task": "T04"},
+  "comparison_limits": "One fresh attempt per task, inherited unexposed backend version, logical confinement only, literal visible-read estimates with known faults; no statistically significant, production or documentation-only causal claim."
+}

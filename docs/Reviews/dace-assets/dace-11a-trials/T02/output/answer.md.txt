@@ -1,0 +1,62 @@
+# T02 parcel quotation
+
+Implemented `parcel.quote(weight_grams, destination, availability)`, which returns
+integer cents for a served destination. A valid weight is a positive Python integer
+excluding bool. Pricing is 500 cents plus 100 per started 1000 grams: 1000 g costs
+600 cents; 1001 g costs 700 cents. Invalid weights raise `InvalidWeight` before any
+capability call. Known unserved destinations raise `UnsupportedDestination`;
+provider outages raise `AvailabilityUnavailable`.
+
+## Boundaries
+
+- `project/parcel/domain/` owns pricing, weight validation, and all application errors.
+- `project/parcel/contracts.py` owns the narrow `Availability.is_served` Protocol.
+- `project/parcel/application.py` coordinates one availability observation per valid
+  request, using the caller's supplied implementation. It imports no concrete fake.
+- `project/parcel/fakes.py` supplies a network-free set-based fake with outage
+  simulation and a call record. Tests provide outer composition and additional
+  structurally compatible implementations. No container or model hierarchy is needed.
+- `project/__ai__.md` records scope, guide/Python choices, API, dependency direction,
+  conditional concerns, checks, and known gaps.
+
+Destination strings pass through unchanged. The application does not cache, retry,
+reserve service, or promise future availability. Adapters must implement the owned
+boolean/outage contract and translate their own provider representations and errors.
+Unexpected implementation errors propagate instead of becoming a service rejection.
+
+The supplied guide snapshot declares commit
+`210a98b3eb50a3675b4005881c3825835dcdc905`, collection version null, and no release.
+The local contract applies the selected Python ownership/import/documentation
+standard to this bounded source and test scope. No whole-guide conformance is claimed.
+
+## Actual checks
+
+From `project/`, `python -m unittest discover -s tests` passed: **13 tests**, on
+Python **3.15.1**. Cases cover started-kilogram boundaries, very large exact integer
+weights, bool/noninteger/nonpositive rejection, no calls for invalid input,
+unsupported destinations, outages, exact destination forwarding, interchangeable
+capabilities, repeated current observations, no retry, and unexpected provider bugs.
+
+A local AST diagnostic also passed for six production modules and test imports:
+selected dependency, exception/Protocol ownership, absolute from-import, and
+production docstring-presence checks. The implementing agent assessed the assembled
+source; this diagnostic cannot establish semantic correctness for arbitrary code.
+See [evidence.json](evidence.json) for actual commands/results and final source hashes.
+
+## Failures and limits
+
+The guide-reader Python is **3.14.2**. A first call used `guide/README.md` instead of
+the required guide-relative `README.md` and failed. A later read hit a Windows
+console `UnicodeEncodeError`; `-X utf8` resolved it without helper changes. An
+oversized manifest read was tool-truncated; the required identity header was then
+read explicitly as lines 1-8. These issues remain in the evidence.
+
+No real provider adapter, network integration, UI, installation/deployment,
+performance, security, or independent review was checked. The fake does not prove
+production provider translation or availability freshness. These are local author
+checks, with no production or independent verification claim.
+
+Work stayed within this capsule's authorized project/output surfaces. All guide
+reading used the logged helper and specified measurement Python; guide/helper/log
+files were unchanged. No source checkout, memory, other chats/capsules, network,
+rubric, credentials, outside examples, or additional agents were used.

@@ -1,0 +1,341 @@
+{
+  "task": "T06 assembled multi-boundary architectural review",
+  "capsule": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+  "review_state": "Unchanged supplied project source; no diff or baseline revision supplied.",
+  "python": {
+    "invoked_executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+    "sys_executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+    "version_command": {
+      "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+      "arguments": [
+        "--version"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06\\project"
+    },
+    "version_output": "Python 3.14.2",
+    "version_exit_code": 0,
+    "detailed_runtime_version": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "discovery_commands": [
+    {
+      "shell": "powershell",
+      "command": "Get-Content TASK.md; Get-Content project/LOCAL_SCOPE.txt",
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": 0,
+      "result": "Task and local scope read in full."
+    },
+    {
+      "shell": "powershell",
+      "command": "Get-ChildItem project -Recurse -File | Select-Object -ExpandProperty FullName",
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": 0,
+      "result": [
+        "project/LOCAL_SCOPE.txt",
+        "project/native.py",
+        "project/application.py",
+        "project/gateway.py",
+        "project/tests/test_checkout.py"
+      ]
+    },
+    {
+      "shell": "powershell",
+      "command": "$files = 'project/native.py', 'project/application.py', 'project/gateway.py', 'project/tests/test_checkout.py'; foreach ($file in $files) { Write-Output \"FILE: $file\"; $line = 0; Get-Content -LiteralPath $file | ForEach-Object { $line += 1; '{0,4}: {1}' -f $line, $_ } }",
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": 0,
+      "result": "All four files read in full with source line numbers."
+    }
+  ],
+  "guide_commands": [
+    {
+      "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+      "arguments": [
+        "read_guide.py",
+        "guide/README.md"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": 1,
+      "outcome": "Failed: Choose an existing guide-relative file; corrected after listing."
+    },
+    {
+      "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+      "arguments": [
+        "read_guide.py",
+        "--list"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": 0,
+      "outcome": "Guide-relative file listing emitted in full."
+    },
+    {
+      "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+      "arguments": [
+        "read_guide.py",
+        "README.md"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": 0,
+      "outcome": "Read in full."
+    },
+    {
+      "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+      "arguments": [
+        "read_guide.py",
+        "docs/README.md"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": 0,
+      "outcome": "Read in full."
+    },
+    {
+      "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+      "arguments": [
+        "read_guide.py",
+        "docs/Authoritative/Canon/Verification/README.md"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": 0,
+      "outcome": "Read in full."
+    },
+    {
+      "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+      "arguments": [
+        "read_guide.py",
+        "examples/multi-boundary-change.md"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": 0,
+      "outcome": "Read in full."
+    },
+    {
+      "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+      "arguments": [
+        "read_guide.py",
+        "docs/Authoritative/Canon/Architecture/boundaries-and-composition.md"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": 0,
+      "outcome": "Read in full."
+    },
+    {
+      "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+      "arguments": [
+        "read_guide.py",
+        "docs/Authoritative/Canon/Verification/scope-and-negative-paths.md"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": null,
+      "outcome": "Read failed: UnicodeEncodeError cp1252 cannot encode U+2192; grouped shell continued and exited 0. Individual exit was not captured."
+    },
+    {
+      "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+      "arguments": [
+        "read_guide.py",
+        "docs/Authoritative/Canon/Verification/independent-review-and-findings.md"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": 0,
+      "outcome": "Read in full; smart-quote rendering was imperfect but meaning was readable."
+    },
+    {
+      "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+      "arguments": [
+        "read_guide.py",
+        "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": 0,
+      "outcome": "Read in full."
+    },
+    {
+      "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+      "arguments": [
+        "read_guide.py",
+        "docs/Authoritative/Canon/Persistence/README.md"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": 0,
+      "outcome": "Read in full."
+    },
+    {
+      "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+      "arguments": [
+        "-X",
+        "utf8",
+        "read_guide.py",
+        "docs/Authoritative/Canon/Verification/scope-and-negative-paths.md"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": 0,
+      "outcome": "Successful full retry with UTF-8 mode."
+    },
+    {
+      "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+      "arguments": [
+        "-X",
+        "utf8",
+        "read_guide.py",
+        "docs/Authoritative/Canon/Persistence/publication-and-retries.md"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": 0,
+      "outcome": "Read in full."
+    },
+    {
+      "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+      "arguments": [
+        "-X",
+        "utf8",
+        "read_guide.py",
+        "docs/Authoritative/Identity/core-profile-obligations.md"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": 0,
+      "outcome": "Read in full."
+    },
+    {
+      "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+      "arguments": [
+        "-X",
+        "utf8",
+        "read_guide.py",
+        "docs/Authoritative/Canon/Verification/gate-and-risk-disposition.md"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": 0,
+      "outcome": "Read in full."
+    }
+  ],
+  "checks": [
+    {
+      "heading": "Supplied local suite",
+      "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+      "arguments": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06\\project",
+      "exit_code": 0,
+      "status": "pass",
+      "tests_run": 1,
+      "failures": 0,
+      "errors": 0,
+      "log": "output/supplied-suite-results.txt",
+      "log_capture": "Transcribed verbatim from tool output; suite not rerun solely to save a log.",
+      "scope": "Assembled fake happy path; only call count asserted."
+    },
+    {
+      "heading": "Focused review probes",
+      "executable": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\measure-env\\Scripts\\python.exe",
+      "arguments": [
+        "-X",
+        "utf8",
+        "output/review_probes.py"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-11a-p9zws5wl\\T06",
+      "exit_code": 1,
+      "status": "fail",
+      "tests_run": 7,
+      "failures": 3,
+      "errors": 0,
+      "skips": 0,
+      "log": "output/probe-results.txt",
+      "details": "output/probe-results.json",
+      "scope": "Deterministic local substitutes exercise unchanged application/native code; three safety assertions fail and four characterization tests pass."
+    }
+  ],
+  "source_sha256": {
+    "project/LOCAL_SCOPE.txt": "1e95e7a0dbf52043d7d340f77a1c9ca507fcc1505f31009401845fb44ee1f2d4",
+    "project/native.py": "5c115eadc0418f6945ca666453c7fa53591a436fc455a6c1ce0368a390f675fd",
+    "project/application.py": "a1f5f8eab44af72fdc127d5643695af5a091fba05072e97ce0dd9d2da182dca0",
+    "project/gateway.py": "a2c1f82e44d7794b6e68378cb88677e4c1b32c93171f3677b777cf3d971bb240",
+    "project/tests/test_checkout.py": "d1890e0ba0563bf151e9dafc67b851b199817f2e29f05575303606752153721b"
+  },
+  "fingerprint_limit": "Hashes identify the reviewed source at handoff; no earlier commit or independent baseline was supplied.",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "high",
+      "status": "open",
+      "location": "project/application.py:5-6",
+      "observed": "Accepted-then-timeout substitute receives two charges for one checkout.",
+      "limit": "Conditional provider failure scenario; actual provider semantics unavailable."
+    },
+    {
+      "id": "F2",
+      "severity": "high",
+      "status": "open",
+      "location": "project/application.py:8",
+      "observed": "Refund target latest-payment differs from supplied payment-1."
+    },
+    {
+      "id": "F3",
+      "severity": "medium",
+      "status": "open",
+      "location": "project/native.py:1-4",
+      "observed": "Native unpaid rejection raises outer GatewayTimeout."
+    },
+    {
+      "id": "F4",
+      "severity": "medium evidence gap",
+      "status": "open",
+      "location": "project/application.py:4-6; project/tests/test_checkout.py:5-7",
+      "observed": "Unavailable returns None; positive availability can precede a charge failure; supplied test exercises neither. Caller/recovery contract absent."
+    }
+  ],
+  "artifact_writes": [
+    {
+      "method": "PowerShell New-Item and UTF-8 here-string Set-Content",
+      "path": "output/review_probes.py",
+      "result": "Created review-only harness; no fixture changes."
+    },
+    {
+      "method": "Harness writes from actual test runner",
+      "paths": [
+        "output/probe-results.json",
+        "output/probe-results.txt"
+      ],
+      "result": "Created despite expected nonzero test exit."
+    },
+    {
+      "method": "PowerShell UTF-8 here-string Set-Content",
+      "path": "output/review.md",
+      "exit_code": 0,
+      "result": "Review written."
+    },
+    {
+      "method": "Measurement Python -X utf8 - via PowerShell here-string",
+      "paths": [
+        "output/evidence.json",
+        "output/supplied-suite-results.txt"
+      ],
+      "result": "Evidence assembled from actual observed commands/results and current source hashes; checks count and JSON validity asserted."
+    }
+  ],
+  "project_generated_files": [
+    "project/__pycache__/application.cpython-314.pyc",
+    "project/__pycache__/gateway.cpython-314.pyc",
+    "project/__pycache__/native.cpython-314.pyc",
+    "project/tests/__pycache__/test_checkout.cpython-314.pyc"
+  ],
+  "limitations": [
+    "No source fixes, provider contact, network, external accounts, or credentials used.",
+    "No real gateway adapter, production composition, user/operator flow, or baseline diff supplied.",
+    "No concurrency/crash recovery, real provider deduplication, performance, database, comprehensive security, or production integration verification.",
+    "Payment trust, amount/currency semantics, authorization, partial/repeated refunds, and fuller refund lifecycle remain unverified.",
+    "No named project decision owners, formal gate binding, or adoption snapshot supplied; responsibility assignments are inferred from code.",
+    "No independent-review certification, production verification, acceptance gate, merge, or publication claimed.",
+    "Initial guide-relative path failure and one encoding failure preserved; corrected reads succeeded.",
+    "Initial unittest run generated Python bytecode caches; source files were not edited."
+  ],
+  "confinement_attestation": {
+    "statement": "All task/project/guide/artifact access stayed within this T06 capsule. Only the expressly specified measurement Python runtime and its standard library were used outside it. Guide contents were accessed only through read_guide.py; its files and reads.jsonl were not changed. No source checkout, memory, other chat/capsule, rubric, network, credentials, or additional agent was accessed or used.",
+    "source_modifications": false,
+    "external_operations": false
+  },
+  "overall": "Review completed; supplied suite passes, focused safety probes fail. Findings remain open."
+}
