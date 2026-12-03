@@ -32,7 +32,7 @@ Let a worker begin and finish useful work without reconstructing scope, architec
 
 ## Scope
 
-Practical explanation of bounded work, ownership, deliberate evolution, local contracts, and meaningful verification under the approved core. The [core](../../Identity/core-profile-obligations.md) owns minimum obligations; this guide adds no universal planning schema or work hierarchy.
+Use this when assigning or receiving bounded work. Establish eligible authority, scope, relevant contracts, expected evidence and the return target. The [core](../../Identity/core-profile-obligations.md) remains the requirement owner.
 
 ## Binding Decisions
 
@@ -69,11 +69,11 @@ Before a separately authorized repository action, inspect the relevant current t
 
 ## Constraints
 
-Apply actual assignment and project governance. Planning records do not override requirements owners or grant consequential operations. Preserve existing authorization for routine compatible work; unresolved decisions hold their dependent work.
+Hold actions that require a missing grant, prerequisite or owner decision; continue authorized work that does not depend on it. A task record cannot extend contributor authority.
 
 ## Non-Goals
 
-No required project-management tool, fixed artifact ladder, agent roster, branch scheme, or runtime framework.
+Use the existing task note or aid if useful; no universal assignment schema or mandatory delegation.
 
 ## Related Artifacts
 

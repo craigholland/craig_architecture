@@ -1588,6 +1588,23 @@
       "path": "docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md"
     },
     {
+      "id": "craig-architecture-example-local-contract-diagnostics",
+      "title": "Optional Local Contract Diagnostics",
+      "summary": "Demonstrate read-only candidate, stamp, and static import diagnostics.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "worked-example",
+        "local-contracts",
+        "diagnostics"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/local-contract-diagnostics/README.md"
+    },
+    {
       "id": "craig-architecture-examples-bounded-delegation-and-return",
       "title": "Bounded Delegation, Partial Return, and Integration",
       "summary": "Shows parent accountability, capacity limits, concrete escalation, rework, and explicit intake.",
@@ -1682,6 +1699,23 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "examples/repository-operation-handoff.md"
+    },
+    {
+      "id": "craig-architecture-examples-review-and-rework",
+      "title": "A Worked Review and Rework Record",
+      "summary": "Follow two criteria, one rework finding, and stale evidence to a bounded disposition.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "worked-example",
+        "verification",
+        "rework"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/review-and-rework.md"
     },
     {
       "id": "craig-architecture-examples-runtime-projection-and-drift",

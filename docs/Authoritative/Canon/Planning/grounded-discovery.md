@@ -31,7 +31,7 @@ Ground proposed work in the system that exists rather than infer its design from
 
 ## Scope
 
-Practical explanation of bounded work, ownership, deliberate evolution, local contracts, and meaningful verification under the approved core. The [core](../../Identity/core-profile-obligations.md) owns minimum obligations; this guide adds no universal planning schema or work hierarchy.
+Use this when the task relies on facts about existing code, docs, configuration or verification. Inspect the smallest relevant set before prescribing the change. The [core](../../Identity/core-profile-obligations.md) remains the requirement owner.
 
 ## Binding Decisions
 
@@ -66,11 +66,11 @@ At worker intake and after material prerequisite changes, compare the plan with 
 
 ## Constraints
 
-Apply actual assignment and project governance. Planning records do not override requirements owners or grant consequential operations. Preserve existing authorization for routine compatible work; unresolved decisions hold their dependent work.
+Distinguish observed facts from unresolved assumptions. A missing source or inaccessible check holds claims that depend on it; continue other permitted inspection.
 
 ## Non-Goals
 
-No required project-management tool, fixed artifact ladder, agent roster, branch scheme, or runtime framework.
+No complete repository inventory or separate discovery document for every bounded change.
 
 ## Related Artifacts
 

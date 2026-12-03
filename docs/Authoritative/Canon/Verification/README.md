@@ -31,7 +31,7 @@ Routes changed behavior through checks, substantive review, evidence and eligibl
 
 ## Scope
 
-Practical explanation under the approved core and actual project assignment. Select mechanisms proportionately; additional profile or provider choices do not become universal obligations.
+Use this route when deciding what a check or review establishes about a changed behavior, or whether a later revision makes that evidence stale. Match the proof to the actual acceptance criterion.
 
 ## Binding Decisions
 
@@ -46,15 +46,15 @@ Practical explanation under the approved core and actual project assignment. Sel
 
 The [core](../../Identity/core-profile-obligations.md) owns meaningful verification and review. Use its minimum path: identify changed behavior and constraints, run appropriate actual checks, assess the assembled result, and report checked state, failures, omissions and risks. A concise note can suffice. Independent review is claimed only when it actually occurred under an eligible assignment.
 
-The [review aid](../../../../templates/review-record.md) and [example evidence packet](../../../../examples/verification-packet.md) help structure larger work. The packet's local schemas govern the example only. Detailed automated evidence profiles require explicit selection; they are not a prerequisite for every project.
+The [review aid](../../../../templates/review-record.md), [worked review and rework record](../../../../examples/review-and-rework.md), and [example evidence packet](../../../../examples/verification-packet.md) help structure larger work. The packet's local schemas govern the example only. Detailed automated evidence profiles require explicit selection; they are not a prerequisite for every project.
 
 ## Constraints
 
-The approved core and applicable rule/operation owners govern. Evidence, role names, available tools and example formats do not grant approval or consequential operations. Use actual current project inputs and preserve existing compatible authorization.
+Keep producer checks, independent review, and eligible risk disposition separate. A review pass is not [authority to publish or operate](../RepoManagement/operation-authority.md); recheck the evidence if the reviewed subject changes.
 
 ## Non-Goals
 
-No universal role roster, evidence format, runtime, provider, branch ladder, language framework, or automatic publication.
+No mandated evidence packet or provider, and no approval produced merely by a checker.
 
 ## Related Artifacts
 
