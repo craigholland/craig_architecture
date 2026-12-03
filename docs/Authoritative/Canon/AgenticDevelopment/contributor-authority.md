@@ -21,6 +21,7 @@ related:
 - ../../Identity/approval-and-deviation-policy.md
 - ../RepoManagement/operation-authority.md
 - ../IdentityAndAuthority/authority-boundaries.md
+- README.md
 supersedes: []
 ---
 
@@ -32,7 +33,7 @@ Keep an AI contributor's assigned work, accountability, and decision authority i
 
 ## Scope
 
-The contributor-authority boundary under the approved [core](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). This is the initial scoped owner explanation; a complete protocol/role/skill catalog is not supplied here.
+The contributor-authority boundary under the approved [core](../../Identity/core-profile-obligations.md) and [approval policy](../../Identity/approval-and-deviation-policy.md). This is the scoped authority owner. The [agentic task routes](README.md) supply the portable model, selectable catalogs, workflow/protocol definitions, and supporting examples without adding authority.
 
 ## Binding Decisions
 

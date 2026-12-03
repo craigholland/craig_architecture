@@ -24,6 +24,7 @@ related:
 - docs/Reviews/persistence-source-reconciliation.md
 - docs/Reviews/identity-authority-source-reconciliation.md
 - docs/Reviews/local-contract-source-reconciliation.md
+- docs/Reviews/agentic-development-source-reconciliation.md
 supersedes: []
 ---
 
@@ -59,7 +60,7 @@ Reader guidance may depend on local canon, approved decisions, and self-containe
 - `docs/Planning/`: execution intent and source coverage.
 - `tools/`: checker implementation and regressions.
 - `templates/`: contextual authoring aids.
-- `examples/`: self-contained architecture, domain, state, authority, approval, and local-contract cases, with scope and proof limits.
+- `examples/`: self-contained architecture, domain, state, authority, approval, local-contract, and agentic-development cases, with scope and proof limits.
 
 ### Known Gaps / Future-State Notes
 
@@ -83,7 +84,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-The [local-contract assessment](docs/Reviews/local-contract-source-reconciliation.md) records this increment's actual author checks, controlled-copy observations, scope review, and input fingerprints. Earlier assessments retain their scoped evidence. These records are not CI execution or independent review.
+The [agentic-development assessment](docs/Reviews/agentic-development-source-reconciliation.md) records this increment's author checks, bounded source inspection/routing, contract review, and input fingerprints. The earlier local-contract assessment retains its controlled-copy observations at its checked state. These records are not CI execution, independent review, or agent adherence trials.
 
 ## Constraints
 

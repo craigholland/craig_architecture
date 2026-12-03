@@ -20,6 +20,7 @@ related:
 - README.md
 - ../docs/Authoritative/Identity/repository-authoring.md
 - ../docs/Reviews/local-contract-source-reconciliation.md
+- ../docs/Reviews/agentic-development-source-reconciliation.md
 supersedes: []
 ---
 
@@ -79,7 +80,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-The [local-contract assessment](../docs/Reviews/local-contract-source-reconciliation.md) identifies the current increment's actual checks, controlled-copy structure/non-execution observations, and input fingerprints. Earlier assessments retain their own checked state. Checker fixtures and scope review are not semantic proof or consumer adherence trials.
+The [agentic-development assessment](../docs/Reviews/agentic-development-source-reconciliation.md) records the unchanged checker's actual regression and separate-copy results for this increment. Earlier assessments retain their own checked state and controlled-copy observations. This checker does not validate arbitrary agent workflow payloads, materialization alignment, or live agent adherence.
 
 ## Constraints
 

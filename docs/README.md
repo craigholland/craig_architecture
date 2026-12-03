@@ -30,6 +30,7 @@ related:
 - Authoritative/Canon/Persistence/README.md
 - Authoritative/Canon/IdentityAndAuthority/README.md
 - Authoritative/Canon/Architecture/LocalContracts/README.md
+- Authoritative/Canon/AgenticDevelopment/README.md
 supersedes: []
 ---
 
@@ -41,7 +42,7 @@ Help readers find applicable requirements and a next action without reading the 
 
 ## Scope
 
-The current buildout. Approved decisions, ontology, and core explanations are available. Domain-modeling, state/persistence, and identity/authority explanations with worked cases are available. Scoped contributor/repository authority owners and focused local-contract guidance are supplied. Broader agentic-development, repository/provider, CI, supplement, and profile work continues under the plan. This is not yet the complete initial release.
+The current buildout. Approved decisions, ontology, and core explanations are available. Domain-modeling, state/persistence, and identity/authority explanations with worked cases are available. Scoped contributor/repository authority owners, focused local-contract guidance, and portable agentic-development models, catalogs, protocols, workflow patterns, aids, and worked cases are supplied. Detailed planning, verification/CI, repository/provider, supplement, and profile work continues under the plan. This is not yet the complete initial release.
 
 ## Binding Decisions
 
@@ -55,6 +56,7 @@ The current buildout. Approved decisions, ontology, and core explanations are av
 | Choose or change a domain model | [Domain decision routes](Authoritative/Canon/DomainModeling/README.md), affected project contract, [decision aid](../templates/domain-model-decision.md) if useful. | Select only applicable patterns and explain meaning, alternatives, and evidence. |
 | Examine state or external effects | [Persistence decision routes](Authoritative/Canon/Persistence/README.md), relevant topic, applicable project contract. | Explain ownership, storage, consistency, history, publication, and recovery guarantees actually promised. |
 | Decide who may act or explain an action | [Identity/authority routes](Authoritative/Canon/IdentityAndAuthority/README.md), applicable policy owner and project contract. | Distinguish identity, acting context, evidence, target scope, freshness, and accountability. |
+| Perform or organize agent work | [Agentic task routes](Authoritative/Canon/AgenticDevelopment/README.md), [authority owner](Authoritative/Canon/AgenticDevelopment/contributor-authority.md), affected local contract. | Choose direct work, optional authorized delegation, useful records, and honest return/integration. |
 | Establish adoption scope | [Core obligations](Authoritative/Identity/core-profile-obligations.md), [approval policy](Authoritative/Identity/approval-and-deviation-policy.md), applicable architecture guidance. | Identify obligations, choices, and honest gaps. A published profile is pending. |
 | Change a component/capability | Its local contract, [boundaries](Authoritative/Canon/Architecture/boundaries-and-composition.md), [evolution](Authoritative/Canon/Architecture/evolution-and-reviewability.md). | Find ownership, preserve dependencies, and choose meaningful checks. |
 | Create/reconcile a contract | [Contract task routes](Authoritative/Canon/Architecture/LocalContracts/README.md), applicable guide/aid, nearest binding. | Discover coherent scope; reconcile current truth; preserve rules; verify actual inputs and limits. |
@@ -101,3 +103,4 @@ This navigation does not prescribe a project layout, activate proposals, or make
 - [State/persistence navigation](Authoritative/Canon/Persistence/README.md)
 - [Identity/authority navigation](Authoritative/Canon/IdentityAndAuthority/README.md)
 - [Worked component map](../examples/component-contract-map.md)
+- [Agentic-development routes](Authoritative/Canon/AgenticDevelopment/README.md)

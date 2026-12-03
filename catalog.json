@@ -403,6 +403,182 @@
       "path": "docs/Authoritative/Canon/Architecture/design-principles.md"
     },
     {
+      "id": "craig-architecture-docs-authoritative-canon-agenticdevelopment-bindings-and-materialization",
+      "title": "Project Bindings and Runtime Materialization",
+      "summary": "Separates portable semantics, adopting choices, runtime projections, discovery, and asset ownership.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "agentic-development",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/bindings-and-materialization.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-agenticdevelopment-capability-catalog",
+      "title": "Reusable Capability Catalog",
+      "summary": "Defines selectable development capabilities with inputs, useful outputs, and evidence boundaries.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "agentic-development",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/capability-catalog.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-agenticdevelopment-capacity-and-coordination",
+      "title": "Capacity, Parallel Work, and Integration",
+      "summary": "Explains planning capacity, actual availability, safe decomposition, and assembled accountability.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "agentic-development",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/capacity-and-coordination.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-agenticdevelopment-composition-and-capabilities",
+      "title": "Agent Composition and Reusable Capabilities",
+      "summary": "Explains direct skills, bounded specialists, and responsibility boundaries with proportionate composition.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "agentic-development",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/composition-and-capabilities.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-agenticdevelopment-delegation-handoff-and-escalation",
+      "title": "Delegation, Return, Handoff, and Escalation",
+      "summary": "Provides practical boundary transitions while keeping their authority with the contributor assignment owner.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "agentic-development",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/delegation-handoff-and-escalation.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-agenticdevelopment-glossary",
+      "title": "Agentic Development Vocabulary",
+      "summary": "Defines the independent concepts used to describe accountable AI work without prescribing a runtime hierarchy.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "agentic-development",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/glossary.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-agenticdevelopment-protocols",
+      "title": "Portable Protocol Definitions",
+      "summary": "Defines action-family entry, work, outputs, and exceptional paths without a universal machine schema.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "agentic-development",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/protocols.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-agenticdevelopment-readme",
+      "title": "Agentic Development Decision Routes",
+      "summary": "Routes bounded AI work through authority, composition, protocols, workflows, and runtime alignment.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "agentic-development",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/README.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-agenticdevelopment-role-and-specialist-catalog",
+      "title": "Role and Specialist Patterns",
+      "summary": "Preserves selectable accountability and specialist patterns including frontend experience and visual review.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "agentic-development",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/role-and-specialist-catalog.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-agenticdevelopment-traceability-drift-and-validation",
+      "title": "Traceability, Drift, and Validation",
+      "summary": "Explains inspectable lineage, change routing, alignment checks, and limits of structural and live evidence.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "agentic-development",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/traceability-drift-and-validation.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-agenticdevelopment-workflows",
+      "title": "Workflow Composition and Recipe Patterns",
+      "summary": "Explains portable workflow steps, loops, exits, and project binding with concrete selectable recipe families.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "agentic-development",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/workflows.md"
+    },
+    {
       "id": "craig-architecture-documentation-contract",
       "title": "Documentation Local Contract",
       "summary": "Keep documentation classified, locally understandable, navigable, and explicit about authority.",
@@ -687,6 +863,54 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md"
+    },
+    {
+      "id": "craig-architecture-examples-bounded-delegation-and-return",
+      "title": "Bounded Delegation, Partial Return, and Integration",
+      "summary": "Shows parent accountability, capacity limits, concrete escalation, rework, and explicit intake.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "agentic-development",
+        "worked-example"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/bounded-delegation-and-return.md"
+    },
+    {
+      "id": "craig-architecture-examples-runtime-projection-and-drift",
+      "title": "Runtime Projection Ownership and Drift Repair",
+      "summary": "Shows a standalone mapping, generated versus hand-maintained ownership, and honest proof limits.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "agentic-development",
+        "worked-example"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/runtime-projection-and-drift.md"
+    },
+    {
+      "id": "craig-architecture-examples-single-contributor-workflow",
+      "title": "One Contributor, Several Responsibilities",
+      "summary": "Shows bounded delivery without compulsory agents, manifests, or workflow infrastructure.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "agentic-development",
+        "worked-example"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/single-contributor-workflow.md"
     },
     {
       "id": "craig-architecture-identity-authority-navigation",
@@ -1211,6 +1435,54 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "examples/state-recovery-and-schema-change.md"
+    },
+    {
+      "id": "craig-architecture-templates-agent-runtime-mapping",
+      "title": "Agent Runtime Mapping Aid",
+      "summary": "Supports source-to-projection ownership, maintenance choices, discovery, and validation.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "agentic-development",
+        "authoring-aid"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/agent-runtime-mapping.md"
+    },
+    {
+      "id": "craig-architecture-templates-agent-work-record",
+      "title": "Agent Work and Return Record Aid",
+      "summary": "Supports assignments, delegated returns, handoffs, and concrete decision requests.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "agentic-development",
+        "authoring-aid"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/agent-work-record.md"
+    },
+    {
+      "id": "craig-architecture-templates-agent-workflow",
+      "title": "Agent Workflow Definition Aid",
+      "summary": "Supports portable recipe composition and explicit downstream binding.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "agentic-development",
+        "authoring-aid"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/agent-workflow.md"
     },
     {
       "id": "craig-architecture-tools-contract",
