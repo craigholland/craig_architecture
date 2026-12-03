@@ -1,0 +1,984 @@
+{
+  "artifact_schema": "dace-07-consolidation-analysis-v1",
+  "governing_review": "../dace-07-consolidation-analysis.md",
+  "source_revision": "210a98b3eb50a3675b4005881c3825835dcdc905",
+  "analysis_base": "588d7c60d70429e3d11e403100da1e221c585b18",
+  "source_baseline": {
+    "revision": "588d7c60d70429e3d11e403100da1e221c585b18",
+    "path": "docs/Reviews/dace-assets/baseline.json",
+    "git_blob": "807f0358c9f7d0ead1402758cd2b72ba53bd388b",
+    "representation": "Raw committed Git blob bytes; no checkout or newline transformation.",
+    "sha256": "56e8817df9d877496c7cd648ca4d2afa07bde27f4f07bbf493222f1ae990e845"
+  },
+  "method": {
+    "duplicate_group_order": "One-based order in duplicated_prose.groups_detail in DACE-01 baseline.",
+    "source_coordinates": "Body and Git blob lines are one-based; normalization collapses whitespace in the same original text; the hashed UTF-8 text is the baseline normalized group.",
+    "route_estimate": "For each distinct mapped document set, sum max(occurrences - 1, 0) * baseline tokens_per_occurrence per group. Costs are static upper bounds, not realized or measured trial savings."
+  },
+  "disposition_counts": {
+    "localize": 14,
+    "navigation": 3,
+    "preserve": 6,
+    "retain": 18
+  },
+  "duplicate_groups": [
+    {
+      "group_id": "D01",
+      "baseline_ordinal": 1,
+      "normalized_prose_sha256": "228d20ad3b28831b67f2a871249ca8e223946a0165c3b945287c7a867f5a26c0",
+      "disposition": "localize",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Operation authority and core U08",
+      "recommendation": "Replace the broad warning with the actual authority limit where action is plausible: command execution, repository mutation, or provider use. Keep a direct link to the relevant operation owner.",
+      "occurrences": [
+        {"path": "docs/Authoritative/Canon/CI/README.md", "body_line": 22, "git_blob_line": 45},
+        {"path": "docs/Authoritative/Canon/CI/automation-and-trust.md", "body_line": 24, "git_blob_line": 47},
+        {"path": "docs/Authoritative/Canon/CI/check-selection-and-execution.md", "body_line": 31, "git_blob_line": 53},
+        {"path": "docs/Authoritative/Canon/CI/packets-and-finalization.md", "body_line": 26, "git_blob_line": 49},
+        {"path": "docs/Authoritative/Canon/RepoManagement/README.md", "body_line": 29, "git_blob_line": 52},
+        {"path": "docs/Authoritative/Canon/RepoManagement/audit-and-delivery.md", "body_line": 24, "git_blob_line": 47},
+        {"path": "docs/Authoritative/Canon/RepoManagement/branches-and-integration.md", "body_line": 26, "git_blob_line": 49},
+        {"path": "docs/Authoritative/Canon/RepoManagement/delegated-maintenance.md", "body_line": 24, "git_blob_line": 47},
+        {"path": "docs/Authoritative/Canon/RepoManagement/principals-and-permissions.md", "body_line": 26, "git_blob_line": 49},
+        {"path": "docs/Authoritative/Canon/Supplements/AgentRuntime/README.md", "body_line": 24, "git_blob_line": 47},
+        {"path": "docs/Authoritative/Canon/Supplements/Frontend/README.md", "body_line": 24, "git_blob_line": 47},
+        {"path": "docs/Authoritative/Canon/Supplements/Frontend/styling-tooling-and-desktop.md", "body_line": 28, "git_blob_line": 51},
+        {"path": "docs/Authoritative/Canon/Supplements/Frontend/typed-ui-and-state.md", "body_line": 24, "git_blob_line": 47},
+        {"path": "docs/Authoritative/Canon/Supplements/GitHub/README.md", "body_line": 26, "git_blob_line": 49},
+        {"path": "docs/Authoritative/Canon/Supplements/Python/README.md", "body_line": 35, "git_blob_line": 60},
+        {"path": "docs/Authoritative/Canon/Supplements/Python/models-wiring-and-tests.md", "body_line": 31, "git_blob_line": 56},
+        {"path": "docs/Authoritative/Canon/Supplements/Python/orm-and-migrations.md", "body_line": 44, "git_blob_line": 69},
+        {"path": "docs/Authoritative/Canon/Supplements/Python/packages-and-contracts.md", "body_line": 28, "git_blob_line": 52},
+        {"path": "docs/Authoritative/Canon/Supplements/README.md", "body_line": 29, "git_blob_line": 51},
+        {"path": "docs/Authoritative/Canon/Verification/README.md", "body_line": 29, "git_blob_line": 53},
+        {"path": "docs/Authoritative/Canon/Verification/evidence-and-freshness.md", "body_line": 30, "git_blob_line": 53},
+        {"path": "docs/Authoritative/Canon/Verification/gate-and-risk-disposition.md", "body_line": 26, "git_blob_line": 49},
+        {"path": "docs/Authoritative/Canon/Verification/independent-review-and-findings.md", "body_line": 31, "git_blob_line": 54},
+        {"path": "docs/Authoritative/Canon/Verification/scope-and-negative-paths.md", "body_line": 30, "git_blob_line": 53},
+        {"path": "docs/Authoritative/Canon/Verification/visual-product-review.md", "body_line": 24, "git_blob_line": 47}
+      ],
+      "tokens_per_occurrence": 40,
+      "extra_tokens_upper_bound": 960
+    },
+    {
+      "group_id": "D02",
+      "baseline_ordinal": 2,
+      "normalized_prose_sha256": "1bd50e641abb0316e622c6b9ad4c7fbc9d4dd8ab63509abc798b230d70f25c6b",
+      "disposition": "localize",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Core obligations and each topic scope",
+      "recommendation": "Replace identical scope prose with the reader, applicable selection and precise proof boundary for each topic. Do not let a supplement appear automatically selected.",
+      "occurrences": [
+        {"path": "docs/Authoritative/Canon/CI/README.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/CI/automation-and-trust.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/CI/check-selection-and-execution.md", "body_line": 10, "git_blob_line": 32},
+        {"path": "docs/Authoritative/Canon/CI/packets-and-finalization.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/RepoManagement/README.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/RepoManagement/audit-and-delivery.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/RepoManagement/branches-and-integration.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/RepoManagement/delegated-maintenance.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/RepoManagement/principals-and-permissions.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/Supplements/AgentRuntime/README.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/Supplements/Frontend/README.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/Supplements/Frontend/styling-tooling-and-desktop.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/Supplements/Frontend/typed-ui-and-state.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/Supplements/GitHub/README.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/Supplements/Python/README.md", "body_line": 10, "git_blob_line": 35},
+        {"path": "docs/Authoritative/Canon/Supplements/Python/models-wiring-and-tests.md", "body_line": 10, "git_blob_line": 35},
+        {"path": "docs/Authoritative/Canon/Supplements/Python/orm-and-migrations.md", "body_line": 10, "git_blob_line": 35},
+        {"path": "docs/Authoritative/Canon/Supplements/Python/packages-and-contracts.md", "body_line": 10, "git_blob_line": 34},
+        {"path": "docs/Authoritative/Canon/Supplements/README.md", "body_line": 10, "git_blob_line": 32},
+        {"path": "docs/Authoritative/Canon/Verification/README.md", "body_line": 10, "git_blob_line": 34},
+        {"path": "docs/Authoritative/Canon/Verification/evidence-and-freshness.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/Verification/gate-and-risk-disposition.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/Verification/independent-review-and-findings.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/Verification/scope-and-negative-paths.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/Verification/visual-product-review.md", "body_line": 10, "git_blob_line": 33}
+      ],
+      "tokens_per_occurrence": 28,
+      "extra_tokens_upper_bound": 672
+    },
+    {
+      "group_id": "D03",
+      "baseline_ordinal": 3,
+      "normalized_prose_sha256": "707db6778db221699a1eb213ec25160c3a44d399942d7d7316765248e826f8bd",
+      "disposition": "localize",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Core obligations and each topic owner",
+      "recommendation": "Drop irrelevant universal negatives; keep the negative that prevents misuse of that page, such as no automatic publication on a release route or no stack mandate on a supplement.",
+      "occurrences": [
+        {"path": "docs/Authoritative/Canon/CI/README.md", "body_line": 26, "git_blob_line": 49},
+        {"path": "docs/Authoritative/Canon/CI/automation-and-trust.md", "body_line": 28, "git_blob_line": 51},
+        {"path": "docs/Authoritative/Canon/CI/check-selection-and-execution.md", "body_line": 35, "git_blob_line": 57},
+        {"path": "docs/Authoritative/Canon/CI/packets-and-finalization.md", "body_line": 30, "git_blob_line": 53},
+        {"path": "docs/Authoritative/Canon/RepoManagement/README.md", "body_line": 33, "git_blob_line": 56},
+        {"path": "docs/Authoritative/Canon/RepoManagement/audit-and-delivery.md", "body_line": 28, "git_blob_line": 51},
+        {"path": "docs/Authoritative/Canon/RepoManagement/branches-and-integration.md", "body_line": 30, "git_blob_line": 53},
+        {"path": "docs/Authoritative/Canon/RepoManagement/delegated-maintenance.md", "body_line": 28, "git_blob_line": 51},
+        {"path": "docs/Authoritative/Canon/RepoManagement/principals-and-permissions.md", "body_line": 30, "git_blob_line": 53},
+        {"path": "docs/Authoritative/Canon/Supplements/AgentRuntime/README.md", "body_line": 28, "git_blob_line": 51},
+        {"path": "docs/Authoritative/Canon/Supplements/Frontend/README.md", "body_line": 28, "git_blob_line": 51},
+        {"path": "docs/Authoritative/Canon/Supplements/Frontend/styling-tooling-and-desktop.md", "body_line": 32, "git_blob_line": 55},
+        {"path": "docs/Authoritative/Canon/Supplements/Frontend/typed-ui-and-state.md", "body_line": 28, "git_blob_line": 51},
+        {"path": "docs/Authoritative/Canon/Supplements/GitHub/README.md", "body_line": 30, "git_blob_line": 53},
+        {"path": "docs/Authoritative/Canon/Supplements/Python/README.md", "body_line": 39, "git_blob_line": 64},
+        {"path": "docs/Authoritative/Canon/Supplements/Python/models-wiring-and-tests.md", "body_line": 35, "git_blob_line": 60},
+        {"path": "docs/Authoritative/Canon/Supplements/Python/orm-and-migrations.md", "body_line": 48, "git_blob_line": 73},
+        {"path": "docs/Authoritative/Canon/Supplements/Python/packages-and-contracts.md", "body_line": 32, "git_blob_line": 56},
+        {"path": "docs/Authoritative/Canon/Supplements/README.md", "body_line": 33, "git_blob_line": 55},
+        {"path": "docs/Authoritative/Canon/Verification/README.md", "body_line": 33, "git_blob_line": 57},
+        {"path": "docs/Authoritative/Canon/Verification/evidence-and-freshness.md", "body_line": 34, "git_blob_line": 57},
+        {"path": "docs/Authoritative/Canon/Verification/gate-and-risk-disposition.md", "body_line": 30, "git_blob_line": 53},
+        {"path": "docs/Authoritative/Canon/Verification/independent-review-and-findings.md", "body_line": 35, "git_blob_line": 58},
+        {"path": "docs/Authoritative/Canon/Verification/scope-and-negative-paths.md", "body_line": 34, "git_blob_line": 57},
+        {"path": "docs/Authoritative/Canon/Verification/visual-product-review.md", "body_line": 28, "git_blob_line": 51}
+      ],
+      "tokens_per_occurrence": 22,
+      "extra_tokens_upper_bound": 528
+    },
+    {
+      "group_id": "D04",
+      "baseline_ordinal": 4,
+      "normalized_prose_sha256": "7c65e8c0b9f7a27a95be5fbe6ae3914bbf4939ba3abe8214d7314887de5019ee",
+      "disposition": "localize",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Core U03/U08/U09/U10 and Planning route",
+      "recommendation": "Use a short planning-family orientation and one use-case scope sentence on each leaf; preserve exactly which work question it answers.",
+      "occurrences": [
+        {"path": "docs/Authoritative/Canon/Planning/README.md", "body_line": 10, "git_blob_line": 36},
+        {"path": "docs/Authoritative/Canon/Planning/architecture-assessment.md", "body_line": 10, "git_blob_line": 35},
+        {"path": "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md", "body_line": 10, "git_blob_line": 35},
+        {"path": "docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md", "body_line": 10, "git_blob_line": 34},
+        {"path": "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md", "body_line": 10, "git_blob_line": 35},
+        {"path": "docs/Authoritative/Canon/Planning/grounded-discovery.md", "body_line": 10, "git_blob_line": 34},
+        {"path": "docs/Authoritative/Canon/Planning/intent-and-readiness.md", "body_line": 10, "git_blob_line": 34},
+        {"path": "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md", "body_line": 10, "git_blob_line": 35}
+      ],
+      "tokens_per_occurrence": 51,
+      "extra_tokens_upper_bound": 357
+    },
+    {
+      "group_id": "D05",
+      "baseline_ordinal": 5,
+      "normalized_prose_sha256": "e08e62cc7e9fd17f4ca24df316cb5f66cb80b772c65a3178abe61504f6741f07",
+      "disposition": "localize",
+      "coordinating_workstream": "DACE-06",
+      "retained_owner_or_invariant": "Core decision, selection/version policy and approval policy",
+      "recommendation": "Keep the full authority map at Adoption entry; leaf pages state only the immediate applicability rule and link directly to its owner.",
+      "occurrences": [
+        {"path": "docs/Authoritative/Canon/Adoption/README.md", "body_line": 10, "git_blob_line": 32},
+        {"path": "docs/Authoritative/Canon/Adoption/binding-and-scope.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/Adoption/catalog-and-resolution.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/Adoption/consumer-snapshots.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/Adoption/decisions-and-deviations.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "docs/Authoritative/Canon/Adoption/profiles-and-obligations.md", "body_line": 10, "git_blob_line": 36},
+        {"path": "docs/Authoritative/Canon/Adoption/version-and-compatibility.md", "body_line": 10, "git_blob_line": 33}
+      ],
+      "tokens_per_occurrence": 58,
+      "extra_tokens_upper_bound": 348
+    },
+    {
+      "group_id": "D06",
+      "baseline_ordinal": 6,
+      "normalized_prose_sha256": "3b1e7684bd7a2a4d9130dbadf262d4a4588d075985c1bda5af0e7455ba50ff2f",
+      "disposition": "localize",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Contributor authority and Planning route",
+      "recommendation": "Keep the actual stop condition at planning intake or handoff, distinguishing unresolved dependent work from independent work already permitted.",
+      "occurrences": [
+        {"path": "docs/Authoritative/Canon/Planning/README.md", "body_line": 42, "git_blob_line": 68},
+        {"path": "docs/Authoritative/Canon/Planning/architecture-assessment.md", "body_line": 44, "git_blob_line": 69},
+        {"path": "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md", "body_line": 40, "git_blob_line": 65},
+        {"path": "docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md", "body_line": 40, "git_blob_line": 64},
+        {"path": "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md", "body_line": 48, "git_blob_line": 73},
+        {"path": "docs/Authoritative/Canon/Planning/grounded-discovery.md", "body_line": 45, "git_blob_line": 69},
+        {"path": "docs/Authoritative/Canon/Planning/intent-and-readiness.md", "body_line": 45, "git_blob_line": 69},
+        {"path": "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md", "body_line": 47, "git_blob_line": 72}
+      ],
+      "tokens_per_occurrence": 34,
+      "extra_tokens_upper_bound": 238
+    },
+    {
+      "group_id": "D07",
+      "baseline_ordinal": 7,
+      "normalized_prose_sha256": "ed1fb757ef8a4d9a01c7504decd49fd2577de8dd7d8317e3672e1fd29180c405",
+      "disposition": "navigation",
+      "coordinating_workstream": "DACE-06",
+      "retained_owner_or_invariant": "Adoption route and approval policy",
+      "recommendation": "Remove the Adoption index's self-link; in leaves keep one meaningful route back and the governing link only where it resolves the reader's next decision.",
+      "occurrences": [
+        {"path": "docs/Authoritative/Canon/Adoption/README.md", "body_line": 34, "git_blob_line": 56},
+        {"path": "docs/Authoritative/Canon/Adoption/binding-and-scope.md", "body_line": 38, "git_blob_line": 61},
+        {"path": "docs/Authoritative/Canon/Adoption/catalog-and-resolution.md", "body_line": 39, "git_blob_line": 62},
+        {"path": "docs/Authoritative/Canon/Adoption/consumer-snapshots.md", "body_line": 36, "git_blob_line": 59},
+        {"path": "docs/Authoritative/Canon/Adoption/decisions-and-deviations.md", "body_line": 38, "git_blob_line": 61},
+        {"path": "docs/Authoritative/Canon/Adoption/profiles-and-obligations.md", "body_line": 44, "git_blob_line": 70},
+        {"path": "docs/Authoritative/Canon/Adoption/version-and-compatibility.md", "body_line": 40, "git_blob_line": 63}
+      ],
+      "tokens_per_occurrence": 38,
+      "extra_tokens_upper_bound": 228
+    },
+    {
+      "group_id": "D08",
+      "baseline_ordinal": 8,
+      "normalized_prose_sha256": "f43249ac28fa254a398eb13635165a306f333b468bdf51ae9db162834b143c98",
+      "disposition": "preserve",
+      "coordinating_workstream": "DACE-09",
+      "retained_owner_or_invariant": "Selection/version policy and original planning subjects",
+      "recommendation": "These warnings fix the meaning of unselected candidate guarantees. Retain the original wording and use additive status pointers if discovery needs help.",
+      "occurrences": [
+        {"path": "docs/Planning/agentic-guarantee-candidates.md", "body_line": 16, "git_blob_line": 40},
+        {"path": "docs/Planning/assurance-and-stack-candidates.md", "body_line": 16, "git_blob_line": 38},
+        {"path": "docs/Planning/authority-guarantee-candidates.md", "body_line": 19, "git_blob_line": 48},
+        {"path": "docs/Planning/state-guarantee-candidates.md", "body_line": 19, "git_blob_line": 47}
+      ],
+      "tokens_per_occurrence": 65,
+      "extra_tokens_upper_bound": 195
+    },
+    {
+      "group_id": "D09",
+      "baseline_ordinal": 9,
+      "normalized_prose_sha256": "af104387e7a09a75bf1bcde0d51cba170a7e6255386b1ea405b573adb534538d",
+      "disposition": "preserve",
+      "coordinating_workstream": "DACE-09",
+      "retained_owner_or_invariant": "Selection/version policy and original decision records",
+      "recommendation": "Retain the explicit historical approval and unassigned release status; do not deduplicate a decision record into a new claim.",
+      "occurrences": [
+        {"path": "docs/Planning/adoption-and-versioning-candidates.md", "body_line": 16, "git_blob_line": 39},
+        {"path": "docs/Planning/initial-release-decision-bundle.md", "body_line": 16, "git_blob_line": 43},
+        {"path": "docs/Planning/initial-release-decision-explanation.md", "body_line": 16, "git_blob_line": 40}
+      ],
+      "tokens_per_occurrence": 88,
+      "extra_tokens_upper_bound": 176
+    },
+    {
+      "group_id": "D10",
+      "baseline_ordinal": 10,
+      "normalized_prose_sha256": "001ba1a27cc9d424137d72d3acdd2586959015143de48bfa7c315a48c6dae067",
+      "disposition": "localize",
+      "coordinating_workstream": "DACE-06",
+      "retained_owner_or_invariant": "Binding/scope and version/compatibility",
+      "recommendation": "Keep immutable pin where a binding/upgrade is taught and the proof limit where a checker/catalog appears; omit the all-purpose warning where neither is an action.",
+      "occurrences": [
+        {"path": "docs/Authoritative/Canon/Adoption/README.md", "body_line": 26, "git_blob_line": 48},
+        {"path": "docs/Authoritative/Canon/Adoption/binding-and-scope.md", "body_line": 30, "git_blob_line": 53},
+        {"path": "docs/Authoritative/Canon/Adoption/catalog-and-resolution.md", "body_line": 31, "git_blob_line": 54},
+        {"path": "docs/Authoritative/Canon/Adoption/consumer-snapshots.md", "body_line": 28, "git_blob_line": 51},
+        {"path": "docs/Authoritative/Canon/Adoption/decisions-and-deviations.md", "body_line": 30, "git_blob_line": 53},
+        {"path": "docs/Authoritative/Canon/Adoption/profiles-and-obligations.md", "body_line": 36, "git_blob_line": 62},
+        {"path": "docs/Authoritative/Canon/Adoption/version-and-compatibility.md", "body_line": 32, "git_blob_line": 55}
+      ],
+      "tokens_per_occurrence": 28,
+      "extra_tokens_upper_bound": 168
+    },
+    {
+      "group_id": "D11",
+      "baseline_ordinal": 11,
+      "normalized_prose_sha256": "be852d1b1757179d7db02e1096e99feffcd266d9efc570f652ff6c112982e9fe",
+      "disposition": "localize",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Planning route and contributor authority",
+      "recommendation": "Cancel a generic list when unrelated to the task; keep one precise optionality note for the aid, assignment or work mechanism shown.",
+      "occurrences": [
+        {"path": "docs/Authoritative/Canon/Planning/README.md", "body_line": 46, "git_blob_line": 72},
+        {"path": "docs/Authoritative/Canon/Planning/architecture-assessment.md", "body_line": 48, "git_blob_line": 73},
+        {"path": "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md", "body_line": 44, "git_blob_line": 69},
+        {"path": "docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md", "body_line": 44, "git_blob_line": 68},
+        {"path": "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md", "body_line": 52, "git_blob_line": 77},
+        {"path": "docs/Authoritative/Canon/Planning/grounded-discovery.md", "body_line": 49, "git_blob_line": 73},
+        {"path": "docs/Authoritative/Canon/Planning/intent-and-readiness.md", "body_line": 49, "git_blob_line": 73},
+        {"path": "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md", "body_line": 51, "git_blob_line": 76}
+      ],
+      "tokens_per_occurrence": 20,
+      "extra_tokens_upper_bound": 140
+    },
+    {
+      "group_id": "D12",
+      "baseline_ordinal": 12,
+      "normalized_prose_sha256": "c24fcf366a83d02e0eff263dcb420abcbf3004d6ea952fd21ca6496be55f14ca",
+      "disposition": "localize",
+      "coordinating_workstream": "DACE-06",
+      "retained_owner_or_invariant": "Core/profile selection",
+      "recommendation": "Preserve the separation between core and optional choices at the adopter decision; avoid restating an identical list on every leaf page.",
+      "occurrences": [
+        {"path": "docs/Authoritative/Canon/Adoption/README.md", "body_line": 30, "git_blob_line": 52},
+        {"path": "docs/Authoritative/Canon/Adoption/binding-and-scope.md", "body_line": 34, "git_blob_line": 57},
+        {"path": "docs/Authoritative/Canon/Adoption/catalog-and-resolution.md", "body_line": 35, "git_blob_line": 58},
+        {"path": "docs/Authoritative/Canon/Adoption/consumer-snapshots.md", "body_line": 32, "git_blob_line": 55},
+        {"path": "docs/Authoritative/Canon/Adoption/decisions-and-deviations.md", "body_line": 34, "git_blob_line": 57},
+        {"path": "docs/Authoritative/Canon/Adoption/profiles-and-obligations.md", "body_line": 40, "git_blob_line": 66},
+        {"path": "docs/Authoritative/Canon/Adoption/version-and-compatibility.md", "body_line": 36, "git_blob_line": 59}
+      ],
+      "tokens_per_occurrence": 23,
+      "extra_tokens_upper_bound": 138
+    },
+    {
+      "group_id": "D13",
+      "baseline_ordinal": 13,
+      "normalized_prose_sha256": "c27a01873b1caca8464f85709964b676a792aa474e10c9e193d852934528f29e",
+      "disposition": "retain",
+      "coordinating_workstream": "DACE-06",
+      "retained_owner_or_invariant": "Documentation ontology and approval policy",
+      "recommendation": "Keep the class and approval guard on independently copied adopter aids; the target project may not retain the original navigation.",
+      "occurrences": [
+        {"path": "templates/deviation-record.md", "body_line": 18, "git_blob_line": 39},
+        {"path": "templates/project-binding.md", "body_line": 18, "git_blob_line": 39},
+        {"path": "templates/upgrade-assessment.md", "body_line": 18, "git_blob_line": 39}
+      ],
+      "tokens_per_occurrence": 60,
+      "extra_tokens_upper_bound": 120
+    },
+    {
+      "group_id": "D14",
+      "baseline_ordinal": 14,
+      "normalized_prose_sha256": "312d1c533e8a65626418bb800f54053edeb9022669fb90f055fe736aad705464",
+      "disposition": "navigation",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "AgenticDevelopment route and contributor authority",
+      "recommendation": "Keep links that let the reader apply the case; replace broad related lists with the best next route, without stranding a reader who opens an example directly.",
+      "occurrences": [
+        {"path": "examples/bounded-delegation-and-return.md", "body_line": 54, "git_blob_line": 77},
+        {"path": "examples/runtime-projection-and-drift.md", "body_line": 52, "git_blob_line": 75},
+        {"path": "examples/single-contributor-workflow.md", "body_line": 46, "git_blob_line": 69}
+      ],
+      "tokens_per_occurrence": 56,
+      "extra_tokens_upper_bound": 112
+    },
+    {
+      "group_id": "D15",
+      "baseline_ordinal": 15,
+      "normalized_prose_sha256": "f76613a4cdc26a299d4bc387199c799625c69e256f7fb221af9448d6ec805d5d",
+      "disposition": "preserve",
+      "coordinating_workstream": "DACE-09",
+      "retained_owner_or_invariant": "Selection/version policy plus historical record",
+      "recommendation": "Preserve the approved recommendation and unassigned label statements in their original planning evidence.",
+      "occurrences": [
+        {"path": "docs/Planning/adoption-and-versioning-candidates.md", "body_line": 33, "git_blob_line": 56},
+        {"path": "docs/Planning/initial-release-decision-bundle.md", "body_line": 64, "git_blob_line": 91},
+        {"path": "docs/Planning/initial-release-decision-explanation.md", "body_line": 56, "git_blob_line": 80}
+      ],
+      "tokens_per_occurrence": 42,
+      "extra_tokens_upper_bound": 84
+    },
+    {
+      "group_id": "D16",
+      "baseline_ordinal": 16,
+      "normalized_prose_sha256": "796e46cd8d1d1b24bb67b14022069e2148e69238bf105a9ff2ca0528dd3c75aa",
+      "disposition": "navigation",
+      "coordinating_workstream": "DACE-06",
+      "retained_owner_or_invariant": "Adoption route and approval policy",
+      "recommendation": "Keep a direct owner link on a copied binding/deviation/upgrade aid as appropriate; omit redundant return links only if another clear discovery path remains.",
+      "occurrences": [
+        {"path": "templates/deviation-record.md", "body_line": 30, "git_blob_line": 51},
+        {"path": "templates/project-binding.md", "body_line": 32, "git_blob_line": 53},
+        {"path": "templates/upgrade-assessment.md", "body_line": 30, "git_blob_line": 51}
+      ],
+      "tokens_per_occurrence": 40,
+      "extra_tokens_upper_bound": 80
+    },
+    {
+      "group_id": "D17",
+      "baseline_ordinal": 17,
+      "normalized_prose_sha256": "2e3613599196d46ce29721afbc345dfc44b680a19b51078d38fcdb8ebabe8f30",
+      "disposition": "retain",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Documentation ontology and contributor authority",
+      "recommendation": "Retain the aid-versus-native-template boundary on standalone agent workflow/runtime/work-record aids; do not create an approval process.",
+      "occurrences": [
+        {"path": "templates/agent-runtime-mapping.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "templates/agent-work-record.md", "body_line": 10, "git_blob_line": 32},
+        {"path": "templates/agent-workflow.md", "body_line": 10, "git_blob_line": 32}
+      ],
+      "tokens_per_occurrence": 38,
+      "extra_tokens_upper_bound": 76
+    },
+    {
+      "group_id": "D18",
+      "baseline_ordinal": 18,
+      "normalized_prose_sha256": "e8ad2e574c77ca98f35a3dd22b9cdc78abb6261c9d241d5b425345d4dcf17ab9",
+      "disposition": "retain",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Documentation ontology and Planning route",
+      "recommendation": "Keep the short optionality and class/format boundary at the point of copying the planning aid.",
+      "occurrences": [
+        {"path": "templates/architecture-discovery.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "templates/bounded-task-plan.md", "body_line": 10, "git_blob_line": 33},
+        {"path": "templates/change-intake.md", "body_line": 10, "git_blob_line": 33}
+      ],
+      "tokens_per_occurrence": 36,
+      "extra_tokens_upper_bound": 72
+    },
+    {
+      "group_id": "D19",
+      "baseline_ordinal": 19,
+      "normalized_prose_sha256": "8550f0db259c0d66dc0fb0b65a71411e84ec0ea170617d4ce83dc5bdd0ccec8d",
+      "disposition": "preserve",
+      "coordinating_workstream": "DACE-09",
+      "retained_owner_or_invariant": "Each review's exact verification subject",
+      "recommendation": "Identical environment descriptions remain independent evidence about each run; do not replace history with a shared mutable fact.",
+      "occurrences": [
+        {"path": "docs/Reviews/identity-authority-source-reconciliation.md", "body_line": 96, "git_blob_line": 126},
+        {"path": "docs/Reviews/local-contract-source-reconciliation.md", "body_line": 77, "git_blob_line": 104},
+        {"path": "docs/Reviews/persistence-source-reconciliation.md", "body_line": 80, "git_blob_line": 107}
+      ],
+      "tokens_per_occurrence": 35,
+      "extra_tokens_upper_bound": 70
+    },
+    {
+      "group_id": "D20",
+      "baseline_ordinal": 20,
+      "normalized_prose_sha256": "11b1990185fb42328d4b0464a1a3e3fb731215f35047b80d63c35b725e6a3285",
+      "disposition": "retain",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Planning readiness/evidence",
+      "recommendation": "Keep the real-input and no-placeholder-as-proof prompt adjacent to fields an author completes.",
+      "occurrences": [
+        {"path": "templates/architecture-discovery.md", "body_line": 39, "git_blob_line": 62},
+        {"path": "templates/bounded-task-plan.md", "body_line": 39, "git_blob_line": 62},
+        {"path": "templates/change-intake.md", "body_line": 32, "git_blob_line": 55}
+      ],
+      "tokens_per_occurrence": 34,
+      "extra_tokens_upper_bound": 68
+    },
+    {
+      "group_id": "D21",
+      "baseline_ordinal": 21,
+      "normalized_prose_sha256": "3b92ebee77793122c6c6814f9a4dc347064ca8c78bbbc1541cf005801d9f87d6",
+      "disposition": "retain",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Contributor authority and verification",
+      "recommendation": "A copied agent aid still needs the actual assignment/check facts; preserve the prompt where false evidence could be invented.",
+      "occurrences": [
+        {"path": "templates/agent-runtime-mapping.md", "body_line": 32, "git_blob_line": 55},
+        {"path": "templates/agent-work-record.md", "body_line": 38, "git_blob_line": 60},
+        {"path": "templates/agent-workflow.md", "body_line": 36, "git_blob_line": 58}
+      ],
+      "tokens_per_occurrence": 33,
+      "extra_tokens_upper_bound": 66
+    },
+    {
+      "group_id": "D22",
+      "baseline_ordinal": 22,
+      "normalized_prose_sha256": "7ed8cb611ffcf347903c87f4b2767f18d10f67254f4a826fa18a296f6409dd58",
+      "disposition": "retain",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Operation authority and verification",
+      "recommendation": "Keep the supply-actual-scope/evidence prompt in each relevant copied aid; one combined record is allowed, placeholders do not qualify.",
+      "occurrences": [
+        {"path": "templates/repository-operation-binding.md", "body_line": 25, "git_blob_line": 44},
+        {"path": "templates/review-record.md", "body_line": 26, "git_blob_line": 45},
+        {"path": "templates/verification-profile.md", "body_line": 25, "git_blob_line": 45}
+      ],
+      "tokens_per_occurrence": 32,
+      "extra_tokens_upper_bound": 64
+    },
+    {
+      "group_id": "D23",
+      "baseline_ordinal": 23,
+      "normalized_prose_sha256": "8e19e09bab16b0a3cdee21592ae86765005820eaf4518bf0f9a1703504085c96",
+      "disposition": "retain",
+      "coordinating_workstream": "DACE-06",
+      "retained_owner_or_invariant": "Approval/deviation policy",
+      "recommendation": "This warning is consequential in a copied aid: a gap/departure is not conformance or a new upstream rule.",
+      "occurrences": [
+        {"path": "templates/deviation-record.md", "body_line": 22, "git_blob_line": 43},
+        {"path": "templates/project-binding.md", "body_line": 22, "git_blob_line": 43},
+        {"path": "templates/upgrade-assessment.md", "body_line": 22, "git_blob_line": 43}
+      ],
+      "tokens_per_occurrence": 29,
+      "extra_tokens_upper_bound": 58
+    },
+    {
+      "group_id": "D24",
+      "baseline_ordinal": 24,
+      "normalized_prose_sha256": "1550e9c94d2b24f6e20576d3b0e24b12a1ad4ff85330f44fe5c73572762c9faa",
+      "disposition": "retain",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Documentation ontology",
+      "recommendation": "Preserve native-template versus authored aid distinction in copied operation/review/verification aids.",
+      "occurrences": [
+        {"path": "templates/repository-operation-binding.md", "body_line": 10, "git_blob_line": 29},
+        {"path": "templates/review-record.md", "body_line": 10, "git_blob_line": 29},
+        {"path": "templates/verification-profile.md", "body_line": 10, "git_blob_line": 30}
+      ],
+      "tokens_per_occurrence": 27,
+      "extra_tokens_upper_bound": 54
+    },
+    {
+      "group_id": "D25",
+      "baseline_ordinal": 25,
+      "normalized_prose_sha256": "564df17ce62a8cc4cbd63b6b28fdab514d801a5645e679b0aec68933f64ec3f9",
+      "disposition": "retain",
+      "coordinating_workstream": "DACE-06",
+      "retained_owner_or_invariant": "Repository authoring contract chain",
+      "recommendation": "Keep inherited authority and evidence limits at the local use point; this review does not transfer contract editing rights.",
+      "occurrences": [
+        {"path": "__ai__.md", "body_line": 69, "git_blob_line": 102},
+        {"path": "docs/__ai__.md", "body_line": 75, "git_blob_line": 120},
+        {"path": "tools/__ai__.md", "body_line": 67, "git_blob_line": 95}
+      ],
+      "tokens_per_occurrence": 25,
+      "extra_tokens_upper_bound": 50
+    },
+    {
+      "group_id": "D26",
+      "baseline_ordinal": 26,
+      "normalized_prose_sha256": "39e5cbd3932642e73e13fc3bc0697732363428e2e1baffd6e7c3176a8a298788",
+      "disposition": "preserve",
+      "coordinating_workstream": "DACE-09",
+      "retained_owner_or_invariant": "Original assessment and subject preservation",
+      "recommendation": "Keep each exact review's normalization disclaimer and original scope.",
+      "occurrences": [
+        {"path": "docs/Reviews/wp13/final/review.md", "body_line": 124, "git_blob_line": 145},
+        {"path": "docs/Reviews/wp13/final/supplement.md", "body_line": 66, "git_blob_line": 87}
+      ],
+      "tokens_per_occurrence": 49,
+      "extra_tokens_upper_bound": 49
+    },
+    {
+      "group_id": "D27",
+      "baseline_ordinal": 27,
+      "normalized_prose_sha256": "f88dfbad63fc7c53fa7b0b6b496227cec5730cf3e3322a7e8994ece95c21c072",
+      "disposition": "retain",
+      "coordinating_workstream": "DACE-06",
+      "retained_owner_or_invariant": "Repository authoring contract chain",
+      "recommendation": "Retain the no-authority reminder where locally consequential; contract wording must continue to match the actual scope and rules.",
+      "occurrences": [
+        {"path": "__ai__.md", "body_line": 73, "git_blob_line": 106},
+        {"path": "docs/__ai__.md", "body_line": 79, "git_blob_line": 124},
+        {"path": "tools/__ai__.md", "body_line": 71, "git_blob_line": 99}
+      ],
+      "tokens_per_occurrence": 24,
+      "extra_tokens_upper_bound": 48
+    },
+    {
+      "group_id": "D28",
+      "baseline_ordinal": 28,
+      "normalized_prose_sha256": "13d96932c301c4f12518d7d001f74f57ddd769e7526dd4bd427e86b3a5dd8d16",
+      "disposition": "retain",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Contributor and operation authority",
+      "recommendation": "The example-specific boundary travels with a standalone example and prevents copying permissions along with mechanics.",
+      "occurrences": [
+        {"path": "examples/bounded-delegation-and-return.md", "body_line": 46, "git_blob_line": 69},
+        {"path": "examples/runtime-projection-and-drift.md", "body_line": 44, "git_blob_line": 67},
+        {"path": "examples/single-contributor-workflow.md", "body_line": 38, "git_blob_line": 61}
+      ],
+      "tokens_per_occurrence": 24,
+      "extra_tokens_upper_bound": 48
+    },
+    {
+      "group_id": "D29",
+      "baseline_ordinal": 29,
+      "normalized_prose_sha256": "ba25655bdffa09b0f811f00e2deb979c47bb386ae3b6c0eee2dec310d9509246",
+      "disposition": "retain",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Contributor and operation authority",
+      "recommendation": "Keep the terse no-action boundary where a worked agent flow could be mistaken for permission. Nonselected schema/provider details may be summarized locally.",
+      "occurrences": [
+        {"path": "examples/bounded-delegation-and-return.md", "body_line": 50, "git_blob_line": 73},
+        {"path": "examples/runtime-projection-and-drift.md", "body_line": 48, "git_blob_line": 71},
+        {"path": "examples/single-contributor-workflow.md", "body_line": 42, "git_blob_line": 65}
+      ],
+      "tokens_per_occurrence": 23,
+      "extra_tokens_upper_bound": 46
+    },
+    {
+      "group_id": "D30",
+      "baseline_ordinal": 30,
+      "normalized_prose_sha256": "699febfa07be568816994190cdc56d8bc88b4d22f38d0c101c9e806164116def",
+      "disposition": "retain",
+      "coordinating_workstream": "DACE-06",
+      "retained_owner_or_invariant": "Ontology native template owner",
+      "recommendation": "Content templates can be consulted independently; keep direct metadata pairing. No native template changes proposed.",
+      "occurrences": [
+        {"path": "docs/Authoritative/Canon/Ontology/authoritative_content.md", "body_line": 10, "git_blob_line": 18},
+        {"path": "docs/Authoritative/Canon/Ontology/general_content.md", "body_line": 10, "git_blob_line": 18},
+        {"path": "docs/Authoritative/Canon/Ontology/planning_content.md", "body_line": 10, "git_blob_line": 18}
+      ],
+      "tokens_per_occurrence": 21,
+      "extra_tokens_upper_bound": 42
+    },
+    {
+      "group_id": "D31",
+      "baseline_ordinal": 31,
+      "normalized_prose_sha256": "6ceea11e51aa7223bc4460b81358908dd64a7f97dc83f1939c5cc7c73b3ccfd9",
+      "disposition": "retain",
+      "coordinating_workstream": "DACE-06",
+      "retained_owner_or_invariant": "Ontology and approval policy",
+      "recommendation": "Retain the existing actual-metadata/class warning where the adopter copies a standalone aid.",
+      "occurrences": [
+        {"path": "templates/deviation-record.md", "body_line": 10, "git_blob_line": 31},
+        {"path": "templates/project-binding.md", "body_line": 10, "git_blob_line": 31},
+        {"path": "templates/upgrade-assessment.md", "body_line": 10, "git_blob_line": 31}
+      ],
+      "tokens_per_occurrence": 21,
+      "extra_tokens_upper_bound": 42
+    },
+    {
+      "group_id": "D32",
+      "baseline_ordinal": 32,
+      "normalized_prose_sha256": "26b3e99a51e8b712741d684f946ea253caa03269a989253a3a9240bf75eef95c",
+      "disposition": "preserve",
+      "coordinating_workstream": "DACE-09",
+      "retained_owner_or_invariant": "Each review's exact verification subject",
+      "recommendation": "Keep the distinct historical command/environment records even with matching prose.",
+      "occurrences": [
+        {"path": "docs/Reviews/architecture-source-reconciliation.md", "body_line": 71, "git_blob_line": 97},
+        {"path": "docs/Reviews/foundation-assessment.md", "body_line": 24, "git_blob_line": 50}
+      ],
+      "tokens_per_occurrence": 39,
+      "extra_tokens_upper_bound": 39
+    },
+    {
+      "group_id": "D33",
+      "baseline_ordinal": 33,
+      "normalized_prose_sha256": "d9a61b0cb0fb373842e12b0491dddf83621201c7b684ca5658b31ab3f2b0f6c4",
+      "disposition": "localize",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Planning route and operation authority",
+      "recommendation": "Preserve no publication authority where actions can follow, but trim the same list of irrelevant artifacts from each aid after checking standalone use.",
+      "occurrences": [
+        {"path": "templates/architecture-discovery.md", "body_line": 43, "git_blob_line": 66},
+        {"path": "templates/bounded-task-plan.md", "body_line": 43, "git_blob_line": 66},
+        {"path": "templates/change-intake.md", "body_line": 36, "git_blob_line": 59}
+      ],
+      "tokens_per_occurrence": 19,
+      "extra_tokens_upper_bound": 38
+    },
+    {
+      "group_id": "D34",
+      "baseline_ordinal": 34,
+      "normalized_prose_sha256": "f7ab41e03dc7852b60ecbe0379e8a07d00b8e84473b030d47b9a3a63e42b34c1",
+      "disposition": "localize",
+      "coordinating_workstream": "DACE-06",
+      "retained_owner_or_invariant": "Approval/deviation policy",
+      "recommendation": "Keep the no-extra-gate statement in the aid where readers may infer one; replace broad duplicated machinery negatives with the local distinction.",
+      "occurrences": [
+        {"path": "templates/deviation-record.md", "body_line": 26, "git_blob_line": 47},
+        {"path": "templates/project-binding.md", "body_line": 26, "git_blob_line": 47},
+        {"path": "templates/upgrade-assessment.md", "body_line": 26, "git_blob_line": 47}
+      ],
+      "tokens_per_occurrence": 19,
+      "extra_tokens_upper_bound": 38
+    },
+    {
+      "group_id": "D35",
+      "baseline_ordinal": 35,
+      "normalized_prose_sha256": "9dad2aff81a78c1a4a52fd4a391a74794fcfb9846ce2efb9311ed386c07c1758",
+      "disposition": "retain",
+      "coordinating_workstream": "DACE-06",
+      "retained_owner_or_invariant": "Local verification contract owner",
+      "recommendation": "Use-point failure routing and current command wording belong beside each applicable verification section.",
+      "occurrences": [
+        {"path": "__ai__.md", "body_line": 57, "git_blob_line": 90},
+        {"path": "docs/__ai__.md", "body_line": 65, "git_blob_line": 110},
+        {"path": "tools/__ai__.md", "body_line": 59, "git_blob_line": 87}
+      ],
+      "tokens_per_occurrence": 18,
+      "extra_tokens_upper_bound": 36
+    },
+    {
+      "group_id": "D36",
+      "baseline_ordinal": 36,
+      "normalized_prose_sha256": "3f91b5b06bfae0555af19c0f66ce875fe0bcac514af6d6785f93293a0c467df1",
+      "disposition": "localize",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Planning route",
+      "recommendation": "Replace interchangeable purpose copy with the concrete output (discovery findings, bounded plan or intake decision).",
+      "occurrences": [
+        {"path": "templates/architecture-discovery.md", "body_line": 6, "git_blob_line": 29},
+        {"path": "templates/bounded-task-plan.md", "body_line": 6, "git_blob_line": 29},
+        {"path": "templates/change-intake.md", "body_line": 6, "git_blob_line": 29}
+      ],
+      "tokens_per_occurrence": 18,
+      "extra_tokens_upper_bound": 36
+    },
+    {
+      "group_id": "D37",
+      "baseline_ordinal": 37,
+      "normalized_prose_sha256": "9de54a89fc8e17f20897c18f63f0be2fb9760f548772203de7587d7c1d585bdd",
+      "disposition": "retain",
+      "coordinating_workstream": "DACE-06",
+      "retained_owner_or_invariant": "Local verification contract owner",
+      "recommendation": "Keep actual command working-directory guidance adjacent to invocations; inherited stable setup can be linked if the command remains understandable.",
+      "occurrences": [
+        {"path": "__ai__.md", "body_line": 47, "git_blob_line": 80},
+        {"path": "docs/__ai__.md", "body_line": 56, "git_blob_line": 101},
+        {"path": "tools/__ai__.md", "body_line": 49, "git_blob_line": 77}
+      ],
+      "tokens_per_occurrence": 14,
+      "extra_tokens_upper_bound": 28
+    },
+    {
+      "group_id": "D38",
+      "baseline_ordinal": 38,
+      "normalized_prose_sha256": "98291ce32a07e84e8717ab54fadc21deed2f5f345a16d1a5f115775f63c62f8a",
+      "disposition": "localize",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Agentic workflows and contributor authority",
+      "recommendation": "State the actual record/output in each aid; keep the no-new-approval rule near assignment or action examples when consequential.",
+      "occurrences": [
+        {"path": "templates/agent-runtime-mapping.md", "body_line": 6, "git_blob_line": 29},
+        {"path": "templates/agent-work-record.md", "body_line": 6, "git_blob_line": 28},
+        {"path": "templates/agent-workflow.md", "body_line": 6, "git_blob_line": 28}
+      ],
+      "tokens_per_occurrence": 14,
+      "extra_tokens_upper_bound": 28
+    },
+    {
+      "group_id": "D39",
+      "baseline_ordinal": 39,
+      "normalized_prose_sha256": "dacc459bb93221127b8ce85f58a1a288bf3198e2967aea1b19469994da551246",
+      "disposition": "retain",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Contributor and operation authority",
+      "recommendation": "Do not turn authoring a workflow or runtime mapping into operation consent; retain at each standalone aid.",
+      "occurrences": [
+        {"path": "templates/agent-runtime-mapping.md", "body_line": 36, "git_blob_line": 59},
+        {"path": "templates/agent-work-record.md", "body_line": 42, "git_blob_line": 64},
+        {"path": "templates/agent-workflow.md", "body_line": 40, "git_blob_line": 62}
+      ],
+      "tokens_per_occurrence": 14,
+      "extra_tokens_upper_bound": 28
+    },
+    {
+      "group_id": "D40",
+      "baseline_ordinal": 40,
+      "normalized_prose_sha256": "261bc5009a7c8d13f00435c58ac9f720bd99073980b5817524d3d4c9bc48087d",
+      "disposition": "retain",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Operation authority and verification",
+      "recommendation": "Keep quick use-point limits on consent/gates and publishing evidence, particularly when copied into a project.",
+      "occurrences": [
+        {"path": "templates/repository-operation-binding.md", "body_line": 29, "git_blob_line": 48},
+        {"path": "templates/review-record.md", "body_line": 30, "git_blob_line": 49},
+        {"path": "templates/verification-profile.md", "body_line": 29, "git_blob_line": 49}
+      ],
+      "tokens_per_occurrence": 14,
+      "extra_tokens_upper_bound": 28
+    },
+    {
+      "group_id": "D41",
+      "baseline_ordinal": 41,
+      "normalized_prose_sha256": "edd1f9b409b9767231e86de24907b2e7213b06242936dc237f8f441b075a98e5",
+      "disposition": "localize",
+      "coordinating_workstream": "DACE-05",
+      "retained_owner_or_invariant": "Verification, review and operation owners",
+      "recommendation": "Replace identical generic purposes with distinct outputs: scoped operation binding, assessed findings, or repeatable verification selection.",
+      "occurrences": [
+        {"path": "templates/repository-operation-binding.md", "body_line": 6, "git_blob_line": 25},
+        {"path": "templates/review-record.md", "body_line": 6, "git_blob_line": 25},
+        {"path": "templates/verification-profile.md", "body_line": 6, "git_blob_line": 26}
+      ],
+      "tokens_per_occurrence": 9,
+      "extra_tokens_upper_bound": 18
+    }
+  ],
+  "static_routes": [
+    {
+      "id": "T01",
+      "essential_paths": [
+        "README.md",
+        "docs/README.md",
+        "docs/Authoritative/Canon/Architecture/principles.md",
+        "docs/Authoritative/Canon/Adoption/profiles-and-obligations.md"
+      ],
+      "conditional_paths": [
+        "docs/Authoritative/Identity/core-profile-obligations.md"
+      ],
+      "essential_static_tokens": 5387,
+      "all_listed_static_tokens": 6617,
+      "essential_repeat_upper_bound": 0,
+      "all_listed_repeat_upper_bound": 0,
+      "repeated_groups": []
+    },
+    {
+      "id": "T02",
+      "essential_paths": [
+        "docs/README.md",
+        "docs/Authoritative/Canon/Architecture/README.md",
+        "docs/Authoritative/Canon/Architecture/principles.md",
+        "docs/Authoritative/Canon/Architecture/boundaries-and-composition.md",
+        "docs/Authoritative/Canon/Architecture/components-and-contracts.md",
+        "docs/Authoritative/Canon/DomainModeling/README.md",
+        "docs/Authoritative/Canon/DomainModeling/language-and-contexts.md",
+        "templates/component-contract-map.md"
+      ],
+      "conditional_paths": [
+        "docs/Authoritative/Identity/core-profile-obligations.md",
+        "docs/Authoritative/Canon/Persistence/README.md"
+      ],
+      "essential_static_tokens": 8954,
+      "all_listed_static_tokens": 11239,
+      "essential_repeat_upper_bound": 0,
+      "all_listed_repeat_upper_bound": 0,
+      "repeated_groups": []
+    },
+    {
+      "id": "T03",
+      "essential_paths": [
+        "docs/README.md",
+        "docs/Authoritative/Canon/Supplements/Python/README.md",
+        "docs/Authoritative/Canon/Supplements/Python/implementation-standard.md",
+        "docs/Authoritative/Canon/Supplements/Python/models-wiring-and-tests.md",
+        "docs/Authoritative/Canon/Supplements/Python/packages-and-contracts.md",
+        "docs/Authoritative/Canon/DomainModeling/semantic-type-ownership.md",
+        "docs/Authoritative/Canon/DomainModeling/behavior-and-construction.md"
+      ],
+      "conditional_paths": [
+        "examples/python/README.md"
+      ],
+      "essential_static_tokens": 7645,
+      "all_listed_static_tokens": 9110,
+      "essential_repeat_upper_bound": 180,
+      "all_listed_repeat_upper_bound": 180,
+      "repeated_groups": [
+        {
+          "group_id": "D01",
+          "essential_occurrences": 3,
+          "all_listed_occurrences": 3
+        },
+        {
+          "group_id": "D02",
+          "essential_occurrences": 3,
+          "all_listed_occurrences": 3
+        },
+        {
+          "group_id": "D03",
+          "essential_occurrences": 3,
+          "all_listed_occurrences": 3
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "essential_paths": [
+        "docs/README.md",
+        "docs/Authoritative/Canon/Persistence/README.md",
+        "docs/Authoritative/Canon/Persistence/storage-contracts.md",
+        "docs/Authoritative/Canon/Persistence/record-identity-standard.md",
+        "docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md"
+      ],
+      "conditional_paths": [
+        "docs/Authoritative/Canon/Supplements/Python/orm-and-migrations.md",
+        "examples/python/README.md"
+      ],
+      "essential_static_tokens": 6865,
+      "all_listed_static_tokens": 9650,
+      "essential_repeat_upper_bound": 0,
+      "all_listed_repeat_upper_bound": 0,
+      "repeated_groups": []
+    },
+    {
+      "id": "T05",
+      "essential_paths": [
+        "docs/README.md",
+        "docs/Authoritative/Canon/Architecture/LocalContracts/README.md",
+        "docs/Authoritative/Canon/Architecture/LocalContracts/local-contracts.md",
+        "docs/Authoritative/Canon/Architecture/LocalContracts/scope-and-discovery.md",
+        "docs/Authoritative/Canon/Architecture/LocalContracts/reconciliation-and-authority.md",
+        "docs/Authoritative/Canon/Architecture/LocalContracts/verification-and-trust.md",
+        "templates/local-contract.md"
+      ],
+      "conditional_paths": [
+        "docs/Authoritative/Canon/Architecture/LocalContracts/adoption-and-automation.md"
+      ],
+      "essential_static_tokens": 7583,
+      "all_listed_static_tokens": 8688,
+      "essential_repeat_upper_bound": 0,
+      "all_listed_repeat_upper_bound": 0,
+      "repeated_groups": []
+    },
+    {
+      "id": "T06",
+      "essential_paths": [
+        "docs/README.md",
+        "docs/Authoritative/Canon/Architecture/evolution-and-reviewability.md",
+        "docs/Authoritative/Canon/Planning/architecture-assessment.md",
+        "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md",
+        "docs/Authoritative/Canon/Verification/scope-and-negative-paths.md",
+        "docs/Authoritative/Canon/Verification/independent-review-and-findings.md"
+      ],
+      "conditional_paths": [
+        "templates/review-record.md"
+      ],
+      "essential_static_tokens": 6053,
+      "all_listed_static_tokens": 6460,
+      "essential_repeat_upper_bound": 195,
+      "all_listed_repeat_upper_bound": 195,
+      "repeated_groups": [
+        {
+          "group_id": "D01",
+          "essential_occurrences": 2,
+          "all_listed_occurrences": 2
+        },
+        {
+          "group_id": "D02",
+          "essential_occurrences": 2,
+          "all_listed_occurrences": 2
+        },
+        {
+          "group_id": "D03",
+          "essential_occurrences": 2,
+          "all_listed_occurrences": 2
+        },
+        {
+          "group_id": "D04",
+          "essential_occurrences": 2,
+          "all_listed_occurrences": 2
+        },
+        {
+          "group_id": "D06",
+          "essential_occurrences": 2,
+          "all_listed_occurrences": 2
+        },
+        {
+          "group_id": "D11",
+          "essential_occurrences": 2,
+          "all_listed_occurrences": 2
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "essential_paths": [
+        "docs/README.md",
+        "docs/Authoritative/Canon/Persistence/schema-evolution.md",
+        "docs/Authoritative/Canon/Persistence/record-identity-standard.md",
+        "templates/schema-change-plan.md"
+      ],
+      "conditional_paths": [
+        "docs/Authoritative/Canon/Supplements/Python/orm-and-migrations.md",
+        "docs/Authoritative/Canon/Persistence/recovery-and-verification.md"
+      ],
+      "essential_static_tokens": 4804,
+      "all_listed_static_tokens": 7004,
+      "essential_repeat_upper_bound": 0,
+      "all_listed_repeat_upper_bound": 0,
+      "repeated_groups": []
+    },
+    {
+      "id": "T08",
+      "essential_paths": [
+        "docs/README.md",
+        "docs/Authoritative/Canon/AgenticDevelopment/README.md",
+        "docs/Authoritative/Canon/AgenticDevelopment/contributor-authority.md",
+        "docs/Authoritative/Canon/AgenticDevelopment/composition-and-capabilities.md",
+        "docs/Authoritative/Canon/AgenticDevelopment/protocols.md",
+        "docs/Authoritative/Canon/AgenticDevelopment/workflows.md",
+        "docs/Authoritative/Canon/AgenticDevelopment/delegation-handoff-and-escalation.md",
+        "templates/agent-workflow.md"
+      ],
+      "conditional_paths": [
+        "docs/Authoritative/Canon/AgenticDevelopment/bindings-and-materialization.md",
+        "docs/Authoritative/Canon/AgenticDevelopment/capacity-and-coordination.md"
+      ],
+      "essential_static_tokens": 8269,
+      "all_listed_static_tokens": 10030,
+      "essential_repeat_upper_bound": 0,
+      "all_listed_repeat_upper_bound": 0,
+      "repeated_groups": []
+    }
+  ]
+}
