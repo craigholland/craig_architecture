@@ -1,0 +1,109 @@
+{
+  "artifact_schema": "dace-g0-checks-v1",
+  "governing_document": "../dace-01-baseline.md",
+  "source_revision": "210a98b3eb50a3675b4005881c3825835dcdc905",
+  "subject": "New disposable Git archive snapshot of pinned main; no DACE output inside baseline.",
+  "commands": [
+    {
+      "command": [
+        "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+        "tools/docs.py",
+        "check"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\baseline-snapshot",
+      "exit_code": 0,
+      "stdout": "Checked 187 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+        "tools/docs.py",
+        "sources"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\baseline-snapshot",
+      "exit_code": 0,
+      "stdout": "Source dispositions: excluded=11, revised=379, split=5\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+        "tools/check_examples.py"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\baseline-snapshot",
+      "exit_code": 0,
+      "stdout": "PASS (illustrative schemas/consistency only; no commands executed)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+        "tools/adoption.py",
+        "check"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\baseline-snapshot",
+      "exit_code": 0,
+      "stdout": "PASS (local structure/integrity only; no approval, conformance or independent trial)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_*.py"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\baseline-snapshot",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ".......................................................................\n----------------------------------------------------------------------\nRan 71 tests in 29.370s\n\nOK\n"
+    },
+    {
+      "command": [
+        "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+        "tools/docs.py",
+        "catalog",
+        "--check"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\baseline-snapshot",
+      "exit_code": 0,
+      "stdout": "Checked 187 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "examples/python/tests",
+        "-p",
+        "test_*.py"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\baseline-snapshot",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.453s\n\nOK\n"
+    },
+    {
+      "command": [
+        "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+        "examples/python/migration_demo.py"
+      ],
+      "cwd": "C:\\Users\\craig\\AppData\\Local\\Temp\\dace-g0-ervdk8m3\\baseline-snapshot",
+      "exit_code": 0,
+      "stdout": "Creating directory C:\\Users\\craig\\AppData\\Local\\Temp\\craig-orm-example-ap7pp1ai\\migrations ...  done\nCreating directory C:\\Users\\craig\\AppData\\Local\\Temp\\craig-orm-example-ap7pp1ai\\migrations\\versions ...  done\nGenerating C:\\Users\\craig\\AppData\\Local\\Temp\\craig-orm-example-ap7pp1ai\\alembic.ini ...  done\nGenerating C:\\Users\\craig\\AppData\\Local\\Temp\\craig-orm-example-ap7pp1ai\\migrations\\env.py ...  done\nGenerating C:\\Users\\craig\\AppData\\Local\\Temp\\craig-orm-example-ap7pp1ai\\migrations\\README ...  done\nGenerating C:\\Users\\craig\\AppData\\Local\\Temp\\craig-orm-example-ap7pp1ai\\migrations\\script.py.mako ...  done\nPlease edit configuration/connection/logging settings in C:\\Users\\craig\\AppData\\Local\\Temp\\craig-orm-example-ap7pp1ai\\alembic.ini before proceeding.\nGenerating C:\\Users\\craig\\AppData\\Local\\Temp\\craig-orm-example-ap7pp1ai\\migrations\\versions\\2f22905d7db7_create_fixture_uuid_records.py ...  done\nNo new upgrade operations detected.\nNo new upgrade operations detected.\nPASS: generated UUID schema, retained UUIDs through column rename, drift checks and disposable reset\n",
+      "stderr": ""
+    }
+  ],
+  "limits": [
+    "Original checks and fixtures do not cover all R01-R06 defects; passing baseline is not defect closure.",
+    "Fixture dependencies already installed in the documented repository environment; editable package points at the byte-equivalent baseline source checkout. No new installation or packaging change was needed."
+  ]
+}
