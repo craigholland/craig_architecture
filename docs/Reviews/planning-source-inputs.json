@@ -1,0 +1,3282 @@
+{
+  "artifact_schema": "craig-architecture-planning-source-inputs-v1",
+  "governing_document": "planning-source-reconciliation.md",
+  "base_revision": "6fb6667ed014cce11166f79b18d9110e502c403a",
+  "purpose": "Maintainer-only bounded source inspection, routing and immutable provenance; no inherited source authority or execution.",
+  "references": 87,
+  "distinct_git_blobs": 82,
+  "unique_raw_bytes": 658181,
+  "entries": [
+    {
+      "source_id": "context-atlas:docs/Authoritative/Canon/AgenticDevelopment/Parallel-Decomposition-Model.md",
+      "repository": "context-atlas",
+      "commit": "8e9b8e41fe60850a6966eb9283bd55993bf4e76f",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Parallel-Decomposition-Model.md",
+      "git_blob": "d22206dcccbfd128768859d06dfb7a15029f4e84",
+      "bytes": 4889,
+      "sha256": "fa6852c3e06e0a46bdeb01e52054ab93888f2b878d3e3134b087011f52022c03",
+      "family": "capacity/planning protocol",
+      "inspection_scope": "prior complete substantive-body reading reused at verified identical pin",
+      "reused_evidence": [
+        "docs/Reviews/agentic-development-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [],
+      "headings": [
+        "# Parallel Decomposition Model",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. Base Work Must Be Identified Before Parallel Fan-Out",
+        "### 2. Parallel Lanes Must Represent Real Independence",
+        "### 3. Runtime Capacity Bounds Lane Count",
+        "### 4. Under-Utilizing Capacity Is Sometimes Correct",
+        "### 5. Lane Independence Must Be Re-Evaluated At Each Level",
+        "### 6. Parallel Planning Must Preserve Reviewability",
+        "### 7. Capacity Should Inform Sequencing, Not Replace Judgment",
+        "### 8. The Planner Should Read Capacity Before Proposing Parallel Lanes",
+        "### 9. Capacity Consumption Should Be Narrow And Explicit",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "fa6852c3e06e0a46bdeb01e52054ab93888f2b878d3e3134b087011f52022c03",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "context-atlas:docs/Authoritative/Canon/AgenticDevelopment/Protocols/Execution-Slice-Protocol.md",
+      "repository": "context-atlas",
+      "commit": "8e9b8e41fe60850a6966eb9283bd55993bf4e76f",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Protocols/Execution-Slice-Protocol.md",
+      "git_blob": "0b23c77010b1baae5f1ccb7350f6de9320380130",
+      "bytes": 3721,
+      "sha256": "1d3a47ff798c0dc3d6eb9b1ca9596880a1e7c02113c0698d3f5896fca2c8dbbd",
+      "family": "capacity/planning protocol",
+      "inspection_scope": "prior complete substantive-body reading reused at verified identical pin",
+      "reused_evidence": [
+        "docs/Reviews/agentic-development-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Execution Slice Protocol",
+        "## Purpose",
+        "## Scope",
+        "## Actors",
+        "## Trigger / Entry Conditions",
+        "## Preconditions",
+        "## Allowed Mutations",
+        "## Required Inputs",
+        "## Required Outputs",
+        "## Exit Criteria",
+        "## Handoff Targets",
+        "## Escalation Conditions",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "1d3a47ff798c0dc3d6eb9b1ca9596880a1e7c02113c0698d3f5896fca2c8dbbd",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "context-atlas:docs/Authoritative/Canon/AgenticDevelopment/Protocols/Planning-Protocol.md",
+      "repository": "context-atlas",
+      "commit": "8e9b8e41fe60850a6966eb9283bd55993bf4e76f",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Protocols/Planning-Protocol.md",
+      "git_blob": "818bb54494848aca4547dc2b2ac251b83495ba40",
+      "bytes": 3678,
+      "sha256": "e900dbe1c6d8862b5865f4f554504420a1d09ff84386bec4a9704346d2059147",
+      "family": "capacity/planning protocol",
+      "inspection_scope": "prior complete substantive-body reading reused at verified identical pin",
+      "reused_evidence": [
+        "docs/Reviews/agentic-development-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Planning Protocol",
+        "## Purpose",
+        "## Scope",
+        "## Actors",
+        "## Trigger / Entry Conditions",
+        "## Preconditions",
+        "## Allowed Mutations",
+        "## Required Inputs",
+        "## Required Outputs",
+        "## Exit Criteria",
+        "## Handoff Targets",
+        "## Escalation Conditions",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "e900dbe1c6d8862b5865f4f554504420a1d09ff84386bec4a9704346d2059147",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "context-atlas:docs/Authoritative/Canon/AgenticDevelopment/README.md",
+      "repository": "context-atlas",
+      "commit": "8e9b8e41fe60850a6966eb9283bd55993bf4e76f",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/README.md",
+      "git_blob": "a8e97f9bfee6572f801f49518641522b1fe8ded4",
+      "bytes": 9705,
+      "sha256": "23153b5397b0261579347d894cbdfe383dfa6db820699cb9714d7bc0bd010b38",
+      "family": "agentic navigation/composition",
+      "inspection_scope": "prior complete model/index reading or selected contract rule sections reused at identical pin; long contract Purpose/Public API/File Index detail remains uninspected",
+      "reused_evidence": [
+        "docs/Reviews/agentic-development-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/README.md",
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP09",
+        "WP11",
+        "WP12"
+      ],
+      "headings": [
+        "# Agentic Development",
+        "## Why This Matters Here",
+        "## Start Here",
+        "## What Lives Here",
+        "## How To Read This Set",
+        "## Why This Surface Comes First",
+        "## What Does Not Live Here",
+        "## Neighboring Canon"
+      ],
+      "normalized_text_sha256": "23153b5397b0261579347d894cbdfe383dfa6db820699cb9714d7bc0bd010b38",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "context-atlas:docs/Authoritative/Canon/AgenticDevelopment/Runtime-Capacity-Model.md",
+      "repository": "context-atlas",
+      "commit": "8e9b8e41fe60850a6966eb9283bd55993bf4e76f",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Runtime-Capacity-Model.md",
+      "git_blob": "0b0e643817dba79cc695bb58381bb06e346621b7",
+      "bytes": 6232,
+      "sha256": "d89c928bebd00c49e297ad7be990459b36f6f440b064d77d854f6df5a076e7db",
+      "family": "capacity/planning protocol",
+      "inspection_scope": "prior complete substantive-body reading reused at verified identical pin",
+      "reused_evidence": [
+        "docs/Reviews/agentic-development-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Runtime Capacity Model",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. Runtime Capacity Is A Planning Input",
+        "### 2. Runtime Capacity Is Distinct From Live Operational Availability",
+        "### 3. Runtime Capacity Is An Upper Bound, Not A Throughput Mandate",
+        "### 4. The Model Must Stay Small Enough For Human Reasoning",
+        "### 5. Heterogeneous Capacity Should Remain A Planning Constraint",
+        "### 6. Capacity Should Be Read At Decomposition Boundaries",
+        "### 7. The Portable Model Must Stay Vendor-Agnostic",
+        "### 8. Runtime Capacity Should Be Governed Like Other Planning Inputs",
+        "### 9. Downstream Bindings Should Choose One Machine-Readable Source",
+        "### 10. Validation Should Focus On Structural Trustworthiness",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "d89c928bebd00c49e297ad7be990459b36f6f440b064d77d854f6df5a076e7db",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "context-atlas:docs/Authoritative/Canon/AgenticDevelopment/Skills/change-management.md",
+      "repository": "context-atlas",
+      "commit": "8e9b8e41fe60850a6966eb9283bd55993bf4e76f",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Skills/change-management.md",
+      "git_blob": "4d30493e94767f7c50c049f77750d7cd7ee1b830",
+      "bytes": 3324,
+      "sha256": "7d892fdc8a92f84719bd52bf4e2801e36cfe25693fa1b77c5f2412e38269b03c",
+      "family": "planning skill",
+      "inspection_scope": "complete substantive text inspected, with equivalent counterpart reading or complete counterpart delta",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/grounded-discovery.md",
+        "docs/Authoritative/Canon/Planning/architecture-assessment.md",
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md"
+      ],
+      "pending_packages": [],
+      "headings": [
+        "# Change Management",
+        "## Purpose",
+        "## Knowledge Scope",
+        "## Common Mode Affinity",
+        "## Common Role Affinity",
+        "## Common Inputs",
+        "## Decision Heuristics",
+        "## Execution Pattern",
+        "## Expected Outputs",
+        "## Verification And Evidence",
+        "## Escalation Conditions",
+        "## Guardrails",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "7d892fdc8a92f84719bd52bf4e2801e36cfe25693fa1b77c5f2412e38269b03c",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "context-atlas:docs/Authoritative/Canon/AgenticDevelopment/Skills/composition-and-integration-planning.md",
+      "repository": "context-atlas",
+      "commit": "8e9b8e41fe60850a6966eb9283bd55993bf4e76f",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Skills/composition-and-integration-planning.md",
+      "git_blob": "9530bcb4c5b102a9629dea2cda010b9df419bb4f",
+      "bytes": 3410,
+      "sha256": "d85b56f867e0617cb5657ec8992a7ba7c0854a9ba16c4ba17835fe2d08e4ea2a",
+      "family": "planning skill",
+      "inspection_scope": "complete substantive text inspected, with equivalent counterpart reading or complete counterpart delta",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/grounded-discovery.md",
+        "docs/Authoritative/Canon/Planning/architecture-assessment.md",
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md"
+      ],
+      "pending_packages": [],
+      "headings": [
+        "# Composition And Integration Planning",
+        "## Purpose",
+        "## Knowledge Scope",
+        "## Common Mode Affinity",
+        "## Common Role Affinity",
+        "## Common Inputs",
+        "## Decision Heuristics",
+        "## Execution Pattern",
+        "## Expected Outputs",
+        "## Verification And Evidence",
+        "## Escalation Conditions",
+        "## Guardrails",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "d85b56f867e0617cb5657ec8992a7ba7c0854a9ba16c4ba17835fe2d08e4ea2a",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "context-atlas:docs/Authoritative/Canon/AgenticDevelopment/Skills/planning-decomposition.md",
+      "repository": "context-atlas",
+      "commit": "8e9b8e41fe60850a6966eb9283bd55993bf4e76f",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Skills/planning-decomposition.md",
+      "git_blob": "bdf6b3404b5cd5f9f805abdf6a11fa60276bc4bb",
+      "bytes": 3977,
+      "sha256": "cc532971d88ea3dae330c4e4502a79fee8626af4b2d427c533cea128b2671890",
+      "family": "planning skill",
+      "inspection_scope": "complete substantive text inspected, with equivalent counterpart reading or complete counterpart delta",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/grounded-discovery.md",
+        "docs/Authoritative/Canon/Planning/architecture-assessment.md",
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md"
+      ],
+      "pending_packages": [],
+      "headings": [
+        "# Planning Decomposition",
+        "## Purpose",
+        "## Knowledge Scope",
+        "## Common Mode Affinity",
+        "## Common Role Affinity",
+        "## Common Inputs",
+        "## Decision Heuristics",
+        "## Execution Pattern",
+        "## Expected Outputs",
+        "## Verification And Evidence",
+        "## Escalation Conditions",
+        "## Guardrails",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "cc532971d88ea3dae330c4e4502a79fee8626af4b2d427c533cea128b2671890",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "context-atlas:docs/Authoritative/Canon/AgenticDevelopment/__ai__.md",
+      "repository": "context-atlas",
+      "commit": "8e9b8e41fe60850a6966eb9283bd55993bf4e76f",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/__ai__.md",
+      "git_blob": "384e6f322156dece60007d928013170a7ed7c8f7",
+      "bytes": 9862,
+      "sha256": "609fb07e4c4e7d4a91ef53acc44313264bf62a2b00f245409a220dc4088a6eed",
+      "family": "agentic navigation/composition",
+      "inspection_scope": "prior complete model/index reading or selected contract rule sections reused at identical pin; long contract Purpose/Public API/File Index detail remains uninspected",
+      "reused_evidence": [
+        "docs/Reviews/agentic-development-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/README.md",
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP09",
+        "WP11",
+        "WP12"
+      ],
+      "headings": [
+        "# __ai__.md - Folder Summary",
+        "## Last Verified (CI)",
+        "## Scope",
+        "## Purpose",
+        "## Architectural Rules",
+        "## Allowed Dependencies",
+        "## Public API / Key Exports",
+        "## File Index",
+        "## Known Gaps / Future-State Notes",
+        "## Cross-Folder Contracts",
+        "## Verification Contract"
+      ],
+      "normalized_text_sha256": "609fb07e4c4e7d4a91ef53acc44313264bf62a2b00f245409a220dc4088a6eed",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "context-atlas:docs/Authoritative/Canon/Architecture/Craig-Architecture-AI-Guidance.md",
+      "repository": "context-atlas",
+      "commit": "8e9b8e41fe60850a6966eb9283bd55993bf4e76f",
+      "path": "docs/Authoritative/Canon/Architecture/Craig-Architecture-AI-Guidance.md",
+      "git_blob": "ef669ee5a70fc3b673377128c0a68350d068e224",
+      "bytes": 22993,
+      "sha256": "0b67a9ba75247e17c150c037124559554a8df668543fded7e102fd800a56a575",
+      "family": "cross-discipline architecture",
+      "inspection_scope": "prior full architecture/local-contract reading reused at identical verified pin plus current planning/decomposition or operational-loop excerpts",
+      "reused_evidence": [
+        "docs/Reviews/architecture-source-reconciliation.md",
+        "docs/Reviews/local-contract-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP04",
+        "WP10"
+      ],
+      "headings": [
+        "# Craig Architecture - AI Guidance",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. AI Guidance Is A Supplement To Craig Architecture",
+        "### 2. Required Read Order For AI Contributors",
+        "### 3. Repository AI Guidance Files",
+        "### 4. Failure Modes And Trust Limits",
+        "### 5. Operational Workflow For AI Contributors",
+        "### 6. Derived Working Heuristics",
+        "### 7. Architecture Review Signals For AI Contributors And Tools",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "0b67a9ba75247e17c150c037124559554a8df668543fded7e102fd800a56a575",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "context-atlas:docs/Authoritative/Canon/Architecture/Craig-Architecture-Planning-And-Decomposition.md",
+      "repository": "context-atlas",
+      "commit": "8e9b8e41fe60850a6966eb9283bd55993bf4e76f",
+      "path": "docs/Authoritative/Canon/Architecture/Craig-Architecture-Planning-And-Decomposition.md",
+      "git_blob": "20a011ce26a273fb90207304fde50e70a80a79bc",
+      "bytes": 13850,
+      "sha256": "02d00cc144f985d7100daab3fddadc464f8450b437ac9806c8eadeaa11cc3dc3",
+      "family": "planning foundation",
+      "inspection_scope": "complete text inspected; full Context Atlas delta against Old Coots inspected; Koios body read independently",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/intent-and-readiness.md",
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md",
+        "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md"
+      ],
+      "pending_packages": [
+        "WP09",
+        "WP10"
+      ],
+      "headings": [
+        "# Craig Architecture - Planning And Decomposition",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. This Document Is A Supplement To Craig Architecture",
+        "### 2. Planning And Decomposition Are Architectural Concerns",
+        "### 3. Canonical Decomposition Ladder",
+        "### 4. Guidance Depth By Level",
+        "### 5. Suggested Scale Guidelines",
+        "### 6. Branch Naming Should Reflect Decomposition",
+        "### 7. Task Execution Workflow Should Use The Feature PR As The Review Gate",
+        "### 8. Decomposition Sanity Checks",
+        "### 9. Code Shape Governance",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "02d00cc144f985d7100daab3fddadc464f8450b437ac9806c8eadeaa11cc3dc3",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "context-atlas:docs/Authoritative/Canon/Architecture/Craig-Architecture.md",
+      "repository": "context-atlas",
+      "commit": "8e9b8e41fe60850a6966eb9283bd55993bf4e76f",
+      "path": "docs/Authoritative/Canon/Architecture/Craig-Architecture.md",
+      "git_blob": "9028db66ce19be88afa33b947b637d08265def42",
+      "bytes": 38726,
+      "sha256": "c532730743b53a9c98a0704c3886a12e4426fbbadd9ab6799a98fe7c576a4825",
+      "family": "cross-discipline architecture",
+      "inspection_scope": "prior full architecture/local-contract reading reused at identical verified pin plus current planning/decomposition or operational-loop excerpts",
+      "reused_evidence": [
+        "docs/Reviews/architecture-source-reconciliation.md",
+        "docs/Reviews/local-contract-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP04"
+      ],
+      "headings": [
+        "# Craig Architecture",
+        "## Purpose",
+        "## A Note about Philosophy vs Implementation",
+        "## Non-Negotiable Invariant",
+        "## Explore vs Exploit",
+        "## AI Guidance Supplement",
+        "## Language Supplements",
+        "# Target Architectural Model",
+        "## Architectural Center Of Gravity",
+        "## Preferred Dependency Direction",
+        "## Boundary Translation Rules",
+        "## Ports Belong To The Core, Not The Adapters",
+        "## Not Every Project Needs Every Layer As A Separate Package",
+        "## Mature-State Shape",
+        "## Early-Stage Deviations",
+        "# Layer Responsibilities",
+        "## Interface / Delivery Layer",
+        "## Application / Service Layer",
+        "## Domain Layer",
+        "## Ports / Contracts Layer",
+        "## Infrastructure / Provider Adapters",
+        "# Core System Principles",
+        "## Canonical vs Derived Data",
+        "## Ports and Adapters Philosophy",
+        "## Dependency Injection And Composition Boundaries",
+        "### Proper DI In A Mature System",
+        "### Intentionally Dirty But Acceptable Wiring",
+        "### Not Acceptable, Even During Exploration",
+        "### When To Formalize Wiring",
+        "### Service Locator Warning",
+        "## Deterministic System Behavior",
+        "# Project Decomposition Strategy",
+        "# Evolutionary Development Philosophy",
+        "# Common Failure Patterns Craig Architecture Tries to Avoid",
+        "# Architecture Anti-Goals",
+        "### Premature Perfect Layering",
+        "### Premature Infrastructure Complexity",
+        "### Maximum Abstraction",
+        "### Framework-Centric Design",
+        "### Large, Multi-Feature Changes",
+        "### Cleverness Over Clarity",
+        "# Summary"
+      ],
+      "normalized_text_sha256": "c532730743b53a9c98a0704c3886a12e4426fbbadd9ab6799a98fe7c576a4825",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "koios_cold:docs/Authoritative/Canon/Architecture/Craig-Architecture-Planning-And-Decomposition.md",
+      "repository": "koios_cold",
+      "commit": "e186358f0bd3c151e21a25ac0b434a9fa0f1b0e7",
+      "path": "docs/Authoritative/Canon/Architecture/Craig-Architecture-Planning-And-Decomposition.md",
+      "git_blob": "adb3ebc02e3cdf19aa761061d6ac8c3ffacef3ab",
+      "bytes": 4917,
+      "sha256": "c3a0b90ef9e592dabe6e775215422a4eb9b3f969834b8bd9d6919f5a7dfbf17c",
+      "family": "planning foundation",
+      "inspection_scope": "complete text inspected; full Context Atlas delta against Old Coots inspected; Koios body read independently",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/intent-and-readiness.md",
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md",
+        "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md"
+      ],
+      "pending_packages": [],
+      "headings": [
+        "# Craig Architecture Planning and Decomposition",
+        "## Meaning at Each Level",
+        "## Discover Before Designing a Change",
+        "## Task Contract",
+        "## Reviewable Size",
+        "## Task Review Boundary",
+        "## Final-Head Freshness",
+        "## Code-Shape Assessment"
+      ],
+      "normalized_text_sha256": "c3a0b90ef9e592dabe6e775215422a4eb9b3f969834b8bd9d6919f5a7dfbf17c",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "multiagent_environment:docs/Authoritative/Common/Specs/craig_architecture.md",
+      "repository": "multiagent_environment",
+      "commit": "bb866853b2a05636eaa9a1e35ba72474ff1759ab",
+      "path": "docs/Authoritative/Common/Specs/craig_architecture.md",
+      "git_blob": "eb16008afaa4e3e47752eeba76831fd9acd923d5",
+      "bytes": 18998,
+      "sha256": "333141133d5e3a33897b4d219f86d1c7c3502fefe11e83193195f65c12a5b386",
+      "family": "cross-discipline architecture",
+      "inspection_scope": "prior full architecture/local-contract reading reused at identical verified pin plus current planning/decomposition or operational-loop excerpts",
+      "reused_evidence": [
+        "docs/Reviews/architecture-source-reconciliation.md",
+        "docs/Reviews/local-contract-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP04"
+      ],
+      "headings": [
+        "# Craig Architecture",
+        "## Purpose",
+        "# AI Collaboration Methodology",
+        "### File Index Sections",
+        "### Verification Contracts",
+        "# Target Architectural Model",
+        "# Layer Responsibilities",
+        "## Interface Layer",
+        "## Application / Service Layer",
+        "## Domain Layer",
+        "## Infrastructure Layer",
+        "# Core System Principles",
+        "## Canonical vs Derived Data",
+        "## Ports and Adapters Philosophy",
+        "## Deterministic System Behavior",
+        "# Project Decomposition Strategy",
+        "## Suggested Scale Guidelines",
+        "### Pull Requests",
+        "### Tasks",
+        "### Stories",
+        "### Epics",
+        "# Evolutionary Development Philosophy",
+        "# Common Failure Patterns Craig Architecture Tries to Avoid",
+        "# Architecture Anti-Goals",
+        "### Premature Perfect Layering",
+        "### Maximum Abstraction",
+        "### Framework-Centric Design",
+        "### Large, Multi-Feature Changes",
+        "### Cleverness Over Clarity",
+        "# Summary",
+        "# Quick Rules for AI Contributors",
+        "## 1. Prefer Small, Understandable Changes",
+        "## 2. Services Orchestrate, Domain Logic Decides",
+        "## 3. APIs Translate, They Do Not Own System Behavior",
+        "## 4. Canonical Data Comes First",
+        "## 5. Prefer Deterministic Logic When Possible",
+        "## 6. Separate Infrastructure From Core Logic",
+        "## 7. Move Toward the Architecture Over Time",
+        "## 8. Respect Local Architectural Guidance",
+        "## 9. Favor Clarity Over Cleverness",
+        "## 10. When Unsure, Preserve Structure",
+        "# Architecture Signals for AI Agents",
+        "## Service Layer Growing Unbounded",
+        "## APIs Containing Workflow Logic",
+        "## ORM Models Containing Business Logic",
+        "## Infrastructure Dependencies Appearing in Domain Code",
+        "## Derived Data Treated as Canonical Truth",
+        "## Large or Unreviewable Pull Requests"
+      ],
+      "normalized_text_sha256": "333141133d5e3a33897b4d219f86d1c7c3502fefe11e83193195f65c12a5b386",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/Parallel-Decomposition-Model.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Parallel-Decomposition-Model.md",
+      "git_blob": "d22206dcccbfd128768859d06dfb7a15029f4e84",
+      "bytes": 4889,
+      "sha256": "fa6852c3e06e0a46bdeb01e52054ab93888f2b878d3e3134b087011f52022c03",
+      "family": "capacity/planning protocol",
+      "inspection_scope": "prior complete substantive-body reading reused at verified identical pin",
+      "reused_evidence": [
+        "docs/Reviews/agentic-development-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [],
+      "headings": [
+        "# Parallel Decomposition Model",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. Base Work Must Be Identified Before Parallel Fan-Out",
+        "### 2. Parallel Lanes Must Represent Real Independence",
+        "### 3. Runtime Capacity Bounds Lane Count",
+        "### 4. Under-Utilizing Capacity Is Sometimes Correct",
+        "### 5. Lane Independence Must Be Re-Evaluated At Each Level",
+        "### 6. Parallel Planning Must Preserve Reviewability",
+        "### 7. Capacity Should Inform Sequencing, Not Replace Judgment",
+        "### 8. The Planner Should Read Capacity Before Proposing Parallel Lanes",
+        "### 9. Capacity Consumption Should Be Narrow And Explicit",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "fa6852c3e06e0a46bdeb01e52054ab93888f2b878d3e3134b087011f52022c03",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/README.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/README.md",
+      "git_blob": "1b39408fc7d1646d11f4deb4752485f81a05c600",
+      "bytes": 11189,
+      "sha256": "2c6b2db24734093610af99329a4c7838ec1ad33f775bc4786ed61b276038ecee",
+      "family": "agentic navigation/composition",
+      "inspection_scope": "prior complete model/index reading or selected contract rule sections reused at identical pin; long contract Purpose/Public API/File Index detail remains uninspected",
+      "reused_evidence": [
+        "docs/Reviews/agentic-development-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/README.md",
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP09",
+        "WP11",
+        "WP12"
+      ],
+      "headings": [
+        "# Agentic Development",
+        "## Why This Matters Here",
+        "## Start Here",
+        "## What Lives Here",
+        "## How To Read This Set",
+        "## Why This Surface Comes First",
+        "## What Does Not Live Here",
+        "## Neighboring Canon"
+      ],
+      "normalized_text_sha256": "cb20ab8befec65f9792a4ea90346cd22906d8e7a25d7860840006a9187993cb0",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/Runtime-Capacity-Model.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Runtime-Capacity-Model.md",
+      "git_blob": "0b0e643817dba79cc695bb58381bb06e346621b7",
+      "bytes": 6232,
+      "sha256": "d89c928bebd00c49e297ad7be990459b36f6f440b064d77d854f6df5a076e7db",
+      "family": "capacity/planning protocol",
+      "inspection_scope": "prior complete substantive-body reading reused at verified identical pin",
+      "reused_evidence": [
+        "docs/Reviews/agentic-development-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Runtime Capacity Model",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. Runtime Capacity Is A Planning Input",
+        "### 2. Runtime Capacity Is Distinct From Live Operational Availability",
+        "### 3. Runtime Capacity Is An Upper Bound, Not A Throughput Mandate",
+        "### 4. The Model Must Stay Small Enough For Human Reasoning",
+        "### 5. Heterogeneous Capacity Should Remain A Planning Constraint",
+        "### 6. Capacity Should Be Read At Decomposition Boundaries",
+        "### 7. The Portable Model Must Stay Vendor-Agnostic",
+        "### 8. Runtime Capacity Should Be Governed Like Other Planning Inputs",
+        "### 9. Downstream Bindings Should Choose One Machine-Readable Source",
+        "### 10. Validation Should Focus On Structural Trustworthiness",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "d89c928bebd00c49e297ad7be990459b36f6f440b064d77d854f6df5a076e7db",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/Skills/change-management.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Skills/change-management.md",
+      "git_blob": "4d30493e94767f7c50c049f77750d7cd7ee1b830",
+      "bytes": 3324,
+      "sha256": "7d892fdc8a92f84719bd52bf4e2801e36cfe25693fa1b77c5f2412e38269b03c",
+      "family": "planning skill",
+      "inspection_scope": "complete substantive text inspected, with equivalent counterpart reading or complete counterpart delta",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/grounded-discovery.md",
+        "docs/Authoritative/Canon/Planning/architecture-assessment.md",
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md"
+      ],
+      "pending_packages": [],
+      "headings": [
+        "# Change Management",
+        "## Purpose",
+        "## Knowledge Scope",
+        "## Common Mode Affinity",
+        "## Common Role Affinity",
+        "## Common Inputs",
+        "## Decision Heuristics",
+        "## Execution Pattern",
+        "## Expected Outputs",
+        "## Verification And Evidence",
+        "## Escalation Conditions",
+        "## Guardrails",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "7d892fdc8a92f84719bd52bf4e2801e36cfe25693fa1b77c5f2412e38269b03c",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/Skills/composition-and-integration-planning.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Skills/composition-and-integration-planning.md",
+      "git_blob": "876d16a11b2c7b62394d365151f3a394690ff8d4",
+      "bytes": 3433,
+      "sha256": "66bd645ce6f39769d0e7d93538253459bc61fa53659bf6d53c4090ceebd89494",
+      "family": "planning skill",
+      "inspection_scope": "complete substantive text inspected, with equivalent counterpart reading or complete counterpart delta",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/grounded-discovery.md",
+        "docs/Authoritative/Canon/Planning/architecture-assessment.md",
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md"
+      ],
+      "pending_packages": [],
+      "headings": [
+        "# Composition And Integration Planning",
+        "## Purpose",
+        "## Knowledge Scope",
+        "## Common Mode Affinity",
+        "## Common Role Affinity",
+        "## Common Inputs",
+        "## Decision Heuristics",
+        "## Execution Pattern",
+        "## Expected Outputs",
+        "## Verification And Evidence",
+        "## Escalation Conditions",
+        "## Guardrails",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "0c90a648a998a101b6207bd0561b75abc2aba6b42ce2b028a12124276094bb85",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/Skills/engineering-architecture-decomposition.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Skills/engineering-architecture-decomposition.md",
+      "git_blob": "5c3fadf7d0d925cdd6c56a0331756e5f661afac7",
+      "bytes": 17690,
+      "sha256": "2a0abaa5eb091e42eb93eab614b727e4a89af7382ac2b2836494d56c86c268e5",
+      "family": "planning skill",
+      "inspection_scope": "complete substantive text inspected, with equivalent counterpart reading or complete counterpart delta",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/grounded-discovery.md",
+        "docs/Authoritative/Canon/Planning/architecture-assessment.md",
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Engineering Architecture Decomposition",
+        "## Purpose",
+        "## Knowledge Scope",
+        "## Common Mode Affinity",
+        "## Common Role Affinity",
+        "## Common Inputs",
+        "## Canon Architecture Grounding",
+        "## Objective-To-Surface Discovery",
+        "## Analysis Depth By Decomposition Level",
+        "### Release Intake",
+        "### Release Scaffold",
+        "### Release To Epic",
+        "### Epic To Story",
+        "### Story To Task",
+        "## Architecture Assessment Output Shape",
+        "## Decision Heuristics",
+        "## Assessment Examples",
+        "## Execution Pattern",
+        "## Expected Outputs",
+        "## Verification And Evidence",
+        "## Escalation Conditions",
+        "## Guardrails",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "2a0abaa5eb091e42eb93eab614b727e4a89af7382ac2b2836494d56c86c268e5",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/Skills/planning-decomposition.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Skills/planning-decomposition.md",
+      "git_blob": "df75ce078fbf4b5376fa96e2d0a8ca84db0039d2",
+      "bytes": 5809,
+      "sha256": "40f6635a08449c58b41d2e34314b19a7a6e1279dbbd58c4cc201999971a955a2",
+      "family": "planning skill",
+      "inspection_scope": "complete substantive text inspected, with equivalent counterpart reading or complete counterpart delta",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/grounded-discovery.md",
+        "docs/Authoritative/Canon/Planning/architecture-assessment.md",
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md"
+      ],
+      "pending_packages": [],
+      "headings": [
+        "# Planning Decomposition",
+        "## Purpose",
+        "## Knowledge Scope",
+        "## Common Mode Affinity",
+        "## Common Role Affinity",
+        "## Common Inputs",
+        "## Decision Heuristics",
+        "## Execution Pattern",
+        "## Expected Outputs",
+        "## Verification And Evidence",
+        "## Escalation Conditions",
+        "## Guardrails",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "1651c1bcef24a137d5229bb1c073e467009982053bdeb2abf8c0002c413df443",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/Workflows/Protocols/Execution-Slice-Protocol.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Workflows/Protocols/Execution-Slice-Protocol.md",
+      "git_blob": "0b23c77010b1baae5f1ccb7350f6de9320380130",
+      "bytes": 3721,
+      "sha256": "1d3a47ff798c0dc3d6eb9b1ca9596880a1e7c02113c0698d3f5896fca2c8dbbd",
+      "family": "capacity/planning protocol",
+      "inspection_scope": "prior complete substantive-body reading reused at verified identical pin",
+      "reused_evidence": [
+        "docs/Reviews/agentic-development-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Execution Slice Protocol",
+        "## Purpose",
+        "## Scope",
+        "## Actors",
+        "## Trigger / Entry Conditions",
+        "## Preconditions",
+        "## Allowed Mutations",
+        "## Required Inputs",
+        "## Required Outputs",
+        "## Exit Criteria",
+        "## Handoff Targets",
+        "## Escalation Conditions",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "1d3a47ff798c0dc3d6eb9b1ca9596880a1e7c02113c0698d3f5896fca2c8dbbd",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/Workflows/Protocols/Planning-Protocol.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Workflows/Protocols/Planning-Protocol.md",
+      "git_blob": "b01cffbceb9a0eb7421c266b476bdce59af5b3b2",
+      "bytes": 3943,
+      "sha256": "8e67855e11b8011f930675e094c36960e9680e62d8ffc7d683b502ae72703a7f",
+      "family": "capacity/planning protocol",
+      "inspection_scope": "prior complete substantive-body reading reused at verified identical pin",
+      "reused_evidence": [
+        "docs/Reviews/agentic-development-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Planning Protocol",
+        "## Purpose",
+        "## Scope",
+        "## Actors",
+        "## Trigger / Entry Conditions",
+        "## Preconditions",
+        "## Allowed Mutations",
+        "## Required Inputs",
+        "## Required Outputs",
+        "## Exit Criteria",
+        "## Handoff Targets",
+        "## Escalation Conditions",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "afd9b73c1bb3693b3fd4b5de0d46610dab135ff60275d414455512f2cb88b2e4",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/Workflows/README.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Workflows/README.md",
+      "git_blob": "024792100a5ac5f21eac72b353e4493a29e1a652",
+      "bytes": 5199,
+      "sha256": "30d95049fcaefc5aa6c541a51daafe1f5128c29e7407dd9352e835dcaaae5e51",
+      "family": "agentic navigation/composition",
+      "inspection_scope": "prior complete model/index reading or selected contract rule sections reused at identical pin; long contract Purpose/Public API/File Index detail remains uninspected",
+      "reused_evidence": [
+        "docs/Reviews/agentic-development-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/README.md",
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Workflows",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. Protocols Are Workflow Primitives",
+        "### 2. Recipes Compose Protocols",
+        "### 3. Actor Slots Stay Portable",
+        "### 4. Artifacts Stay Abstract",
+        "### 5. Workflow Recipes Are Not Authority Grants",
+        "## Directory Layout",
+        "## Reading Order",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "30d95049fcaefc5aa6c541a51daafe1f5128c29e7407dd9352e835dcaaae5e51",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/Workflows/Recipes/README.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Workflows/Recipes/README.md",
+      "git_blob": "e8f12e5e4770c5e4f62c0d94da36e863b4733474",
+      "bytes": 3906,
+      "sha256": "3313302df8d72bd8c053483b3a2efbbd3e5a825f9edd32aeb5143356a021a85f",
+      "family": "agentic navigation/composition",
+      "inspection_scope": "prior complete model/index reading or selected contract rule sections reused at identical pin; long contract Purpose/Public API/File Index detail remains uninspected",
+      "reused_evidence": [
+        "docs/Reviews/agentic-development-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/README.md",
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Workflow Recipes",
+        "## Purpose",
+        "## Scope",
+        "## Current Recipes",
+        "### QA Review Recipes",
+        "## Constraints",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "3313302df8d72bd8c053483b3a2efbbd3e5a825f9edd32aeb5143356a021a85f",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/Workflows/Recipes/backend-task-sliced-implementation.yaml",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Workflows/Recipes/backend-task-sliced-implementation.yaml",
+      "git_blob": "c35e3372319ad2cb6b556b342d08d4ff25680ec1",
+      "bytes": 10205,
+      "sha256": "406ed0f6c82a2844e4823c59cb9018366f45f26f858e70b9628b60b0dc0a038e",
+      "family": "native planning/worker recipe",
+      "inspection_scope": "complete raw text read; safe YAML parse attempted without executing or importing a recipe",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/intent-and-readiness.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md",
+        "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md"
+      ],
+      "pending_packages": [
+        "WP09",
+        "WP10",
+        "WP12",
+        "WP11"
+      ],
+      "headings": [],
+      "normalized_text_sha256": "406ed0f6c82a2844e4823c59cb9018366f45f26f858e70b9628b60b0dc0a038e",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/Workflows/Recipes/release-planning-decomposition.yaml",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Workflows/Recipes/release-planning-decomposition.yaml",
+      "git_blob": "c103c4fbf87f137c106f92cc2eb843ef32346339",
+      "bytes": 14885,
+      "sha256": "0d2d53229d3156ec9b4fb5315a993af65f1321d002e19c047a03731babf50281",
+      "family": "native planning/worker recipe",
+      "inspection_scope": "complete raw text read; safe YAML parse attempted without executing or importing a recipe",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/intent-and-readiness.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md",
+        "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md"
+      ],
+      "pending_packages": [
+        "WP09",
+        "WP10",
+        "WP12"
+      ],
+      "headings": [],
+      "normalized_text_sha256": "0d2d53229d3156ec9b4fb5315a993af65f1321d002e19c047a03731babf50281",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/Workflows/Recipes/worker-task-sliced-implementation.yaml",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Workflows/Recipes/worker-task-sliced-implementation.yaml",
+      "git_blob": "44a2f2864c1d4aca3009246dd0e7f67e42293a55",
+      "bytes": 14055,
+      "sha256": "151c201b941b9f36b029e2c426dea4cb7824c5b06968757becc262563ccd72ba",
+      "family": "native planning/worker recipe",
+      "inspection_scope": "complete raw text read; safe YAML parse attempted without executing or importing a recipe",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/intent-and-readiness.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md",
+        "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md"
+      ],
+      "pending_packages": [
+        "WP09",
+        "WP10",
+        "WP12"
+      ],
+      "headings": [],
+      "normalized_text_sha256": "151c201b941b9f36b029e2c426dea4cb7824c5b06968757becc262563ccd72ba",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/Workflows/Workflow-Model.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/Workflows/Workflow-Model.md",
+      "git_blob": "9f6bcd851de54243312838e2bad3b9139010af1e",
+      "bytes": 5312,
+      "sha256": "f7e243df10800faf2a875a4b6a307d85f0d62007bbb5f7c23a9e900287aecb80",
+      "family": "agentic navigation/composition",
+      "inspection_scope": "prior complete model/index reading or selected contract rule sections reused at identical pin; long contract Purpose/Public API/File Index detail remains uninspected",
+      "reused_evidence": [
+        "docs/Reviews/agentic-development-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/README.md",
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Workflow Model",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. A Workflow Is A Protocol Composition",
+        "### 2. A Protocol Is A Workflow Verb",
+        "### 3. Actor Slots Bind Later",
+        "### 4. Artifact Kinds Bind Later",
+        "### 5. Recipe Steps May Loop",
+        "### 6. Recipe Exit States Stay Structured",
+        "### 7. Review Recipes May Declare Gate Affinity",
+        "### 8. Review Findings Stay Structured",
+        "### 9. Downstream Bindings Own Concrete Policy",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "f7e243df10800faf2a875a4b6a307d85f0d62007bbb5f7c23a9e900287aecb80",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/AgenticDevelopment/__ai__.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Canon/AgenticDevelopment/__ai__.md",
+      "git_blob": "fb4851d96a35aec5ead9826fe0623f49dcd0bdef",
+      "bytes": 38682,
+      "sha256": "cbe77f0533ca6bb48c27220377b370418d0b0bfb88fc9784a9c8b29e3c573741",
+      "family": "agentic navigation/composition",
+      "inspection_scope": "prior complete model/index reading or selected contract rule sections reused at identical pin; long contract Purpose/Public API/File Index detail remains uninspected",
+      "reused_evidence": [
+        "docs/Reviews/agentic-development-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/README.md",
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP09",
+        "WP11",
+        "WP12"
+      ],
+      "headings": [
+        "# __ai__.md - Folder Summary",
+        "## Last Verified (CI)",
+        "## Scope",
+        "## Purpose",
+        "## Architectural Rules",
+        "## Allowed Dependencies",
+        "## Public API / Key Exports",
+        "## File Index",
+        "## Known Gaps / Future-State Notes",
+        "## Cross-Folder Contracts",
+        "## Verification Contract"
+      ],
+      "normalized_text_sha256": "cbe77f0533ca6bb48c27220377b370418d0b0bfb88fc9784a9c8b29e3c573741",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/Architecture/Craig-Architecture-AI-Guidance.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Canon/Architecture/Craig-Architecture-AI-Guidance.md",
+      "git_blob": "670318c8fb3c7177550049617fe1cb9dba929ac8",
+      "bytes": 24907,
+      "sha256": "8cc4d6bd3555aa4049852ccf82ba2d3d1fd94e5b6159dba381821d62b5ab324c",
+      "family": "cross-discipline architecture",
+      "inspection_scope": "prior full architecture/local-contract reading reused at identical verified pin plus current planning/decomposition or operational-loop excerpts",
+      "reused_evidence": [
+        "docs/Reviews/architecture-source-reconciliation.md",
+        "docs/Reviews/local-contract-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP04",
+        "WP10"
+      ],
+      "headings": [
+        "# Craig Architecture - AI Guidance",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. AI Guidance Is A Supplement To Craig Architecture",
+        "### 2. Required Read Order For AI Contributors",
+        "### 3. Repository AI Guidance Files",
+        "### 4. Failure Modes And Trust Limits",
+        "### 5. Operational Workflow For AI Contributors",
+        "### 6. Derived Working Heuristics",
+        "### 7. Architecture Review Signals For AI Contributors And Tools",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "8cc4d6bd3555aa4049852ccf82ba2d3d1fd94e5b6159dba381821d62b5ab324c",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/Architecture/Craig-Architecture-Planning-And-Decomposition.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Canon/Architecture/Craig-Architecture-Planning-And-Decomposition.md",
+      "git_blob": "60e3af8b9b08741faaa03893ab859ae313a9a712",
+      "bytes": 15235,
+      "sha256": "0dba0cc92d32d2f6d98142939928e02c292158ea1de7f4b1001357acd99a3ff2",
+      "family": "planning foundation",
+      "inspection_scope": "complete text inspected; full Context Atlas delta against Old Coots inspected; Koios body read independently",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/intent-and-readiness.md",
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md",
+        "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md"
+      ],
+      "pending_packages": [
+        "WP09",
+        "WP10"
+      ],
+      "headings": [
+        "# Craig Architecture - Planning And Decomposition",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. This Document Is A Supplement To Craig Architecture",
+        "### 2. Planning And Decomposition Are Architectural Concerns",
+        "### 3. Canonical Decomposition Ladder",
+        "### 4. Guidance Depth By Level",
+        "### 5. Suggested Scale Guidelines",
+        "### 6. Branch Naming Should Reflect Decomposition",
+        "### 7. Task Execution Workflow Should Use The Feature PR As The Review Gate",
+        "### 8. Decomposition Sanity Checks",
+        "### 9. Code Shape Governance",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "0dba0cc92d32d2f6d98142939928e02c292158ea1de7f4b1001357acd99a3ff2",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Canon/Architecture/Craig-Architecture.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Canon/Architecture/Craig-Architecture.md",
+      "git_blob": "9028db66ce19be88afa33b947b637d08265def42",
+      "bytes": 38726,
+      "sha256": "c532730743b53a9c98a0704c3886a12e4426fbbadd9ab6799a98fe7c576a4825",
+      "family": "cross-discipline architecture",
+      "inspection_scope": "prior full architecture/local-contract reading reused at identical verified pin plus current planning/decomposition or operational-loop excerpts",
+      "reused_evidence": [
+        "docs/Reviews/architecture-source-reconciliation.md",
+        "docs/Reviews/local-contract-source-reconciliation.md"
+      ],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md",
+        "docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP04"
+      ],
+      "headings": [
+        "# Craig Architecture",
+        "## Purpose",
+        "## A Note about Philosophy vs Implementation",
+        "## Non-Negotiable Invariant",
+        "## Explore vs Exploit",
+        "## AI Guidance Supplement",
+        "## Language Supplements",
+        "# Target Architectural Model",
+        "## Architectural Center Of Gravity",
+        "## Preferred Dependency Direction",
+        "## Boundary Translation Rules",
+        "## Ports Belong To The Core, Not The Adapters",
+        "## Not Every Project Needs Every Layer As A Separate Package",
+        "## Mature-State Shape",
+        "## Early-Stage Deviations",
+        "# Layer Responsibilities",
+        "## Interface / Delivery Layer",
+        "## Application / Service Layer",
+        "## Domain Layer",
+        "## Ports / Contracts Layer",
+        "## Infrastructure / Provider Adapters",
+        "# Core System Principles",
+        "## Canonical vs Derived Data",
+        "## Ports and Adapters Philosophy",
+        "## Dependency Injection And Composition Boundaries",
+        "### Proper DI In A Mature System",
+        "### Intentionally Dirty But Acceptable Wiring",
+        "### Not Acceptable, Even During Exploration",
+        "### When To Formalize Wiring",
+        "### Service Locator Warning",
+        "## Deterministic System Behavior",
+        "# Project Decomposition Strategy",
+        "# Evolutionary Development Philosophy",
+        "# Common Failure Patterns Craig Architecture Tries to Avoid",
+        "# Architecture Anti-Goals",
+        "### Premature Perfect Layering",
+        "### Premature Infrastructure Complexity",
+        "### Maximum Abstraction",
+        "### Framework-Centric Design",
+        "### Large, Multi-Feature Changes",
+        "### Cleverness Over Clarity",
+        "# Summary"
+      ],
+      "normalized_text_sha256": "c532730743b53a9c98a0704c3886a12e4426fbbadd9ab6799a98fe7c576a4825",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Agentic-Development-Profile.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Agentic-Development-Profile.md",
+      "git_blob": "86f32915d98b25f73519900d0cc47c77188e5a43",
+      "bytes": 7230,
+      "sha256": "b563a0ddf38aa4aff3a57bddc136918a670f46373160b47c9555d5cf3318dd02",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Agentic Development Profile",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. Old Coots Uses Parent Agents Plus Bounded Specialists",
+        "### 2. Product Accountability Remains Parent-Owned",
+        "### 3. Specialists Are Delegated Helpers, Not A Shadow Role Roster",
+        "### 4. Skills Remain Atomic Reusable Capabilities",
+        "### 5. The Initial Role Bias Reflects The Product Surface",
+        "### 6. Role Bindings Must Stay Separate From Runtime Materialization",
+        "### 7. Planning Capacity Must Bind Through One Artifact",
+        "### 8. Runtime Materialization Must Bind Through One Manifest",
+        "### 9. Repo-Management Authority Lives In Its Own Binding Layer",
+        "### 10. Structured Handoff State Matters",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "b563a0ddf38aa4aff3a57bddc136918a670f46373160b47c9555d5cf3318dd02",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/Modes/Mode-Model.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/Modes/Mode-Model.md",
+      "git_blob": "c1738bb402d00656c4939e2f75480dc09fabdcbb",
+      "bytes": 5800,
+      "sha256": "b32056f8d12ddcce24595a5e7e2b99a01bfdbd9a38df0be59fd8fe480fcabd5b",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Mode Model",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. Old Coots Uses Six Initial Modes",
+        "### 2. Modes Remain Execution States, Not Alternate Roles",
+        "### 3. Planning Covers Decomposition And Sequencing Work",
+        "### 4. Implementation Covers Role-Owned Deliverable Creation",
+        "### 5. Review Is A Distinct Acceptance-Oriented State",
+        "### 6. Rework Is A Returned-Work State",
+        "### 7. Recovery Handles Broken Or Ambiguous Workflow State",
+        "### 8. Operational Delivery Is Distinct From Ordinary Implementation",
+        "### 9. Modes May Recur Across Protocols",
+        "### 10. Structured Contracts Gate Movement Between Modes",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "b32056f8d12ddcce24595a5e7e2b99a01bfdbd9a38df0be59fd8fe480fcabd5b",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/Modes/Mode-Mutation-Matrix.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/Modes/Mode-Mutation-Matrix.md",
+      "git_blob": "2b06156ba13fe1dd0f4044ba159c653c901807d3",
+      "bytes": 4334,
+      "sha256": "5554b1034991fadd176387405a2b2caba128752f1d3a6ea02a06226209e63864",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Mode Mutation Matrix",
+        "## Purpose",
+        "## Scope",
+        "## Mutation Matrix",
+        "## Binding Decisions",
+        "### 1. Mutation Scope Is Mode-Level, Not Role-Level",
+        "### 2. Review May Mutate Validation Surfaces, But Not Primary Owned Delivery",
+        "### 3. Rework Is Narrower Than Fresh Implementation",
+        "### 4. Recovery Mutations Must Be Minimal And Structural",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "5554b1034991fadd176387405a2b2caba128752f1d3a6ea02a06226209e63864",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/Modes/Mode-Transition-Graph.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/Modes/Mode-Transition-Graph.md",
+      "git_blob": "ef7436f7dfba6b425095b9d812b6720caf0eff04",
+      "bytes": 4394,
+      "sha256": "a6fefde42b15eaf5e4570cede260790ebd2d39a644d1affdaf047f426a88b9e0",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Mode Transition Graph",
+        "## Purpose",
+        "## Scope",
+        "## Allowed Transition Graph",
+        "## Binding Decisions",
+        "### 1. Not Every Protocol Step Implies A Mode Change",
+        "### 2. Planning May Route Directly Into Implementation",
+        "### 3. Review Is A Convergence State For Submitted Work",
+        "### 4. Rework Loops Through Review",
+        "### 5. Recovery Routes Back Into Stable Modes",
+        "### 6. Protocol Exit Is Not A Mode",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "358896b54f6a48c1e84fe40bb1e041ebe1b08f88f4ab0379a6754842f0d524c5",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/Modes/Mode-Transition-Rules.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/Modes/Mode-Transition-Rules.md",
+      "git_blob": "ccd93d2e92b1dd19fe4b7ca93571cefeee1a82cf",
+      "bytes": 4561,
+      "sha256": "659b0f60d04deab3c2b8ccf0b1770e9ae6d726a8bd64a446ed05ff4638211627",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Mode Transition Rules",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. Mode Entry And Exit Must Be Explicit",
+        "### 2. Planning",
+        "### 3. Implementation",
+        "### 4. Review",
+        "### 5. Rework",
+        "### 6. Recovery",
+        "### 7. Operational Delivery",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "659b0f60d04deab3c2b8ccf0b1770e9ae6d726a8bd64a446ed05ff4638211627",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/Protocols/Gate-Review-Pass-Matrix.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/Protocols/Gate-Review-Pass-Matrix.md",
+      "git_blob": "82ffd95a716fa829a7b7a6f0009d86fe59d22383",
+      "bytes": 14360,
+      "sha256": "40bd40788c9934cfe0d6bc8e553872b5ead5b585de7515355c4318ed5b45dfe8",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP09"
+      ],
+      "headings": [
+        "# Old Coots Gate Review Pass Matrix",
+        "## Purpose",
+        "## Scope",
+        "## Gate Review Pass Matrix",
+        "## Portable Recipe Bindings",
+        "## Binding Decisions",
+        "### 1. Task-Level Review Defaults To Code Pass",
+        "### 2. Story-Level Review Defaults To Architecture And Security Passes",
+        "### 3. Epic-Level Review Defaults To Product Pass",
+        "### 3A. Release-Level Review Produces Owner Readiness Signal",
+        "### 4. Additional Earlier Passes Are Allowed By Risk Or Escalation",
+        "### 5. Gate Level Should Be Carried By `scope_level`",
+        "### 6. Gate Mapping Does Not Create New Roles Or Modes",
+        "### 7. The Current Review Surface Is Bound Downstream",
+        "### 8. QA Evidence Is Required And Supplementary Review Is Not Enough",
+        "### 9. Stale Evidence Has A Named Regeneration Owner",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "e4f6a99223e77f22743d2c91a089997d33345ba6592118631a02ec7f102f4583",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/Protocols/Protocol-Mode-Bindings.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/Protocols/Protocol-Mode-Bindings.md",
+      "git_blob": "ffcfac982312a62db8b6c4e22c9d9bb3ef7f9d41",
+      "bytes": 4396,
+      "sha256": "84ce51c70ea4bee9ef78b841439df529807c9e507162f9ef0b72a17bcda709d3",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Protocol Mode Bindings",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. Planning Protocol Primarily Uses `planning`",
+        "### 2. Execution Slice Protocol Primarily Uses `implementation`",
+        "### 3. Review Protocol Primarily Uses `review`",
+        "### 4. Rework Protocol Primarily Uses `rework`",
+        "### 5. Recovery Protocol Primarily Uses `recovery`",
+        "### 6. Delegation, Handoff, And Escalation Are Mode-Spanning Contract Protocols",
+        "### 7. Operational Delivery Remains A Project Mode Without A Dedicated Portable Protocol",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "b5d3558fc70a535a65f56c988d0c6b24536cd1a121169eed7243696cbc83c078",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/Protocols/Protocol-Role-Bindings.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/Protocols/Protocol-Role-Bindings.md",
+      "git_blob": "d5eb287e2799a9e65a37208a70d60328fd968908",
+      "bytes": 6660,
+      "sha256": "b510c9665aa11f8d4764dd35b6fbf454b344d87b732c54cf3a86ab2dc7ee3fc5",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Protocol Role Bindings",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. Planning Protocol Is Product/Planning-Owned",
+        "### 2. Execution Slice Protocol Is Deliverable-Owner-Owned",
+        "### 3. Review Protocol Is QA-Owned",
+        "### 4. Rework Protocol Returns To The Owning Producing Role",
+        "### 5. Recovery Protocol Is Context-Dependent But Not Ownership-Free",
+        "### 6. Delegation, Handoff, And Escalation Are Cross-Cutting Protocols",
+        "### 7. QA Owns Review-Pass Execution",
+        "### 8. DevOps Consumes Review State For Merge, Release, And Deployment",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "40728259cb0698aeb3047ea968afc58510860708f65ce35a343716f7c560c1a0",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/Protocols/Security-Scan-Trigger-Matrix.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/Protocols/Security-Scan-Trigger-Matrix.md",
+      "git_blob": "7f80d36b3880c538cb06ccaf942f40f943e2807d",
+      "bytes": 9112,
+      "sha256": "282605ce84fcc5da9be7a5ade2a336df4b4fcc41de7ab6c1d557eb85e6f3fd27",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP09"
+      ],
+      "headings": [
+        "# Old Coots Security Scan Trigger Matrix",
+        "## Purpose",
+        "## Workflow Vocabulary",
+        "## Required Trigger Record Fields",
+        "## Trigger Matrix",
+        "## Scope And Authorization Guardrails",
+        "## Evidence Requirements",
+        "## Non-Goals"
+      ],
+      "normalized_text_sha256": "282605ce84fcc5da9be7a5ade2a336df4b4fcc41de7ab6c1d557eb85e6f3fd27",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/Roles/Role-Accountability-Matrix.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/Roles/Role-Accountability-Matrix.md",
+      "git_blob": "b8eb558803f860eea985559d4fd6606f17215d64",
+      "bytes": 5480,
+      "sha256": "83d5fcc317ddbf5a86315f868b8164e44f85711997fb2fa4bc148dd4ce5c16fe",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Role Accountability Matrix",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. Accountability Matrix",
+        "### 2. Product Domain Roles Are Separate",
+        "### 3. Product/Planning Owns Policy Shape",
+        "### 4. Backend Owns System Behavior",
+        "### 5. Frontend/Product Experience Owns Interaction Quality",
+        "### 6. QA Owns Acceptance Evidence",
+        "### 7. DevOps Owns Operational Action",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "83d5fcc317ddbf5a86315f868b8164e44f85711997fb2fa4bc148dd4ce5c16fe",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/Roles/Role-Agent-Binding-Model.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/Roles/Role-Agent-Binding-Model.md",
+      "git_blob": "da8bae3a97513829147b609a655a1c9f82ee1704",
+      "bytes": 2854,
+      "sha256": "41f708cab21ee37c05d342b33c2c2b364ebc9e92a5880fbf260d04c79adffa2b",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Role-Agent Binding Model",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. Each Top-Level Role Binds To One Parent Agent",
+        "### 2. Parent Agents Carry Accountability",
+        "### 3. Runtime Names Must Stay Traceable",
+        "### 4. Specialists Do Not Redefine Role Ownership",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "41f708cab21ee37c05d342b33c2c2b364ebc9e92a5880fbf260d04c79adffa2b",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/Roles/Role-Authority-Matrix.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/Roles/Role-Authority-Matrix.md",
+      "git_blob": "9256dc01f1fd8a50905cf4c2e31db448f75ab0b4",
+      "bytes": 4706,
+      "sha256": "1a0cbeeb3ac0f319870938c29bae31c8e6452e74232dc1ce9d8172b7a77dcac0",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP10"
+      ],
+      "headings": [
+        "# Old Coots Role Authority Matrix",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. Authority Matrix",
+        "### 2. Approval Does Not Automatically Include Merge Authority",
+        "### 3. Implementation Authority Is Bounded By Product Scope",
+        "### 4. Product Authority Does Not Replace Technical Review",
+        "### 5. QA Authority Is Findings Authority",
+        "### 6. DevOps Authority Requires Structured Review State",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "1a0cbeeb3ac0f319870938c29bae31c8e6452e74232dc1ce9d8172b7a77dcac0",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/Roles/Role-Mode-Matrix.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/Roles/Role-Mode-Matrix.md",
+      "git_blob": "11481a17642ce96ed1ec938e056f44867764f986",
+      "bytes": 2763,
+      "sha256": "cc12101b895083d7c8133aa088b51e1baa3fb9c3e2c894322a6459a2af7baf8d",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Role-Mode Matrix",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. Role-Mode Matrix",
+        "### 2. Primary Mode Does Not Mean Exclusive Ownership",
+        "### 3. Product/Planning Participates In Review When Product Claims Are At Stake",
+        "### 4. Documentation/UAT Bridges Implementation And Review",
+        "### 5. DevOps Uses Review State For Operational Delivery",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "cc12101b895083d7c8133aa088b51e1baa3fb9c3e2c894322a6459a2af7baf8d",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/Roles/Role-Model.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/Roles/Role-Model.md",
+      "git_blob": "1777dc60715cdc383050331a3a56d70bcce34e76",
+      "bytes": 5542,
+      "sha256": "201ad0765b8b86df39c25561778752e64715b6632d198b9e78cc8faf22e03500",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Role Model",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. Roles Are Project Accountabilities Embodied By Parent Agents",
+        "### 2. Old Coots Uses Six Initial Top-Level Roles",
+        "### 3. The Role Roster Refines Portable Archetypes Where They Exist",
+        "### 4. Product/Planning Is Separate From Implementation",
+        "### 5. Frontend/Product Experience Is Separate From Backend",
+        "### 6. QA Remains Independent From Producing Roles",
+        "### 7. DevOps Owns Operational Delivery, Not Product Meaning",
+        "### 8. New Roles Require Durable Accountability Differences",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "201ad0765b8b86df39c25561778752e64715b6632d198b9e78cc8faf22e03500",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/Workflows/Coordinator-Gate-Verification-And-Merge-Workflow.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/Workflows/Coordinator-Gate-Verification-And-Merge-Workflow.md",
+      "git_blob": "6b4b9738b1c831e18d9c25cd060cc12a6381395e",
+      "bytes": 16988,
+      "sha256": "c7bf5c1903186026b271cd0eb11aa12a600c3027d27b482941d3890158ea7506",
+      "family": "QA/coordinator bridge",
+      "inspection_scope": "heading inventory plus Purpose and Authority Boundary where present; detailed body not fully inspected",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md"
+      ],
+      "pending_packages": [
+        "WP09",
+        "WP10"
+      ],
+      "headings": [
+        "# Coordinator Gate Verification And Merge Workflow",
+        "## Purpose",
+        "## Assignment By Release PR",
+        "## Epic Branch And Starter PR",
+        "## Heartbeat",
+        "## Worker And QA Monitoring",
+        "## Evidence Gate Matrix",
+        "## Post-E3-S6 Real QA Packet Verification",
+        "## Security Evidence Gate Verification",
+        "## Security Finding Routing",
+        "## Stale Evidence Ownership",
+        "## Stop Conditions",
+        "## Release QA Blocker Routing",
+        "## Merge Execution Rules",
+        "## Release Closeout Duty",
+        "## Owner Readiness Signal",
+        "## Materialization Boundary",
+        "## Authority Boundary"
+      ],
+      "normalized_text_sha256": "c7bf5c1903186026b271cd0eb11aa12a600c3027d27b482941d3890158ea7506",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/Workflows/Epic-And-Release-QA-Agent-Workflows.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/Workflows/Epic-And-Release-QA-Agent-Workflows.md",
+      "git_blob": "d12ce005eb2f97db19166915e892c8344fa70fcf",
+      "bytes": 9252,
+      "sha256": "2bf308d976eb5668406c964297ab7be2862c43fc11e05c16188da23375ba5602",
+      "family": "QA/coordinator bridge",
+      "inspection_scope": "heading inventory plus Purpose and Authority Boundary where present; detailed body not fully inspected",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md"
+      ],
+      "pending_packages": [
+        "WP09",
+        "WP10"
+      ],
+      "headings": [
+        "# Epic And Release QA Agent Workflows",
+        "## Purpose",
+        "## Epic-Level QA Binding",
+        "## Release-Level QA Binding",
+        "## Evidence Paths",
+        "## Post-E3-S6 Formal Gate Enforcement",
+        "## Coordinator And Owner Boundary",
+        "## Materialization Boundary",
+        "## Stop Conditions"
+      ],
+      "normalized_text_sha256": "2bf308d976eb5668406c964297ab7be2862c43fc11e05c16188da23375ba5602",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/Workflows/Release-Planner-Workflow.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/Workflows/Release-Planner-Workflow.md",
+      "git_blob": "3cc017301007064d7090e0f0c72f5c780f88c872",
+      "bytes": 15147,
+      "sha256": "6a5298725575c655b3ce84e7cd547222c31287f9b4be8174f6928ba664935d95",
+      "family": "detailed planning/worker binding",
+      "inspection_scope": "complete text inspected",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/grounded-discovery.md",
+        "docs/Authoritative/Canon/Planning/architecture-assessment.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md",
+        "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md"
+      ],
+      "pending_packages": [
+        "WP09",
+        "WP10",
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Release Planner Workflow Binding",
+        "## Purpose",
+        "## Canon Sources",
+        "## Actor Slot Binding",
+        "## Authority Quick Rules",
+        "## Planning Artifact Binding",
+        "## Architecture Assessment Integrity Binding",
+        "## Branch And PR Ladder Binding",
+        "## Single-Lane Task Binding",
+        "## Parent Integration QA Binding",
+        "## CI Evidence Binding",
+        "## Runtime Materialization Binding",
+        "## Authority Boundary",
+        "## Stop Conditions",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "6a5298725575c655b3ce84e7cd547222c31287f9b4be8174f6928ba664935d95",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/Workflows/Release-Planning-Artifact-Templates.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/Workflows/Release-Planning-Artifact-Templates.md",
+      "git_blob": "57d3cb74aef7fd86eaaab533db84981729fa3ac2",
+      "bytes": 12483,
+      "sha256": "bba810e158fecdbd37598d3fd9c43a554ad35c760ec2e3ab2d3c040b83732b8a",
+      "family": "detailed planning/worker binding",
+      "inspection_scope": "complete text inspected",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/grounded-discovery.md",
+        "docs/Authoritative/Canon/Planning/architecture-assessment.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md",
+        "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md"
+      ],
+      "pending_packages": [
+        "WP09",
+        "WP10",
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Release Planning Artifact Templates",
+        "## Purpose",
+        "## Common Architecture Assessment Section",
+        "## Release Scaffold Template",
+        "## Epic Template",
+        "## Story Template",
+        "## Task Template",
+        "## Architecture Assessment Examples",
+        "## Coordinator QA Checklist",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "bba810e158fecdbd37598d3fd9c43a554ad35c760ec2e3ab2d3c040b83732b8a",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/Workflows/Task-And-Story-QA-Agent-Workflows.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/Workflows/Task-And-Story-QA-Agent-Workflows.md",
+      "git_blob": "e1f5ede1f67ba30620da4bea73e29aa3de9bbfc3",
+      "bytes": 10996,
+      "sha256": "a93ae10e80ac369f875e4b82f13c5c66c3ccbefda36221a4195bb9837ad42630",
+      "family": "QA/coordinator bridge",
+      "inspection_scope": "heading inventory plus Purpose and Authority Boundary where present; detailed body not fully inspected",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md"
+      ],
+      "pending_packages": [
+        "WP09",
+        "WP10"
+      ],
+      "headings": [
+        "# Task And Story QA Agent Workflows",
+        "## Purpose",
+        "## Task-Level QA Binding",
+        "## Story-Level QA Binding",
+        "### Release 0.7.3 Security Report Binding",
+        "## Evidence Paths",
+        "## Post-E3-S6 Formal Gate Enforcement",
+        "## Materialization Boundary",
+        "## Stop Conditions"
+      ],
+      "normalized_text_sha256": "a93ae10e80ac369f875e4b82f13c5c66c3ccbefda36221a4195bb9837ad42630",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/Workflows/Worker-Task-Sliced-Implementation-Workflow.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/Workflows/Worker-Task-Sliced-Implementation-Workflow.md",
+      "git_blob": "184d7b2a95c0f83abf4bf043571c92fcf51460ac",
+      "bytes": 20568,
+      "sha256": "eb9e13c346b24fd3a0aa618810d18f3379de9b499058a5c84c579f63cbb9687b",
+      "family": "detailed planning/worker binding",
+      "inspection_scope": "complete text inspected",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/grounded-discovery.md",
+        "docs/Authoritative/Canon/Planning/architecture-assessment.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md",
+        "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md"
+      ],
+      "pending_packages": [
+        "WP09",
+        "WP10",
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Worker Task Sliced Implementation Workflow Binding",
+        "## Purpose",
+        "## Canon And Upstream Sources",
+        "## Actor Slot Binding",
+        "## Worker Intake Review Binding",
+        "## Task Contract Field Binding",
+        "## Per-Task Start Check Binding",
+        "## Mixed-Lane And Scope Binding",
+        "## Security `fix-finding` Binding",
+        "## Lane Binding Matrix",
+        "## Backend Workflow Compatibility Decision",
+        "## Materialization Impact",
+        "## Branch, PR, And Handoff Binding",
+        "## CI Evidence Binding",
+        "## Stop Condition Binding",
+        "## Wait-Cycle Binding",
+        "## Authority Boundary"
+      ],
+      "normalized_text_sha256": "eb9e13c346b24fd3a0aa618810d18f3379de9b499058a5c84c579f63cbb9687b",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Bindings/runtime_capacity.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Bindings/runtime_capacity.md",
+      "git_blob": "1c606f98cd0683bd5b93bb1e1ca5e972a5249a63",
+      "bytes": 4998,
+      "sha256": "6cebaadbf1e7d254c774e8de853c0c72dc57a23614c9e2fc8c546e0539d2a7f0",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Runtime Capacity Guidance",
+        "## Purpose",
+        "## Scope",
+        "## Update Guidance",
+        "### 1. The Artifact Should Be Updated Intentionally",
+        "### 2. Normal Ownership Lives With Product/Planning Or A Human Operator",
+        "### 3. The Artifact Should Be Read Before Parallel Planning",
+        "### 4. The Artifact Is Trusted As Planning Input, Not As Live State",
+        "## Validation Expectations",
+        "### 1. Structural Validation Should Be Automatic",
+        "### 2. Planning Truth Still Requires Human Review",
+        "### 3. Staleness Should Be Surfaced, Not Silently Corrected",
+        "### 4. Structural Drift Should Be Distinguished From Live Availability",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "6cebaadbf1e7d254c774e8de853c0c72dc57a23614c9e2fc8c546e0539d2a7f0",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/AGENTS.template.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/AGENTS.template.md",
+      "git_blob": "da772110c76736ee381081760e617ea5ecf5f6e1",
+      "bytes": 2097,
+      "sha256": "69192a48dbe09f52c5be5fa0c92991de251ecddbfbb76050bc1079b49d50101a",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP11"
+      ],
+      "headings": [
+        "# `AGENTS.md` Template",
+        "## Required Sections",
+        "### Generated Surface Notice",
+        "### Purpose",
+        "### Read Order",
+        "### Runtime Surface Index",
+        "### Boundary Notes",
+        "### Traceability Notes",
+        "## Authoring Rules"
+      ],
+      "normalized_text_sha256": "69192a48dbe09f52c5be5fa0c92991de251ecddbfbb76050bc1079b49d50101a",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/README.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/README.md",
+      "git_blob": "b2726fbf40f77064be55856b0bf04b0bea3fa1d7",
+      "bytes": 10080,
+      "sha256": "9521e3530f57c4eaf4b1d33a6bd9ec0ea424891a4caa299ee962104e6e416b4e",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP11"
+      ],
+      "headings": [
+        "# Old Coots Codex Binding",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. Old Coots Supports Codex As Its First Runtime Materialization Target",
+        "### 2. Codex Binding Is Downstream Of The Portable Canon And The Identity Layer",
+        "### 3. Codex Binding Must Materialize Distinct Concept Families Explicitly",
+        "### 4. Codex Is The First Binding, Not The Final Binding",
+        "### 5. Codex Docs Must Make The Binding Mechanically Usable",
+        "### 6. Codex Binding Must Consume One Explicit Upstream Input Set",
+        "### 7. Future Non-Codex Bindings Should Reuse The Same Upstream Categories",
+        "### 8. Codex Naming Rules Must Stay Traceable To Upstream Vocabulary",
+        "### 9. Codex Template Surfaces Should Mirror The Materialized Concept Families",
+        "### 10. Codex Asset Creation Should State What Is Copied, Adapted, And Derived",
+        "### 11. Repository Authority Remains Outside The Codex Binding",
+        "### 12. Runtime Assets Are Derived And Regenerable",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "9521e3530f57c4eaf4b1d33a6bd9ec0ea424891a4caa299ee962104e6e416b4e",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/README.template.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/README.template.md",
+      "git_blob": "85ccc5616cbe92313d5d665a162139688f77bbb3",
+      "bytes": 3766,
+      "sha256": "518ffc67cf20c3763ca6e93af858c36791af8d5207a5fab0546cb1904f43e191",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP11"
+      ],
+      "headings": [
+        "# Codex README Template",
+        "## Required Sections",
+        "### Generated Surface Notice",
+        "### Purpose",
+        "### How To Ask Codex To Assume Context",
+        "### Concept Cheat Sheet",
+        "### Roles, Specialists, And Workflows",
+        "### Runtime Folders",
+        "### Authority Quick Rules",
+        "### Authority Precedence",
+        "### Durable Change Rule",
+        "### Traceability",
+        "## Authoring Rules"
+      ],
+      "normalized_text_sha256": "518ffc67cf20c3763ca6e93af858c36791af8d5207a5fab0546cb1904f43e191",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/agent.template.toml",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/agent.template.toml",
+      "git_blob": "6159c179274c6d2f707f44604c8657e4d5e6f1a9",
+      "bytes": 1493,
+      "sha256": "c73b6f291af97d9a403eb4a43a26e8277e1ea0c4cd2033ff7f23ce203a1a7ea5",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP11"
+      ],
+      "headings": [
+        "# Agent Descriptor Template",
+        "# This file should be generated or regenerated from the authoritative Canon and",
+        "# Identity docs rather than treated as the lasting source of truth.",
+        "# Local edits may be overwritten by later regeneration.",
+        "# Durable semantic changes belong upstream in:",
+        "# - docs/Authoritative/Canon/ for reusable or global meaning",
+        "# - docs/Authoritative/Identity/ for Old Coots-specific meaning",
+        "# Use this template when materializing:",
+        "# - `.codex/agents/parent-<role-id>.toml`",
+        "# - `.codex/agents/specialist-<specialist-id>.toml`"
+      ],
+      "normalized_text_sha256": "c73b6f291af97d9a403eb4a43a26e8277e1ea0c4cd2033ff7f23ce203a1a7ea5",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/config.template.toml",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/config.template.toml",
+      "git_blob": "b03b7d4640b63c7bdb74140d4122c98313e254c1",
+      "bytes": 1021,
+      "sha256": "456d3fba2f725b6d59d44ee53844bbacb05f409d321d5a06e8d84f02f35cf719",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP11"
+      ],
+      "headings": [
+        "# Codex Config Template",
+        "# This file should be generated or regenerated from the authoritative Canon and",
+        "# Identity docs rather than treated as the lasting source of truth.",
+        "# Local edits may be overwritten by later regeneration.",
+        "# Durable semantic changes belong upstream in:",
+        "# - docs/Authoritative/Canon/ for reusable or global meaning",
+        "# - docs/Authoritative/Identity/ for Old Coots-specific meaning",
+        "# Use this template when materializing `.codex/config.toml`.",
+        "# Required top-level fields:",
+        "# - `project_id`",
+        "# - `platform`",
+        "# - `maintenance_mode`",
+        "# - `readme_surface`",
+        "# - `orientation_surface`",
+        "# Required tables:",
+        "# - `[traceability]`",
+        "# - `[layout]`",
+        "# - `[capacity]`",
+        "# - `[materialization]`",
+        "# Authoring rules:",
+        "# - keep this file focused on runtime roots, traceability, and bounded",
+        "#   materialization coordination state",
+        "# - do not redefine roles, workflows, protocols, or skills here",
+        "# - keep maintenance mode aligned with the upstream manifest rather than",
+        "#   editing the runtime file to self-protect from regeneration"
+      ],
+      "normalized_text_sha256": "456d3fba2f725b6d59d44ee53844bbacb05f409d321d5a06e8d84f02f35cf719",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/creation_guidance.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/creation_guidance.md",
+      "git_blob": "28ff65dfd6e64caa1e8588664ec4b67ea1cc772a",
+      "bytes": 8830,
+      "sha256": "a694f68183f4e9c5f71b309b29f9e596fbddbf27f311ee684d7a63ee6242357d",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP11"
+      ],
+      "headings": [
+        "# Old Coots Codex Creation Guidance",
+        "## Purpose",
+        "## Scope",
+        "## Creation Workflow",
+        "### 1. Start From Upstream Sources, Not Existing Runtime Files",
+        "### 2. Prefer A Repo-Owned Generator When One Exists",
+        "### 3. Choose The Correct Codex Surface First",
+        "### 4. Apply The Matching Template Or Template Guidance",
+        "### 5. Treat Runtime Assets As Regenerable Outputs",
+        "### 6. Maintenance Mode Comes From The Manifest, Not The Runtime File",
+        "## Copied, Adapted, And Derived Content",
+        "### Copied",
+        "### Adapted",
+        "### Derived",
+        "## Per-Surface Source Expectations",
+        "### Runtime README",
+        "### `AGENTS.md`",
+        "### Role Projections",
+        "### Agent Descriptors",
+        "### Mode Surfaces",
+        "### Workflow Surfaces",
+        "### Protocol Surfaces",
+        "### Skills",
+        "## Review Rules",
+        "## Refresh Triggers",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "a694f68183f4e9c5f71b309b29f9e596fbddbf27f311ee684d7a63ee6242357d",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/folder_layout.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/folder_layout.md",
+      "git_blob": "0851059a0bc045b0a012fd949e3e2af34407cae9",
+      "bytes": 7830,
+      "sha256": "3a27a50196b3840c8999034ecced3a7d19a8b90351d3e18b85c341d995b845e6",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP11"
+      ],
+      "headings": [
+        "# Old Coots Codex Folder Layout",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. Old Coots Uses Two Top-Level Codex Runtime Roots",
+        "### 2. `.codex/README.md` Is The Human Runtime Guide",
+        "### 3. `.codex/AGENTS.md` Is The Runtime Orientation Surface",
+        "### 4. Roles Materialize Into Dedicated Role Projection Surfaces",
+        "### 5. Parent Agents And Specialists Materialize Into Agent Descriptor Surfaces",
+        "### 6. Modes Materialize Into Dedicated Mode Surfaces",
+        "### 7. Workflows Materialize Into Dedicated Workflow Surfaces",
+        "### 8. Protocols Materialize Into Dedicated Protocol Surfaces",
+        "### 9. Skills Materialize Into Dedicated Skill Surfaces",
+        "### 10. Supporting Runtime Configuration Materializes Into `.codex/config.toml`",
+        "### 11. Naming Conventions Should Preserve Upstream Distinctions",
+        "### 12. Shared File Formats Must Still Carry Explicit Type Markers",
+        "## Surface Mapping Summary",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "3a27a50196b3840c8999034ecced3a7d19a8b90351d3e18b85c341d995b845e6",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/governance.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/governance.md",
+      "git_blob": "ad098e45dab86253baf4f115765ed9b079ac708a",
+      "bytes": 8263,
+      "sha256": "bcdca10882fb95706b8597f7a9a407ba480202f99b8e8ee45cea9ecc9746e761",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP11"
+      ],
+      "headings": [
+        "# Old Coots Codex Governance",
+        "## Purpose",
+        "## Scope",
+        "## Binding Decisions",
+        "### 1. Codex Asset Review Must Check Upstream Alignment Explicitly",
+        "### 2. Review Should Check The Runtime Surface By Concept Family",
+        "### 3. Review Should Check Copied, Adapted, And Derived Content Separately",
+        "### 4. Review Should Check Traceability And Maintenance Mode",
+        "### 5. Codex Assets Should Refresh After Meaningful Upstream Changes",
+        "### 6. Codex Drift Should Be Defined Explicitly",
+        "### 7. Local Runtime Edits Must Not Be Mistaken For Durable Upstream Change",
+        "### 8. `mixed` Must Not Be Treated As Magic Preservation",
+        "### 9. Generated Codex Surfaces Must Stay Mechanically Checkable",
+        "## Review Checklist",
+        "## Refresh Expectations",
+        "## Constraints",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "bcdca10882fb95706b8597f7a9a407ba480202f99b8e8ee45cea9ecc9746e761",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/mode.template.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/mode.template.md",
+      "git_blob": "f36a9787eca0336aaf0d640c0cf199b42dc26599",
+      "bytes": 1311,
+      "sha256": "e6944b9edab986d0a866e2645b1ded19368e2a062d886b9890a87c2df57f1d3f",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP11"
+      ],
+      "headings": [
+        "# Mode Surface Template",
+        "## Required Sections",
+        "### Generated Surface Notice",
+        "### Purpose",
+        "### Entry Conditions",
+        "### Exit Conditions",
+        "### Allowed Mutations",
+        "### Role And Protocol Participation",
+        "### Traceability",
+        "## Authoring Rules"
+      ],
+      "normalized_text_sha256": "e6944b9edab986d0a866e2645b1ded19368e2a062d886b9890a87c2df57f1d3f",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/protocol.template.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/protocol.template.md",
+      "git_blob": "d29c293589d646bd489da5d3487f4f0e9b5f24a2",
+      "bytes": 1267,
+      "sha256": "1a10ee45bdcc74accc2da2c670fb9e5a44f225f5512e23cf2694472bc32cbe55",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP11"
+      ],
+      "headings": [
+        "# Protocol Surface Template",
+        "## Required Sections",
+        "### Generated Surface Notice",
+        "### Purpose",
+        "### Trigger / Enter Conditions",
+        "### Participating Roles And Modes",
+        "### Structured Contract Expectations",
+        "### Exit Criteria",
+        "### Traceability",
+        "## Authoring Rules"
+      ],
+      "normalized_text_sha256": "1a10ee45bdcc74accc2da2c670fb9e5a44f225f5512e23cf2694472bc32cbe55",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/role.template.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/role.template.md",
+      "git_blob": "6aadf9203dcb5b1f99856477471ce77dbda4580f",
+      "bytes": 1229,
+      "sha256": "2152c3c3946a87d912a1e5e3eb24ced493f935accf590f4f62185ba6eff88d94",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP11"
+      ],
+      "headings": [
+        "# Role Projection Template",
+        "## Required Sections",
+        "### Generated Surface Notice",
+        "### Purpose",
+        "### Direct Ownership",
+        "### Parent-Agent Binding",
+        "### Mode Participation",
+        "### Protocol Participation",
+        "### Traceability",
+        "## Authoring Rules"
+      ],
+      "normalized_text_sha256": "2152c3c3946a87d912a1e5e3eb24ced493f935accf590f4f62185ba6eff88d94",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/skill.template.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/skill.template.md",
+      "git_blob": "2669b40192fb04663b3ce349ffad489cbf7ffd2f",
+      "bytes": 1308,
+      "sha256": "1699263d512154d0f5c00dd2f47ecc1765c41f6fb0e57a98748d32bb2ba0182f",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP11"
+      ],
+      "headings": [
+        "# Skill Surface Template",
+        "## Required Sections",
+        "### Generated Surface Notice",
+        "### Purpose",
+        "### Parent Boundary",
+        "### Workflow",
+        "### Escalation Conditions",
+        "### Return Contract",
+        "### Traceability",
+        "## Authoring Rules"
+      ],
+      "normalized_text_sha256": "1699263d512154d0f5c00dd2f47ecc1765c41f6fb0e57a98748d32bb2ba0182f",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/workflow.template.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/Materializations/Codex/workflow.template.md",
+      "git_blob": "ad6438e4aee8d8a74c51cca3acbac338e96a7664",
+      "bytes": 2280,
+      "sha256": "0d9540bc8246d3bcd055ec3f86b167dff54ca6f24ecd1f6ed62365a2b5c4e696",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP11"
+      ],
+      "headings": [
+        "# Workflow Surface Template",
+        "## Required Sections",
+        "### Generated Surface Notice",
+        "### Purpose",
+        "### Runtime Binding",
+        "### Review Context",
+        "### Actor Slots",
+        "### Evidence And Evaluation",
+        "### Protocol Steps",
+        "### Finding Contract",
+        "### Exit And Handoff",
+        "### Traceability",
+        "## Authoring Rules"
+      ],
+      "normalized_text_sha256": "0d9540bc8246d3bcd055ec3f86b167dff54ca6f24ecd1f6ed62365a2b5c4e696",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/materialization_manifest.yaml",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/materialization_manifest.yaml",
+      "git_blob": "f9ccb030b3245a8b5bf9aec0686f0f79e62e419c",
+      "bytes": 32084,
+      "sha256": "a1f3d754847fd98ddbdef3799a6bc4b1090d508b6f1ecb86b2b582c7dfdfed2a",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12",
+        "WP11"
+      ],
+      "headings": [
+        "# Old Coots runtime materialization manifest.",
+        "# This file is the authoritative machine-readable input for first-pass runtime",
+        "# materialization decisions. It does not replace the human-readable binding and",
+        "# materialization docs under docs/Authoritative/Identity/AgenticDevelopment/."
+      ],
+      "normalized_text_sha256": "a1f3d754847fd98ddbdef3799a6bc4b1090d508b6f1ecb86b2b582c7dfdfed2a",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/AgenticDevelopment/runtime_capacity.yaml",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/AgenticDevelopment/runtime_capacity.yaml",
+      "git_blob": "32cd222b39432cce689e0d656766b622ff743ef0",
+      "bytes": 1351,
+      "sha256": "b6821e0acf59e25e835cdfee6d2cb9dfd23496455533258166dc616fac842612",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots planning-time runtime capacity.",
+        "# This file is authoritative planning input, not live scheduler state.",
+        "# Update guidance lives in docs/Authoritative/Identity/AgenticDevelopment/Bindings/runtime_capacity.md."
+      ],
+      "normalized_text_sha256": "b6821e0acf59e25e835cdfee6d2cb9dfd23496455533258166dc616fac842612",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Agents/README.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Agents/README.md",
+      "git_blob": "e8c4be644614b36751d7da24429c1beb015d915a",
+      "bytes": 5044,
+      "sha256": "d5f6c9b5e4fdcbd67740451d00d7bb2af67a9f78d41b1365a79e090ac898ede8",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Agent Operating Contracts",
+        "## Purpose",
+        "## Scope",
+        "## Directory Map",
+        "## Binding Decisions",
+        "### 1. The Real Repository Remains Authoritative",
+        "### 2. Worker Agents Carry Implementation Load",
+        "### 3. Clone Name Is Not A Hard Work Boundary",
+        "### 4. Durable Instructions Beat Chat Memory",
+        "### 5. Human And Coordinator Retain Final Authority",
+        "## Required Common Reading",
+        "## Non-Goals",
+        "## Related Artifacts"
+      ],
+      "normalized_text_sha256": "d5f6c9b5e4fdcbd67740451d00d7bb2af67a9f78d41b1365a79e090ac898ede8",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Agents/__ai__.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Agents/__ai__.md",
+      "git_blob": "a4beda2484d3ff0b097079eb588dd8f37104ea59",
+      "bytes": 8416,
+      "sha256": "c8c87055e3bbfb39b1d4a85a9967e1ca95358acd46630d44e40ae24f3092da64",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# __ai__.md - Folder Summary",
+        "## Last Verified (CI)",
+        "## Scope",
+        "## Purpose",
+        "## Architectural Rules",
+        "## Allowed Dependencies",
+        "## Public API / Key Exports",
+        "## File Index",
+        "## Known Gaps / Future-State Notes",
+        "## Cross-Folder Contracts",
+        "## Verification Contract"
+      ],
+      "normalized_text_sha256": "c8c87055e3bbfb39b1d4a85a9967e1ca95358acd46630d44e40ae24f3092da64",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Agents/common/Bootstrap-Prompt-Template.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Agents/common/Bootstrap-Prompt-Template.md",
+      "git_blob": "011cb06ef25b09954368e73f83794eed6f7f64ae",
+      "bytes": 2577,
+      "sha256": "c2a1a319a7807bf2772f9ddea1822ff543939164ce358ecdd4cffe06bbfd663f",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Worker Agent Bootstrap Prompt Template",
+        "## Purpose",
+        "## Template",
+        "## Non-Goals"
+      ],
+      "normalized_text_sha256": "c2a1a319a7807bf2772f9ddea1822ff543939164ce358ecdd4cffe06bbfd663f",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Agents/common/Branch-PR-And-Merge-Policy.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Agents/common/Branch-PR-And-Merge-Policy.md",
+      "git_blob": "17c4e1aab51612b5ab80d54eeda16d37c1a7d6be",
+      "bytes": 5575,
+      "sha256": "d8b7df79ea908b9a5c9d1554907a9f0bb01c9a47770bee712e63223793a5cccf",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP10"
+      ],
+      "headings": [
+        "# Old Coots Worker Agent Branch PR And Merge Policy",
+        "## Purpose",
+        "## Binding Decisions",
+        "### 1. Development Is The Integration Base",
+        "### 2. Work Packet Branch Targets Govern",
+        "### 3. Branch Names Should Be Traceable",
+        "### 4. PRs Are Required For Reviewable Work",
+        "### 5. Draft PR By Default",
+        "### 6. Freshen Before Creating Or Updating A PR",
+        "### 7. Worker Agents Do Not Merge To Development",
+        "### 8. Preflight Before Push",
+        "### 9. Failed CI Is A Worker Responsibility",
+        "### 10. Review Findings Stay In The Same PR",
+        "## Handoff Checklist",
+        "## Non-Goals"
+      ],
+      "normalized_text_sha256": "d8b7df79ea908b9a5c9d1554907a9f0bb01c9a47770bee712e63223793a5cccf",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Agents/common/Operating-Contract.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Agents/common/Operating-Contract.md",
+      "git_blob": "ae9aab3318a6548af63c19dcac7680c38a867a11",
+      "bytes": 4841,
+      "sha256": "2c9025f71253e11c0ac5ef39c201ea7c484f9cdc75f531033f979342c91e2414",
+      "family": "worker contract",
+      "inspection_scope": "complete text inspected",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md",
+        "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md"
+      ],
+      "pending_packages": [
+        "WP12",
+        "WP09",
+        "WP10",
+        "WP11"
+      ],
+      "headings": [
+        "# Old Coots Worker Agent Operating Contract",
+        "## Purpose",
+        "## Binding Decisions",
+        "### 1. Worker Agents Are Implementation Partners",
+        "### 2. The Work Packet Is The Immediate Source Of Truth",
+        "### 3. Clone Names Are Operational Labels",
+        "### 4. Coordination Is Explicit",
+        "### 5. No Silent Architecture Changes",
+        "### 6. Local Contracts Must Move With Code",
+        "### 7. Verification Is Part Of The Work",
+        "### 8. Migration Revisions Are Generated, Not Hand-Written",
+        "### 9. Blockers Must Be Raised Early",
+        "## Non-Goals"
+      ],
+      "normalized_text_sha256": "2c9025f71253e11c0ac5ef39c201ea7c484f9cdc75f531033f979342c91e2414",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Agents/common/QA-And-Handoff-Policy.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Agents/common/QA-And-Handoff-Policy.md",
+      "git_blob": "3bf2e0b4b60b89612bc395fc4a9d977805f2a9ab",
+      "bytes": 10086,
+      "sha256": "4e5bd8a66b1be7e6f44e7a769f7dc6076e192303c923b2379c32792a647e9c10",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP09"
+      ],
+      "headings": [
+        "# Old Coots Worker Agent QA And Handoff Policy",
+        "## Purpose",
+        "## Core Rule",
+        "## Task-Level Code QA",
+        "## Negative-Path Review Is Mandatory For Durable Contracts",
+        "## Story-Level QA",
+        "## Product QA",
+        "## Release-Level QA",
+        "## UI Visual QA",
+        "## Handoff Summary",
+        "## Final QA Relationship",
+        "## Non-Goals"
+      ],
+      "normalized_text_sha256": "4e5bd8a66b1be7e6f44e7a769f7dc6076e192303c923b2379c32792a647e9c10",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Agents/common/README.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Agents/common/README.md",
+      "git_blob": "d0f319a0d1750fb2dc97ce423f0d9ef049bd40c9",
+      "bytes": 2056,
+      "sha256": "ceab86442e06b7fef7a48c09b7c077468e32a7656f8e3bc4b012df34e0aa29a3",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Common Worker Agent Contracts",
+        "## Purpose",
+        "## Documents",
+        "## Shared Invariant"
+      ],
+      "normalized_text_sha256": "ceab86442e06b7fef7a48c09b7c077468e32a7656f8e3bc4b012df34e0aa29a3",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Agents/common/Read-Order-And-Orientation.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Agents/common/Read-Order-And-Orientation.md",
+      "git_blob": "d6a1a98c21e18c9f406f53a5236962f1858d202d",
+      "bytes": 4358,
+      "sha256": "f13f9e69fd1963b113bfb4a739861790f936e43aedd96c783ceb241152181d5b",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Worker Agent Read Order And Orientation",
+        "## Purpose",
+        "## Required Read Order",
+        "### 1. Agent Operating Contract",
+        "### 2. Craig Architecture",
+        "### 3. Old Coots Identity",
+        "### 4. Agentic Development Bindings",
+        "### 5. Assigned Planning And Work Packet",
+        "### 6. Local Owner Files",
+        "### 7. Code Or UI Surface",
+        "## Orientation Output",
+        "## Non-Goals"
+      ],
+      "normalized_text_sha256": "f13f9e69fd1963b113bfb4a739861790f936e43aedd96c783ceb241152181d5b",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Agents/common/Role-Mode-Skill-Selection.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Agents/common/Role-Mode-Skill-Selection.md",
+      "git_blob": "7c946c6937d480a9fd86f061107570cc943e1160",
+      "bytes": 5827,
+      "sha256": "0b71f47ff7b4459088a253c70f3fbc4e8b77ba2f4394c30ec2784d2b24d3ea4d",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Worker Agent Role Mode Skill Selection",
+        "## Purpose",
+        "## Concept Map",
+        "## Available Role Families",
+        "## Available Modes",
+        "## Specialist Lenses",
+        "## Skill Selection",
+        "## Required Documentation Of Selection",
+        "## UI-Affecting Work Rule",
+        "## Security-Sensitive Work Rule",
+        "## Unavailable Skill Rule",
+        "## Non-Goals"
+      ],
+      "normalized_text_sha256": "0b71f47ff7b4459088a253c70f3fbc4e8b77ba2f4394c30ec2784d2b24d3ea4d",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Agents/common/Work-Packet-Protocol.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Agents/common/Work-Packet-Protocol.md",
+      "git_blob": "b270149d580da5d671bacb0e79290d95ae227a3a",
+      "bytes": 5026,
+      "sha256": "b0d4edb6712319d6c846b6f48a3eb2409dec76927865c874a101231ee6c004a0",
+      "family": "worker contract",
+      "inspection_scope": "complete text inspected",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md",
+        "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md"
+      ],
+      "pending_packages": [
+        "WP09",
+        "WP10",
+        "WP11"
+      ],
+      "headings": [
+        "# Old Coots Worker Agent Work Packet Protocol",
+        "## Purpose",
+        "## Work Packet Minimum Contents",
+        "## Intake Procedure",
+        "## Refresh Before PR Publication",
+        "## Scope Discipline",
+        "## PR Slice Handling",
+        "## Clarification Rule",
+        "## Handoff Output",
+        "## Non-Goals"
+      ],
+      "normalized_text_sha256": "b0d4edb6712319d6c846b6f48a3eb2409dec76927865c874a101231ee6c004a0",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Agents/oldcoots_backend/Agent-Brief.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Agents/oldcoots_backend/Agent-Brief.md",
+      "git_blob": "9a60804d890182ace8da8d8d0b00c9e4f7ca5a4f",
+      "bytes": 3283,
+      "sha256": "442dff21476f9d13455af758a95cb0f69dd1598a6bb9116e2d27da4fa9199a27",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Backend Worker Agent Brief",
+        "## Identity",
+        "## Default Strengths",
+        "## Cross-Boundary Permission",
+        "## Expected Role Choices",
+        "## Expected Specialist Choices",
+        "## Current High-Risk Areas",
+        "## Limits",
+        "## Handoff Expectation"
+      ],
+      "normalized_text_sha256": "442dff21476f9d13455af758a95cb0f69dd1598a6bb9116e2d27da4fa9199a27",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Agents/oldcoots_backend/Bootstrap-Prompt.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Agents/oldcoots_backend/Bootstrap-Prompt.md",
+      "git_blob": "bb34d472b802a44f5f73abd6486a166d18550257",
+      "bytes": 2499,
+      "sha256": "e96192fab63b96e0207a2236c09eeb30fb87afa5e0ba2a40ebd18f49e729b19d",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Backend Worker Bootstrap Prompt"
+      ],
+      "normalized_text_sha256": "e96192fab63b96e0207a2236c09eeb30fb87afa5e0ba2a40ebd18f49e729b19d",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Agents/oldcoots_backend/Current-Mission.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Agents/oldcoots_backend/Current-Mission.md",
+      "git_blob": "30551ec211fe889ae9955753fdeae5d905dfd9c7",
+      "bytes": 4831,
+      "sha256": "19c190f638e794939520e3c1f4d79ce1761a8e678ad227466f574e69e1f8b4fd",
+      "family": "current assignment examples",
+      "inspection_scope": "complete text inspected",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/intent-and-readiness.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [],
+      "headings": [
+        "# Old Coots Backend Worker Current Mission",
+        "## Current State",
+        "## Completed Auth Reference Reading",
+        "## Archived Backend-Lane Context",
+        "## Recomposition Gates",
+        "## Closeout And Deferred Work",
+        "## Standby And Intake Instructions",
+        "## Readiness Output"
+      ],
+      "normalized_text_sha256": "19c190f638e794939520e3c1f4d79ce1761a8e678ad227466f574e69e1f8b4fd",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Agents/oldcoots_backend/README.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Agents/oldcoots_backend/README.md",
+      "git_blob": "5309cfc6f5db7428a776ea5ba38b94ee5f656e0f",
+      "bytes": 1311,
+      "sha256": "2f1ca36c46ab52759bb96ef9ff18a2d7ba281fc29cce6818043d21ee454780a3",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Backend Worker Agent",
+        "## Purpose",
+        "## Documents",
+        "## Required Common Contract"
+      ],
+      "normalized_text_sha256": "2f1ca36c46ab52759bb96ef9ff18a2d7ba281fc29cce6818043d21ee454780a3",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Agents/oldcoots_frontend/Agent-Brief.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Agents/oldcoots_frontend/Agent-Brief.md",
+      "git_blob": "cc5ab4cc4aa11ce928bd3882cfed2aa625b40b7c",
+      "bytes": 4025,
+      "sha256": "e1c70af9804956401b8ff4dd0381506e954dffaba11ad96623284b497abf7cf5",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Frontend Worker Agent Brief",
+        "## Identity",
+        "## Default Strengths",
+        "## Cross-Boundary Permission",
+        "## Expected Role Choices",
+        "## Expected Specialist Choices",
+        "## Current High-Risk Areas",
+        "## Limits",
+        "## Handoff Expectation"
+      ],
+      "normalized_text_sha256": "e1c70af9804956401b8ff4dd0381506e954dffaba11ad96623284b497abf7cf5",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Agents/oldcoots_frontend/Bootstrap-Prompt.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Agents/oldcoots_frontend/Bootstrap-Prompt.md",
+      "git_blob": "41f56176811324b8b1a98d75e538c27a914a48b6",
+      "bytes": 2515,
+      "sha256": "e4e4004588d89dca55c2fd6f8a61f4aa983b66868e4fc70508527ffef35d838a",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Frontend Worker Bootstrap Prompt"
+      ],
+      "normalized_text_sha256": "e4e4004588d89dca55c2fd6f8a61f4aa983b66868e4fc70508527ffef35d838a",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Agents/oldcoots_frontend/Current-Mission.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Agents/oldcoots_frontend/Current-Mission.md",
+      "git_blob": "d5d5006fe342e8e6008ce0667bf4a15626717e05",
+      "bytes": 5007,
+      "sha256": "3030c455749c1e06b8cf6615170d66ba00dfb712ef6fb7f34b15d2ecedf09fde",
+      "family": "current assignment examples",
+      "inspection_scope": "complete text inspected",
+      "reused_evidence": [],
+      "wp08_state": "covered",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/intent-and-readiness.md",
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [],
+      "headings": [
+        "# Old Coots Frontend Worker Current Mission",
+        "## Current State",
+        "## Completed Auth Reference Reading",
+        "## Archived Frontend-Lane Context",
+        "## Recomposition Gates",
+        "## Closeout And Deferred Work",
+        "## Standby And Intake Instructions",
+        "## Readiness Output"
+      ],
+      "normalized_text_sha256": "3030c455749c1e06b8cf6615170d66ba00dfb712ef6fb7f34b15d2ecedf09fde",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    },
+    {
+      "source_id": "oldcoots:docs/Authoritative/Identity/Agents/oldcoots_frontend/README.md",
+      "repository": "oldcoots",
+      "commit": "f64f8b75f266e39f1b57bcffd666a99bf7600391",
+      "path": "docs/Authoritative/Identity/Agents/oldcoots_frontend/README.md",
+      "git_blob": "8c7b044c7b76942bfb263439dab9c653451098fc",
+      "bytes": 1338,
+      "sha256": "4818ed54f6a57c7973a825027f6734ae74c7bf3a4e59dd3168b7251d96cd7106",
+      "family": "project/runtime bindings",
+      "inspection_scope": "path/type/Markdown-heading inventory; complete body and native manifest field inspection not claimed",
+      "reused_evidence": [],
+      "wp08_state": "routed",
+      "destinations": [
+        "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+      ],
+      "pending_packages": [
+        "WP12"
+      ],
+      "headings": [
+        "# Old Coots Frontend Worker Agent",
+        "## Purpose",
+        "## Documents",
+        "## Required Common Contract"
+      ],
+      "normalized_text_sha256": "4818ed54f6a57c7973a825027f6734ae74c7bf3a4e59dd3168b7251d96cd7106",
+      "text_normalization": "UTF-8 BOM removed and CRLF normalized to LF for comparison only; raw fingerprints retain original bytes"
+    }
+  ]
+}

@@ -25,6 +25,7 @@ related:
 - docs/Reviews/identity-authority-source-reconciliation.md
 - docs/Reviews/local-contract-source-reconciliation.md
 - docs/Reviews/agentic-development-source-reconciliation.md
+- docs/Reviews/planning-source-reconciliation.md
 supersedes: []
 ---
 
@@ -60,7 +61,7 @@ Reader guidance may depend on local canon, approved decisions, and self-containe
 - `docs/Planning/`: execution intent and source coverage.
 - `tools/`: checker implementation and regressions.
 - `templates/`: contextual authoring aids.
-- `examples/`: self-contained architecture, domain, state, authority, approval, local-contract, and agentic-development cases, with scope and proof limits.
+- `examples/`: self-contained architecture, domain, state, authority, approval, local-contract, agentic-development, and grounded planning cases, with scope and proof limits.
 
 ### Known Gaps / Future-State Notes
 
@@ -84,7 +85,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-The [agentic-development assessment](docs/Reviews/agentic-development-source-reconciliation.md) records this increment's author checks, bounded source inspection/routing, contract review, and input fingerprints. The earlier local-contract assessment retains its controlled-copy observations at its checked state. These records are not CI execution, independent review, or agent adherence trials.
+The [planning assessment](docs/Reviews/planning-source-reconciliation.md) records this increment's scoped source uptake/routing, class-region checker repair, author scope review, actual checks, and input fingerprints. Earlier assessments retain their own checked scope and controlled-copy observations. These records are not CI execution, independent review, or agent adherence trials.
 
 ## Constraints
 

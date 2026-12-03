@@ -211,8 +211,11 @@ def validate(root: Path, *, check_catalog=True, allow_catalog_output=False) -> t
                 issue(p, "invalid doc_class")
             elif tuple(re.findall(r"^## (.+)$", doc.visible, re.M)) != CLASSES[cls]:
                 issue(p, "body sections do not match class template")
+            parts = p.relative_to(root).parts
             for region, expected in (("Authoritative", "authoritative"), ("Planning", "planning"), ("Reviews", "reviews"), ("Exploratory", "exploratory"), ("Releases", "releases")):
-                if region in p.relative_to(root).parts and cls != expected:
+                # Only docs/<class> is a class-bearing region. Deeper names
+                # describe topics, such as authoritative planning guidance.
+                if len(parts) > 2 and parts[:2] == ("docs", region) and cls != expected:
                     issue(p, f"folder/class disagreement: {region}")
             for key in ("title", "summary"):
                 if not isinstance(m.get(key), str) or not m[key].strip():

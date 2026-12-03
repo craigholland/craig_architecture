@@ -21,6 +21,7 @@ related:
 - ../docs/Authoritative/Identity/repository-authoring.md
 - ../docs/Reviews/local-contract-source-reconciliation.md
 - ../docs/Reviews/agentic-development-source-reconciliation.md
+- ../docs/Reviews/planning-source-reconciliation.md
 supersedes: []
 ---
 
@@ -51,9 +52,9 @@ Python standard library and the pinned PyYAML development dependency. Inputs are
 ### File Index
 
 - `docs.py`: command routing and output/exit status.
-- `doclib.py`: safe metadata, Markdown structure/references, and catalog validation.
+- `doclib.py`: safe metadata, Markdown structure/references, class agreement at declared `docs/<class>` regions, and catalog validation. Deeper topic names do not create another class region.
 - `source_ledger.py`: local source identity/count/pin agreement, package coverage, and completed-disposition guards.
-- `test_docs.py`: behavioral regressions using temporary fixtures.
+- `test_docs.py`: behavioral regressions using temporary fixtures, including class-region versus nested-topic collisions and retained rejection of wrong regional classes.
 - `test_source_ledger.py`: regressions for partial coverage, evidence, pin agreement, and false completion.
 - `requirements.txt`: pinned YAML parser.
 - `README.md`: prerequisites, commands, and proof limits.
@@ -80,7 +81,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-The [agentic-development assessment](../docs/Reviews/agentic-development-source-reconciliation.md) records the unchanged checker's actual regression and separate-copy results for this increment. Earlier assessments retain their own checked state and controlled-copy observations. This checker does not validate arbitrary agent workflow payloads, materialization alignment, or live agent adherence.
+The [planning assessment](../docs/Reviews/planning-source-reconciliation.md) records the class-region correction, its positive/negative regressions and controlled-copy observations, plus assembled repository checks. Earlier assessments retain their own scope. The checker does not prove planning completeness, arbitrary agent workflow semantics, materialization alignment, or live agent adherence.
 
 ## Constraints
 

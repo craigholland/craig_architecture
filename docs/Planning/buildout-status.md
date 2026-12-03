@@ -35,6 +35,8 @@ related:
 - agentic-guarantee-candidates.md
 - ../Reviews/agentic-development-source-reconciliation.md
 - ../Authoritative/Canon/AgenticDevelopment/README.md
+- ../Reviews/planning-source-reconciliation.md
+- ../Authoritative/Canon/Planning/README.md
 supersedes: []
 ---
 
@@ -54,7 +56,7 @@ Craig approved the approach and authorized execution on 2026-12-02. The [buildou
 
 | Package | Current result | Remaining work |
 | --- | --- | --- |
-| WP00 | One hundred two whole-source dispositions complete: 100 revised and two excluded. WP07 reconciles 216 selected references with 159 covered portions and 57 explicit routes, with no selected WP07 portion pending. Forty-seven more whole-source records close; mixed bodies and unapproved prescriptions stay pending. Earlier treatments and immutable provenance are retained. | Complete final dispositions for 288 entries; partial package coverage does not close mixed sources. |
+| WP00 | One hundred thirteen whole-source dispositions complete: 111 revised and two excluded. WP08 reconciles 87 selected references with 40 covered portions and 47 explicit routes, with no selected WP08 portion pending. Eleven more whole-source records close; mixed bodies and unapproved prescriptions stay pending. Earlier treatments and immutable provenance are retained. | Complete final dispositions for 277 entries; partial package coverage does not close mixed sources. |
 | WP01 | Local ontology/templates, contributor entry, root/docs/tools contracts, task routes, checker, regressions, and derived catalog implemented. | Independent observations and later integration checks remain part of WP13. |
 | WP02 | Focused architecture guidance, design vocabulary, component/contract mapping, behavior/state guidance, and neutral examples implemented. Selected architecture portions are covered or explicitly routed to their proper disciplines. | Integrated independent observations and agent trials remain with WP13; stronger cross-discipline prescriptions retain their own gates. |
 | WP03 | Eight domain guides, a decision aid, and three neutral worked cases implemented. Scoped reconciliation covers strategic/tactical choices, participation, temporal characteristics, specialization, and work/output meaning. | Core explanations add no stronger shared prescriptions. Independent/integrated review remains; an expanded normative bundle still needs its planned Owner decision. Mixed sources retain pending discipline work and selective-inspection limits. |
@@ -63,14 +65,15 @@ Craig approved the approach and authorized execution on 2026-12-02. The [buildou
 | WP06 | Existing semantics integrated with five focused route/guidance pages, a reconciliation aid, two new worked examples, and the expanded cross-boundary case. All 29 selected local-contract portions reconciled; four more whole-source records close. Actual repository scope review and controlled-copy checker observations support the increment. | Independent integrated review and agent adherence trials remain WP13. Mixed planning/CI/provider/recovery prescriptions retain their own package/approval gates; no hosted runner or metadata bot installed. |
 | WP12 | Initial metadata-derived catalog and reading routes implemented. | Published profile semantics, binding/deviation templates, compatibility/upgrades, and standalone consumer example. |
 | WP07 | Eleven new guides supply routes/vocabulary, composition, roles/skills, protocols/workflow patterns, delegation, capacity, materialization, and drift/validation under the existing authority owner. Three aids and three complete illustrative cases support direct and delegated work. Three stronger automation candidates remain draft. | Detailed skill, recipe, binding/runtime, evidence, and mixed contract-description bodies retain routed package work and inspection limits. Independent integrated review/adherence trials remain WP13; no runtime or roster installed. |
-| WP08–WP11 | Scoped authority owners and source routes support downstream package authoring. | Complete planning/delivery, verification/CI, repository/provider operations, supplements, and their applicable review/decision gates. |
+| WP08 | Eight planning guides, three optional aids, and a complete illustrative capability change connect grounded discovery, architecture assessment, proportionate work, worker intake and assembled handoff to existing owners. The checker now distinguishes class-bearing regions from nested topics, with two added regressions. All 87 selected planning portions are covered or routed with reading limits. | Detailed QA/CI/finalization, repository/provider and runtime/profile bodies retain their packages. Exact machine planning schemas remain under the existing draft AG1 choice. Independent integrated review and adherence trials remain WP13. |
+| WP09–WP11 | Scoped authority owners and source routes support downstream package authoring. | Complete verification/CI, repository/provider operations, supplements, and their applicable review/decision gates. |
 | WP13 | Checker regressions, author assessments, and standalone snapshot checks support implemented increments. | Independent review, all six agent scenarios, integrated readiness assessment, and candidate inventory. |
 
 The source ledger records authoring coverage, not approval. Core explanations identify the approved obligations as requirements owner; no stronger temporal, consistency, or delivery prescription is activated here.
 
 ### Next bounded work
 
-1. Continue grounded discovery, planning, decomposition, and handoff guidance (WP08), using the architecture, local-contract, and portable agentic-development foundation. Preserve WP07 source qualifications and finish detailed routed bodies with their adjacent disciplines.
+1. Continue verification, independent review, evidence, and CI guidance (WP09), using the architecture, local-contract, agentic-development and grounded-planning foundation. Preserve earlier source qualifications and finish detailed routed bodies with their adjacent disciplines.
 2. Continue final source dispositions across the pending packages, preserving per-package coverage for mixed material.
 3. Review/dispose the concrete [state](state-guarantee-candidates.md) and [authority](authority-guarantee-candidates.md) candidates under their actual authority gates. Keep candidate-dependent source portions pending until their applicable decision.
 4. Keep [agentic automation candidates](agentic-guarantee-candidates.md) draft pending scoped Owner disposition; continue verification/CI, repository operations, supplements, and adoption through their dependencies.
@@ -85,7 +88,7 @@ The initial release is incomplete. Independent reviewer capacity, agent trials, 
 
 ## Exit Criteria
 
-For this increment, actual commands, meaningful regressions, local reference closure, current contracts, and the [agentic-development assessment](../Reviews/agentic-development-source-reconciliation.md) must be consistent. Earlier assessments retain their original checked scope. The comprehensive release exits only under the approved plan's full criteria.
+For this increment, actual commands, meaningful regressions, local reference closure, current contracts, and the [planning assessment](../Reviews/planning-source-reconciliation.md) must be consistent. Earlier assessments retain their original checked scope. The comprehensive release exits only under the approved plan's full criteria.
 
 ## Related Artifacts
 
@@ -102,4 +105,5 @@ For this increment, actual commands, meaningful regressions, local reference clo
 - [Authority assessment](../Reviews/identity-authority-source-reconciliation.md)
 - [Local-contract assessment](../Reviews/local-contract-source-reconciliation.md)
 - [Agentic-development assessment](../Reviews/agentic-development-source-reconciliation.md)
+- [Planning assessment](../Reviews/planning-source-reconciliation.md)
 - [Agentic automation candidates](agentic-guarantee-candidates.md)

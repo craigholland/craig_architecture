@@ -579,6 +579,134 @@
       "path": "docs/Authoritative/Canon/AgenticDevelopment/workflows.md"
     },
     {
+      "id": "craig-architecture-docs-authoritative-canon-planning-architecture-assessment",
+      "title": "Architecture Assessment for Planned Change",
+      "summary": "Explains planning resolution, rule implications, reuse choices, new seams, and actionable technical guidance.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "planning",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Planning/architecture-assessment.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-planning-assembled-review-and-handoff",
+      "title": "Assembled Task Review and Handoff",
+      "summary": "Explains whole-scope acceptance, periphery, evidence freshness, contract reconciliation, and usable return.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "planning",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Planning/assembled-review-and-handoff.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-planning-code-shape-and-hotspots",
+      "title": "Code Shape and Planning Hotspots",
+      "summary": "Explains duplicate creation, shared edits, folder cohesion, file reviewability, and missing-concept signals.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "planning",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Planning/code-shape-and-hotspots.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-planning-decomposition-and-sequencing",
+      "title": "Coherent Decomposition and Dependency-Aware Sequencing",
+      "summary": "Explains work meaning, blocking bases, capacity, integration, scale signals, and deliberate reslicing.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "planning",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Planning/decomposition-and-sequencing.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-planning-grounded-discovery",
+      "title": "Objective-to-Surface Discovery",
+      "summary": "Explains relevant searches, inspection of actual owners and behavior, exclusions, confidence, and changing evidence.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "planning",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Planning/grounded-discovery.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-planning-intent-and-readiness",
+      "title": "Intent, Readiness, and Planning Decisions",
+      "summary": "Explains scope qualification, explicit questions, proportionate planning, and usable readiness outcomes.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "planning",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Planning/intent-and-readiness.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-planning-readme",
+      "title": "Grounded Planning Decision Routes",
+      "summary": "Routes objectives through discovery, architecture assessment, executable work, and assembled handoff.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "planning",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Planning/README.md"
+    },
+    {
+      "id": "craig-architecture-docs-authoritative-canon-planning-task-contracts-and-intake",
+      "title": "Worker-Ready Task Contracts and Intake",
+      "summary": "Explains concrete bounded assignments, initial intake, lighter current-state checks, and safe correction of stale plans.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "planning",
+        "core-guidance"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "docs/Authoritative/Canon/Planning/task-contracts-and-intake.md"
+    },
+    {
       "id": "craig-architecture-documentation-contract",
       "title": "Documentation Local Contract",
       "summary": "Keep documentation classified, locally understandable, navigable, and explicit about authority.",
@@ -879,6 +1007,22 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "examples/bounded-delegation-and-return.md"
+    },
+    {
+      "id": "craig-architecture-examples-grounded-capability-change",
+      "title": "Grounded Capability Change from Intent to Handoff",
+      "summary": "Demonstrates relevant discovery, a resolved policy question, architecture choices, executable tasks, and assembled assessment.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "planning",
+        "worked-example"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "examples/grounded-capability-change.md"
     },
     {
       "id": "craig-architecture-examples-runtime-projection-and-drift",
@@ -1483,6 +1627,54 @@
         "content": "authoritative_content@1.0.0"
       },
       "path": "templates/agent-workflow.md"
+    },
+    {
+      "id": "craig-architecture-templates-architecture-discovery",
+      "title": "Architecture Discovery and Assessment Aid",
+      "summary": "Supports objective-specific inspection and bounded architecture decisions without prescribing a machine packet.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "planning",
+        "authoring-aid"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/architecture-discovery.md"
+    },
+    {
+      "id": "craig-architecture-templates-bounded-task-plan",
+      "title": "Bounded Task and Intake Aid",
+      "summary": "Supports worker-ready scope, grounded technical guidance, dependencies, checks, and handoff.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "planning",
+        "authoring-aid"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/bounded-task-plan.md"
+    },
+    {
+      "id": "craig-architecture-templates-change-intake",
+      "title": "Change Intent and Readiness Aid",
+      "summary": "Supports outcome qualification, explicit decisions, and proportionate next work.",
+      "doc_class": "authoritative",
+      "status": "active",
+      "tags": [
+        "planning",
+        "authoring-aid"
+      ],
+      "template_refs": {
+        "metadata": "base_metadata@1.0.0",
+        "content": "authoritative_content@1.0.0"
+      },
+      "path": "templates/change-intake.md"
     },
     {
       "id": "craig-architecture-tools-contract",

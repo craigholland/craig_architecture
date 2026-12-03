@@ -32,6 +32,8 @@ related:
 - Authoritative/Canon/Architecture/LocalContracts/README.md
 - Authoritative/Canon/AgenticDevelopment/README.md
 - Reviews/agentic-development-source-reconciliation.md
+- Authoritative/Canon/Planning/README.md
+- Reviews/planning-source-reconciliation.md
 supersedes: []
 ---
 
@@ -57,7 +59,7 @@ Authoritative explanations use local requirements, rationale, and supporting exa
 
 ### Public API / Key Exports
 
-`docs/README.md` supplies task routes. The architecture index routes detailed design decisions. The local ontology defines document semantics and templates. Architecture, domain-modeling, persistence, and identity/authority guides explain approved obligations and applicable optional patterns; the Identity core decision still owns minimum requirements. Agentic-development guidance adds portable models, selectable patterns, and practical procedures under the scoped contributor-authority owner. Stronger state, authority, and agentic automation guarantees remain planning proposals.
+`docs/README.md` supplies task routes. The architecture index routes detailed design decisions. The local ontology defines document semantics and templates. Architecture, domain-modeling, persistence, and identity/authority guides explain approved obligations and applicable optional patterns; the Identity core decision still owns minimum requirements. Agentic-development guidance adds portable models, selectable patterns, and practical procedures under the scoped contributor-authority owner. Planning guidance connects objective-specific discovery, architecture assessment, coherent decomposition, worker intake and assembled handoff to these existing owners. Stronger state, authority, and agentic automation guarantees remain planning proposals.
 
 ### File Index
 
@@ -67,10 +69,11 @@ Authoritative explanations use local requirements, rationale, and supporting exa
 - `Authoritative/Canon/Persistence/`: state/projections, storage, transactions/concurrency, temporal storage, publication, schema evolution, and recovery. This parent contract covers the coherent subtree.
 - `Authoritative/Canon/IdentityAndAuthority/`: identity/authentication, acting context/policy, resource scope, evidence freshness, delegation/privilege, attribution, and authority boundaries. This parent contract covers the coherent subtree.
 - `Authoritative/Canon/AgenticDevelopment/`: scoped contributor-authority owner, task routes, glossary, composition, role/skill catalogs, protocols/workflows, capacity, materialization, and drift/validation. This parent documentation contract covers the coherent subtree.
+- `Authoritative/Canon/Planning/`: readiness, relevant discovery, architecture assessment, dependency-aware decomposition, code-shape review, bounded task intake, and assembled handoff. This parent contract covers the coherent subtree.
 - `Authoritative/Canon/RepoManagement/operation-authority.md`: scoped repository-operation owner; wider provider bindings remain unfinished.
 - `Authoritative/Identity/`: governing decisions and repository-specific authoring.
 - `Planning/buildout-status.md`: current work, gates, and next tasks.
-- `Reviews/agentic-development-source-reconciliation.md`: current portable agent coverage, qualified reading/routing, parse observations, and author evidence. Earlier assessments retain their original scope.
+- `Reviews/planning-source-reconciliation.md`: current planning coverage, source qualifications, checker correction, scope/check observations, and author evidence. Earlier assessments retain their original scope.
 
 ### Known Gaps / Future-State Notes
 
@@ -93,7 +96,7 @@ Fix or report failures against their owner. Reconcile this section when the actu
 
 ### Verification Evidence
 
-Use the [agentic-development assessment](Reviews/agentic-development-source-reconciliation.md) for this increment's checked state and limitations. Older assessments keep their own scope. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
+Use the [planning assessment](Reviews/planning-source-reconciliation.md) for this increment's checked state and limitations. Older assessments keep their own scope. A meaningful document edit requires deliberate metadata review, not a mechanical date bump.
 
 ## Constraints
 

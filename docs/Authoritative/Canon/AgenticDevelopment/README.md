@@ -20,6 +20,7 @@ related:
 - ../../Identity/core-profile-obligations.md
 - ../Architecture/LocalContracts/README.md
 - ../../../../templates/agent-work-record.md
+- ../Planning/README.md
 supersedes: []
 ---
 
@@ -46,6 +47,7 @@ Portable development guidance under the approved [core](../../Identity/core-prof
 | Understand the model | [Vocabulary](glossary.md), [composition](composition-and-capabilities.md) | Separate accountability, actor, capability, state, and workflow. |
 | Choose responsibilities or capabilities | [Role/specialist patterns](role-and-specialist-catalog.md), [capability catalog](capability-catalog.md) | Select only relevant responsibilities and reusable techniques. |
 | Delegate, return, transfer, or unblock work | [Authority owner](contributor-authority.md), [boundary transitions](delegation-handoff-and-escalation.md) | Keep scope and ownership explicit without redundant approval. |
+| Ground or intake a concrete change | [Planning routes](../Planning/README.md), actual architecture/contract owners | Discover relevant surfaces, prepare bounded technical guidance, and assess assembled acceptance. |
 | Define repeatable work | [Protocols](protocols.md), [workflow composition](workflows.md) | Describe inputs, allowed work, decisions, returns, and loops. |
 | Consider parallel work | [Capacity and integration](capacity-and-coordination.md) | Distinguish planning assumptions from actual availability and establish recomposition. |
 | Create runtime-facing instructions/assets | [Bindings and materialization](bindings-and-materialization.md) | Keep portable meaning, project choices, and runtime representation traceable. |

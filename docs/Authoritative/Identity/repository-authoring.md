@@ -54,7 +54,7 @@ Required reader explanations, rationale, definitions, and examples belong here. 
 
 ### Local document binding
 
-Use the [ontology](../Canon/Ontology/Documentation-Ontology.md) and [templates](../Canon/Ontology/README.md). This repository uses lowercase kebab-case document IDs, the declared metadata fields, ISO dates, and prescribed class body sections. Native ontology templates retain their own metadata.
+Use the [ontology](../Canon/Ontology/Documentation-Ontology.md) and [templates](../Canon/Ontology/README.md). This repository uses lowercase kebab-case document IDs, the declared metadata fields, ISO dates, and prescribed class body sections. For ordinary documents, class-bearing regions are the immediate `docs/Authoritative`, `docs/Planning`, `docs/Reviews`, `docs/Exploratory`, and `docs/Releases` subtrees. Deeper topic names, such as `docs/Authoritative/Canon/Planning`, retain that regional class. This is a repository placement/checker binding; ontology meaning remains semantic. Native ontology templates retain their own metadata.
 
 Local `__ai__.md` files use the authoritative content template. Their `Purpose` and `Scope` describe the owned surface. Under `Binding Decisions`, use `Architectural Rules`, `Allowed Dependencies`, `Public API / Key Exports`, `File Index`, `Known Gaps / Future-State Notes`, `Cross-Folder Contracts`, `Verification Contract`, and `Verification Evidence` as third-level headings. This is this repository's layout binding, preserving the ontology's body structure.
 

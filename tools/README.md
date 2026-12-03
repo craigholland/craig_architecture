@@ -80,7 +80,7 @@ Generation validates documents first and writes only `catalog.json`. `--check` w
 | Check | Evidence |
 | --- | --- |
 | Safe YAML | YAML 1.1 parses with duplicate keys rejected and unsafe constructors disabled. |
-| Document contract | Typed metadata, IDs, dates, lifecycle, class/folder/body agreement, headings, and local template versions/kinds. |
+| Document contract | Typed metadata, IDs, dates, lifecycle, class agreement at declared `docs/<class>` regions, body sections, headings, and local template versions/kinds. Nested topic names such as `Authoritative/Canon/Planning` retain their governing regional class. |
 | Local references | Supported Markdown and metadata references resolve, including fragments and supersession references. |
 | Guide independence | Authoritative documents/templates have no checked external links, research dependencies, or known source-project names in prose. |
 | Catalog | Generated navigation matches current authoritative metadata. |

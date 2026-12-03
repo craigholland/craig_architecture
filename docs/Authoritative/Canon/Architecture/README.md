@@ -25,6 +25,7 @@ related:
 - ../Persistence/README.md
 - ../IdentityAndAuthority/README.md
 - LocalContracts/README.md
+- ../Planning/README.md
 supersedes: []
 ---
 
@@ -51,7 +52,7 @@ Language-agnostic architecture guidance explaining the approved [core obligation
 | Choose concept, participation, history, or work models | [Domain-modeling routes](../DomainModeling/README.md) | Apply relevant semantics without importing a uniform model hierarchy. |
 | Choose storage, consistency, publication, or recovery semantics | [Persistence routes](../Persistence/README.md) | Bind guarantees to actual state/effect boundaries and evidence. |
 | Make a state change reproducible | [Behavior and state](behavior-and-state.md) | Expose inputs, valid transitions, failures, and external effects. |
-| Evolve a prototype or decompose a change | [Evolution and reviewability](evolution-and-reviewability.md) | Keep provisional work movable and assess the assembled outcome. |
+| Evolve a prototype or decompose a change | [Evolution and reviewability](evolution-and-reviewability.md), [grounded planning routes](../Planning/README.md) | Keep provisional work movable, discover actual owners, and assess the assembled outcome. |
 | Decide identity, contextual permission, or accountability | [Authority routes](../IdentityAndAuthority/README.md) | Find actor, operation/target, evidence, governing owner, and proof limits. |
 | Reconcile nearby guidance | [Local-contract routes](LocalContracts/README.md) | Find scope, reconcile rules/facts, and interpret actual verification without boilerplate. |
 

@@ -36,6 +36,7 @@ related:
 - docs/Authoritative/Canon/IdentityAndAuthority/README.md
 - docs/Authoritative/Canon/Architecture/LocalContracts/README.md
 - docs/Authoritative/Canon/AgenticDevelopment/README.md
+- docs/Authoritative/Canon/Planning/README.md
 supersedes: []
 ---
 
@@ -51,7 +52,7 @@ An explicit aim is for AI agents to understand Craig Architecture easily and com
 
 The intended documentation separates language-agnostic architectural canon, language-specific supplements, project-specific bindings, and local subsystem contracts. Neighboring engineering disciplines retain their own responsibilities.
 
-The repository is building its first release. Local ontology, approved decisions, focused architecture, domain-modeling, state/persistence, and identity/authority guidance, practical local-contract routes, portable agentic-development models and catalogs, worked examples, task routes, local contracts, and documentation tooling are present. Broader subject authoring and release-readiness work continue under the approved plan. This is not yet the comprehensive initial release.
+The repository is building its first release. Local ontology, approved decisions, focused architecture, domain-modeling, state/persistence, and identity/authority guidance, practical local-contract routes, portable agentic-development models and catalogs, grounded planning and task-intake guidance, worked examples, task routes, local contracts, and documentation tooling are present. Broader subject authoring and release-readiness work continue under the approved plan. This is not yet the comprehensive initial release.
 
 Craig has approved the [comprehensive initial release scope](docs/Authoritative/Identity/initial-release-scope.md), [minimum core-profile obligations](docs/Authoritative/Identity/core-profile-obligations.md), [approval/deviation policy](docs/Authoritative/Identity/approval-and-deviation-policy.md), and [buildout plan](docs/Planning/initial-release-buildout.md), and authorized execution. Start with [task reading routes](docs/README.md); contributors also use [AGENTS.md](AGENTS.md) and the [root contract](__ai__.md). Approval of execution does not authorize publication or adopt unseen normative prescriptions.
 
@@ -88,6 +89,7 @@ This buildout creates an independent documentation guide. It does not require a 
 - [Identity, contextual authority, and accountability](docs/Authoritative/Canon/IdentityAndAuthority/README.md)
 - [Local AI-contract guidance](docs/Authoritative/Canon/Architecture/LocalContracts/README.md)
 - [Agentic-development guidance](docs/Authoritative/Canon/AgenticDevelopment/README.md)
+- [Grounded planning and handoff](docs/Authoritative/Canon/Planning/README.md)
 - [Contributor entry](AGENTS.md)
 - [Root local contract](__ai__.md)
 - [Approved initial release buildout plan](docs/Planning/initial-release-buildout.md)

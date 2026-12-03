@@ -110,6 +110,24 @@ class DocumentationChecks(unittest.TestCase):
         self.change("## Constraints", "## Notes")
         self.assertIn("body sections", " ".join(self.errors()))
 
+    def test_authoritative_topics_do_not_become_document_classes(self):
+        for topic in ("Planning", "Reviews", "Exploratory", "Releases"):
+            with self.subTest(topic=topic):
+                target = self.root/"docs"/"Authoritative"/"Canon"/topic/"README.md"
+                target.parent.mkdir(parents=True, exist_ok=True)
+                self.path.rename(target)
+                self.path = target
+                self.assertEqual([], self.errors())
+
+    def test_actual_class_region_still_rejects_wrong_class(self):
+        for region in ("Planning", "Reviews", "Exploratory", "Releases"):
+            with self.subTest(region=region):
+                target = self.root/"docs"/region/"Authoritative"/"README.md"
+                target.parent.mkdir(parents=True, exist_ok=True)
+                self.path.rename(target)
+                self.path = target
+                self.assertIn(f"folder/class disagreement: {region}", " ".join(self.errors()))
+
     def test_fenced_examples_do_not_override_metadata_or_headings(self):
         self.change("Use the defined boundary.", "````md\n# Example\n```yaml\n  content: planning_content@9.9.9\n```\n## Wrong\n````")
         self.assertEqual([], self.errors())
