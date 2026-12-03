@@ -9,7 +9,7 @@ template_refs:
   content: authoritative_content@1.0.0
 status: active
 created: '2026-12-02'
-last_reviewed: '2026-12-02'
+last_reviewed: '2026-12-03'
 owners:
 - craig-holland
 tags:
@@ -19,6 +19,9 @@ related:
 - ../../docs/Authoritative/Canon/Supplements/Python/README.md
 - ../../docs/Authoritative/Canon/Supplements/Python/orm-and-migrations.md
 - ../../tools/README.md
+- ../../docs/Authoritative/Canon/Supplements/Python/implementation-standard.md
+- ../../docs/Authoritative/Canon/Persistence/record-identity-standard.md
+- ../../docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md
 supersedes: []
 ---
 
@@ -30,7 +33,9 @@ Demonstrate actual Python boundaries, explicit composition, meaningful tests and
 
 ## Scope
 
-A guide fixture, not the fictional full reservation application or a production implementation. Tested here with Python 3.14.2, SQLAlchemy 2.1.9 and Alembic 1.20.1. The package declares Python >=3.10; this run does not prove every declared version.
+A small request/note guide fixture. It explicitly selects the [Python implementation standard](../../docs/Authoritative/Canon/Supplements/Python/implementation-standard.md), [Record Identity Standard](../../docs/Authoritative/Canon/Persistence/record-identity-standard.md) for its two application tables, and [transaction ownership/lifetime rules](../../docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md#transaction-ownership-and-resource-lifetime-standard) with joined SQLite scopes. These choices do not extend the approved shared core. Alembic's bookkeeping table is outside the application-record classification.
+
+Tested on Windows with Python 3.14.2, SQLAlchemy 2.1.9 and Alembic 1.20.1. The package declares Python >=3.10; this run does not prove every declared version.
 
 ## Binding Decisions
 
@@ -48,15 +53,30 @@ These commands were exercised in this fixture environment. The editable install 
 
 ### Owned surfaces and claims
 
-`src/guide_fixture/domain.py` owns a small validated request state transition. `ports.py` declares its consuming store capability as a Protocol. `application.py` loads/cancels/saves through that port. `adapters.py` supplies an in-memory implementation without inheriting the Protocol. `bootstrap.py` assembles them. The thin package export imports only the pure domain value. These names and the state shape are examples rather than a common model hierarchy.
+The existing installed namespace is `guide_fixture`; packaging and namespace are unchanged. All production/test imports are absolute. Production elements have proportional Google-style docstrings.
 
-The tests cover invalid construction, collected-state rejection without writes, one write across repeated cancellation, adapter failure without reported success, actual bootstrap and metadata import without engine creation. There is no actor authorization, UI, concurrent transaction, broker or production storage guarantee in this narrow fixture.
+| Surface under `src/guide_fixture/` | Responsibility |
+| --- | --- |
+| `domain/requests.py` | Framework-independent Request, RequestNote and RequestStatus; validation and identity-preserving cancellation. |
+| `domain/errors.py` | All application-defined exceptions, their failure conditions and unknown-outcome flag; no framework dependencies. |
+| `contracts/` | Three narrow consuming-application Protocols: requests, notes and transactions, with behavior/results/failures/guarantees. |
+| `application.py` | UUIDv4 creation and use-case sequencing through injected capabilities; cancellation and note replacement preserve identities. |
+| `adapters.py`, `bootstrap.py` | Minimal in-memory implementation and actual explicit composition. Memory storage promises no multi-repository atomicity. |
+| `orm.py` | Import-safe metadata for request/note rows; native Python UUID mappings, independent `uid` PKs, separately unique business/FK references. |
+| `repositories.py` | Map native values through the explicitly supplied shared Session; scope/worker checks, failure translation, flush without commits. |
+| `transactions.py` | SQLite-specific adapter with explicit begin, outer commit/rollback/close, joined rollback-only failure state and read-only enforcement. |
 
-`orm.py` declares one Base/metadata and one table without opening a database. `migration_demo.py` creates a new temporary tree/database, uses Alembic to generate the revision, inspects the generated table operation, upgrades, checks metadata drift, downgrades, re-upgrades and inspects actual schema state. The script disposes engines and cleans up its own temporary tree. It accepts no target database URL and touches no project migration history.
+The 22 tests cover allowed, rejected, repeated and failed operations, independent application UUIDv4 creation, separate relationship identity, unique natural/FK constraints, unchanged UUIDs on metadata replacement, and native persistence round trips. Bounded AST checks support review of domain/error/Protocol ownership, absolute imports and production docstring presence; they do not prove semantic ownership or documentation quality in arbitrary projects. A subprocess import check prevents engine/Session construction at import.
+
+Actual single-process SQLite tests demonstrate shared commit/rollback, failure after staged writes, caught-inner rollback-only state, rejected nested mode changes, required explicit scopes, worker guards and released connections. Read-only scopes guard repositories and use SQLite `PRAGMA query_only` to reject direct UPDATE; the setting is reset before pool return. This is cooperative transaction enforcement, not a security boundary against arbitrary code disabling the setting or opening another connection.
+
+The external-wait scenario releases its read resources, simulates an intervening change with a separately composed Session, then rejects a stale cancellation after fresh revalidation. It performs no real provider call. The lost-acknowledgement test actually commits and then injects an acknowledgement exception: the application receives an outcome-unknown failure while a fresh read finds committed data. It demonstrates why rollback/close cannot establish non-commit; it does not implement generic retry or recovery.
+
+`migration_demo.py` creates only a new temporary tree/database, generates and inspects the two table operations, upgrades/checks schema, inserts independently identified request/note rows, renames a business-reference column and back while checking UUID/FK retention, then drops and recreates only that disposable schema. Engines are disposed and the temporary tree is removed. It accepts no target URL and touches no project migration history. Production immutable-identity enforcement against arbitrary SQL and broader migration correctness are not proved by this example.
 
 ### Proof limits
 
-The migration revision itself originates from Alembic. The fixture supplies its migration environment, and generation/review are separate from execution. Temporary SQLite schema success does not establish production dialect, data migration, deployment, backward compatibility, multi-head history, rollback after user data, static type checking or platform coverage. The miniature application raises its declared local errors; real adapters and interfaces need their own translation and evidence.
+The generated initial revision originates from Alembic; the naming-retention demonstration uses explicit temporary operations. No generated-migration profile is selected for other projects. SQLAlchemy `Uuid(as_uuid=True)` retains Python UUID values while SQLite emulates physical UUID storage. No PostgreSQL/native SQL UUID, production concurrency, multi-process Session behavior, other dialect, provider atomicity, live deployment, multi-head history, rollback after real user data, static typing, or cross-platform guarantee is established. Only the tested naming round trip has data-retention evidence; arbitrary migrations require their own checks.
 
 ## Constraints
 

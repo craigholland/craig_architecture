@@ -9,7 +9,7 @@ template_refs:
   content: authoritative_content@1.0.0
 status: active
 created: '2026-12-02'
-last_reviewed: '2026-12-02'
+last_reviewed: '2026-12-03'
 owners:
 - craig-holland
 tags:
@@ -20,6 +20,7 @@ related:
 - models-wiring-and-tests.md
 - orm-and-migrations.md
 - ../../../../../examples/python/README.md
+- implementation-standard.md
 supersedes: []
 ---
 
@@ -34,6 +35,8 @@ Maps portable boundaries into Python packaging, contracts, composition and meani
 Practical explanation under the approved core and actual project assignment. Select mechanisms proportionately; additional profile or provider choices do not become universal obligations.
 
 ## Binding Decisions
+
+Projects explicitly selecting the [Python implementation standard](implementation-standard.md) apply its native ownership, centralized domain-error, consolidated consuming-contract, absolute-import and Google-style production-docstring requirements to their covered active code. Bind source scope and exact namespace/areas locally. These are Python-specific requirements; they do not change the universal core or mandate a technology stack.
 
 Use [packages/contracts](packages-and-contracts.md) for module and port design, [models/wiring/tests](models-wiring-and-tests.md) for behavior, and [ORM/migrations](orm-and-migrations.md) only for that selected stack.
 

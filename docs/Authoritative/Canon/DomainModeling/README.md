@@ -9,7 +9,7 @@ template_refs:
   content: authoritative_content@1.0.0
 status: active
 created: '2026-12-02'
-last_reviewed: '2026-12-02'
+last_reviewed: '2026-12-03'
 owners:
 - craig-holland
 tags:
@@ -25,6 +25,7 @@ related:
 - ../../../../examples/domain-work-lifecycle.md
 - ../Persistence/README.md
 - ../IdentityAndAuthority/README.md
+- semantic-type-ownership.md
 supersedes: []
 ---
 
@@ -44,6 +45,7 @@ Language-agnostic explanations of the approved [core obligations](../../Identity
 
 | Concern or change | Short reading route | Useful result |
 | --- | --- | --- |
+| Choose the semantic owner of a native type | [Semantic type ownership](semantic-type-ownership.md), actual consumers and local contract. | Domain meaning versus service validation, infrastructure representation and exclusively private state. |
 | Two teams use the same word differently | [Language and contexts](language-and-contexts.md), [context example](../../../../examples/domain-context-map.md). | Meaning, owner, and translation at each boundary. |
 | A thing changes but remains the same thing | [Identity and values](identity-and-values.md). | Continuity, equality, identifiers, and provenance. |
 | A participant acts in different capacities or a link has business meaning | [Participants and relationships](participants-and-relationships.md), [history example](../../../../examples/domain-identity-and-history.md). | Capacity and relationship semantics without a universal role framework. |

@@ -9,7 +9,7 @@ template_refs:
   content: authoritative_content@1.0.0
 status: active
 created: '2026-12-02'
-last_reviewed: '2026-12-02'
+last_reviewed: '2026-12-03'
 owners:
 - craig-holland
 tags:
@@ -36,6 +36,9 @@ related:
 - Authoritative/Canon/RepoManagement/README.md
 - Authoritative/Canon/Supplements/README.md
 - Authoritative/Canon/Adoption/README.md
+- Authoritative/Canon/DomainModeling/semantic-type-ownership.md
+- Authoritative/Canon/Persistence/record-identity-standard.md
+- Authoritative/Canon/Supplements/Python/implementation-standard.md
 supersedes: []
 ---
 
@@ -62,6 +65,7 @@ The core selection and compatibility policy are approved. The collection release
 | Map components or a shared capability | [Components and contracts](Authoritative/Canon/Architecture/components-and-contracts.md), [map aid](../templates/component-contract-map.md), [worked map](../examples/component-contract-map.md). | Trace meaning, public contracts, source dependencies, and actual implementation. |
 | Choose or change a domain model | [Domain decision routes](Authoritative/Canon/DomainModeling/README.md), affected project contract, [decision aid](../templates/domain-model-decision.md) if useful. | Select only applicable patterns and explain meaning, alternatives, and evidence. |
 | Examine state or external effects | [Persistence decision routes](Authoritative/Canon/Persistence/README.md), relevant topic, applicable project contract. | Explain ownership, storage, consistency, history, publication, and recovery guarantees actually promised. |
+| Place native types or select implementation conventions | [Semantic type ownership](Authoritative/Canon/DomainModeling/semantic-type-ownership.md), [selected Python standard](Authoritative/Canon/Supplements/Python/implementation-standard.md), [selectable record identity](Authoritative/Canon/Persistence/record-identity-standard.md) when relevant. | Distinguish semantic ownership from transport/ORM/private state and record the actual selected engineering scope without extending the core. |
 | Decide who may act or explain an action | [Identity/authority routes](Authoritative/Canon/IdentityAndAuthority/README.md), applicable policy owner and project contract. | Distinguish identity, acting context, evidence, target scope, freshness, and accountability. |
 | Perform or organize agent work | [Agentic task routes](Authoritative/Canon/AgenticDevelopment/README.md), [authority owner](Authoritative/Canon/AgenticDevelopment/contributor-authority.md), affected local contract. | Choose direct work, optional authorized delegation, useful records, and honest return/integration. |
 | Discover, plan, or intake a change | [Planning task routes](Authoritative/Canon/Planning/README.md), relevant architecture/contract owner, [task aid](../templates/bounded-task-plan.md) when useful. | Ground the objective in actual surfaces, choose bounded work and evidence, and preserve authority through handoff. |

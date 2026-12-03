@@ -8,7 +8,7 @@ template_refs:
   content: authoritative_content@1.0.0
 status: active
 created: '2026-12-02'
-last_reviewed: '2026-12-02'
+last_reviewed: '2026-12-03'
 owners:
 - craig-holland
 tags:
@@ -28,6 +28,7 @@ related:
 - docs/Reviews/planning-source-reconciliation.md
 - docs/Reviews/assurance-source-reconciliation.md
 - docs/Reviews/adoption-source-reconciliation.md
+- docs/Reviews/lighthouse-source-reconciliation.md
 supersedes: []
 ---
 
@@ -59,12 +60,12 @@ Reader guidance may depend on local canon, approved decisions, and self-containe
 
 - `README.md`: purpose, authority, current scope.
 - `docs/Authoritative/Identity/`: approved decisions and repository bindings.
-- `docs/Authoritative/Canon/`: local ontology and focused architecture guidance within the approved core.
+- `docs/Authoritative/Canon/`: local ontology, focused architecture guidance and explicitly selected engineering standards; selection does not expand the approved core.
 - `docs/Planning/`: execution intent and source coverage.
 - `tools/`: checker implementation and regressions.
 - `templates/`: contextual authoring aids, including adoption/deviation/upgrade records.
 - `profiles/`: active core mapping and native lookup format.
-- `examples/`: self-contained architecture, domain, state, authority, approval, local-contract, agentic-development, grounded planning, operation and verification cases. It also owns self-contained evidence schemas/packets and the optional installed Python/ORM fixture, with explicit proof limits.
+- `examples/`: self-contained architecture, domain, state, authority, approval, local-contract, agentic-development, grounded planning, operation and verification cases. It also owns evidence schemas/packets and the optional installed Python/ORM fixture. Root coverage includes that fixture's domain/errors, consuming contracts, use cases, repositories, transaction adapter, migration command and tests under the declared `guide_fixture` namespace.
 
 ### Known Gaps / Future-State Notes
 
@@ -88,9 +89,13 @@ python -m unittest discover -s tools -p "test_*.py"
 
 Fix or report failures against their owner. Reconcile this section when the actual checks change.
 
+For changes to the Python fixture, also run its [declared editable installation, tests and disposable migration command](examples/python/README.md#setup-and-tested-commands). Its selected Python, record-identity and SQLite transaction rules are bounded examples, not a mandatory consumer stack.
+
 ### Verification Evidence
 
 The [integrated readiness assessment](docs/Reviews/wp13-readiness-assessment.md) records approved core/compatibility selection, completed bounded source treatment, actual author/root/independent checks, six scenario types and fresh approved-policy repeats. Older assessments retain their exact subjects. Check passes are structural/behavioral evidence within stated scope; same-host model reviews, logical context confinement and selected fixture execution do not establish production certification or publication authority.
+
+The [additional architecture reconciliation](docs/Reviews/lighthouse-source-reconciliation.md) records the selected standards, fixture checks and their precise subjects/limits. It supplies author evidence, not independent review or a changed core/version decision.
 
 ## Constraints
 

@@ -1,0 +1,523 @@
+{
+  "artifact_schema": "craig-architecture-lighthouse-verification-v1",
+  "governing_document": "lighthouse-source-reconciliation.md",
+  "base_revision": "4bc1de16f5d80f0f01e30dc63789989bdaf3b8ba",
+  "branch": "reconcile/lighthouse-pass-a",
+  "execution_client_date": "2026-12-03",
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe",
+    "sqlite": "3.50.4",
+    "packages": {
+      "SQLAlchemy": "2.1.9",
+      "alembic": "1.20.1",
+      "PyYAML": "6.0.4",
+      "jsonschema": "4.26.0",
+      "pip": "25.3"
+    },
+    "package_namespace": "guide_fixture",
+    "packaging_manifest_unchanged": true
+  },
+  "initial_failure": {
+    "command": [
+      ".venv/Scripts/python.exe",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "examples/python/tests",
+      "-p",
+      "test_*.py"
+    ],
+    "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+    "exit_code": 1,
+    "output": "...F..................\r\n======================================================================\r\nFAIL: test_production_docstring_coverage_and_boundary_sections (test_architecture.Architecture.test_production_docstring_coverage_and_boundary_sections)\r\n----------------------------------------------------------------------\r\nTraceback (most recent call last):\r\n  File \"K:\\keven\\codex_repo\\craig_architecture\\examples\\python\\tests\\test_architecture.py\", line 52, in test_production_docstring_coverage_and_boundary_sections\r\n    self.assertIn(\"Returns:\", text)\r\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\r\nAssertionError: 'Returns:' not found in 'Stage creation/update, retaining request.uid and never committing.\\n\\nArgs:\\n    request: Valid native request; a business reference is separately unique.\\n\\nRaises:\\n    PersistenceFailure: Storage or a uniqueness/integrity constraint failed.\\n    TransactionScopeError: A transaction-bound adapter lacks its active scope.\\n    ReadOnlyViolation: Writes are forbidden in the selected scope.'\r\n\r\n----------------------------------------------------------------------\r\nRan 22 tests in 0.377s\r\n\r\nFAILED (failures=1)\r\n",
+    "correction": "Documented None results on both staging Protocol methods; no failed result is treated as a pass."
+  },
+  "final_commands": [
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "pip",
+        "install",
+        "-e",
+        "examples/python[orm]"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "Obtaining file:///K:/keven/codex_repo/craig_architecture/examples/python\n  Installing build dependencies: started\n  Installing build dependencies: finished with status 'done'\n  Checking if build backend supports build_editable: started\n  Checking if build backend supports build_editable: finished with status 'done'\n  Getting requirements to build editable: started\n  Getting requirements to build editable: finished with status 'done'\n  Preparing editable metadata (pyproject.toml): started\n  Preparing editable metadata (pyproject.toml): finished with status 'done'\nRequirement already satisfied: SQLAlchemy==2.1.9 in k:\\keven\\codex_repo\\craig_architecture\\.venv\\lib\\site-packages (from craig-guide-fixture==0.0.0) (2.1.9)\nRequirement already satisfied: alembic==1.20.1 in k:\\keven\\codex_repo\\craig_architecture\\.venv\\lib\\site-packages (from craig-guide-fixture==0.0.0) (1.20.1)\nRequirement already satisfied: Mako in k:\\keven\\codex_repo\\craig_architecture\\.venv\\lib\\site-packages (from alembic==1.20.1->craig-guide-fixture==0.0.0) (1.4.3)\nRequirement already satisfied: typing-extensions>=4.12 in k:\\keven\\codex_repo\\craig_architecture\\.venv\\lib\\site-packages (from alembic==1.20.1->craig-guide-fixture==0.0.0) (4.16.0)\nRequirement already satisfied: MarkupSafe>=2.0 in k:\\keven\\codex_repo\\craig_architecture\\.venv\\lib\\site-packages (from Mako->alembic==1.20.1->craig-guide-fixture==0.0.0) (3.0.4)\nBuilding wheels for collected packages: craig-guide-fixture\n  Building editable for craig-guide-fixture (pyproject.toml): started\n  Building editable for craig-guide-fixture (pyproject.toml): finished with status 'done'\n  Created wheel for craig-guide-fixture: filename=craig_guide_fixture-0.0.0-0.editable-py3-none-any.whl size=1474 sha256=921e4663273e6bcba9a43838d25b8843267799f71ccf36236b0ea39523f7adcc\n  Stored in directory: C:\\Users\\craig\\AppData\\Local\\Temp\\pip-ephem-wheel-cache-h8x083cc\\wheels\\3c\\aa\\8d\\155d7145eea1a8b1144a2a10ecfefb59db4c61ff9d6ea8384b\nSuccessfully built craig-guide-fixture\nInstalling collected packages: craig-guide-fixture\n  Attempting uninstall: craig-guide-fixture\n    Found existing installation: craig-guide-fixture 0.0.0\n    Uninstalling craig-guide-fixture-0.0.0:\n      Successfully uninstalled craig-guide-fixture-0.0.0\nSuccessfully installed craig-guide-fixture-0.0.0\n",
+      "stderr": "\n[notice] A new release of pip is available: 25.3 -> 26.3\n[notice] To update, run: K:\\keven\\codex_repo\\craig_architecture\\.venv\\Scripts\\python.exe -m pip install --upgrade pip\n"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/docs.py",
+        "check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "Checked 187 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/docs.py",
+        "sources"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "Source dispositions: excluded=11, revised=379, split=5\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/check_examples.py"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "PASS (illustrative schemas/consistency only; no commands executed)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/adoption.py",
+        "check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "PASS (local structure/integrity only; no approval, conformance or independent trial)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools",
+        "-p",
+        "test_*.py"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ".......................................................................\n----------------------------------------------------------------------\nRan 71 tests in 30.852s\n\nOK\n"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/docs.py",
+        "catalog",
+        "--check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "Checked 187 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "examples/python/tests",
+        "-p",
+        "test_*.py"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "......................\n----------------------------------------------------------------------\nRan 22 tests in 0.458s\n\nOK\n"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "examples/python/migration_demo.py"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "Creating directory C:\\Users\\craig\\AppData\\Local\\Temp\\craig-orm-example-0utzm0r2\\migrations ...  done\nCreating directory C:\\Users\\craig\\AppData\\Local\\Temp\\craig-orm-example-0utzm0r2\\migrations\\versions ...  done\nGenerating C:\\Users\\craig\\AppData\\Local\\Temp\\craig-orm-example-0utzm0r2\\alembic.ini ...  done\nGenerating C:\\Users\\craig\\AppData\\Local\\Temp\\craig-orm-example-0utzm0r2\\migrations\\env.py ...  done\nGenerating C:\\Users\\craig\\AppData\\Local\\Temp\\craig-orm-example-0utzm0r2\\migrations\\README ...  done\nGenerating C:\\Users\\craig\\AppData\\Local\\Temp\\craig-orm-example-0utzm0r2\\migrations\\script.py.mako ...  done\nPlease edit configuration/connection/logging settings in C:\\Users\\craig\\AppData\\Local\\Temp\\craig-orm-example-0utzm0r2\\alembic.ini before proceeding.\nGenerating C:\\Users\\craig\\AppData\\Local\\Temp\\craig-orm-example-0utzm0r2\\migrations\\versions\\e25a426fa78b_create_fixture_uuid_records.py ...  done\nNo new upgrade operations detected.\nNo new upgrade operations detected.\nPASS: generated UUID schema, retained UUIDs through column rename, drift checks and disposable reset\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.autocrlf=false",
+        "diff",
+        "--check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "checked_worktree_inventory_excluding_this_evidence_file": [
+    {
+      "path": "__ai__.md",
+      "state": "present",
+      "bytes": 6173,
+      "sha256": "9bdb9adfdaafd91fb68305a57faaa23d46bb0963f2e4d51c794e2759ccfec363"
+    },
+    {
+      "path": "catalog.json",
+      "state": "present",
+      "bytes": 91817,
+      "sha256": "c0a86b164841b80e9f10743a746875f65a6c461026949340bd615bc3bcc70ddf"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Adoption/profiles-and-obligations.md",
+      "state": "present",
+      "bytes": 4424,
+      "sha256": "e2643b18fce3b627d089119f1237f947826df2082fe1dbf16af714fad68355e8"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/README.md",
+      "state": "present",
+      "bytes": 5725,
+      "sha256": "423d10cf2f5ccda082a375e80fc5ffc642ec2c98ab4974b93385675768f32854"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/behavior-and-construction.md",
+      "state": "present",
+      "bytes": 5499,
+      "sha256": "d06b6e1f8dae8606efa633005b6432ff8705cf650a87254a47d95758ee511094"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/identity-and-values.md",
+      "state": "present",
+      "bytes": 5094,
+      "sha256": "6eddd57718f26ac45ce5106b98d4d99e4c3aa813537bd20c42bd5ded6c7c109f"
+    },
+    {
+      "path": "docs/Authoritative/Canon/DomainModeling/semantic-type-ownership.md",
+      "state": "present",
+      "bytes": 4823,
+      "sha256": "cb821b179ad8896669862a357f9b778971c22f5a6aaea78448df6a322ffa6aa9"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/README.md",
+      "state": "present",
+      "bytes": 5356,
+      "sha256": "6e5a1daf4f1894ca7c962b66ebc51a56f8182d24c3c957add90d9e0910fe7b2a"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/record-identity-standard.md",
+      "state": "present",
+      "bytes": 7113,
+      "sha256": "e48a6f2a4d6e3cb80e8940da3edfec613eb2178ff372d1f81505557a605a8a14"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/storage-contracts.md",
+      "state": "present",
+      "bytes": 4862,
+      "sha256": "a724cdc4041c8e30cfbb670825c3da83eb27862d8032c101c31ccbc502c58c79"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Persistence/transactions-and-concurrency.md",
+      "state": "present",
+      "bytes": 9311,
+      "sha256": "5f270defe2a569121f38994421429133040dbaf889fc8a2ec07b9b209ccd5653"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Python/README.md",
+      "state": "present",
+      "bytes": 4082,
+      "sha256": "693d1d0c1b16ea95c4c80c5804b0e07b3e83ad991cae9c978c75126cbb455a7a"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Python/implementation-standard.md",
+      "state": "present",
+      "bytes": 8619,
+      "sha256": "e70784da2528bd519682c09f2d5455f9ebd89566046bbd268606bba50bdfdcd2"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Python/models-wiring-and-tests.md",
+      "state": "present",
+      "bytes": 3935,
+      "sha256": "803bc9bb141f08213b63491f457ac06293b7fa2c22577d0862ee46c97e71b5ac"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Python/orm-and-migrations.md",
+      "state": "present",
+      "bytes": 7300,
+      "sha256": "28811bd04c0304472294525006f030a3abeb5f029213cb0816261f6e04881452"
+    },
+    {
+      "path": "docs/Authoritative/Canon/Supplements/Python/packages-and-contracts.md",
+      "state": "present",
+      "bytes": 4121,
+      "sha256": "7e388329cfb80035b9ed9a6d7c4d592cce9cc73c4c8bd3ba0c99f6361672572d"
+    },
+    {
+      "path": "docs/Planning/initial-release-source-disposition.json",
+      "state": "present",
+      "bytes": 1713566,
+      "sha256": "bff367fdfbeb9930cdb56288cf85d79e06bb5bf77a7ade02281ea7157fae8492"
+    },
+    {
+      "path": "docs/Planning/maintainer-entry.md",
+      "state": "present",
+      "bytes": 2106,
+      "sha256": "61c7b3d83af74e0d8121210d1d860e189409aecdb4cf96a7bf29072b5a7e7931"
+    },
+    {
+      "path": "docs/README.md",
+      "state": "present",
+      "bytes": 9274,
+      "sha256": "32827df57a5f8a28f4334d3ff0bf0f1eff8dd676254d736e7461ee675b24fc60"
+    },
+    {
+      "path": "docs/Reviews/lighthouse-source-inputs.json",
+      "state": "present",
+      "bytes": 27973,
+      "sha256": "dca78c6833a10707cd8de81084f94ab1f069ea07f073637a1375d93c5b80a494"
+    },
+    {
+      "path": "docs/Reviews/lighthouse-source-reconciliation.md",
+      "state": "present",
+      "bytes": 22570,
+      "sha256": "b7a1866e1abaa33dc158acfe4d3001289086dc442eaf15cf28c2d11b1427b873"
+    },
+    {
+      "path": "docs/__ai__.md",
+      "state": "present",
+      "bytes": 9099,
+      "sha256": "889e51303430c408d8dc76d32e3f897850292bed224d7047f131debf5fe304ce"
+    },
+    {
+      "path": "examples/python/README.md",
+      "state": "present",
+      "bytes": 7401,
+      "sha256": "0bce3fd777e51ac51466a9873bf5b0133821164868d07eaf715204a420b76522"
+    },
+    {
+      "path": "examples/python/migration_demo.py",
+      "state": "present",
+      "bytes": 4898,
+      "sha256": "31289341c4a7a0e6f58fc9ff3f89e050833b7d3d167d2988d109233a932f0ca6"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/__init__.py",
+      "state": "present",
+      "bytes": 142,
+      "sha256": "02cc93759f991daf35c6ea454fdf91ffb9e313022966f21a6621e571db32b6b0"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/adapters.py",
+      "state": "present",
+      "bytes": 1372,
+      "sha256": "f5fd650a08b2e582a1f88545d3a9ea0f6fcbc88e9637726b01ad9ce5a31aef1b"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/application.py",
+      "state": "present",
+      "bytes": 3093,
+      "sha256": "e373c253d58ab0c39750561e94f6cdc19afbc20837b2f8c1753268ea63db054c"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/bootstrap.py",
+      "state": "present",
+      "bytes": 490,
+      "sha256": "e763ceaf5b4b621626cb73d856ceafbb89ab8fd17c2a34af1244d6dbd129828b"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/contracts/__init__.py",
+      "state": "present",
+      "bytes": 82,
+      "sha256": "90a6bedaed6475087cb56d347edf1efc0776270bc4c7168e031521b2c6db9fa2"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/contracts/requests.py",
+      "state": "present",
+      "bytes": 2966,
+      "sha256": "7f24f300941900c4c3b1549be3bad16e9d70ee7a4ff6ee12179bf580c90aaac9"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/contracts/transactions.py",
+      "state": "present",
+      "bytes": 1334,
+      "sha256": "0a42f2299ed1fcd8603e935d4864174543d3b86e01ee1f010218b9b1315f601c"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/domain.py",
+      "state": "deleted",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "path": "examples/python/src/guide_fixture/domain/__init__.py",
+      "state": "present",
+      "bytes": 214,
+      "sha256": "6d312d4f58d5c1d455b72303d17ca562509304dee3d9b6d8146e1db1c9ec08f7"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/domain/errors.py",
+      "state": "present",
+      "bytes": 1601,
+      "sha256": "e57a78de1c7a0e4f3a5d0779c92cf8574aa907f5c73857b44cf59f2fe99b7fec"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/domain/requests.py",
+      "state": "present",
+      "bytes": 2693,
+      "sha256": "c019e29b78f43758b754c8ab56086b839f42e14f8caa5b78f8a5cd36ec8eeea8"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/orm.py",
+      "state": "present",
+      "bytes": 1598,
+      "sha256": "800866c64316ac65cde5047cc33afebcc65ebf8def553adadf85630a1f360de3"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/ports.py",
+      "state": "deleted",
+      "bytes": null,
+      "sha256": null
+    },
+    {
+      "path": "examples/python/src/guide_fixture/repositories.py",
+      "state": "present",
+      "bytes": 5947,
+      "sha256": "c8ee14e79c60610222983f42174fc86633e8194d632a70190f1a3b9928e3a672"
+    },
+    {
+      "path": "examples/python/src/guide_fixture/transactions.py",
+      "state": "present",
+      "bytes": 5982,
+      "sha256": "ebaac9307aa2c5891e1bf8794a12684cebcb708078e51845e3547d4655e0c1e9"
+    },
+    {
+      "path": "examples/python/tests/test_architecture.py",
+      "state": "present",
+      "bytes": 3885,
+      "sha256": "899d7b908b53f9df51ab8d08c933369bc52ccfd484e38facd00f7f9318acc8dd"
+    },
+    {
+      "path": "examples/python/tests/test_flow.py",
+      "state": "present",
+      "bytes": 2718,
+      "sha256": "33d5bdbac33a07bc8987f0ed358f29be0dba1423841f546abe7f9ccb8d18ce60"
+    },
+    {
+      "path": "examples/python/tests/test_transactions.py",
+      "state": "present",
+      "bytes": 9608,
+      "sha256": "af10e50a342bd0fa589eef3a499c43ad4f8ef8b8640ad9ec1272882038c1e8a2"
+    }
+  ],
+  "subject_note": "Exact worktree file hashes, not a fabricated containing-commit claim. Initial implementation commit is recorded separately after committing; subsequent evidence-only changes do not alter checked implementation.",
+  "assembled_review": {
+    "status": "Author inspected the complete base-to-assembled change before requesting review; not independent QA.",
+    "base_revision": "4bc1de16f5d80f0f01e30dc63789989bdaf3b8ba",
+    "changed_file_count": 43,
+    "staged_diff_excluding_this_evidence_file": {
+      "bytes": 220281,
+      "sha256": "0af76f56da97390d1a922d0dbd1378ac82d04f90735baaacf4a45e13f7f4cd90"
+    },
+    "observations": [
+      "H02 ownership categories/private exception and removed exploration loophole match S1/S2/S3; there is no shared domain hierarchy.",
+      "H03/H04/H06 are explicit selected Python requirements, all H05 technical meaning remains strict under explicit selection, H07 separates portable ownership from ORM mechanics.",
+      "Actual domain/errors/contracts/application/adapters/ORM/repositories/transactions/tests/migration and fixture README were inspected together; identity creation, retained updates, failure and unknown-outcome semantics agree.",
+      "Two actual UUID application tables and three used capabilities keep the example focused; no generic UoW, global/context-local Session discovery, namespace or packaging changes.",
+      "All five protected files and original 390 ledger rows remain unchanged; all 84 previous review artifacts retain baseline contents; only five pinned Lighthouse records are appended.",
+      "Source-row destination lists were narrowed to each source actual incorporated content; no claim that the AI guidance itself supplies record identity or transaction requirements.",
+      "Navigation, inherited parent contract coverage, metadata and derived catalog resolve locally. Authoritative guidance requires no historical/external reading.",
+      "Runtime claims are limited to observed Windows/temporary SQLite behavior. AST shape checks, same-author content review and source identity are not independent QA or production certification.",
+      "H01/H09-H14, merge/tag/release/deploy and version assignment remain outside this change."
+    ],
+    "decisions_remaining": "No unresolved H02-H08 normative decision; Craig reviews the PR. Any downstream adoption remains a separate scoped authority decision."
+  },
+  "skips": [
+    "No declared check skipped or substituted."
+  ],
+  "limits": [
+    "Author execution/content review only; no independent QA or fresh-agent trial appointed.",
+    "Actual temporary SQLite, one process and Windows interpreter only; no production concurrency, PostgreSQL/native SQL UUID, other driver/dialect, multiprocess Sessions, provider/vault atomicity or deployment proof.",
+    "AST/docstring section checks are bounded shape regressions, not arbitrary semantic proof.",
+    "Migration data retention covers the tested column-name round trip, not arbitrary data migrations or deployed history.",
+    "No injected engine pool/close/rollback/setup-failure coverage; cleanup logic is inspected and ordinary rejection/database-failure paths are exercised.",
+    "Read-only enforcement is cooperative, not a security boundary against code changing PRAGMA or using another resource.",
+    "H01 and H09-H14 remain outside Pass A; source document reading is not source runtime certification."
+  ],
+  "post_review_checks": [
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/docs.py",
+        "check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "Checked 187 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/docs.py",
+        "sources"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "Source dispositions: excluded=11, revised=379, split=5\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/check_examples.py"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "PASS (illustrative schemas/consistency only; no commands executed)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/adoption.py",
+        "check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "PASS (local structure/integrity only; no approval, conformance or independent trial)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "tools/docs.py",
+        "catalog",
+        "--check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "Checked 187 Markdown artifacts\nPASS (structural evidence; semantic review and approval remain separate)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.autocrlf=false",
+        "diff",
+        "--cached",
+        "--check"
+      ],
+      "cwd": "K:\\keven\\codex_repo\\craig_architecture",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

@@ -8,7 +8,7 @@ template_refs:
   content: authoritative_content@1.0.0
 status: active
 created: '2026-12-02'
-last_reviewed: '2026-12-02'
+last_reviewed: '2026-12-03'
 owners:
 - craig-holland
 tags:
@@ -19,6 +19,9 @@ related:
 - ../../Identity/core-profile-obligations.md
 - ../../Identity/approval-and-deviation-policy.md
 - ../../../../profiles/core.md
+- ../Persistence/record-identity-standard.md
+- ../Supplements/Python/implementation-standard.md
+- ../Persistence/transactions-and-concurrency.md
 supersedes: []
 ---
 
@@ -45,6 +48,10 @@ A profile selects requirements and their applicability; it is not every document
 For each conditional concern, record whether it exists in the covered scope and why. If applicable, explain its semantics and relevant evidence at the project owner. A relationship can be a record or association when that is enough. Roles need no prescribed inheritance tree; a value need not become an entity.
 
 Choose supplements because their technology or concern applies. Record the chosen revision, purpose and project-specific rules. Selecting Python or a database does not implicitly adopt unrelated frontend/provider mechanisms or unselected stronger guarantees. If selected guidance introduces a new obligation, its actual approval and applicability must be explicit.
+
+The [Record Identity Standard](../Persistence/record-identity-standard.md) and [Python implementation standard](../Supplements/Python/implementation-standard.md) are explicit selectable standards. Bind their IDs, immutable revision and covered source/record scope. They are not silently included in the core. The runnable fixture names its own selections.
+
+The [transaction ownership/lifetime standard](../Persistence/transactions-and-concurrency.md#transaction-ownership-and-resource-lifetime-standard) is likewise a scoped selection. Bind the document ID and section, covered use cases, resource/nesting/read-only semantics and actual integration evidence; the core does not silently acquire one transaction topology.
 
 ### Closure
 
